@@ -72,10 +72,8 @@ WORDMARK = [
      ('N', 'half', 'mint', 'green', 'ink'), ('D', 'quarter', 'orange', 'yellow', 'ink'), ('A', 'arch', 'lilac', 'cream', 'ink'),
      ('das', 'halfdown', 'cream', 'pink', 'ink'), (None, 'star', 'green', 'mint', None)],
     [('F', 'quarter2', 'green', 'mint', 'ink'), ('A', 'half', 'red', 'pink', 'ink'), ('M', 'quarter', 'yellow', 'orange', 'ink'),
-     ('Í', 'acute', 'sky', 'blue', 'ink'), ('L', 'quarter2', 'pink', 'red', 'ink'), ('I', 'half', 'lime', 'green', 'ink'),
+     ('Í', 'halfdown', 'sky', 'blue', 'ink'), ('L', 'quarter2', 'pink', 'red', 'ink'), ('I', 'half', 'lime', 'green', 'ink'),
      ('A', 'arch', 'peach', 'red', 'ink'), ('S', 'quarter2', 'blue', 'ink', 'cream')],
-    [('P', 'quarter', 'sky', 'blue', 'ink'), (None, 'circle', 'red', 'yellow', None), ('R', 'quarter2', 'pink', 'lilac', 'ink'),
-     ('T', 'half', 'yellow', 'orange', 'ink'), (None, 'ring', 'green', 'mint', None)],
 ]
 
 
@@ -86,6 +84,8 @@ def wordmark():
             art = f'<svg viewBox="0 0 50 50">{cell(kind, 0, 0, bg, fg)}</svg>'
             shown = 'I' if letter == 'Í' else letter
             txt = '' if letter is None else f'<b class="{"sm" if len(letter) > 1 else ""}" style="color:{C[ink]}">{shown}</b>'
+            if letter == 'Í':   # the accent, drawn in white over the top of the black I
+                txt += '<svg class="acc" viewBox="0 0 50 50"><polygon points="19,17 31,3 37,3 25,17" fill="#fffbf4"/></svg>'
             tiles.append(f'<i>{art}{txt}</i>')
     return ''.join(tiles)
 

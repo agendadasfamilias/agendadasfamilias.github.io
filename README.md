@@ -1,4 +1,4 @@
-# Agenda famílias Porto
+# Agenda das famílias
 
 Agenda de eventos para crianças e famílias no Porto, com filtros por idade, preço, interior/exterior e tipo de atividade.
 
