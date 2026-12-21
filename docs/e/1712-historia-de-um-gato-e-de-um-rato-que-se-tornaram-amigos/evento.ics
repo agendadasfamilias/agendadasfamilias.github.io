@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:1712-historia-de-um-gato-e-de-um-rato-que-se-tornaram-amigos@agenda-fa
  milias-porto
-DTSTAMP:20261221T041804Z
+DTSTAMP:20261221T042332Z
 DTSTART;TZID=Europe/Lisbon:20261217T150000
 DTEND;TZID=Europe/Lisbon:20261217T163000
 SUMMARY:História de um gato e de um rato que se tornaram amigos

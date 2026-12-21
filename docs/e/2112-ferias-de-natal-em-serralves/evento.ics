@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2112-ferias-de-natal-em-serralves@agenda-familias-porto
-DTSTAMP:20261221T041804Z
+DTSTAMP:20261221T042332Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261231
 SUMMARY:Férias de Natal em Serralves
