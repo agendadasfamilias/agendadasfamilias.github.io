@@ -276,7 +276,7 @@ def vila_do_conde(limit=160):
 EO = 'https://estrelaseouricos.sapo.pt'
 EO_DAYS = 45            # pages changed in the last EO_DAYS days
 EO_MAX = 180            # pages read per run, at most
-EO_CC = [('Vila do Conde', r'vila do conde'), ('Matosinhos', r'matosinhos|leca da palmeira|senhora da hora'),
+EO_CC = [('Vila do Conde', r'vila do conde'), ('Matosinhos', r'matosinhos|leca da palmeira|senhora da hora|quinta de santiago'),
          ('Gaia', r'\bgaia\b'), ('Maia', r'\bmaia\b'), ('Gondomar', r'gondomar'), ('Valongo', r'valongo|ermesinde'),
          ('Porto', r'\bporto\b(?! (?:de mos|santo|moniz|e norte))')]
 # Porto venues that round-ups name without the city.
@@ -350,6 +350,7 @@ def eo_item(url, title, dates, place, price, age, today, tags):
     if not (d and cc and title and venue) or norm(venue) in ('porto', 'gaia', 'vila nova de gaia', 'matosinhos', 'maia', 'gondomar', 'valongo', 'vila do conde'):
         return None
     start, end, tm = d
+    age = re.sub(r'^(\d{1,2})\s*aos', r'dos \1 aos', age.strip())      # «6 aos 13 anos» → «dos 6 aos 13 anos»
     facts = ' '.join(x for x in [f'Idade: {age}.' if age else '', 'Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.'] if x)
     return raw(url=url, title=title[:140], start=iso(start.year, start.month, start.day), end=iso(end.year, end.month, end.day),
                time=tm, venue=venue, price=price, tags=tags, desc=facts, cc=cc, src='revista Estrelas & Ouriços',
@@ -357,14 +358,30 @@ def eo_item(url, title, dates, place, price, age, today, tags):
 
 
 def eo_roundup(url, h, today, tags):
-    """Rendered article: each suggestion is a heading (h2-h4), a description and <p> lines with 📅 💰 📍 🙋."""
+    """Rendered article: each suggestion is a heading (h2-h4), a description and facts, either as
+    lines 📅 💰 📍 🙋 or, in holiday-camp lists, as «Data:», «Preço:», «Localização - …» with the
+    ages in the heading («Zoo de Santo Inácio | 6 aos 13 anos»)."""
     out, title, facts = [], '', {}
+    camps = 'campo' in url and 'feria' in url
 
     def flush():
-        if title and '📅' in facts:
-            it = eo_item(url, title, facts['📅'], facts.get('📍', ''), facts.get('💰', ''), facts.get('🙋', ''), today, tags)
-            if it:
-                out.append(it)
+        if not (title and '📅' in facts):
+            return
+        name, age = title, facts.get('🙋', '')
+        if '|' in title:
+            name, _, age2 = title.partition('|')
+            name, age = name.strip(), age or age2.strip()
+        place = facts.get('📍', '')
+        if camps or 'loc' in facts:
+            # Camps: the place is the camp itself, in the town given by «Localização» or by its name.
+            if not facts.get('loc') and not eo_cc(name):
+                return
+            place = f"{name}, {facts['loc']}" if facts.get('loc') else name
+            if not re.search(r'campo|ferias|colonia', norm(name)):
+                name = 'Campo de férias: ' + name
+        it = eo_item(url, name, facts['📅'], place, facts.get('💰', ''), age, today, tags + (['Férias'] if camps else []))
+        if it:
+            out.append(it)
 
     for m in re.finditer(r'<h([2-4])[^>]*>(.*?)</h\1>|<p[^>]*>(.*?)</p>', h, re.S):
         if m.group(1):
@@ -375,6 +392,13 @@ def eo_roundup(url, h, today, tags):
         for k in ('📅', '💰', '📍', '🙋'):
             if k in para:
                 facts[k] = eo_clean(para)
+        p = re.sub(r'\s+', ' ', htmllib.unescape(re.sub(r'<[^>]+>', ' ', para))).strip()
+        lab = re.match(r'(Datas?|Preços?|Idades?)\s*:\s*(.+)', p)
+        if lab:
+            facts.setdefault({'D': '📅', 'P': '💰', 'I': '🙋'}[lab.group(1)[0]], lab.group(2))
+        loc = re.search(r'Localiza[cç][aã]o\s*[-–:]\s*(.+)', p)
+        if loc:
+            facts['loc'] = loc.group(1).strip()
     flush()
     return out
 
@@ -409,7 +433,8 @@ def estrelas_ouricos():
             continue
         slug = u.rstrip('/').rsplit('/', 1)[-1]
         tags = ['Teatro'] if 'teatro' in slug else ['Cinema'] if 'cinema' in slug else []
-        out += eo_roundup(u, h, today, tags) if '📅' in h else eo_single(u, h, today, tags)
+        roundup = '📅' in h or re.search(r'<strong>\s*Datas?\s*:\s*</strong>', h)
+        out += eo_roundup(u, h, today, tags) if roundup else eo_single(u, h, today, tags)
     # The same suggestion can appear in several round-ups: keep one per title and start day.
     seen, uniq = set(), []
     for e in out:

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-campo-de-ferias-sala-das-artes-e-forum-cultural-de-ermesinde-63e5ba
+ @agenda-familias-porto
+DTSTAMP:20261221T135258Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261231
+SUMMARY:Campo de férias: Sala das Artes e Fórum Cultural de Ermesinde
+LOCATION:Sala das Artes e Fórum Cultural de Ermesinde
+DESCRIPTION:Idade: dos 6 aos 15 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://daniel
+ tsantos.github.io/agenda-familias-porto/e/eo-campo-de-ferias-sala-das-art
+ es-e-forum-cultural-de-ermesinde-63e5ba/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/eo-campo-de-fe
+ rias-sala-das-artes-e-forum-cultural-de-ermesinde-63e5ba/
+END:VEVENT
+END:VCALENDAR
