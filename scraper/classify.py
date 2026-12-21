@@ -1,0 +1,142 @@
+"""Classify family events by age, price, indoor/outdoor and type using plain rules.
+
+Every derived label carries a 'source' so the page can show whether it came from
+the event's own text ("indicado") or from a guess ("estimado").
+"""
+import json, re, sys, unicodedata
+
+
+def norm(s):
+    s = (s or '').replace('€', ' eur ').replace('–', '-').replace('—', '-')
+    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'\s+', ' ', s)
+
+
+BUCKETS = [('0-3', 0, 3), ('3-6', 3, 6), ('6-10', 6, 10), ('10+', 10, 99)]
+
+
+def buckets_for(lo, hi):
+    return [b for b, a, z in BUCKETS if lo < z and hi > a] or ['10+']
+
+
+def age(ev):
+    r = re.search(r'(\d{1,2})\s*\+', ev['price'])
+    if r:
+        lo = int(r.group(1))
+        return buckets_for(lo, 99), 'indicado', f'{lo}+' if lo else 'todas as idades'
+    t = norm(' '.join([ev['title'], ev['subtitle'], ev['desc'], ev['price']]))
+    m = re.search(r'\b(?:dos|entre os|de)\s*(\d{1,2})\s*(?:meses)?\s*(?:aos|e os|a)\s*(\d{1,2})\s*anos', t) \
+        or re.search(r'\b(\d{1,2})\s*(?:-|–|a)\s*(\d{1,2})\s*anos', t)
+    if m:
+        lo, hi = int(m.group(1)), int(m.group(2))
+        if 'meses' in t[m.start():m.end()]:
+            lo = 0
+        if lo <= hi <= 18:
+            return buckets_for(lo, hi + 1), 'indicado', f'{lo}–{hi} anos'
+    m = re.search(r'\bm\s*/\s*(\d{1,2})\b', t) or re.search(r'(?:a partir d[oa]s?|maiores de|mais de)\s*(\d{1,2})\s*anos', t)
+    if m:
+        lo = int(m.group(1))
+        return buckets_for(lo, 99), 'indicado', f'a partir dos {lo}'
+    if re.search(r'\bbebes?\b|primeira infancia|0 aos 3', t):
+        return ['0-3'], 'indicado', 'bebés'
+    if re.search(r'todos os publicos|todas as idades|toda a familia|maiores de 0|m/0', t):
+        return [b for b, _, _ in BUCKETS], 'indicado', 'todas as idades'
+    return [b for b, _, _ in BUCKETS], 'estimado', 'idade não indicada'
+
+
+def price(ev):
+    t = norm(re.sub(r'\d{1,2}\s*\+', '', ev['price']))
+    if not t.strip():
+        d = norm(ev['desc'])
+        if re.search(r'entrada (livre|gratuita)|gratuit|acesso livre', d):
+            return 0, 'Gratuito', 'estimado'
+        return None, 'Preço não indicado', 'estimado'
+    if re.search(r'gratuit|entrada livre|acesso livre|^livre', t) and not re.search(r'\d+[.,]?\d*\s*(?:€|eur)', t):
+        return 0, 'Gratuito', 'indicado'
+    nums = [float(x.replace(',', '.')) for x in re.findall(r'(\d+(?:[.,]\d+)?)\s*(?:€|eur)', t)]
+    nums += [float(x.replace(',', '.')) for x in re.findall(r'(?:€|eur)\s*(\d+(?:[.,]\d+)?)', t)]
+    rng = re.findall(r'(\d+(?:[.,]\d+)?)\s*[–-]\s*\d', t)
+    nums += [float(x.replace(',', '.')) for x in rng]
+    if nums:
+        return min(nums), ev['price'], 'indicado'
+    return None, ev['price'], 'estimado'
+
+
+OUT_VENUE = r'\b(largo|praca|parque|jardim|alameda|avenida|rua|cais|ribeira|praia|quinta|mata|horto|queimodromo|marginal|miradouro|rotunda|passeio)\b'
+IN_VENUE = r'\b(teatro|museu|biblioteca|casa da musica|auditorio|cinema|shopping|arena|pavilhao|coliseu|galeria|centro|ccbombarda|bombarda|espaco|junta|mercado|escola|livraria|fundacao|palacio|igreja|sala|estudio|atelier|hotel|hospital|universidade|faculdade|loja|clube|associacao|ginasio|aquario|sea life|planetario|alfandega|batalha|rivoli|teca|cine)\b'
+
+
+def space(ev):
+    v = norm(ev['venue'] + ' ' + ev['address'])
+    d = norm(ev['title'] + ' ' + ev['subtitle'] + ' ' + ev['desc'])
+    if re.search(r'ao ar livre|ar livre|ao fresco|caminhada|passeio pedestre|piquenique|percurso pelo parque', d):
+        return 'Exterior', 'indicado'
+    if re.search(r'\b(parque|jardim) de serralves\b', v) or re.search(OUT_VENUE, norm(ev['venue'])):
+        return 'Exterior', 'estimado'
+    if re.search(IN_VENUE, v):
+        return 'Interior', 'estimado'
+    return 'Não indicado', 'estimado'
+
+
+TYPE_MAP = {
+    'teatro': 'Teatro e marionetas', 'marionetas': 'Teatro e marionetas', 'espetaculo': 'Espetáculo',
+    'oficina': 'Oficina', 'workshop': 'Oficina', 'conto': 'Histórias e leitura', 'leitura': 'Histórias e leitura',
+    'cinema': 'Cinema', 'filme': 'Cinema', 'musica': 'Música', 'concerto': 'Música',
+    'exposicao': 'Exposição e museu', 'visita': 'Visita', 'desporto': 'Desporto e movimento',
+    'danca': 'Dança', 'natureza': 'Natureza', 'feira': 'Feira e mercado', 'mercado': 'Feira e mercado',
+    'circo': 'Circo', 'festa': 'Festa',
+}
+
+
+def kind(ev):
+    out = []
+    for t in ev['tags']:
+        k = TYPE_MAP.get(norm(t).split()[0] if t else '')
+        if k and k not in out:
+            out.append(k)
+    if not out:
+        n = norm(ev['title'] + ' ' + ev['subtitle'])
+        for w, k in TYPE_MAP.items():
+            if w in n and k not in out:
+                out.append(k)
+    return out or ['Outro']
+
+
+def main(src, dst):
+    evs = json.load(open(src, encoding='utf-8'))
+    out = []
+    seen = set()
+    for e in evs:
+        if e.get('section') != 'Famílias' or not e.get('start'):
+            continue
+        key = (e['title'], e['start'], e['venue'])
+        if key in seen:
+            continue
+        seen.add(key)
+        ages, asrc, alabel = age(e)
+        pmin, plabel, psrc = price(e)
+        plabel = re.sub(r'\s*\b\d{1,2}\s*\+\s*$', '', plabel).strip() or ('Gratuito' if pmin == 0 else 'Preço não indicado')
+        sp, ssrc = space(e)
+        out.append({
+            't': e['title'], 'st': e['subtitle'], 'u': e['url'], 'm': e['more'],
+            's': e['start'], 'e': e['end'], 'h': e['time'],
+            'v': e['venue'], 'a': e['address'],
+            'ag': ages, 'ags': asrc, 'agl': alabel,
+            'p': pmin, 'pl': plabel, 'ps': psrc,
+            'sp': sp, 'sps': ssrc,
+            'k': kind(e), 'd': e['desc'][:400],
+            'src': 'Agenda Porto',
+        })
+    out.sort(key=lambda x: x['s'])
+    json.dump(out, open(dst, 'w', encoding='utf-8'), ensure_ascii=False)
+    return out
+
+
+if __name__ == '__main__':
+    o = main(sys.argv[1], sys.argv[2])
+    import collections
+    print(len(o))
+    print('age', collections.Counter((x['ags'], x['agl'][:12]) for x in o).most_common(12))
+    print('price', collections.Counter((x['ps'], x['p']) for x in o).most_common(10))
+    print('space', collections.Counter((x['sp'], x['sps']) for x in o))
+    print('kind', collections.Counter(k for x in o for k in x['k']))

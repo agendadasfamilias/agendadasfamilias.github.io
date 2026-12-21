@@ -1,2 +1,36 @@
-# agenda-familias-porto
-Repositório de eventos para famílias no Porto
+# Agenda famílias Porto
+
+Agenda de eventos para crianças e famílias no Porto, com filtros por idade, preço, interior/exterior e tipo de atividade.
+
+**Página:** https://danieltsantos.github.io/agenda-familias-porto/ (depois de ativares o GitHub Pages, ver abaixo)
+
+## Como funciona
+
+- Duas vezes por semana (segunda e quinta de manhã), o GitHub corre a recolha sozinho (`.github/workflows/update.yml`).
+- A recolha lê as páginas de eventos da secção Famílias da [Agenda Porto](https://www.agenda-porto.pt/seccao/familias/), classifica cada evento e gera a página `docs/index.html`.
+- Idade e preço vêm do próprio evento quando estão indicados. Interior/exterior é estimado a partir do nome do local. As etiquetas estimadas aparecem com contorno tracejado.
+
+## O que tens de fazer uma vez
+
+1. **Settings → Pages → Build and deployment → Source: "Deploy from a branch"**, branch `main`, pasta `/docs`, Save.
+2. **Settings → Actions → General → Workflow permissions: "Read and write permissions"**, Save.
+3. Para testar já: separador **Actions → Atualizar agenda → Run workflow**.
+
+## Se alguma coisa falhar
+
+Se a Agenda Porto mudar o desenho do site, a recolha pára **sem publicar uma agenda vazia** e o GitHub envia-te um email a dizer que o workflow falhou. A página continua a mostrar os últimos dados bons. Nessa altura, pede a quem souber (ou ao Claude) para corrigir `scraper/parse.py`.
+
+## Estrutura
+
+| Ficheiro | O que faz |
+|---|---|
+| `scraper/fetch.py` | Descarrega as páginas de eventos |
+| `scraper/parse.py` | Extrai título, datas, local, preço, tipo |
+| `scraper/classify.py` | Classifica idade, preço, interior/exterior, tipo |
+| `scraper/build.py` | Junta os dados ao modelo da página |
+| `scraper/run.py` | Corre tudo e verifica se o resultado faz sentido |
+| `site/template.html` | Modelo da página |
+| `data/events.json` | Eventos atuais |
+| `docs/index.html` | Página publicada |
+
+Uso pessoal, sem fins comerciais. Os eventos e descrições pertencem à Agenda Porto e aos organizadores; cada evento tem ligação para a página original.

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda famílias Porto</title>
+<meta name="claude:search" content="Agenda de eventos e atividades para famílias com crianças no Porto, numa lista compacta por dia. Filtra por idade das crianças, preço ou gratuito, interior ou exterior e tipo de atividade, com atalhos para hoje, fim de semana e dia de chuva. Parecida com uma agenda cultural ou guia de fim de semana, em azul de azulejo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1426);--ink:light-dark(#10213f,#e8eefb);--mute:light-dark(#53617c,#9fb0cf);
+--blue:#1747a6;--blue2:light-dark(#e7eefc,#15254a);--line:light-dark(#dfe6f3,#22345c);
+--sun:#ffb81c;--card:light-dark(#ffffff,#101d37);--chip:light-dark(#f2f5fb,#16264a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Inter,sans-serif;margin:0;line-height:1.1}
+a{color:inherit}
+button{font:inherit;color:inherit}
+header{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+header svg.tiles{position:absolute;inset:0;width:100%;height:100%;opacity:.16}
+.wrap{max-width:1000px;margin:0 auto;padding-inline:max(16px,4vw)}
+header .wrap{position:relative;padding-block:28px 20px}
+header h1{font-size:clamp(32px,6vw,48px);font-weight:700}
+header p{margin:8px 0 0;color:#dbe6ff;max-width:60ch}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.quick button{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font-weight:600;cursor:pointer}
+.quick button[aria-pressed=true]{background:#fff;color:var(--blue)}
+.quick button.rain[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#10213f}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.filters .wrap{padding-block:10px;display:grid;gap:8px}
+.row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;align-items:center;padding-bottom:2px}
+.row::-webkit-scrollbar{display:none}
+.row b{flex:none;font-size:13px;color:var(--mute);font-weight:600;width:56px}
+.chip{flex:none;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chip:focus-visible,.quick button:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.more{display:none}
+.filters.open .more{display:flex}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.bar button{background:none;border:0;color:var(--blue);font-weight:600;cursor:pointer;min-height:36px;padding:0 4px}
+:root:not([data-theme=light]) .bar button{color:light-dark(var(--blue),#9dbbff)}
+main .wrap{padding-block:12px 48px}
+.day{margin-top:22px}
+.day h2{font-size:20px;display:flex;gap:10px;align-items:baseline;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.day h2 small{font:500 14px Inter,sans-serif;color:var(--mute)}
+.ev{border-bottom:1px solid var(--line)}
+.ev summary{list-style:none;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 12px;padding:12px 0;cursor:pointer}
+.ev summary::-webkit-details-marker{display:none}
+.tm{font:600 15px Inter,sans-serif;color:var(--blue);padding-top:2px}
+:root:not([data-theme=light]) .tm{color:light-dark(var(--blue),#9dbbff)}
+.ev h3{font-size:17px;font-weight:500}
+.sub{font-size:14px;color:var(--mute)}
+.tags{grid-column:2;display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--blue2)}
+.tag.free{background:var(--sun);color:#10213f;font-weight:600}
+.tag.est{background:transparent;border:1px dashed var(--line);color:var(--mute)}
+.body{padding:0 0 16px 64px;font-size:15px}
+.body p{margin:0 0 10px;max-width:68ch}
+.body .links{display:flex;gap:16px;flex-wrap:wrap}
+.body .links a{font-weight:600;color:var(--blue);min-height:44px;display:inline-flex;align-items:center}
+:root:not([data-theme=light]) .body .links a{color:light-dark(var(--blue),#9dbbff)}
+.empty{padding:40px 0;color:var(--mute)}
+.empty button{margin-top:8px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{padding-block:20px 40px}
+footer p{margin:0 0 8px;max-width:70ch}
+@media(max-width:600px){.body{padding-left:0}.ev summary{grid-template-columns:44px minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.chip,.quick button{transition:background .15s}}
+</style>
+</head>
+<body>
+<header>
+<svg class="tiles" aria-hidden="true"><defs><pattern id="az" width="64" height="64" patternUnits="userSpaceOnUse"><rect width="64" height="64" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="32" cy="32" r="13" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M32 6c5 9 5 17 0 26c-5-9-5-17 0-26zM32 58c5-9 5-17 0-26c-5 9-5 17 0 26zM6 32c9-5 17-5 26 0c-9 5-17 5-26 0zM58 32c-9-5-17-5-26 0c9 5 17 5 26 0z" fill="#fff"/><path d="M0 0q16 0 16 16q0-16 16-16M64 0q-16 0-16 16M0 64q16 0 16-16M64 64q-16 0-16-16" fill="none" stroke="#fff" stroke-width="2"/></pattern></defs><rect width="100%" height="100%" fill="url(#az)"/></svg>
+<div class="wrap">
+<h1>Agenda famílias Porto</h1>
+<p id="lede">Eventos para crianças e famílias, por dia, com filtros de idade, preço e espaço.</p>
+<div class="quick" role="group" aria-label="Atalhos">
+<button id="q-today" type="button" aria-pressed="false">Hoje</button>
+<button id="q-weekend" type="button" aria-pressed="false">Fim de semana</button>
+<button id="q-rain" class="rain" type="button" aria-pressed="false">Dia de chuva</button>
+</div>
+</div>
+</header>
+
+<section class="filters" id="filters" aria-label="Filtros">
+<div class="wrap">
+<div class="row" role="group" aria-label="Idade"><b>Idade</b><span id="f-age" style="display:contents"></span></div>
+<div class="row" role="group" aria-label="Preço"><b>Preço</b><span id="f-price" style="display:contents"></span></div>
+<div class="row more" role="group" aria-label="Espaço"><b>Espaço</b><span id="f-space" style="display:contents"></span></div>
+<div class="row more" role="group" aria-label="Tipo"><b>Tipo</b><span id="f-kind" style="display:contents"></span></div>
+<div class="bar"><span id="count" aria-live="polite"></span><span><button id="toggle" type="button" aria-expanded="false" aria-controls="filters">Mais filtros</button><button id="clear" type="button">Limpar</button></span></div>
+</div>
+</section>
+
+<main><div class="wrap" id="list"></div></main>
+
+<footer><div class="wrap">
+<p>Fonte: <a href="https://www.agenda-porto.pt/seccao/familias/">Agenda Porto — Famílias</a>. Confirma sempre data, hora e preço na página original antes de sair de casa.</p>
+<p>Etiquetas com contorno tracejado são estimadas automaticamente (idade não indicada, interior/exterior deduzido do local) e podem estar erradas.</p>
+<p id="updated"></p>
+</div></footer>
+
+<script>
+{
+const DATA = /*DATA*/[];
+const UPDATED = "/*UPDATED*/";
+
+const AGES = [['0-3','0–3'],['3-6','3–6'],['6-10','6–10'],['10+','10+']];
+const PRICES = [['free','Grátis'],['10','Até 10 €'],['any','Qualquer']];
+const SPACES = [['Interior','Interior'],['Exterior','Exterior']];
+const KINDS = [...new Set(DATA.flatMap(e => e.k))].sort((a,b)=>a.localeCompare(b,'pt'));
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2,'0');
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const local = iso => { const d = new Date(iso); return isNaN(d) ? null : d; };
+const dayOf = iso => { const d = local(iso); return d ? ymd(d) : ''; };
+const DOW = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const MON = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+
+const defaults = {age:[], price:'any', space:[], kind:[], when:'all', rain:false, open:false};
+let st = {...defaults};
+try { Object.assign(st, JSON.parse(localStorage.getItem('afp-filters') || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem('afp-filters', JSON.stringify(st)); } catch (e) {} };
+
+const today = new Date(); today.setHours(0,0,0,0);
+const todayS = ymd(today);
+function weekendRange(){
+  const d = new Date(today), w = d.getDay();
+  const sat = new Date(d); sat.setDate(d.getDate() + (w === 0 ? -1 : 6 - w));
+  const sun = new Date(sat); sun.setDate(sat.getDate() + 1);
+  return [ymd(w === 0 ? d : (w === 6 ? d : sat)), ymd(sun)];
+}
+
+const evs = DATA.map(e => {
+  const s = dayOf(e.s), en = dayOf(e.e) && dayOf(e.e) >= s ? dayOf(e.e) : s;
+  return {...e, sd: s, ed: en};
+}).filter(e => e.sd && e.ed >= todayS);
+
+function chips(el, opts, key, multi){
+  el.innerHTML = opts.map(([v,l]) => `<button type="button" class="chip" data-k="${key}" data-v="${esc(v)}">${esc(l)}</button>`).join('');
+}
+chips(document.getElementById('f-age'), AGES, 'age', true);
+chips(document.getElementById('f-price'), PRICES, 'price', false);
+chips(document.getElementById('f-space'), SPACES, 'space', true);
+chips(document.getElementById('f-kind'), KINDS.map(k => [k,k]), 'kind', true);
+
+function match(e){
+  if (st.age.length && !st.age.some(a => e.ag.includes(a))) return false;
+  if (st.price === 'free' && e.p !== 0) return false;
+  if (st.price === '10' && !(e.p !== null && e.p <= 10)) return false;
+  const spaces = st.rain ? ['Interior'] : st.space;
+  if (spaces.length && !spaces.includes(e.sp)) return false;
+  if (st.kind.length && !st.kind.some(k => e.k.includes(k))) return false;
+  if (st.when === 'today' && !(e.sd <= todayS && e.ed >= todayS)) return false;
+  if (st.when === 'weekend'){ const [a,b] = weekendRange(); if (!(e.sd <= b && e.ed >= a)) return false; }
+  return true;
+}
+
+function priceTag(e){
+  if (e.p === 0) return `<span class="tag free${e.ps==='estimado'?' est':''}">Grátis</span>`;
+  if (e.p === null) return `<span class="tag est">Preço por confirmar</span>`;
+  return `<span class="tag">${esc(e.pl)}</span>`;
+}
+function ageTag(e){
+  return e.ags === 'indicado' ? `<span class="tag">${esc(e.agl)}</span>` : `<span class="tag est">Idade não indicada</span>`;
+}
+function spaceTag(e){
+  if (e.sp === 'Não indicado') return '';
+  return `<span class="tag${e.sps==='estimado'?' est':''}">${esc(e.sp)}</span>`;
+}
+function card(e, d){
+  const multi = e.sd !== e.ed;
+  const when = multi ? `${e.h ? esc(e.h)+' · ' : ''}até ${+e.ed.slice(8)} ${MON[+e.ed.slice(5,7)-1]}` : esc(e.h);
+  return `<details class="ev"><summary>
+    <span class="tm">${multi && d !== e.sd ? '' : esc(e.h || '')}</span>
+    <span><h3>${esc(e.t)}</h3><span class="sub">${esc(e.st ? e.st + ' · ' : '')}${esc(e.v)}</span></span>
+    <span class="tags">${priceTag(e)}${ageTag(e)}${spaceTag(e)}${e.k.map(k=>`<span class="tag">${esc(k)}</span>`).join('')}</span>
+  </summary><div class="body">
+    ${multi ? `<p><b>Decorre de ${+e.sd.slice(8)} ${MON[+e.sd.slice(5,7)-1]} a ${+e.ed.slice(8)} ${MON[+e.ed.slice(5,7)-1]}</b>${e.h ? ', ' + esc(e.h) : ''}</p>` : ''}
+    ${e.d ? `<p>${esc(e.d)}${e.d.length >= 400 ? '…' : ''}</p>` : ''}
+    ${e.a ? `<p class="sub">${esc(e.v)} · ${esc(e.a)}</p>` : ''}
+    <p class="sub">Preço: ${esc(e.pl)}${e.agl && e.ags==='indicado' ? ' · Idade: ' + esc(e.agl) : ''}</p>
+    <div class="links"><a href="${esc(e.u)}" target="_blank" rel="noopener">Ver na Agenda Porto</a>${e.m ? `<a href="${esc(e.m)}" target="_blank" rel="noopener">Site do organizador</a>` : ''}</div>
+  </div></details>`;
+}
+
+let shown = [];
+function render(){
+  document.querySelectorAll('.chip').forEach(b => {
+    const k = b.dataset.k, v = b.dataset.v;
+    const on = Array.isArray(st[k]) ? st[k].includes(v) : st[k] === v;
+    b.setAttribute('aria-pressed', on);
+    if (k === 'space') b.disabled = st.rain;
+  });
+  document.getElementById('q-today').setAttribute('aria-pressed', st.when === 'today');
+  document.getElementById('q-weekend').setAttribute('aria-pressed', st.when === 'weekend');
+  document.getElementById('q-rain').setAttribute('aria-pressed', st.rain);
+  const f = document.getElementById('filters');
+  f.classList.toggle('open', st.open);
+  const tg = document.getElementById('toggle');
+  tg.setAttribute('aria-expanded', st.open);
+  const hidden = st.space.length + st.kind.length;
+  tg.textContent = st.open ? 'Menos filtros' : `Mais filtros${hidden ? ' (' + hidden + ')' : ''}`;
+
+  shown = evs.filter(match);
+  const days = new Map();
+  for (const e of shown){
+    let d = e.sd < todayS ? todayS : e.sd;
+    if (st.when === 'weekend'){ const [a] = weekendRange(); if (d < a) d = a; }
+    if (!days.has(d)) days.set(d, []);
+    days.get(d).push(e);
+  }
+  const keys = [...days.keys()].sort();
+  const list = document.getElementById('list');
+  list.innerHTML = keys.length ? keys.map(d => {
+    const dt = new Date(+d.slice(0,4), +d.slice(5,7)-1, +d.slice(8));
+    const label = d === todayS ? 'Hoje' : DOW[dt.getDay()][0].toUpperCase() + DOW[dt.getDay()].slice(1);
+    const items = days.get(d).sort((a,b) => (a.sd !== a.ed) - (b.sd !== b.ed) || (a.h||'').localeCompare(b.h||''));
+    return `<section class="day"><h2>${label} <small>${dt.getDate()} ${MON[dt.getMonth()]} · ${items.length} ${items.length===1?'evento':'eventos'}</small></h2>${items.map(e => card(e, d)).join('')}</section>`;
+  }).join('') : `<div class="empty"><p>Nenhum evento com estes filtros.</p><button class="chip" type="button" id="clear2">Limpar filtros</button></div>`;
+  document.getElementById('count').textContent = `${shown.length} de ${evs.length} eventos`;
+  save();
+}
+
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('button');
+  if (!b) return;
+  if (b.classList.contains('chip') && b.dataset.k){
+    const k = b.dataset.k, v = b.dataset.v;
+    if (Array.isArray(st[k])) st[k] = st[k].includes(v) ? st[k].filter(x => x !== v) : [...st[k], v];
+    else st[k] = st[k] === v ? defaults[k] : v;
+  } else if (b.id === 'q-today') st.when = st.when === 'today' ? 'all' : 'today';
+  else if (b.id === 'q-weekend') st.when = st.when === 'weekend' ? 'all' : 'weekend';
+  else if (b.id === 'q-rain') st.rain = !st.rain;
+  else if (b.id === 'toggle') st.open = !st.open;
+  else if (b.id === 'clear' || b.id === 'clear2') st = {...defaults, open: st.open};
+  else return;
+  render();
+});
+
+addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(x => ({
+  Evento: x.t, Detalhe: x.st, Início: x.sd, Fim: x.ed, Hora: x.h, Local: x.v, Preço: x.pl,
+  Idade: x.ags === 'indicado' ? x.agl : 'não indicada', Espaço: x.sp, Tipo: x.k.join(', '), Link: x.u
+}))));
+
+const n = evs.length;
+document.getElementById('lede').textContent = `${n} eventos para crianças e famílias nas próximas semanas. Filtra por idade, preço e espaço.`;
+const ud = local(UPDATED);
+document.getElementById('updated').textContent = ud ? `Dados recolhidos a ${ud.getDate()} ${MON[ud.getMonth()]} ${ud.getFullYear()}.` : '';
+render();
+}
+</script>
+</body>
+</html>
