@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bibliotecas-do-porto-historias-com-sentidos-o-melhor-presente-de-virgi
  s-sidlauskas@agenda-familias-porto
-DTSTAMP:20261221T090759Z
+DTSTAMP:20261221T100901Z
 DTSTART;TZID=Europe/Lisbon:20270116T103000
 DTEND;TZID=Europe/Lisbon:20270116T120000
 SUMMARY:O Melhor Presente\, de Virgis Sidlauskas

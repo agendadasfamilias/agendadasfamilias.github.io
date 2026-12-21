@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-a-caixa-que-guardava-o-natal-f24691@agenda-familias-porto
+DTSTAMP:20261221T100901Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261223
+SUMMARY:A Caixa que Guardava o Natal
+LOCATION:Biblioteca da Alfândega do Porto
+DESCRIPTION:Oficina de Natal do Museu dos Transportes e Comunicações\, 
+ às 10h00 ou às 14h00. Os participantes descobrem uma misteriosa caixa d
+ e mercadorias que esconde um antigo estúdio fotográfico e\, com adereç
+ os\, cenários e muita imaginação\, criam histórias\, dão vida às pe
+ rsonagens através da fotografia e constroem um álbum fotográfico origi
+ nal. Para crianças a partir dos 7 anos\, famílias e grupos (mínimo 10\
+ , máximo 20 participantes). Inscrição obrigatória pelo telefone 223 4
+ 03 000. Idade: a partir dos 7 anos.\n\nhttps://danieltsantos.github.io/ag
+ enda-familias-porto/e/m-a-caixa-que-guardava-o-natal-f24691/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/m-a-caixa-que-
+ guardava-o-natal-f24691/
+END:VEVENT
+END:VCALENDAR

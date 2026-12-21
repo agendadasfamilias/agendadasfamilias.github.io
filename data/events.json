@@ -3124,6 +3124,40 @@
 "f": "2026-12-21"
 },
 {
+"t": "A Caixa que Guardava o Natal",
+"st": "",
+"u": "https://pportodosmuseus.pt/2026/12/06/a-caixa-que-guardava-o-natal-oficina-de-natal-no-museu-dos-transportes-e-comunicacoes-porto/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-22T12:00:00Z",
+"h": "",
+"v": "Biblioteca da Alfândega do Porto",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "7+ anos",
+"p": 5.25,
+"pl": "5,25 €",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Oficina de Natal do Museu dos Transportes e Comunicações, às 10h00 ou às 14h00. Os participantes descobrem uma misteriosa caixa de mercadorias que esconde um antigo estúdio fotográfico e, com adereços, cenários e muita imaginação, criam histórias, dão vida às personagens através da fotografia e constroem um álbum fotográfico original. Para crianças a partir dos 7 anos, famílias e grupos (mínimo 10, máximo 20 participantes). Inscrição obrigatória pelo telefone 223 403 000. Idade: a partir dos 7 anos.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-a-caixa-que-guardava-o-natal-f24691",
+"src": "PPorto dos Museus",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
 "t": "Histórias Cantadas com a Rute",
 "st": "Bolinha de Música",
 "u": "https://www.agenda-porto.pt/evento/2112-historias-contadas-com-a-rute/",
@@ -3303,13 +3337,13 @@
 },
 {
 "t": "Academia de Música do Porto",
-"st": "",
+"st": "Combos",
 "u": "https://www.agenda-porto.pt/evento/2212-academia-de-musica-do-porto/",
 "m": "",
 "s": "2026-12-22T18:30:00Z",
 "e": "2026-12-22T15:55:38Z",
 "h": "18:30",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "",
 "ag": [
 "0-3",
@@ -3327,9 +3361,9 @@
 "k": [
 "Palco"
 ],
-"d": "Fundada a 1 de Junho de 2019, Academia de Música do Porto (AMP) tem o objetivo de fornecer aos seus alunos uma formação diversificada. Além da formação de qualidade, através dos nossos regimes de ensino, preocupamo-nos ainda em permitir que os nossos alunos tenham contacto com os palcos, possibilitando-lhes a realização de concertos tanto nas audições internas de final de período como nos vários estágios. É neste âmbito que surge o projeto “AMP Live” que reúne os mais competentes Combos da Academia de Música do Porto na execução do seu repertório num contexto ao vivo e com público. Duração: 60 minutos Faixa Etária: todas as faixas etárias A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito preparado por uma equipa de terapeutas que trabalham o desenvolvimento motor e sensorial. Todas as crianças poderão participar, com ou sem necessidades específicas, e os familiares serão convidados a integrar as atividades. Ambos os espaços estarão instalados no Largo do Amor de Perdição e terão acesso livre.",
+"d": "Fundada a 1 de Junho de 2019, Academia de Música do Porto (AMP) tem o objetivo de fornecer aos seus alunos uma formação diversificada. Além da formação de qualidade, através dos nossos regimes de ensino, preocupamo-nos ainda em permitir que os nossos alunos tenham contacto com os palcos, possibilitando-lhes a realização de concertos tanto nas audições internas de final de período como nos vários estágios. É neste âmbito que surge o projeto “AMP Live” que reúne os mais competentes Combos da Academia de Música do Porto na execução do seu repertório num contexto ao vivo e com público.",
 "ins": false,
-"dur": "60 min",
+"dur": "",
 "cap": null,
 "i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1796384622174-tenda-natal-perdicao.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
 "id": "2212-academia-de-musica-do-porto",
@@ -3384,13 +3418,15 @@
 "v": "Experience Trindade",
 "a": "Praça Trindade, 182",
 "ag": [
+"0-3",
+"3-6",
 "6-10",
 "10+"
 ],
-"ags": "indicado",
-"agl": "6–12 anos",
+"ags": "estimado",
+"agl": "Idade não indicada",
 "p": 15.0,
-"pl": "15€ (Desconto para crianças dos 6 aos 12 anos e para grupos acima de 5 pessoas)",
+"pl": "15€ (desconto para crianças e grupos)",
 "ps": "indicado",
 "sp": "Não indicado",
 "sps": "estimado",
@@ -3556,15 +3592,16 @@
 "s": "2026-12-23T18:30:00Z",
 "e": "2026-12-23T16:01:09Z",
 "h": "18:30",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "Campo dos Mártires da Pátria, 2117",
 "ag": [
+"0-3",
 "3-6",
 "6-10",
 "10+"
 ],
-"ags": "indicado",
-"agl": "3+ anos",
+"ags": "estimado",
+"agl": "Idade não indicada",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -3573,9 +3610,9 @@
 "k": [
 "Palco"
 ],
-"d": "Soul Drivers nasceu na Academia de Guitarra do Porto e junta músicos apaixonados pela música americana num projeto em que o groove e a emoção vão sempre ao volante. A banda revisita clássicos intemporais com alma, swing e uma forte presença vocal. Neste concerto de Natal, os Soul Drivers partilham o palco com um coro. As harmonias vocais alargam o som da banda, dão nova cor aos temas e tornam o espetáculo ainda mais caloroso e festivo. Duração: 60 minutos Faixa Etária: M/3 A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito preparado por uma equipa de terapeutas que trabalham o desenvolvimento motor e sensorial. Todas as crianças poderão participar, com ou sem necessidades específicas, e os familiares serão convidados a integrar as atividades. Ambos os espaços estarão instalados no Largo do Amor de Perdição e terão acesso livre.",
+"d": "Soul Drivers nasceu na Academia de Guitarra do Porto e junta músicos apaixonados pela música americana num projeto em que o groove e a emoção vão sempre ao volante. A banda revisita clássicos intemporais com alma, swing e uma forte presença vocal. Neste concerto de Natal, os Soul Drivers partilham o palco com um coro. As harmonias vocais alargam o som da banda, dão nova cor aos temas e tornam o espetáculo ainda mais caloroso e festivo",
 "ins": false,
-"dur": "60 min",
+"dur": "",
 "cap": null,
 "i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1796384622174-tenda-natal-perdicao.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
 "id": "2312-soul-drivers",
@@ -5228,14 +5265,14 @@
 "ags": "indicado",
 "agl": "6+ anos",
 "p": 35.0,
-"pl": "35€ por aula",
+"pl": "Aula experimental: 35€ / Curso: 225€",
 "ps": "indicado",
 "sp": "Não indicado",
 "sps": "estimado",
 "k": [
 "Oficina"
 ],
-"d": "Como seria uma casa do futuro se fossem as crianças a projetá-la? Ao longo de dez aulas, as crianças irão explorar a arquitetura contemporânea, aprender como são projetadas as estruturas arquitetónicas, desenvolver as suas competências de desenho arquitetónico e descobrir a relação entre as pessoas e os espaços que habitam. Irão explorar a arte contemporânea, experimentar com formas e materiais e desenvolver as suas competências na criação de maquetes em papel e na narração de histórias. Na exposição final, irão partilhar os seus projetos com a família e os amigos. Pode começar com uma aula experimental a 9 de janeiro e decidir depois se quer continuar.",
+"d": "Como seria uma casa do futuro se fossem as crianças a projetá-la? Ao longo de dez aulas, as crianças irão explorar a arquitetura contemporânea, aprender como são projetadas as estruturas arquitetónicas, desenvolver as suas competências de desenho arquitetónico e descobrir a relação entre as pessoas e os espaços que habitam. Irão explorar a arte contemporânea, experimentar com formas e materiais e desenvolver as suas competências na criação de maquetes em papel e na narração de histórias. Na exposição final, irão partilhar os seus projetos com a família e os amigos. Podem começar com uma aula experimental a 9 de janeiro e decidir depois se quer continuar.",
 "ins": false,
 "dur": "",
 "cap": null,

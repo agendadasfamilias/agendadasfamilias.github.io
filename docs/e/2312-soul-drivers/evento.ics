@@ -3,22 +3,19 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2312-soul-drivers@agenda-familias-porto
-DTSTAMP:20261221T090759Z
+DTSTAMP:20261221T100901Z
 DTSTART;TZID=Europe/Lisbon:20261223T183000
 DTEND;TZID=Europe/Lisbon:20261223T200000
 SUMMARY:Soul Drivers
-LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
- 17
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
 DESCRIPTION:Soul Drivers nasceu na Academia de Guitarra do Porto e junta m
  úsicos apaixonados pela música americana num projeto em que o groove e 
  a emoção vão sempre ao volante. A banda revisita clássicos intemporai
  s com alma\, swing e uma forte presença vocal. Neste concerto de Natal\,
   os Soul Drivers partilham o palco com um coro. As harmonias vocais alarg
  am o som da banda\, dão nova cor aos temas e tornam o espetáculo ainda 
- mais caloroso e festivo. Duração: 60 minutos Faixa Etária: M/3 A progr
- amação de Natal do Porto conta com uma Sala de Regulação Sensorial\, 
- destinada a pessoas neurodivergentes ou mais…\n\nhttps://danieltsantos.
- github.io/agenda-familias-porto/e/2312-soul-drivers/
+ mais caloroso e festivo\n\nhttps://danieltsantos.github.io/agenda-familia
+ s-porto/e/2312-soul-drivers/
 URL:https://danieltsantos.github.io/agenda-familias-porto/e/2312-soul-driv
  ers/
 END:VEVENT
