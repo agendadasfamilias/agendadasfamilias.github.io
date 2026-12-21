@@ -141,6 +141,14 @@ def related(e, upcoming):
     return out
 
 
+COLORS = {'Palco': 'pink', 'Oficina': 'lime', 'Histórias': 'sun', 'Cinema': 'sky', 'Exposição e visita': 'clay',
+          'Ar livre e desporto': 'leaf', 'Feira e festa': 'lilac', 'Férias escolares': 'sun'}
+
+
+def color(e):
+    return next((COLORS[k] for k in e.get('k', []) if k in COLORS), 'sky')
+
+
 def event_page(tpl, e, upcoming):
     url = f'{SITE}/e/{e["id"]}/'
     where = ', '.join(x for x in [e.get('v'), e.get('a')] if x)
@@ -158,7 +166,7 @@ def event_page(tpl, e, upcoming):
         'SHARE_TEXT': esc(share_text),
         'START': esc(day(e['s']).isoformat()), 'ID': esc(e['id']),
         'PRICE': esc('Gratuito' if e.get('p') == 0 else (e.get('pl') or 'Por confirmar')),
-        'EXTRA': extra_rows(e), 'RELATED': related(e, upcoming),
+        'EXTRA': extra_rows(e), 'RELATED': related(e, upcoming), 'COLOR': color(e),
     }
     out = tpl
     for k, v in rep.items():
@@ -180,9 +188,10 @@ def main():
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     t = t.replace('/*DATA*/[]', data).replace('/*UPDATED*/', stamp).replace('{{SITE}}', esc(SITE))
     os.makedirs(DOCS, exist_ok=True)
-    vendor = os.path.join(TPL, 'vendor')
-    if os.path.isdir(vendor):
-        shutil.copytree(vendor, os.path.join(DOCS, 'vendor'), dirs_exist_ok=True)
+    for sub in ('vendor', 'fonts', 'doodles'):
+        src = os.path.join(TPL, sub)
+        if os.path.isdir(src):
+            shutil.copytree(src, os.path.join(DOCS, sub), dirs_exist_ok=True)
     open(os.path.join(DOCS, 'index.html'), 'w', encoding='utf-8').write(t)
 
     # One page per event.

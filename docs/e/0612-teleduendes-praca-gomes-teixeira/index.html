@@ -16,68 +16,74 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630"><!--/if-->
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#f49ac1">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#09090b);--fg:light-dark(#09090b,#fafafa);
---muted:light-dark(#f4f4f5,#18181b);--muted-fg:light-dark(#71717a,#a1a1aa);
---border:light-dark(#e4e4e7,#27272a);--card:light-dark(#ffffff,#0c0c0f);
---primary:light-dark(#1747a6,#5b8cff);--accent:light-dark(#eef3fd,#131c33);
---free:#ffb81c;--free-fg:#1c1400;--ring:#ffb81c;--radius:12px;--shadow:0 1px 2px rgb(0 0 0/.05)}
+@font-face{font-family:Bricolage;src:url(../../fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Shantell;src:url(../../fonts/shantell.woff2) format('woff2');font-weight:300 800;font-display:swap}
+:root{color-scheme:light;
+--paper:#fbf3e4;--white:#fffdf8;--ink:#1b1410;--soft:#5a4d43;
+--pink:#f49ac1;--choc:#5a3614;--leaf:#5cb64f;--lime:#d4f23f;--sky:#aecbd3;--clay:#ee8e6f;--sun:#ffd34d;--lilac:#c6b3f5;--violet:#4b3cf5;--cyan:#33d6e6;
+--line:2.5px solid var(--ink);--ring:#2747ff;
+--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12' viewBox='0 0 40 12'%3E%3Cpath d='M0 6 Q10 0 20 6 T40 6' fill='none' stroke='%231b1410' stroke-width='3'/%3E%3C/svg%3E");
+--display:Shantell,'Comic Sans MS',system-ui,sans-serif;--body:Bricolage,system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
-a{color:var(--primary)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+a{color:inherit}
 button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
 .wrap{max-width:760px;margin:0 auto;padding-inline:max(16px,4vw)}
-.top{background:#1747a6;color:#fff}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:56px}
-.top a{color:#fff;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:6px;min-height:44px}
-.hero{position:relative;margin-top:16px;border-radius:var(--radius);overflow:hidden;background:var(--accent);aspect-ratio:1200/630}
+.top{background:var(--c);position:relative;overflow:hidden;padding-bottom:6px}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:12px;background:var(--wave) repeat-x;background-size:40px 12px}
+.top .loop{position:absolute;right:-80px;top:-40px;width:380px;rotate:-12deg;opacity:.85;pointer-events:none}
+.top .wrap{position:relative;display:flex;align-items:center;min-height:64px}
+.top a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:var(--line);border-radius:999px;background:var(--white);text-decoration:none;font:800 15px/1 var(--display);text-transform:uppercase}
+.hero{position:relative;margin-top:22px;border:var(--line);border-radius:24px;overflow:hidden;background:var(--c);aspect-ratio:1200/630;rotate:-1deg}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-main{padding-block:16px 40px}
-.ended{display:none;background:var(--free);color:var(--free-fg);font-weight:600;padding:10px 14px;border-radius:10px;margin:0 0 14px}
+main{padding-block:20px 0}
+.ended{display:none;background:var(--ink);color:var(--lime);font-weight:700;padding:12px 16px;border-radius:16px;margin:0 0 14px}
 .ended.on{display:block}
-.rel{font-weight:600;color:var(--primary);font-size:15px;margin:0 0 4px}
-h1{font-size:clamp(26px,6vw,36px);line-height:1.12;margin:0;letter-spacing:-.02em;font-weight:700}
-.sub{color:var(--muted-fg);margin:6px 0 0;font-size:17px}
-.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-.badge{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:6px;font-size:14px;font-weight:500;background:var(--muted)}
-.badge.free{background:var(--free);color:var(--free-fg);font-weight:600}
-.badge.est{background:transparent;border:1px dashed var(--border);color:var(--muted-fg)}
-.badge.warn{background:transparent;border:1px solid var(--primary);color:var(--primary)}
-.facts{margin:18px 0;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
-.facts div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:12px 16px;border-top:1px solid var(--border)}
+.rel{display:inline-block;font:800 16px/1 var(--display);text-transform:uppercase;background:var(--lime);border:var(--line);border-radius:999px;padding:8px 14px;margin:0 0 12px;rotate:-2deg}
+.rel:empty{display:none}
+h1{font-size:clamp(32px,8.5vw,52px);line-height:1;margin:0;letter-spacing:-.025em;font-weight:800}
+.sub{margin:8px 0 0;font-size:18px;font-weight:600}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.badge{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;font-size:14px;font-weight:650;background:var(--ink);color:var(--paper)}
+.badge.free{background:var(--lime);color:var(--ink);border:2px solid var(--ink);font-weight:800;text-transform:uppercase;letter-spacing:.03em}
+.badge.est{background:transparent;color:var(--ink);border:2px dashed var(--ink)}
+.badge.warn{background:var(--white);color:var(--ink);border:2px solid var(--ink)}
+.facts{margin:22px 0;border:var(--line);border-radius:24px;background:var(--c);overflow:hidden}
+.facts div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:14px 18px;border-top:2px dashed var(--ink)}
 .facts div:first-child{border-top:0}
-.facts dt{color:var(--muted-fg);font-size:14px;padding-top:1px}
-.facts dd{margin:0;font-weight:500}
-.facts dd span{display:block;font-weight:400;color:var(--muted-fg);font-size:15px}
-.facts a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0 8px}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 14px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--border);background:var(--bg);color:var(--fg);cursor:pointer;text-align:center}
+.facts dt{font:800 14px/1.6 var(--display);text-transform:uppercase}
+.facts dd{margin:0;font-weight:650}
+.facts dd span{display:block;font-weight:500;font-size:15px}
+.facts a{display:flex;width:max-content;align-items:center;min-height:44px;font-weight:800;text-decoration:underline 2px;text-underline-offset:3px}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0 8px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:8px 14px;border-radius:999px;font-weight:750;font-size:15px;text-decoration:none;border:var(--line);background:var(--white);color:var(--ink);cursor:pointer;text-align:center}
 .btn svg{width:18px;height:18px;flex:none}
-.btn.primary{background:#1747a6;border-color:#1747a6;color:#fff}
+.btn.primary{background:var(--ink);color:var(--lime)}
 .btn.wide{grid-column:1/-1}
-.btn.wa{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
-.btn[aria-pressed=true]{border-color:var(--primary);color:var(--primary)}
+.btn.wa{background:var(--leaf)}
+.btn.src{background:var(--violet);color:#fff;font-size:16px}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--lime)}
 .btn[aria-pressed=true] path{fill:currentColor}
-#msg{min-height:1.5em;color:var(--muted-fg);font-size:14px;margin:0 0 8px}
-.body p{max-width:68ch;margin:0 0 12px}
-h2{font-size:18px;margin:28px 0 10px}
-.mini{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.mini a{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;padding:8px;border:1px solid var(--border);border-radius:var(--radius);text-decoration:none;color:var(--fg);background:var(--card)}
-.mini .th{position:relative;width:64px;height:64px;border-radius:8px;overflow:hidden;background:var(--accent);display:grid;place-items:center;color:var(--primary);font-weight:700}
+#msg{min-height:1.5em;font-size:14px;font-weight:600;margin:0 0 8px}
+.body p{max-width:68ch;margin:0 0 14px}
+h2{font:800 24px/1.05 var(--display);text-transform:uppercase;margin:34px 0 12px}
+.mini{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mini a{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;padding:8px;border:var(--line);border-radius:18px;text-decoration:none;background:var(--white)}
+.mini .th{position:relative;width:64px;height:64px;border-radius:12px;overflow:hidden;background:var(--sky);border:2px solid var(--ink);display:grid;place-items:center;font:800 24px/1 var(--display)}
 .mini .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mini b{display:block;font-weight:600;line-height:1.3}
-.mini small{color:var(--muted-fg);font-size:14px}
-.src{color:var(--muted-fg);font-size:14px;border-top:1px solid var(--border);margin-top:28px;padding-top:16px}
-.src p{margin:0 0 8px}
+.mini b{display:block;font-weight:800;line-height:1.2}
+.mini small{font-size:14px;font-weight:500}
+.src-note{background:var(--violet);color:#fff;font-size:14px;margin-top:40px;position:relative;overflow:hidden}
+.src-note .wrap{padding-block:26px 44px;position:relative}
+.src-note p{margin:0 0 8px}
+.src-note a{color:var(--lime);font-weight:700}
 </style>
 </head>
-<body>
-<div class="top"><div class="wrap"><a href="../../" id="back">← Agenda famílias Porto</a></div></div>
+<body style="--c:var(--pink)">
+<div class="top"><img class="loop" src="../../doodles/laco-lima.svg" alt=""><div class="wrap"><a href="../../" id="back">← Agenda</a></div></div>
 <div class="wrap">
 <!--if IMG--><div class="hero"><img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/teleduendes-moving.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div><!--/if-->
 <main>
@@ -99,7 +105,7 @@ h2{font-size:18px;margin:28px 0 10px}
 <a class="btn wa" href="https://wa.me/?text=Teleduendes%20%E2%80%94%20domingo%2C%206%20de%20dezembro%20%C2%B7%2017%3A00%2C%20Pra%C3%A7a%20de%20Carlos%20Alberto%0Ahttps%3A//danieltsantos.github.io/agenda-familias-porto/e/0612-teleduendes-praca-gomes-teixeira/" target="_blank" rel="noopener">WhatsApp</a>
 <a class="btn" href="evento.ics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendário</a>
 <button class="btn" type="button" id="save" data-id="0612-teleduendes-praca-gomes-teixeira" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Guardar</span></button>
-<a class="btn wide" href="https://www.agenda-porto.pt/evento/0612-teleduendes-praca-gomes-teixeira/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Ver na Agenda Porto</a>
+<a class="btn wide src" href="https://www.agenda-porto.pt/evento/0612-teleduendes-praca-gomes-teixeira/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Ver na Agenda Porto</a>
 
 </div>
 <p id="msg" aria-live="polite"></p>
@@ -108,12 +114,13 @@ h2{font-size:18px;margin:28px 0 10px}
 
 <h2>No mesmo dia</h2><ul class="mini"><li><a href="../2812-a-1001-uma-instalacao-para-brincar-criar-descobrir-e-estar/"><span class="th" aria-hidden="true">U<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/aurora.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>Uma instalação para brincar, criar, descobrir e estar</b><small>até 10 jan · Largo Amor de Perdição</small></span></a></li><li><a href="../2912-casa-do-pai-natal/"><span class="th" aria-hidden="true">C<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1796396933462-painatal.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>Casa do Pai Natal</b><small>até 23 dez · Largo Amor de Perdição</small></span></a></li></ul>
 
-<div class="src">
-<p>Informação da <a href="https://www.agenda-porto.pt/evento/0612-teleduendes-praca-gomes-teixeira/" target="_blank" rel="noopener">Agenda Porto</a>. Confirma data, hora e preço antes de sair de casa.</p>
-<p>Etiquetas com «≈» são deduzidas automaticamente e podem estar erradas.</p>
-</div>
+
 </main>
 </div>
+<footer class="src-note"><div class="wrap">
+<p>Informação da <a href="https://www.agenda-porto.pt/evento/0612-teleduendes-praca-gomes-teixeira/" target="_blank" rel="noopener">Agenda Porto</a>. Confirma data, hora e preço antes de sair de casa.</p>
+<p>Etiquetas com «≈» são deduzidas automaticamente e podem estar erradas.</p>
+</div></footer>
 <script>
 {
   const pad = n => String(n).padStart(2, '0');
