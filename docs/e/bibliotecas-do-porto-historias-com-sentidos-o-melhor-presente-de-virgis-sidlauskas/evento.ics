@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bibliotecas-do-porto-historias-com-sentidos-o-melhor-presente-de-virgi
+ s-sidlauskas@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270116T103000
+DTEND;TZID=Europe/Lisbon:20270116T120000
+SUMMARY:O Melhor Presente\, de Virgis Sidlauskas
+LOCATION:Biblioteca Municipal Almeida Garrett\, Jardins do Palácio de Cri
+ stal\, R. de Dom Manuel II
+DESCRIPTION:Aos sábados\, há histórias para ouvir com os ouvidos\, desc
+ obrir com as mãos\, sentir com o corpo e imaginar com o coração\, uma 
+ iniciativa de leitura sensorial que convida as crianças a entrar no mund
+ o das histórias através de uma experiência envolvente\, acessível e i
+ nclusiva. Em cada sessão\, uma história transforma-se numa aventura sen
+ sorial\, através de diferentes estímulos\, objetos\, sons\, texturas\, 
+ movimentos e momentos de interação\, criando oportunidades para cada cr
+ iança participar e descobrir a história ao seu próprio ritmo. Pensado 
+ para todas as crianças\, incluindo crianças…\n\nhttps://danieltsantos
+ .github.io/agenda-familias-porto/e/bibliotecas-do-porto-historias-com-sen
+ tidos-o-melhor-presente-de-virgis-sidlauskas/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/bibliotecas-do
+ -porto-historias-com-sentidos-o-melhor-presente-de-virgis-sidlauskas/
+END:VEVENT
+END:VCALENDAR

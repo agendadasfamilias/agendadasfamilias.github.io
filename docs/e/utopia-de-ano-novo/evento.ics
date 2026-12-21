@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:utopia-de-ano-novo@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261231
+SUMMARY:Utopia de Ano Novo
+LOCATION:Escola de Arte Utopia\, R. de Santos Pousada\, 1020
+DESCRIPTION:Nesta oficina de Férias de Natal\, as crianças são convidad
+ as a imaginar um mundo melhor — e a dar-lhe vida através do teatro. En
+ tre jogos de improvisação\, desafios criativos e experiências sensoria
+ is\, vão criar um universo novinho em folha: personagens inesquecíveis\
+ , cenários de papelão e paisagens sonoras. A atividade acontece na Esco
+ la de Arte Utopia (um espaço onde cada parede é arte) e culmina num peq
+ ueno ato teatral aberto às famílias no dia 30 de dezembro! INFORMAÇÕE
+ S GERAIS Público-alvo: Crianças dos 6 aos 12 anos Datas: 16 a 23 de dez
+ embro e de 28 a 30 de dezembro de 2026 Horário:…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/utopia-de-ano-novo/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/utopia-de-ano-
+ novo/
+END:VEVENT
+END:VCALENDAR

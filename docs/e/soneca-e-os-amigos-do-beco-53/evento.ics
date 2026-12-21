@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:soneca-e-os-amigos-do-beco-53@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20281116
+SUMMARY:Soneca e os amigos do Beco 53\, de David Humberto Antunes
+LOCATION:UFLOM – União das Freguesias de Lordelo do Ouro e Massarelos
+DESCRIPTION:Soneca e os Amigos do Beco 53 é uma fábula infantojuvenil es
+ crita por David Humberto Antunes (conhecido pelo projeto Pequeno David e 
+ os Sem Soninho)\, com ilustrações de Romont Willy. A história é conta
+ da pelo ponto de vista e pensamentos de Soneca\, um cão de companhia cuj
+ a vida muda drasticamente quando os seus donos\, já idosos\, deixam de t
+ er condições para cuidar dele e o entregam a um canil para adoção. A 
+ partir dessa reviravolta\, o livro explora: • O universo dos animais e 
+ os sentimentos e emoções que experimentam. • Temas sensíveis como o 
+ abandono animal e a importância da empatia\, do…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/soneca-e-os-amigos-do-beco-53/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/soneca-e-os-am
+ igos-do-beco-53/
+END:VEVENT
+END:VCALENDAR

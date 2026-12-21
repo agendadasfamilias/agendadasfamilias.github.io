@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2112-ferias-de-natal-em-serralves@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261231
+SUMMARY:Férias de Natal em Serralves
+LOCATION:Serralves\, R. de D. João de Castro\, 210
+DESCRIPTION:O programa Férias em Serralves regressa durante a pausa letiv
+ a de Natal\, convidando crianças dos 4 aos 12 anos a viver duas semanas 
+ de descoberta\, criatividade e aventura nos diferentes espaços da Funda
+ ção. Entre o Museu de Arte Contemporânea\, a Casa de Serralves\, a Cas
+ a do Cinema Manoel de Oliveira e o Parque\, as crianças são desafiadas 
+ a explorar o universo da Arte e do Ambiente\, através de oficinas temát
+ icas que despertam a curiosidade e estimulam a imaginação. Ao longo do 
+ programa\, são propostas experiências diversificadas que cruzam diferen
+ tes áreas do conhecimento e formas de expressão\,…\n\nhttps://danielt
+ santos.github.io/agenda-familias-porto/e/2112-ferias-de-natal-em-serralve
+ s/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2112-ferias-de
+ -natal-em-serralves/
+END:VEVENT
+END:VCALENDAR

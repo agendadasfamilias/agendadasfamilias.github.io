@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:teca-oficina-verao-no-teatro@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270717
+SUMMARY:Oficina Verão no Teatro — Laboratório de Criaturas
+LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
+DESCRIPTION:Neste espaço de experimentação\, a criação de máscaras e
+  a exploração do movimento cruzam-se para dar origem a novas criaturas.
+  Inspirados pelos imaginários do fantástico\, pelos híbridos e pelas r
+ elações entre humano\, animal\, vegetal e mineral\, os participantes s
+ ão convidados a criar uma entidade singular\, descobrindo a sua fisionom
+ ia\, a sua forma de habitar o espaço e a sua linguagem corporal. Ao long
+ o da oficina\, a máscara deixa de ser um objeto para se tornar um dispos
+ itivo de transformação\, capaz de revelar outras identidades e expandir
+  as possibilidades do corpo. Entre a prática plástica…\n\nhttps://dan
+ ieltsantos.github.io/agenda-familias-porto/e/teca-oficina-verao-no-teatro
+ /
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/teca-oficina-v
+ erao-no-teatro/
+END:VEVENT
+END:VCALENDAR

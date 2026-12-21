@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tmp-quebra-cabecas@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Quebra-Cabeças\, de Cláudia Nóvoa / Hipótese Contínua
+LOCATION:TMP — Campo Alegre\, R. das Estrelas
+DESCRIPTION:A cabeça é um lugar único. Por exemplo: podemos estar num s
+ ítio\, numa rua\, onde se encontram quatro cabeças. E estas quatro cabe
+ ças são\, objetivamente\, quatro lugares distintos. Andam\, correm\, pe
+ nsam\, cismam\, projetam\, imaginam coisas. Talvez despropositadas. O mun
+ do exterior é bastante complexo. Está cheio de quebra-cabeças por reso
+ lver. Este espetáculo é feito de cabeças com quebra-cabeças dentro. Q
+ uebra-Cabeças é um espetáculo que une o circo à música e ao desenho.
+  Um espetáculo que é um livro e também uma exposição\, no qual as cr
+ ianças poderão experimentar e guardar para sempre o que…\n\nhttps://d
+ anieltsantos.github.io/agenda-familias-porto/e/tmp-quebra-cabecas/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/tmp-quebra-cab
+ ecas/
+END:VEVENT
+END:VCALENDAR

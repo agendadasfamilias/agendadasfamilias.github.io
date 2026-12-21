@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:animais-e-plantas-escondidos-no-reservatorio@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270116T103000
+DTEND;TZID=Europe/Lisbon:20270116T120000
+SUMMARY:Animais e Plantas Escondidos no Reservatório
+LOCATION:Biblioteca de Arqueologia / Reservatório — Museu do Porto\, R.
+  de Gomes Eanes de Azurara\, 122
+DESCRIPTION:Será que um vaso de cerâmica pode ter um bicho escondido? E 
+ uma pedra antiga\, pode ter letras ou plantas desenhadas? Nesta aventura\
+ , convidamos os mais novos a transformarem-se em verdadeiros «explorador
+ es» numa caça ao tesouro no Reservatório! Com lupas e cadernos de camp
+ o para registar as descobertas\, os exploradores vão procurar animais\, 
+ flores\, folhas e desenhos misteriosos gravados em objetos muito antigos.
+  Entrada gratuita\, mediante inscrição através do formulário / 24 par
+ ticipantes\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/ani
+ mais-e-plantas-escondidos-no-reservatorio/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/animais-e-plan
+ tas-escondidos-no-reservatorio/
+END:VEVENT
+END:VCALENDAR

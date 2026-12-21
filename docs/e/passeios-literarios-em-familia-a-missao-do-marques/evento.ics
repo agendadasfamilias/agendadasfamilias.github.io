@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:passeios-literarios-em-familia-a-missao-do-marques@agenda-familias-por
+ to
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270130T153000
+DTEND;TZID=Europe/Lisbon:20270130T170000
+SUMMARY:A Missão do Marquês
+LOCATION:Biblioteca Popular de Pedro Ivo\, Praça do Marquês de Pombal
+DESCRIPTION:As famílias são convidadas a descobrir a cidade a um ritmo t
+ ranquilo\, num percurso que estimula a imaginação e a curiosidade. Ao l
+ ongo do passeio\, jogos de palavras e pequenos desafios criativos promove
+ m a participação ativa e o diálogo entre diferentes gerações\, trans
+ formando o espaço urbano num lugar de encontro\, partilha e descoberta. 
+ Quem foi este Marquês? O que mudou no Porto? Que histórias se escondem 
+ neste jardim? E será que os livros nos podem ajudar a encontrar as respo
+ stas? Ao longo desta missão há curiosidades\, atividades e desafios par
+ a pequenos exploradores. Um passeio pensado…\n\nhttps://danieltsantos.g
+ ithub.io/agenda-familias-porto/e/passeios-literarios-em-familia-a-missao-
+ do-marques/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/passeios-liter
+ arios-em-familia-a-missao-do-marques/
+END:VEVENT
+END:VCALENDAR

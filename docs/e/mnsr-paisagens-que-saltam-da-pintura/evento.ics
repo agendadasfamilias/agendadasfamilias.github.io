@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mnsr-paisagens-que-saltam-da-pintura@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270110T103000
+DTEND;TZID=Europe/Lisbon:20270110T120000
+SUMMARY:Paisagens que Saltam da Pintura
+LOCATION:Museu Nacional Soares dos Reis\, R. de Dom Manuel II\, 44
+DESCRIPTION:E se pudéssemos entrar numa pintura e dar-lhe uma nova dimens
+ ão? Nesta oficina\, inspirada nas obras de Henrique Pousão\, convidamos
+  a descobrir e a decompor as paisagens do artista\, a explorar as suas co
+ res\, formas e elementos. A partir de recortes\, sobreposições e difere
+ ntes materiais\, vamos recriar e reinventar essas paisagens\, construindo
+  uma composição tridimensional. Uma experiência de descoberta e criaç
+ ão partilhada\, onde a imaginação de cada família transforma a pintur
+ a num mundo para explorar.\n\nhttps://danieltsantos.github.io/agenda-fami
+ lias-porto/e/mnsr-paisagens-que-saltam-da-pintura/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/mnsr-paisagens
+ -que-saltam-da-pintura/
+END:VEVENT
+END:VCALENDAR

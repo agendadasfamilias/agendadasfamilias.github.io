@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:the-house-of-the-future@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270314
+SUMMARY:The House of the Future
+LOCATION:Bōn Coworking\, R. de Joaquim António de Aguiar\, 150
+DESCRIPTION:Como seria uma casa do futuro se fossem as crianças a projet
+ á-la? Ao longo de dez aulas\, as crianças irão explorar a arquitetura 
+ contemporânea\, aprender como são projetadas as estruturas arquitetóni
+ cas\, desenvolver as suas competências de desenho arquitetónico e desco
+ brir a relação entre as pessoas e os espaços que habitam. Irão explor
+ ar a arte contemporânea\, experimentar com formas e materiais e desenvol
+ ver as suas competências na criação de maquetes em papel e na narraç
+ ão de histórias. Na exposição final\, irão partilhar os seus projeto
+ s com a família e os amigos. Pode começar com uma aula…\n\nhttps://da
+ nieltsantos.github.io/agenda-familias-porto/e/the-house-of-the-future/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/the-house-of-t
+ he-future/
+END:VEVENT
+END:VCALENDAR

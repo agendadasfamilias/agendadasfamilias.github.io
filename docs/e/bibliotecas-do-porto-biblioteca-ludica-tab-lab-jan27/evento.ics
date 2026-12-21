@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27@agenda-familias-p
+ orto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270129
+SUMMARY:Biblioteca Lúdica — Tab-Lab
+LOCATION:Biblioteca Popular de Pedro Ivo\, Praça do Marquês de Pombal
+DESCRIPTION:Gostas de descobrir novos jogos e de viver aventuras à volta 
+ de uma mesa? O TAB-LAB é o novo laboratório de descobertas das Bibliote
+ cas do Porto. Com encontros regulares abertos a todos\, esta atividade de
+ safia ao pensamento critico e estratégico e aumenta o espírito de coope
+ ração. Em cada sessão\, damos destaque a um jogo novo da coleção da 
+ Biblioteca\, sem deixar de explorar a diversidade de jogos que temos à d
+ isposição.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/b
+ ibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/bibliotecas-do
+ -porto-biblioteca-ludica-tab-lab-jan27/
+END:VEVENT
+END:VCALENDAR

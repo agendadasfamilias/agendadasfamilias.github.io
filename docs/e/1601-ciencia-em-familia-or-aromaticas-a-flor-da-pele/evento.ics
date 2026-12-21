@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1601-ciencia-em-familia-or-aromaticas-a-flor-da-pele@agenda-familias-p
+ orto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+SUMMARY:Aromáticas à Flor da Pele
+LOCATION:Serralves\, R. de D. João de Castro\, 210
+DESCRIPTION:Partindo da riqueza dos ingredientes naturais das plantas do J
+ ardim das Aromáticas.\, esta oficina convida as famílias a descobrir a 
+ arte de criar sabonetes artesanais\, explorando as suas diferentes propri
+ edades. Através de uma experiência prática e sensorial\, as famílias 
+ vão combinar aromas\, experimentar texturas e criar sabonetes inspirados
+  na natureza.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/
+ 1601-ciencia-em-familia-or-aromaticas-a-flor-da-pele/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1601-ciencia-e
+ m-familia-or-aromaticas-a-flor-da-pele/
+END:VEVENT
+END:VCALENDAR

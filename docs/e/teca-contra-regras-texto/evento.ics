@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:teca-contra-regras-texto@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Texto\, com Rui Manuel Amaral
+LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
+DESCRIPTION:Vamos descobrir o teatro a partir das muitas (p)artes que lhe 
+ dão vida: movimento\, voz\, texto\, som\, luz\, cenografia\, figurinos e
+  tudo aquilo que acontece antes de a cortina se abrir. Cada sessão é ú
+ nica e explora uma dimensão do fazer teatral\, convidando crianças e fa
+ mílias a brincar e a criar em conjunto\, explorando os processos que se 
+ escondem por trás do palco.\n\nhttps://danieltsantos.github.io/agenda-fa
+ milias-porto/e/teca-contra-regras-texto/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/teca-contra-re
+ gras-texto/
+END:VEVENT
+END:VCALENDAR

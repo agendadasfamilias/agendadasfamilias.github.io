@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tnsj-chao-de-meninos@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:Chão de Meninos\, de Madalena Victorino
+LOCATION:TNSJ — Teatro Nacional de São João
+DESCRIPTION:Chão de Meninos parte do desejo da coreógrafa Madalena Victo
+ rino de explicar aos seus netos o que é\, afinal\, o seu trabalho. Carol
+ ina e Vicente Victorino tornam-se assim cocriadores deste espetáculo\, q
+ ue convida outras crianças a ver e a “fazer coisas bonitas como\, por 
+ exemplo\, a neve\, as flores e os animais”. Em palco estão músicos\, 
+ intérpretes\, um cenógrafo e também todos os que vierem e ocuparem est
+ e chão comum da infância. Há movimentos coordenados e descoordenados\,
+  canções a muitas vozes\, chapéus compridos e sapatos com tamanhos dif
+ erentes\, mas que servem a todos.\n\nhttps://danieltsantos.github.io/agen
+ da-familias-porto/e/tnsj-chao-de-meninos/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/tnsj-chao-de-m
+ eninos/
+END:VEVENT
+END:VCALENDAR

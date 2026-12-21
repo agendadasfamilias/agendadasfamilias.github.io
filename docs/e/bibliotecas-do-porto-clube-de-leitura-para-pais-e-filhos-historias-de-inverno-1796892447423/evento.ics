@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-
+ inverno-1796892447423@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270130T110000
+DTEND;TZID=Europe/Lisbon:20270130T123000
+SUMMARY:Frio e Aconchego: Histórias de Inverno
+LOCATION:Biblioteca Municipal Almeida Garrett\, Jardins do Palácio de Cri
+ stal\, R. de Dom Manuel II
+DESCRIPTION:Clube de leitura mensal pensado para crianças dos 2 aos 6 ano
+ s e os seus pais ou acompanhantes\, onde os livros são o ponto de partid
+ a para descobrir\, imaginar\, brincar e criar juntos. Todos os meses tere
+ mos um novo tema e uma nova história para explorar através da leitura\,
+  da música\, do movimento\, da conversa e de pequenas atividades criativ
+ as. Porque ler com uma criança é muito mais do que virar páginas: é c
+ riar memórias\, despertar a imaginação e descobrir o mundo lado a lado
+ . No primeiro encontro vamos descobrir o prazer de ouvir e partilhar hist
+ órias\, explorar a biblioteca e deixar a…\n\nhttps://danieltsantos.git
+ hub.io/agenda-familias-porto/e/bibliotecas-do-porto-clube-de-leitura-para
+ -pais-e-filhos-historias-de-inverno-1796892447423/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/bibliotecas-do
+ -porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno-179689244
+ 7423/
+END:VEVENT
+END:VCALENDAR

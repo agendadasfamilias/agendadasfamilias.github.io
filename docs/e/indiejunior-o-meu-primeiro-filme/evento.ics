@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:indiejunior-o-meu-primeiro-filme@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270130T150000
+DTEND;TZID=Europe/Lisbon:20270130T163000
+SUMMARY:Beat Street\, de Stan Lathan
+LOCATION:Batalha Centro de Cinema
+DESCRIPTION:O Meu Primeiro Filme é uma rubrica muito querida do IndieJún
+ ior Porto\, que convida uma personalidade do grande Porto a partilhar o f
+ ilme que marcou a sua vida\, numa sessão especial que cruza cinema\, mem
+ órias e histórias pessoais. Na edição deste ano a escolha é de Mundo
+  Segundo. O filme Beat Street foi uma descoberta que aproximou o MC\, pro
+ dutor musical e ex-b-boy do hip-hop\, abrindo caminho a uma paixão que o
+  acompanha até hoje. Beat Street +10 | 105’ Stan Lathan EUA\, fic.\, 1
+ 984 Depois da projeção\, haverá ainda uma oficina de Breaking\, orient
+ ada por Max Oliveira\, bailarino\, coreógrafo e…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/indiejunior-o-meu-primeiro-filme/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/indiejunior-o-
+ meu-primeiro-filme/
+END:VEVENT
+END:VCALENDAR

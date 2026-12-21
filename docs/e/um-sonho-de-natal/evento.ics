@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:um-sonho-de-natal@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270111
+SUMMARY:Um Sonho de Natal
+LOCATION:Edifício da Alfândega
+DESCRIPTION:Um Sonho de Natal chega à Alfândega do Porto para transforma
+ r sonhos em aventuras. Afinal\, quem nunca sonhou andar de trenó com o P
+ ai Natal? Ao longo de cerca de 45 minutos\, os participantes poderão par
+ ticipar em instalações interativas\, transformar-se em tempo real numa 
+ personagem natalícia e entrar num universo paralelo com realidade virtua
+ l em movimento. Nesta aventura\, os visitantes são parte ativa da histó
+ ria: cada passo no mundo real permite descobrir novos cenários\, encontr
+ ar pistas e interagir com as personagens deste metaverso encantado. A exp
+ eriência está disponível a partir de 14…\n\nhttps://danieltsantos.gi
+ thub.io/agenda-familias-porto/e/um-sonho-de-natal/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/um-sonho-de-na
+ tal/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cdm-o-carnaval-dos-animais@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270130T180000
+DTEND;TZID=Europe/Lisbon:20270130T193000
+SUMMARY:O Carnaval dos Animais
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Leões\, tartarugas\, cisnes e muitos outros animais desfilam 
+ pela imaginação de Camille Saint-Saëns numa das obras mais divertidas 
+ da música clássica. Neste concerto\, a Orquestra Sinfónica do Porto Ca
+ sa da Música junta-se ao músico e escritor Mário João Alves\, que int
+ erpreta um texto original criado especialmente para esta viagem onde mús
+ ica e palavra dão nova vida a um extraordinário bestiário sonoro. Orqu
+ estra Sinfónica do Porto Casa da Música Rita Castro Blanco direção mu
+ sical Rodrigo Teixeira piano Máximo Klyetsun piano Mário João Alves te
+ xto e narração Gabriel Fauré (arr. Henri Rabaud )…\n\nhttps://daniel
+ tsantos.github.io/agenda-familias-porto/e/cdm-o-carnaval-dos-animais/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/cdm-o-carnaval
+ -dos-animais/
+END:VEVENT
+END:VCALENDAR

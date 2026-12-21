@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:indiejunior-crianca-de-ferro@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270125T180000
+DTEND;TZID=Europe/Lisbon:20270125T193000
+SUMMARY:Criança de Ferro\, de Louis Clichy
+LOCATION:Batalha Centro de Cinema
+DESCRIPTION:A Cerimónia de Abertura assinala o início de mais uma ediç
+ ão do festival\, reunindo convidados e público para celebrar o cinema. 
+ Um primeiro encontro que dá o mote para uma semana de filmes\, descobert
+ as e partilhas. Criança de Ferro/Iron Boy +8 | 90’ Louis Clichy Franç
+ a\, Bélgica\, anim.\, 2026 História passada num cenário rural\, o film
+ e convida-nos a entrar numa atmosfera de contemplação\, onde a natureza
+  e os seus elementos assumem um lugar especial. Filme com diálogos em fr
+ ancês e com legendas em português.\n\nhttps://danieltsantos.github.io/a
+ genda-familias-porto/e/indiejunior-crianca-de-ferro/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/indiejunior-cr
+ ianca-de-ferro/
+END:VEVENT
+END:VCALENDAR

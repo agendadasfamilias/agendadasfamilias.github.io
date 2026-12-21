@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tmp-quero-um-piano@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Quero um Piano
+LOCATION:TMP — Rivoli\, Praça de D. João I
+DESCRIPTION:Arménia não é arménia\, nunca foi à Arménia e tem um pia
+ no. O arménio não se chama Arménio e traz uma romã do Império Otoman
+ o. O cabeleireiro corta o cabelo\, corta a conversa e vice-versa. E agora
+ \, será que todos cabem nesta história? Ou fica uma língua de fora? Mi
+ crotons orientais\, meios-tons ocidentais e meias-palavras em paredes-mei
+ as convidam-nos a cuidar das tonalidades que temos em nós e a saber ver 
+ e ouvir as dos outros. Uma peça inspirada na história familiar do Vahan
+  e nas coincidências que aproximam realidades longínquas.— Ana Madure
+ ira & Vahan Kerovpyan Este espetáculo envolve…\n\nhttps://danieltsanto
+ s.github.io/agenda-familias-porto/e/tmp-quero-um-piano/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/tmp-quero-um-p
+ iano/
+END:VEVENT
+END:VCALENDAR

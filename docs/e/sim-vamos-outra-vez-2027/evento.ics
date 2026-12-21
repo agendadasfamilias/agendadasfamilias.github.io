@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sim-vamos-outra-vez-2027@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270711
+SUMMARY:Sim\, Vamos outra vez!
+LOCATION:Bamu Zunta Mon\, R. do Bonjardim\, 432 - 2 andar A
+DESCRIPTION:“Vamos todos imitar um urso a coçar as costas numa árvore?
+ ” — Sim\, Vamos! “Sim\, Vamos! Outra Vez!” é uma oficina regular
+  de teatro para crianças e adolescentes\, orientada por Marta Costa\, on
+ de o corpo\, a voz\, o jogo e a imaginação se cruzam para criar persona
+ gens\, histórias e cenas. Através de jogos e exercícios teatrais\, os 
+ participantes são convidados a experimentar\, criar e aprender\, desenvo
+ lvendo a expressão\, a criatividade\, a escuta e a relação com o grupo
+ . A oficina dá continuidade ao trabalho desenvolvido anteriormente\, mas
+  está também aberta a novos participantes\, não sendo necessária…\n
+ \nhttps://danieltsantos.github.io/agenda-familias-porto/e/sim-vamos-outra
+ -vez-2027/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/sim-vamos-outr
+ a-vez-2027/
+END:VEVENT
+END:VCALENDAR

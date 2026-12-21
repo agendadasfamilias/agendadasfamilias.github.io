@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:presepio-arautos-do-evangelho@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270110
+SUMMARY:Presépio Arautos do Evangelho
+LOCATION:Arautos do Evangelho Porto\, Avenida dos Combatentes da Grande Gu
+ erra\, 355
+DESCRIPTION:"Presépio com som\, luz e movimento\, realizado pelos Arautos
+  do Evangelho. O evento\, que vai na terceira edição\, conta com uma hi
+ stória e cenários novos. Uma viagem em espírito até à gruta de Belé
+ m. Um programa ideal para famílias. Cada sessão dura 45 minutos. E pode
+  reservar no site de forma a não ter de esperar na fila e garantir o lug
+ ar. Entrada livre."\n\nhttps://danieltsantos.github.io/agenda-familias-po
+ rto/e/presepio-arautos-do-evangelho/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/presepio-araut
+ os-do-evangelho/
+END:VEVENT
+END:VCALENDAR

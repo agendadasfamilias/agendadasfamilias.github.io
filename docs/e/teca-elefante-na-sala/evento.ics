@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:teca-elefante-na-sala@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270606
+SUMMARY:Elefante na Sala
+LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
+DESCRIPTION:Neste espetáculo para a infância\, procura-se o elefante na 
+ sala. Aquele assunto incómodo que todos sabem que está mesmo ali\, mas 
+ que ninguém vê ou quer ver. Sentimos a sua presença\, a sua existênci
+ a pesa-nos\, mas\, sem sabermos bem porquê\, não somos capazes de falar
+  sobre ele. E o elefante vai-se instalando confortavelmente no silêncio.
+  Com criação e interpretação de Raimundo Cosme\, Elefante na Sala con
+ vida crianças e famílias a refletir sobre emoções\, pensamentos difí
+ ceis de nomear ou temas que nos causam desconforto\, mesmo na infância.\
+ n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/teca-elefante-
+ na-sala/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/teca-elefante-
+ na-sala/
+END:VEVENT
+END:VCALENDAR

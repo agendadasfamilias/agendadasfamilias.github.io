@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:indiejunior-cineconcerto-tum-tum-plim-plom@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270131T160000
+DTEND;TZID=Europe/Lisbon:20270131T173000
+SUMMARY:Cineconcerto Tum-Tum\, Plim-Plom!
+LOCATION:Batalha Centro de Cinema\, Praça da Batalha\, 47
+DESCRIPTION:A encerrar o festival IndieJúnior Porto\, o Cineconcerto Tum-
+ Tum\, Plim-Plom! propõe uma viagem por quatro filmes de arquivo do Quebe
+ que\, Canadá\, acompanhados ao vivo pela viola d’arco de José Valente
+ . Exibição dos filmes: Em Pouca Terra - Pouca Terra \; Todas as Crianç
+ as \; Jantar a Dois e Era uma Vez uma Cadeira .\n\nhttps://danieltsantos.
+ github.io/agenda-familias-porto/e/indiejunior-cineconcerto-tum-tum-plim-p
+ lom/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/indiejunior-ci
+ neconcerto-tum-tum-plim-plom/
+END:VEVENT
+END:VCALENDAR

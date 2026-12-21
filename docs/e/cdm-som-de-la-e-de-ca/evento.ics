@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cdm-som-de-la-e-de-ca@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270125
+SUMMARY:Som de Lá e de Cá
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Som de Lá e de Cá é um convite à escuta atenta e à descob
+ erta. Através de sons que se revelam um a um\, os participantes percorre
+ m paisagens sonoras que evocam memórias\, lugares e diferentes formas de
+  habitar o mundo. Dos 3 meses aos 6 anos.\n\nhttps://danieltsantos.github
+ .io/agenda-familias-porto/e/cdm-som-de-la-e-de-ca/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/cdm-som-de-la-
+ e-de-ca/
+END:VEVENT
+END:VCALENDAR

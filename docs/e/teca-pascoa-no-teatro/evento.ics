@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:teca-pascoa-no-teatro@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270403
+SUMMARY:Páscoa no Teatro
+LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
+DESCRIPTION:Se a vinda do rei Carlos Alberto deu nome a uma praça e a um 
+ teatro\, dará a sua vida um espetáculo? Vamos pesquisar os factos que p
+ erduram na memória e faremos um pacto de reconstrução da história. E 
+ assim devolveremos ao real a fantasia\, sua melhor companhia. Vamos escre
+ ver como poetas e dramaturgos\, jogar como atores\, escutar como músicos
+ \, vestir como figurinistas\, calcular como cenógrafos\, olhar como espe
+ ctadores. Na praça\, que é o mundo de fora\, cada criança buscará a i
+ nspiração. No teatro\, que é o mundo de dentro\, ela encontrará a sua
+  graça\, guiada pela imaginação. Destinatários: dos 10…\n\nhttps://
+ danieltsantos.github.io/agenda-familias-porto/e/teca-pascoa-no-teatro/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/teca-pascoa-no
+ -teatro/
+END:VEVENT
+END:VCALENDAR

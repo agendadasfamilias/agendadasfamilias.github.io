@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:indiejunior-cinema-de-colo@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cinema de Colo
+LOCATION:Coliseu Porto Ageas
+DESCRIPTION:O Cinema de Colo é talvez o lugar mais ternurento do IndieJú
+ nior: um primeiro encontro com a magia do cinema\, pensado especialmente 
+ para os mais pequeninos e para quem os acompanha. Um espaço de descobert
+ a e partilha\, onde o cinema começa com muito mimo e sem pressas. A ceno
+ grafia foi especialmente criada por Mariana Natário em 2026\, aluna da E
+ SMAE\, para estimular os sentidos e revelar toda a magia do cinema. Uma s
+ essão onde a música\, a imaginação e a experimentação dão vida a u
+ niversos inesperados: "Em Sem Pio"\; "Como o Urso Compôs uma Canção"\;
+  "Canção da Floresta"\; "Ao Som de Bizet"\; "Dois…\n\nhttps://danielt
+ santos.github.io/agenda-familias-porto/e/indiejunior-cinema-de-colo/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/indiejunior-ci
+ nema-de-colo/
+END:VEVENT
+END:VCALENDAR

@@ -1,8 +1,9 @@
 """Download event pages from agenda-porto.pt.
 
-The family section lists only ~20 events in its HTML (the rest load by script),
-so we start from the listing pages plus every event we already knew, and follow
-each event's "Relacionados" links until no new events turn up.
+The family section lists only the first 20 events in its HTML; the rest come
+from the site's "load more" service (repeater.bondlayer.com), which we ask page
+by page. We also start from the other listing pages and every event we already
+knew, and follow each event's "Relacionados" links until no new events turn up.
 """
 import json, os, re, sys, time, urllib.request, urllib.error
 
@@ -29,6 +30,55 @@ def get(path):
     return ''
 
 
+# The request the site's own "load more" button sends for the family section.
+# `hash` is the site version, read from the page each run.
+MORE_URL = 'https://repeater.bondlayer.com/fetch'
+MORE_BODY = {
+    'locale': 'pt', 'target': 'production', 'geoData': {}, 'searchQuery': '',
+    'projectId': 'snmlouf5g8jmtqva', 'contentId': 'nG99KZNvGn', 'favorites': {},
+    'repeater': {
+        'liveFetch': False, 'detail': False, 'version': 1,
+        'id': 'cHKd8QYyd2sTso4f', 'collection': 'c8ks2f3U0auUJh8T',
+        'sorts': [{'attr': 'datetime_end_date', 'direction': 'asc'}],
+        'pagination': {'enabled': True, 'marginPagesDisplayed': 0, 'pageRangeDisplayed': 6, 'perPage': '20'},
+        'limit': {'enabled': False, 'start': 0, 'end': ''},
+        'filters': [
+            {'activeIndex': None, 'dateRange': '_day', 'value': '_current', 'attr': 'ref_seccao', 'dateDirection': '_future',
+             'dateExcludeToday': False, 'action': 'create', 'isReferenceFilter': False, 'condition': 'equals', 'remoteFilter': False},
+            {'activeIndex': None, 'dateRange': '_day', 'value': '', 'attr': 'datetime_end_date', 'dateDirection': '_future',
+             'dateExcludeToday': False, 'action': 'create', 'isReferenceFilter': False, 'condition': 'datetime-isSameOrAfter', 'remoteFilter': False},
+            {'activeIndex': None, 'dateRange': '_day', 'value': '', 'attr': 'boolean_draft', 'dateDirection': '_future',
+             'dateExcludeToday': False, 'action': 'create', 'isReferenceFilter': False, 'condition': 'boolean-false', 'remoteFilter': False}],
+        'userFilters': {}, 'userSorts': {'attr': 'datetime_end_date', 'direction': 'asc', 'origin': 'filters'},
+    },
+}
+
+
+def more_family(section_html):
+    """Event paths from pages 2, 3, ... of the family list. [] if anything fails."""
+    m = re.search(r'boot\.js\?v=(\d+)', section_html)
+    if not m:
+        print('load more: site version not found, skipped')
+        return []
+    paths, page, pages = [], 2, 2
+    try:
+        while page <= pages and page <= 30:
+            body = json.loads(json.dumps(MORE_BODY))
+            body['hash'] = m.group(1)
+            body['repeater']['page'] = page
+            req = urllib.request.Request(MORE_URL, data=json.dumps(body).encode(),
+                                         headers={'User-Agent': UA, 'Content-Type': 'application/json'})
+            d = json.load(urllib.request.urlopen(req, timeout=30))
+            pages = int(d.get('totalPages') or 0)
+            paths += ['evento/' + i['_slug']['all'] + '/' for i in d.get('items', []) if i.get('_slug', {}).get('all')]
+            page += 1
+            time.sleep(DELAY)
+    except Exception as e:
+        print(f'load more: failed on page {page} ({e}), kept {len(paths)}')
+    print(f'load more: {len(paths)} more family events')
+    return paths
+
+
 def main(out_dir, previous_json):
     os.makedirs(out_dir, exist_ok=True)
     queue = []
@@ -36,6 +86,8 @@ def main(out_dir, previous_json):
     for s in SEEDS:
         h = get(s)
         queue += EVENT_RE.findall(h)
+        if s == 'seccao/familias/':
+            queue += more_family(h)
         ciclos.update(CICLO_RE.findall(h))
         time.sleep(DELAY)
     for c in sorted(ciclos):

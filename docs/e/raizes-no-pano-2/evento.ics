@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:raizes-no-pano-2@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;TZID=Europe/Lisbon:20270109T160000
+DTEND;TZID=Europe/Lisbon:20270109T173000
+SUMMARY:Raízes no Pano #2
+LOCATION:Núcleo da Alfândega do Museu do Porto\, Edifício da Alfândega
+ \, R. Nova da Alfândega
+DESCRIPTION:Um saco de pano\, tinta e muita imaginação. A partir da expo
+ sição «Homem Raiz» de Agostinho Santos\, as famílias exploram a rela
+ ção entre matéria\, gesto e transformação ao pintar sacos de pano re
+ utilizados. Desenhar e pintar para olhar de outra forma os materiais que 
+ nos rodeiam e descobrir que os objetos podem ganhar nova vida através da
+  arte.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/raizes-
+ no-pano-2/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/raizes-no-pano
+ -2/
+END:VEVENT
+END:VCALENDAR

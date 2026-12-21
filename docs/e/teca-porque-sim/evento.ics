@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:teca-porque-sim@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270412
+SUMMARY:Porque Sim\, de Inês Sincero e Tomé Nunes Pinto
+LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
+DESCRIPTION:A nossa produção pensada para a infância e juventude vai le
+ vantar um sem-número de interrogações. E a resposta a todos esses porq
+ uês será Porque Sim . Inês Sincero e Tomé Nunes Pinto transportam-nos
+  até uma escola imersa numa inesperada revolta. Tudo começa com uma mac
+ ieira de que as crianças cuidam e que querem manter\, apesar da oposiç
+ ão dos adultos. O questionamento recai sobre várias coisas\, o tempo cu
+ rto do recreio\, os brócolos servidos na cantina. Antónia\, uma aluna d
+ e 10 anos\, jornalista do Jornal da Escola\, quer dar conta dessa insubor
+ dinação. A dada altura\, as crianças assumem mesmo…\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/teca-porque-sim/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/teca-porque-si
+ m/
+END:VEVENT
+END:VCALENDAR

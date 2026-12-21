@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:from-idea-to-project@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270208
+SUMMARY:From Idea to Project
+LOCATION:Bōn Coworking\, R. de Joaquim António de Aguiar\, 150
+DESCRIPTION:Ao longo de cinco aulas\, as crianças irão descobrir o traba
+ lho e as ideias de arquitetos de renome\, como Le Corbusier\, Toyo Ito e 
+ Frank Gehry\, explorar os fundamentos do projeto arquitetónico e desenvo
+ lver a sua própria casa do futuro. Irão percorrer todo o processo criat
+ ivo\, desde as ideias iniciais e esboços até aos desenhos arquitetónic
+ os e maquetes. O curso terminará com uma exposição onde cada criança 
+ apresentará o seu próprio projeto arquitetónico. Pode começar com uma
+  aula experimental a 10 de janeiro e decidir posteriormente se deseja con
+ tinuar com o curso completo.\n\nhttps://danieltsantos.github.io/agenda-fa
+ milias-porto/e/from-idea-to-project/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/from-idea-to-p
+ roject/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:indiejunior-porto-curtas-da-letonia@agenda-familias-porto
+DTSTAMP:20261221T033525Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Curtas da Letónia
+LOCATION:Batalha Centro de Cinema
+DESCRIPTION:A edição do IndieJúnior Porto 2027\, convidamos o público 
+ a descobrir a Letónia através de um foco dedicado ao seu cinema de anim
+ ação\, que reúne a longa-metragem Nascida na Selva\, de Edmunds Janson
+ s (sábado\, 30 jan.\, 18H15)\, e uma sessão de seis curtas-metragens (A
+  Vida de um Cogumelo\; Ver o Mar\; De Cabeça para Baixo\; Guarda de Honr
+ a\; O Quiosque e O Coro em Tournée). Uma viagem por diferentes universos
+  visuais\, técnicas e narrativas\, que revela a criatividade e a riqueza
+  da produção cinematográfica letã. O programa estende-se ainda a uma 
+ masterclass com a realizadora e animadora Kristīne…\n\nhttps://danielt
+ santos.github.io/agenda-familias-porto/e/indiejunior-porto-curtas-da-leto
+ nia/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/indiejunior-po
+ rto-curtas-da-letonia/
+END:VEVENT
+END:VCALENDAR
