@@ -174,12 +174,15 @@ def main():
     today = datetime.date.today().isoformat()
 
     # Agenda page: upcoming only, short descriptions.
-    lst = [dict(e, d=short(e.get('d'), 400)) for e in events if ((e.get('e') or e['s'])[:10]) >= today]
+    lst = [dict(e, d=short(e.get('d'), 1500)) for e in events if ((e.get('e') or e['s'])[:10]) >= today]
     t = open(os.path.join(TPL, 'template.html'), encoding='utf-8').read()
     data = json.dumps(lst, ensure_ascii=False).replace('</', '<\\/')
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     t = t.replace('/*DATA*/[]', data).replace('/*UPDATED*/', stamp).replace('{{SITE}}', esc(SITE))
     os.makedirs(DOCS, exist_ok=True)
+    vendor = os.path.join(TPL, 'vendor')
+    if os.path.isdir(vendor):
+        shutil.copytree(vendor, os.path.join(DOCS, 'vendor'), dirs_exist_ok=True)
     open(os.path.join(DOCS, 'index.html'), 'w', encoding='utf-8').write(t)
 
     # One page per event.

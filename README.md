@@ -32,6 +32,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára **sem publicar uma ag
 | `scraper/run.py` | Corre tudo e verifica se o resultado faz sentido |
 | `site/template.html` | Modelo da agenda |
 | `site/event.html` | Modelo da página de cada evento |
+| `site/vendor/minisearch.js` | Biblioteca de pesquisa (MiniSearch 7.2.0, licença MIT), copiada para não depender de servidores externos |
 | `data/events.json` | Eventos atuais |
 | `docs/` | Site publicado (agenda e páginas dos eventos) |
 

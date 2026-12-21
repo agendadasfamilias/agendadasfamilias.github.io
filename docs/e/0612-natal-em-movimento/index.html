@@ -59,6 +59,7 @@ h1{font-size:clamp(26px,6vw,36px);line-height:1.12;margin:0;letter-spacing:-.02e
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 14px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--border);background:var(--bg);color:var(--fg);cursor:pointer;text-align:center}
 .btn svg{width:18px;height:18px;flex:none}
 .btn.primary{background:#1747a6;border-color:#1747a6;color:#fff}
+.btn.wide{grid-column:1/-1}
 .btn.wa{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
 .btn[aria-pressed=true]{border-color:var(--primary);color:var(--primary)}
 .btn[aria-pressed=true] path{fill:currentColor}
@@ -98,6 +99,8 @@ h2{font-size:18px;margin:28px 0 10px}
 <a class="btn wa" href="https://wa.me/?text=Natal%20em%20Movimento%20%E2%80%94%20domingo%2C%206%20de%20dezembro%20%C2%B7%2017%3A00%2C%20Largo%20do%20Amor%20de%20Perdi%C3%A7%C3%A3o%0Ahttps%3A//danieltsantos.github.io/agenda-familias-porto/e/0612-natal-em-movimento/" target="_blank" rel="noopener">WhatsApp</a>
 <a class="btn" href="evento.ics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendário</a>
 <button class="btn" type="button" id="save" data-id="0612-natal-em-movimento" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Guardar</span></button>
+<a class="btn wide" href="https://www.agenda-porto.pt/evento/0612-natal-em-movimento/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Ver na Agenda Porto</a>
+
 </div>
 <p id="msg" aria-live="polite"></p>
 
