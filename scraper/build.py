@@ -196,6 +196,8 @@ def main():
     data = json.dumps(lst, ensure_ascii=False).replace('</', '<\\/')
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     t = t.replace('{{TAGLINE}}', esc(tagline(lst)))
+    wm = os.path.join(TPL, 'wordmark.html')
+    t = t.replace('{{WORDMARK}}', open(wm, encoding='utf-8').read().strip() if os.path.exists(wm) else '')
     t = t.replace('/*DATA*/[]', data).replace('/*UPDATED*/', stamp).replace('{{SITE}}', esc(SITE))
     os.makedirs(DOCS, exist_ok=True)
     for sub in ('vendor', 'fonts', 'shapes'):

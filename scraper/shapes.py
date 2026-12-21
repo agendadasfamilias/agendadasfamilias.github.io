@@ -2,7 +2,7 @@
 import os
 
 C = dict(cream='#f3ece0', ink='#141414', red='#e8402f', orange='#f47a2c', yellow='#fcd431', pink='#f3a6c8',
-         green='#11865c', blue='#2f63d8', lilac='#c5b3f4', mint='#a9dcc6', lime='#d6e872', aqua='#9ad8e0')
+         green='#11865c', blue='#2f63d8', lilac='#c5b3f4', mint='#a9dcc6', lime='#d6e872', aqua='#9ad8e0', sky='#a8c8f0', peach='#f7b58f')
 
 
 def cell(kind, x, y, bg, fg, s=50):
@@ -35,6 +35,11 @@ def cell(kind, x, y, bg, fg, s=50):
         out += f'<polygon points="{pts}" fill="{fg}"/>'
     elif kind == 'arrow':
         out += f'<path d="M{x + 10} {y + 40}L{x + 36} {y + 14}M{x + 16} {y + 12}H{x + 38}V{y + 34}" fill="none" stroke="{fg}" stroke-width="8" stroke-linecap="square"/>'
+    elif kind == 'acute':       # half circle on top plus the accent of an Í (the letter itself is drawn without it)
+        out += (f'<path d="M{x} {y}A{r} {r} 0 0 0 {x + s} {y}Z" fill="{fg}"/>'
+                f'<polygon points="{x + 27},{y + 1} {x + 35},{y + 1} {x + 28},{y + 8} {x + 21},{y + 8}" fill="{C["ink"]}"/>')
+    elif kind == 'ring':
+        out += f'<circle cx="{x + r}" cy="{y + r}" r="{r - 3}" fill="{fg}"/><circle cx="{x + r}" cy="{y + r}" r="{r * .42}" fill="{bg}"/>'
     elif kind == 'eye':         # lens shape, like the iFest posters
         out += f'<path d="M{x} {y + r}Q{x + r} {y - 6} {x + s} {y + r}Q{x + r} {y + s + 6} {x} {y + r}Z" fill="{fg}"/><circle cx="{x + r}" cy="{y + r}" r="8" fill="{bg}"/>'
     return out
@@ -60,10 +65,36 @@ STRIP = [('quarter', 'red', 'pink'), ('circle', 'ink', 'yellow'), ('arch', 'blue
          ('star', 'green', 'mint'), ('quarter2', 'pink', 'red'), ('rainbow', 'ink', 'orange'), ('dots', 'lilac', 'blue'),
          ('eye', 'orange', 'ink'), ('halfdown', 'mint', 'green'), ('arrow', 'yellow', 'ink'), ('circle', 'blue', 'pink')]
 
+# The site's name as a panel of azulejos, 8 tiles wide, in the same vocabulary as the strip.
+# (letter, shape, background, shape colour, letter colour); letter None = a tile with no letter.
+WORDMARK = [
+    [('A', 'quarter', 'yellow', 'red', 'ink'), ('G', 'quarter', 'blue', 'red', 'cream'), ('E', 'quarter2', 'pink', 'red', 'ink'),
+     ('N', 'half', 'mint', 'green', 'ink'), ('D', 'quarter', 'orange', 'yellow', 'ink'), ('A', 'arch', 'lilac', 'cream', 'ink'),
+     ('das', 'halfdown', 'cream', 'pink', 'ink'), (None, 'star', 'green', 'mint', None)],
+    [('F', 'quarter2', 'green', 'mint', 'ink'), ('A', 'half', 'red', 'pink', 'ink'), ('M', 'quarter', 'yellow', 'orange', 'ink'),
+     ('Í', 'acute', 'sky', 'blue', 'ink'), ('L', 'quarter2', 'pink', 'red', 'ink'), ('I', 'half', 'lime', 'green', 'ink'),
+     ('A', 'arch', 'peach', 'red', 'ink'), ('S', 'quarter2', 'blue', 'ink', 'cream')],
+    [('P', 'quarter', 'sky', 'blue', 'ink'), (None, 'circle', 'red', 'yellow', None), ('R', 'quarter2', 'pink', 'lilac', 'ink'),
+     ('T', 'half', 'yellow', 'orange', 'ink'), (None, 'ring', 'green', 'mint', None)],
+]
+
+
+def wordmark():
+    tiles = []
+    for row in WORDMARK:
+        for letter, kind, bg, fg, ink in row:
+            art = f'<svg viewBox="0 0 50 50">{cell(kind, 0, 0, bg, fg)}</svg>'
+            shown = 'I' if letter == 'Í' else letter
+            txt = '' if letter is None else f'<b class="{"sm" if len(letter) > 1 else ""}" style="color:{C[ink]}">{shown}</b>'
+            tiles.append(f'<i>{art}{txt}</i>')
+    return ''.join(tiles)
+
+
 if __name__ == '__main__':
     d = os.path.join(os.path.dirname(__file__), '..', 'site', 'shapes')
     os.makedirs(d, exist_ok=True)
     for k, cells in TILES.items():
         open(os.path.join(d, f'{k}.svg'), 'w').write(svg(cells, 2, 2))
     open(os.path.join(d, 'faixa.svg'), 'w').write(svg(STRIP, 12, 1))
+    open(os.path.join(d, '..', 'wordmark.html'), 'w').write(wordmark() + '\n')
     open(os.path.join(d, 'vazio.svg'), 'w').write(svg([('arch', 'cream', 'ink'), ('circle', 'yellow', 'red'), ('quarter', 'pink', 'blue'), ('eye', 'mint', 'ink')], 2, 2))
