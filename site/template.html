@@ -30,11 +30,13 @@ body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--body)
 a{color:inherit}
 button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--ring);outline-offset:2px}
-/* Same strip everywhere: square tiles, cropped on the right. It stays at the top while scrolling;
-   its first tile is a button (agenda: back to the top; event page: back to the agenda). */
+/* Same strip everywhere: square tiles, cropped on the right. It stays at the top while scrolling,
+   and once the page has scrolled its first tile turns into a button
+   (agenda: back to the top; event page: back to the agenda). Everything else scrolls under it. */
 .strip{display:block;width:100%;height:var(--strip);object-fit:cover;object-position:left}
-.topstrip{position:sticky;top:0;z-index:30;display:block;background:var(--ink);color:var(--ink)}
-.topstrip .go{position:absolute;left:0;top:0;width:var(--strip);height:var(--strip);display:grid;place-items:center;background:var(--paper)}
+.topstrip{position:sticky;top:0;z-index:40;background:var(--ink)}
+.topstrip .go{position:absolute;left:0;top:0;width:var(--strip);height:var(--strip);display:grid;place-items:center;background:var(--paper);color:var(--ink);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
+.topstrip.on .go{visibility:visible;opacity:1}
 .topstrip .go svg{width:55%;height:55%}
 .wrap{max-width:860px;margin:0 auto;padding-inline:max(16px,4vw)}
 
@@ -193,7 +195,7 @@ dialog.sheet::backdrop{background:rgb(20 20 20/.6)}
 </style>
 </head>
 <body>
-<a class="topstrip" id="topstrip" href="./" aria-label="Voltar ao início"><img class="strip" src="shapes/faixa.svg" alt=""><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></span></a>
+<div class="topstrip"><img class="strip" src="shapes/faixa.svg" alt=""><a class="go" id="topstrip" href="./" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
 <header class="brand">
 <div class="wrap">
 <div class="wm">
@@ -913,6 +915,11 @@ addEventListener('hashchange', () => { render(); scrollTo({top:0}); });
 
 const bar = document.getElementById('bar');
 const ro = new ResizeObserver(() => document.documentElement.style.setProperty('--top', `calc(var(--strip) + ${bar.offsetHeight}px)`));
+// The strip's arrow tile shows only once the page has scrolled past the top block.
+(() => {
+  const ts = document.querySelector('.topstrip'), mark = document.querySelector('header.brand');
+  new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), {rootMargin: '-72px 0px 0px 0px'}).observe(mark);
+})();
 document.getElementById('topstrip').addEventListener('click', ev => {
   ev.preventDefault();
   if (location.hash) location.hash = ''; else scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
