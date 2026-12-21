@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sugerir evento · Agenda das famílias</title>
-<meta name="description" content="Conhece um programa para miúdos que não está na agenda? Conte-nos.">
+<meta name="description" content="Conheces um programa para miúdos que não está na agenda? Conta-nos.">
 <meta name="theme-color" content="#141414">
 <style>
 @font-face{font-family:Bricolage;src:url(../fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
@@ -60,7 +60,7 @@ footer .wrap{padding-block:24px 44px}
 <div class="top"><div class="wrap"><a href="../" id="back">← Agenda</a></div></div>
 <div class="wrap"><main>
 <h1>Sugerir evento</h1>
-<p class="lead">Conhece um programa para miúdos que não está na agenda? Conte-nos.</p>
+<p class="lead">Conheces um programa para miúdos que não está na agenda? Conta-nos.</p>
 
 <div class="done" id="done" hidden tabindex="-1">
 <h2>Obrigado!</h2>
@@ -70,14 +70,14 @@ footer .wrap{padding-block:24px 44px}
 
 <form id="form" novalidate>
 <label class="f"><span>Nome do evento <b aria-hidden="true">*</b></span><input name="titulo" required autocomplete="off" placeholder="ex. Hora do conto de Natal"></label>
-<label class="f"><span>Link com a informação <b aria-hidden="true">*</b></span><small>Página do organizador, do bilhete ou da publicação onde viu o evento.</small><input name="link" type="url" inputmode="url" required autocomplete="off" placeholder="https://…"></label>
+<label class="f"><span>Link com a informação <b aria-hidden="true">*</b></span><small>Página do organizador, do bilhete ou da publicação onde viste o evento.</small><input name="link" type="url" inputmode="url" required autocomplete="off" placeholder="https://…"></label>
 <label class="f"><span>Dia e hora</span><input name="quando" autocomplete="off" placeholder="ex. sábado 10 de janeiro, 11h"></label>
 <label class="f"><span>Onde</span><input name="onde" autocomplete="off" placeholder="ex. Biblioteca Almeida Garrett, Porto"></label>
-<label class="f"><span>Idades e preço</span><small>Se souber.</small><input name="idade" autocomplete="off" placeholder="ex. a partir dos 4 anos, gratuito"></label>
+<label class="f"><span>Idades e preço</span><small>Se souberes.</small><input name="idade" autocomplete="off" placeholder="ex. a partir dos 4 anos, gratuito"></label>
 <label class="f"><span>Mais alguma coisa?</span><textarea name="notas"></textarea></label>
 <fieldset class="who">
-<legend>O seu contacto <i>(opcional)</i></legend>
-<p>Só para lhe perguntarmos alguma coisa sobre esta sugestão, se for preciso. Não aparece no site.</p>
+<legend>O teu contacto <i>(opcional)</i></legend>
+<p>Só para te perguntarmos alguma coisa sobre esta sugestão, se for preciso. Não aparece no site.</p>
 <label class="f"><span>Nome</span><input name="nome" autocomplete="name"></label>
 <label class="f"><span>Email ou telefone</span><input name="contacto" autocomplete="email"></label>
 </fieldset>
@@ -123,8 +123,8 @@ form.addEventListener('submit', async ev => {
       const r = await fetch('https://formsubmit.co/ajax/' + SEND_TO, {method: 'POST', headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}, body: JSON.stringify(body)});
       const j = await r.json().catch(() => ({}));
       if (!r.ok || String(j.success) !== 'true') throw 0;
-      finish('Recebemos a sua sugestão. Se for para famílias, entra na agenda depois de confirmarmos os dados.');
-    } catch (e) { alert('Não foi possível enviar. Tente de novo daqui a pouco.'); }
+      finish('Recebemos a tua sugestão. Se for para famílias, entra na agenda depois de confirmarmos os dados.');
+    } catch (e) { alert('Não foi possível enviar. Tenta de novo daqui a pouco.'); }
     btn.disabled = false; btn.lastChild.textContent = 'Enviar sugestão';
     return;
   }
