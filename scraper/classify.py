@@ -90,14 +90,21 @@ TYPE_RULES = [
 ]
 
 
+HOLIDAY_RX = r'\bferias\b|interrupcao letiva|pausa letiva|campo de ferias|colonia de ferias|\batl\b|tempos livres'
+
+
 def kind(ev):
     tags = norm(' '.join(ev['tags']))
     text = norm(ev['title'] + ' ' + ev['subtitle'])
+    out = []
     for src in (tags, text):
-        out = [k for k, rx in TYPE_RULES if re.search(rx, src)]
+        out = [k for k, rx in TYPE_RULES if re.search(rx, src)][:2]
         if out:
-            return out[:2]
-    return ['Outro']
+            break
+    # School-holiday programmes (camps, multi-day workshops) are a type parents look for on their own.
+    if re.search(HOLIDAY_RX, norm(' '.join([ev['title'], ev['subtitle'], ev['desc']]))):
+        out.append('Férias escolares')
+    return out or ['Outro']
 
 
 def extras(ev):

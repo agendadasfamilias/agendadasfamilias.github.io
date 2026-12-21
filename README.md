@@ -9,6 +9,7 @@ Agenda de eventos para crianças e famílias no Porto, com filtros por idade, pr
 - Duas vezes por semana (segunda e quinta de manhã), o GitHub corre a recolha sozinho (`.github/workflows/update.yml`).
 - A recolha lê as páginas de eventos da secção Famílias da [Agenda Porto](https://www.agenda-porto.pt/seccao/familias/), classifica cada evento e gera a página `docs/index.html`.
 - Cada evento tem a sua própria página (`docs/e/<evento>/`), com imagem, botões para partilhar e enviar por WhatsApp e um ficheiro para adicionar ao calendário. Quando se partilha o link, a pré-visualização mostra o título, a data e a imagem do evento. As páginas ficam online até 60 dias depois do fim do evento, com o aviso "Este evento já terminou".
+- Na barra de filtros aparecem até 3 sugestões, sempre com a razão escrita: tempo previsto para o Porto (serviço gratuito [Open-Meteo](https://open-meteo.com/), só com as coordenadas da cidade), atividades de férias escolares quando existem, e filtros usados antes neste telemóvel. Cada sugestão é só um atalho para uma opção que também está no painel de filtros.
 - Idade e preço vêm do próprio evento quando estão indicados. Interior/exterior é estimado a partir do nome do local. As etiquetas estimadas aparecem com contorno tracejado.
 
 ## O que tens de fazer uma vez

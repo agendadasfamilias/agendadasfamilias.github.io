@@ -72,6 +72,12 @@ button,input{font:inherit;color:inherit}
 .btn svg{width:18px;height:18px}
 .pill{flex:none;display:inline-flex;align-items:center;gap:2px;min-height:44px;padding:0 6px 0 12px;border-radius:999px;background:var(--accent);border:1px solid transparent;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
 .pill span{display:inline-grid;place-items:center;width:28px;height:28px;font-size:18px;color:var(--muted-fg)}
+.sugchip{flex:none;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:44px;padding:2px 14px;border-radius:999px;border:1px dashed color-mix(in srgb,var(--primary) 55%,var(--border));background:var(--bg);cursor:pointer;line-height:1.15;text-align:left}
+.sugchip b{font-size:14px;font-weight:600}
+.sugchip small{font-size:12px;color:var(--muted-fg)}
+.sugchip b::before{content:"+ ";color:var(--primary)}
+.opt em{font-style:normal;font-size:12px;color:var(--primary)}
+.opt[aria-pressed=true] em{color:inherit}
 .status{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted-fg);padding-top:12px}
 
 /* List */
@@ -171,9 +177,8 @@ dialog.sheet::backdrop{background:rgb(0 0 0/.45)}
 <div class="row" id="dates" role="group" aria-label="Datas"></div>
 <div class="row" id="tools">
 <button class="btn" type="button" id="open-filters" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros <span class="n" id="fn" hidden></span></button>
-<button class="btn" type="button" id="t-rain" aria-pressed="false">Dia de chuva</button>
-<button class="btn" type="button" id="t-free" aria-pressed="false">Grátis</button>
 <span id="pills" style="display:contents"></span>
+<span id="suggs" style="display:contents"></span>
 </div>
 </div>
 </div>
@@ -340,12 +345,12 @@ const LABEL = {
 for (const k of new Set(evs.flatMap(e => e.k))) if (k !== 'Outro') LABEL.kind[k] = k;
 const SINGLE = new Set(['price','book']);
 const MULTI = ['age','space','part','kind'];
-const defaults = () => ({preset:'all', from:'', to:'', age:[], price:'', space:[], part:[], kind:[], book:'', rain:false});
+const defaults = () => ({preset:'all', from:'', to:'', age:[], price:'', space:[], part:[], kind:[], book:''});
 
 const passPrice = (e, p) => !p || (p === 'free' ? e.p === 0 : e.p !== null && e.p <= +p);
 function tests(s, text){
   const r = rangeOf(s);
-  const spaces = s.rain ? ['Interior'] : s.space;
+  const spaces = s.space;
   return [
     e => !r || (e.sd <= r[1] && e.ed >= r[0]),
     e => passPrice(e, s.price),
@@ -380,10 +385,78 @@ function priceOptions(s, text){
   return out;
 }
 
+// ---------- suggestions: each one says why it is there ----------
+// Recent filters this device used, most recent first.
+let recent = [];
+try { recent = JSON.parse(localStorage.getItem('afp-recent') || '[]'); } catch (e) {}
+function remember(before, after){
+  const added = [];
+  for (const k of MULTI) for (const v of after[k] || []) if (!(before[k] || []).includes(v)) added.push([k, v]);
+  for (const k of SINGLE) if (after[k] && after[k] !== before[k]) added.push([k, after[k]]);
+  if (!added.length) return;
+  recent = [...added, ...recent.filter(([k, v]) => !added.some(a => a[0] === k && a[1] === v))].slice(0, 8);
+  try { localStorage.setItem('afp-recent', JSON.stringify(recent)); } catch (e) {}
+}
+
+// Weather for Porto from Open-Meteo (free, no key). Only the city's coordinates are sent.
+let wx = null;
+function rainy(i){ return wx.prob[i] >= 60 || wx.sum[i] >= 2; }
+function dry(i){ return wx.prob[i] <= 20 && wx.sum[i] < 0.5; }
+function weatherFor(s){
+  if (!wx) return null;
+  const r = rangeOf(s) || [today, today];
+  const idx = wx.days.map((d, i) => d >= r[0] && d <= r[1] ? i : -1).filter(i => i >= 0);
+  if (!idx.length) return null;
+  const wet = idx.find(rainy);
+  const when = d => d === today ? 'hoje' : d === tomorrow ? 'amanhã' : DOW[parseDay(d).getDay()];
+  if (wet !== undefined) return {kind: 'rain', day: wx.days[wet], reason: 'chuva prevista ' + when(wx.days[wet])};
+  if (idx.every(dry)) return {kind: 'dry', reason: 'sem chuva prevista ' + (idx.length === 1 ? when(wx.days[idx[0]]) : '')};
+  return null;
+}
+async function loadWeather(){
+  try {
+    const c = JSON.parse(localStorage.getItem('afp-wx') || 'null');
+    if (c && Date.now() - c.at < 3 * 3600e3 && c.days[0] <= today) { wx = c; return; }
+  } catch (e) {}
+  try {
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 4000);
+    const r = await fetch('https://api.open-meteo.com/v1/forecast?latitude=41.15&longitude=-8.61&daily=precipitation_probability_max,precipitation_sum&timezone=Europe%2FLisbon&forecast_days=16', {signal: ctl.signal});
+    clearTimeout(tm);
+    const j = await r.json();
+    wx = {at: Date.now(), days: j.daily.time, prob: j.daily.precipitation_probability_max.map(x => x ?? 0), sum: j.daily.precipitation_sum.map(x => x ?? 0)};
+    try { localStorage.setItem('afp-wx', JSON.stringify(wx)); } catch (e) {}
+  } catch (e) { wx = null; }
+}
+
+let currentSugs = [];
+function has(s, k, v){ return Array.isArray(s[k]) ? s[k].includes(v) : s[k] === v; }
+function countWith(s, text, k, v){ const t = {...s, [k]: SINGLE.has(k) ? v : [...new Set([...s[k], v])]}; const r = run(t, text); return k === 'age' ? r.main.length : total(r); }
+function suggestions(s, text){
+  const out = [];
+  const push = (k, v, reason) => {
+    if (out.length >= 3 || has(s, k, v) || out.some(x => x.k === k && x.v === v)) return;
+    if (SINGLE.has(k) && s[k]) return;
+    if (!(LABEL[k] && LABEL[k][v])) return;
+    const n = countWith(s, text, k, v);
+    if (n) out.push({k, v, label: LABEL[k][v], reason, n});
+  };
+  const w = weatherFor(s);
+  if (w && w.kind === 'rain' && !s.space.length) push('space', 'Interior', w.reason);
+  if (w && w.kind === 'dry' && !s.space.length) push('space', 'Exterior', w.reason.trim());
+  const hol = run({...s, kind: ['Férias escolares']}, text);
+  if (total(hol)) push('kind', 'Férias escolares', `${total(hol)} ${total(hol) === 1 ? 'atividade' : 'atividades'} de férias`);
+  for (const [k, v] of recent) push(k, v, 'usaste antes');
+  if (!out.length) push('price', 'free', `${countWith(s, text, 'price', 'free')} eventos`);
+  return out;
+}
+function reasonFor(k, v){ const x = currentSugs.find(x => x.k === k && x.v === v); return x ? x.reason : ''; }
+
 // ---------- state ----------
 let st = defaults();
 try { Object.assign(st, JSON.parse(localStorage.getItem('afp3') || '{}')); } catch (e) {}
 if (st.to && st.to < today) { st.from = ''; st.to = ''; }
+if (st.rain) st.space = [...new Set([...(st.space || []), 'Interior'])];
+delete st.rain;
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem('afp-saved') || '[]')); } catch (e) {}
 const persist = () => { try { localStorage.setItem('afp3', JSON.stringify(st)); localStorage.setItem('afp-saved', JSON.stringify([...saved])); } catch (e) {} };
@@ -444,9 +517,9 @@ function groups(list, s){
 
 function pillsFor(s){
   const out = [];
-  for (const k of MULTI) for (const v of s[k]) if (!(k === 'space' && s.rain)) out.push([k, v, LABEL[k][v]]);
+  if (s.price) out.push(['price', s.price, LABEL.price[s.price]]);
+  for (const k of MULTI) for (const v of s[k]) out.push([k, v, LABEL[k][v] || v]);
   if (s.book) out.push(['book', s.book, LABEL.book[s.book]]);
-  if (s.price && s.price !== 'free') out.push(['price', s.price, LABEL.price[s.price]]);
   return out;
 }
 
@@ -456,7 +529,6 @@ function emptyHelp(s, text){
   if (query) add('Limpar pesquisa', {}, true);
   if (s.from || s.preset !== 'all') add('Ver todas as datas', {preset:'all', from:'', to:''});
   if (s.price) add('Tirar «' + LABEL.price[s.price] + '»', {price:''});
-  if (s.rain) add('Tirar «Dia de chuva»', {rain:false});
   for (const k of MULTI) if (s[k].length) add('Tirar filtro de ' + {age:'idade',space:'espaço',part:'hora',kind:'tipo'}[k], {[k]: []});
   if (s.book) add('Tirar filtro de inscrição', {book:''});
   tries.sort((a,b) => b[0]-a[0]);
@@ -479,12 +551,13 @@ function render(){
     `<button type="button" class="btn" id="open-cal" aria-haspopup="dialog" aria-pressed="${!!st.from}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>${custom ? esc(custom) : 'Escolher datas'}</button><span class="sep" aria-hidden="true"></span>` +
     PRESETS.map(([v,l]) => `<button type="button" class="btn" data-preset="${v}" aria-pressed="${!st.from && st.preset === v}">${l}</button>`).join('');
 
-  document.getElementById('t-rain').setAttribute('aria-pressed', st.rain);
-  document.getElementById('t-free').setAttribute('aria-pressed', st.price === 'free');
   const pills = pillsFor(st);
   const fn = document.getElementById('fn'); fn.hidden = !pills.length; fn.textContent = pills.length;
   document.getElementById('pills').innerHTML = pills.map(([k,v,l]) =>
     `<button type="button" class="pill" data-k="${k}" data-v="${esc(v)}" aria-label="Remover filtro ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join('');
+  currentSugs = suggestions(st, textMatch(intent.rest));
+  document.getElementById('suggs').innerHTML = currentSugs.map((x, i) =>
+    `<button type="button" class="sugchip" data-sug="${i}" aria-label="Adicionar filtro ${esc(x.label)} — ${esc(x.reason)}"><b>${esc(x.label)}</b><small>${esc(x.reason)}</small></button>`).join('');
 
   const u = document.getElementById('understood');
   u.hidden = !intent.labels.length;
@@ -527,8 +600,8 @@ function drawSheet(){
     box.closest('.grp').hidden = !o.some(x => x[2]) && !any;
     box.innerHTML = o.map(([v,l,n]) => {
       const on = Array.isArray(draft[k]) ? draft[k].includes(v) : draft[k] === v;
-      const rainLock = k === 'space' && draft.rain;
-      return `<button type="button" class="opt" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on || (rainLock && v === 'Interior')}" ${(!n && !on) || rainLock ? 'disabled' : ''}>${esc(l)} <small>${n}</small></button>`;
+      const why = reasonFor(k, v);
+      return `<button type="button" class="opt" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}" ${!n && !on ? 'disabled' : ''}>${esc(l)} <small>${n}</small>${why ? `<em>· ${esc(why)}</em>` : ''}</button>`;
     }).join('');
   });
   const n = total(run(draft, text));
@@ -547,7 +620,7 @@ sheet.addEventListener('click', ev => {
   }
 });
 document.getElementById('sheet-clear').addEventListener('click', () => { draft = {...defaults(), preset: draft.preset, from: draft.from, to: draft.to}; drawSheet(); });
-document.getElementById('sheet-form').addEventListener('submit', ev => { ev.preventDefault(); st = draft; sheet.close(); render(); scrollTo({top:0}); });
+document.getElementById('sheet-form').addEventListener('submit', ev => { ev.preventDefault(); remember(st, draft); st = draft; sheet.close(); render(); scrollTo({top:0}); });
 
 // ---------- calendar ----------
 const cal = document.getElementById('cal');
@@ -661,7 +734,9 @@ function suggest(){
 function closeSugg(){ sugg.hidden = true; q.setAttribute('aria-expanded', 'false'); active = -1; }
 function setQuery(v){ q.value = v; query = v.trim(); intent = understand(query); document.getElementById('q-clear').hidden = !q.value; render(); }
 function applyIntent(){
+  const before = JSON.parse(JSON.stringify(st));
   for (const [k, v] of Object.entries(intent.patch)) st[k] = Array.isArray(v) ? [...new Set([...(st[k] || []), ...v])] : v;
+  remember(before, st);
   setQuery(intent.rest);
 }
 function choose(i){
@@ -697,8 +772,7 @@ document.addEventListener('click', ev => {
   if (t.dataset.preset){ st.preset = t.dataset.preset; st.from = ''; st.to = ''; }
   else if (t.id === 'open-cal'){ openCal(); return; }
   else if (t.id === 'open-filters'){ openSheet(); return; }
-  else if (t.id === 't-rain') st.rain = !st.rain;
-  else if (t.id === 't-free') st.price = st.price === 'free' ? '' : 'free';
+  else if (t.dataset.sug){ const x = currentSugs[+t.dataset.sug]; const before = JSON.parse(JSON.stringify(st)); if (SINGLE.has(x.k)) st[x.k] = x.v; else st[x.k] = [...new Set([...st[x.k], x.v])]; remember(before, st); }
   else if (t.id === 'apply-intent'){ applyIntent(); return; }
   else if (t.classList.contains('pill')){ const k = t.dataset.k, v = t.dataset.v; if (Array.isArray(st[k])) st[k] = st[k].filter(x => x !== v); else st[k] = ''; }
   else if (t.dataset.try){ const [, , patch, dropText] = lastTries[+t.dataset.try]; Object.assign(st, patch); if (dropText){ setQuery(''); return; } }
@@ -739,6 +813,7 @@ let back = false;
 try { const nav = performance.getEntriesByType('navigation')[0]; back = !!nav && nav.type === 'back_forward'; } catch (e) {}
 try { const pq = back ? sessionStorage.getItem('afp-q') : ''; if (pq){ q.value = pq; query = pq.trim(); intent = understand(query); document.getElementById('q-clear').hidden = false; } } catch (e) {}
 render();
+loadWeather().then(() => { if (wx) render(); });
 try { const y = +sessionStorage.getItem('afp-y'); if (back && y) requestAnimationFrame(() => scrollTo({top: y})); } catch (e) {}
 }
 </script>
