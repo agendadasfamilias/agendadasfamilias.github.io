@@ -5,6 +5,10 @@ on:
     # Mondays and Thursdays, 05:17 UTC (early morning in Porto)
     - cron: '17 5 * * 1,4'
   workflow_dispatch: {}
+  # Publish at once when someone edits the hand-added events.
+  push:
+    branches: [main]
+    paths: ['data/manuais.json']
 
 permissions:
   contents: write

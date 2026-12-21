@@ -2,6 +2,18 @@
 
 A agenda atualiza-se sozinha. Não há nada a fazer no dia a dia.
 
+## Acrescentar um evento à mão
+
+Para eventos que nenhuma fonte publica (festivais com site próprio, por exemplo):
+
+1. No GitHub, abre `data/manuais.json` e carrega no lápis (editar).
+2. Copia um bloco `{ … }` que já lá esteja, cola-o a seguir, com uma vírgula entre os dois, e muda os valores.
+3. Carrega em **Commit changes**. O site atualiza-se sozinho em poucos minutos.
+
+Campos obrigatórios: `titulo`, `data` (AAAA-MM-DD), `local`, `link`. Opcionais: `data_fim`, `hora` (HH:MM), `morada`, `concelho` (por omissão Porto), `preco` (ex. "Gratuito", "5 €"), `idade` (ex. "a partir dos 3 anos"), `tipo` (Palco, Oficina, Histórias, Cinema, Exposição, Feira, Festa…), `descricao`, `fonte` (nome da página do link), `imagem`.
+
+Se um evento tiver um erro, só esse fica de fora; os outros entram. A mensagem aparece em Actions → Atualizar agenda. Eventos que já passaram podem ficar no ficheiro: saem da agenda sozinhos. As sugestões enviadas pelo botão «Sugerir evento» chegam a Issues no GitHub.
+
 ## Se alguma coisa falhar
 
 Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos não param a recolha: se falharem, ficam os eventos que já lá estavam) **sem publicar uma agenda vazia** e o GitHub envia-te um email a dizer que o workflow falhou. A página continua a mostrar os últimos dados bons. Nessa altura, pede a quem souber (ou ao Claude) para corrigir `scraper/parse.py`.
@@ -21,5 +33,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos 
 | `site/vendor/minisearch.js` | Biblioteca de pesquisa (MiniSearch 7.2.0, licença MIT), copiada para não depender de servidores externos |
 | `site/fonts/` | Tipos de letra (Big Shoulders Display, Instrument Serif e Bricolage Grotesque, licença OFL), guardados no site para não depender do Google |
 | `scraper/shapes.py` → `site/shapes/` | Desenha os mosaicos geométricos de cada tipo de evento e a faixa do cabeçalho (correr à mão se se quiser mudar) |
+| `scraper/manual.py` | Lê os eventos acrescentados à mão |
+| `data/manuais.json` | Eventos acrescentados à mão |
 | `data/events.json` | Eventos atuais |
 | `docs/` | Site publicado (agenda e páginas dos eventos) |

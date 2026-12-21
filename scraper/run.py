@@ -39,11 +39,19 @@ def main():
             json.dump(both, open(raw, 'w', encoding='utf-8'), ensure_ascii=False)
         except Exception as err:
             print(f'Nearby municipalities skipped: {err}')
+        # Events added by hand (data/manuais.json): a mistake there skips that entry only.
+        manual = os.path.join(tmp, 'manual.json')
+        try:
+            py('manual.py', os.path.join(ROOT, 'data', 'manuais.json'), manual)
+            both = json.load(open(raw, encoding='utf-8')) + json.load(open(manual, encoding='utf-8'))
+            json.dump(both, open(raw, 'w', encoding='utf-8'), ensure_ascii=False)
+        except Exception as err:
+            print(f'Manual events skipped: {err}')
         py('classify.py', raw, new)
         events = json.load(open(new, encoding='utf-8'))
 
     today = datetime.date.today()
-    upcoming = [e for e in events if end_day(e) >= today.isoformat() and e.get('cc', 'Porto') == 'Porto']
+    upcoming = [e for e in events if end_day(e) >= today.isoformat() and e.get('cc', 'Porto') == 'Porto' and not e['id'].startswith('m-')]
     missing_dates = sum(1 for e in events if not e['s'])
     print(f'{len(events)} family events, {len(upcoming)} upcoming in Porto')
     if len(upcoming) < MIN_UPCOMING:

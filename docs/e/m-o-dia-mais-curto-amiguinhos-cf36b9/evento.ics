@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-o-dia-mais-curto-amiguinhos-cf36b9@agenda-familias-porto
+DTSTAMP:20261221T082249Z
+DTSTART;TZID=Europe/Lisbon:20261221T160000
+DTEND;TZID=Europe/Lisbon:20261221T173000
+SUMMARY:O Dia Mais Curto: Amiguinhos
+LOCATION:Galeria da Biodiversidade – Centro Ciência Viva
+DESCRIPTION:Sessão de curtas-metragens de animação para crianças a par
+ tir dos 3 anos (41 min)\, no dia mais curto do ano. Em parceria com a Sho
+ rt Circuit\, apresenta às crianças as melhores curtas-metragens da Euro
+ pa e convida a criar músicas mágicas com O Homem das Pernas Altas\, toc
+ ar piano com Mora Mora ou dançar ao som do acordeão em Antonio.\n\nhttp
+ s://danieltsantos.github.io/agenda-familias-porto/e/m-o-dia-mais-curto-am
+ iguinhos-cf36b9/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/m-o-dia-mais-c
+ urto-amiguinhos-cf36b9/
+END:VEVENT
+END:VCALENDAR

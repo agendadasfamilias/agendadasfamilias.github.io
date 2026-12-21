@@ -70,6 +70,8 @@ button,input{font:inherit;color:inherit}
 .brand a.saved{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;background:var(--paper);color:var(--ink);text-decoration:none;font:700 15px/1 var(--body)}
 .brand a.saved svg{width:18px;height:18px}
 .brand a.saved[aria-current=page]{background:var(--yellow)}
+.brand .acts{flex:none;display:flex;flex-direction:column;gap:6px}
+.brand a.suggest{font-size:14px;background:transparent;box-shadow:inset 0 0 0 2px var(--paper);color:var(--paper)}
 .brand .tag{flex:1;margin:0;font:400 19px/1.2 var(--serif)}
 
 /* Search */
@@ -214,7 +216,7 @@ dialog.sheet::backdrop{background:rgb(20 20 20/.6)}
 <h1><a href="./"><span class="vh">Agenda das famílias</span><span class="tiles" aria-hidden="true">{{WORDMARK}}</span></a></h1>
 </div>
 <div class="sub">
-<a class="saved" id="saved-link" href="#guardados"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Guardados <span id="saved-n"></span></a>
+<div class="acts"><a class="saved" id="saved-link" href="#guardados"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Guardados <span id="saved-n"></span></a><a class="saved suggest" href="https://github.com/danieltsantos/agenda-familias-porto/issues/new?template=sugerir-evento.yml" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>Sugerir evento</a></div>
 <p class="tag">{{TAGLINE}}</p>
 </div>
 </div>

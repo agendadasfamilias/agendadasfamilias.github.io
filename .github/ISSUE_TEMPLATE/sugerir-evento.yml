@@ -1,0 +1,37 @@
+name: Sugerir evento
+description: Conhece um programa para miúdos que não está na agenda? Conte-nos.
+title: "Sugestão: "
+labels: [sugestao]
+body:
+  - type: input
+    id: titulo
+    attributes:
+      label: Nome do evento
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link com a informação
+      description: Página do organizador, do bilhete ou da publicação onde viu o evento.
+    validations:
+      required: true
+  - type: input
+    id: quando
+    attributes:
+      label: Dia e hora
+      placeholder: ex. sábado 10 de janeiro, 11h
+  - type: input
+    id: onde
+    attributes:
+      label: Onde
+      placeholder: ex. Biblioteca Almeida Garrett, Porto
+  - type: input
+    id: idade
+    attributes:
+      label: Idades e preço (se souber)
+      placeholder: ex. a partir dos 4 anos, gratuito
+  - type: textarea
+    id: notas
+    attributes:
+      label: Mais alguma coisa?

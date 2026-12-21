@@ -1,0 +1,38 @@
+[
+ {
+  "titulo": "O Dia Mais Curto: Amiguinhos",
+  "data": "2026-12-21",
+  "hora": "16:00",
+  "local": "Galeria da Biodiversidade – Centro Ciência Viva",
+  "concelho": "Porto",
+  "preco": "",
+  "tipo": "Cinema",
+  "descricao": "Sessão de curtas-metragens de animação para crianças a partir dos 3 anos (41 min), no dia mais curto do ano. Em parceria com a Short Circuit, apresenta às crianças as melhores curtas-metragens da Europa e convida a criar músicas mágicas com O Homem das Pernas Altas, tocar piano com Mora Mora ou dançar ao som do acordeão em Antonio.",
+  "link": "https://odiamaiscurto.curtas.pt/",
+  "fonte": "página do festival"
+ },
+ {
+  "titulo": "O Dia Mais Curto: Curtinhas para Todos",
+  "data": "2026-12-21",
+  "hora": "17:00",
+  "local": "Auditório do Planetário do Porto – Centro Ciência Viva",
+  "concelho": "Porto",
+  "preco": "",
+  "tipo": "Cinema",
+  "descricao": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
+  "link": "https://odiamaiscurto.curtas.pt/",
+  "fonte": "página do festival"
+ },
+ {
+  "titulo": "O Dia Mais Curto: Curtinhas para Todos",
+  "data": "2026-12-21",
+  "hora": "15:30",
+  "local": "Auditório do Centro Ciência Viva de Vila do Conde",
+  "concelho": "Vila do Conde",
+  "preco": "",
+  "tipo": "Cinema",
+  "descricao": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
+  "link": "https://odiamaiscurto.curtas.pt/",
+  "fonte": "página do festival"
+ }
+]
