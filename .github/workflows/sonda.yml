@@ -1,0 +1,28 @@
+name: Sonda iPorto (temporária)
+on:
+  push:
+    branches: [sonda-iporto]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarregar páginas
+        run: |
+          mkdir -p sonda
+          UA="agenda-familias-porto; uso pessoal"
+          get(){ curl -s -L --max-time 60 -A "$UA" -o "sonda/$1" -w "%{http_code} %{size_download} %{content_type} $2\n" "$2" >> sonda/estado.txt || echo "falhou $2" >> sonda/estado.txt; sleep 1; }
+          get robots.txt "https://iporto.amp.pt/robots.txt"
+          get wpjson.json "https://iporto.amp.pt/wp-json/"
+          get types.json "https://iporto.amp.pt/wp-json/wp/v2/types"
+          get jovem.html "https://iporto.amp.pt/?s=&category=jovem&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date="
+          get educativo.html "https://iporto.amp.pt/?s=&category=servico-educativo&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date="
+          get etc.html "https://iporto.amp.pt/?s=&category=etc&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date="
+          cat sonda/estado.txt
+      - name: Guardar no ramo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sonda && git commit -m "Resultado da sonda" && git push
