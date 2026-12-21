@@ -40,12 +40,12 @@ def cell(kind, x, y, bg, fg, s=50):
                 f'<polygon points="{x + 27},{y + 1} {x + 35},{y + 1} {x + 28},{y + 8} {x + 21},{y + 8}" fill="{C["ink"]}"/>')
     elif kind == 'ring':
         out += f'<circle cx="{x + r}" cy="{y + r}" r="{r - 3}" fill="{fg}"/><circle cx="{x + r}" cy="{y + r}" r="{r * .42}" fill="{bg}"/>'
-    elif kind == 'poppy':       # a poppy seen from above: four overlapping petals, dark centre with seeds
+    elif kind == 'poppy':       # a poppy seen from above: four overlapping petals; centre and seeds in the background colour
         for dx, dy in ((-7, -7), (7, -7), (7, 7), (-7, 7)):
             out += f'<circle cx="{x + r + dx}" cy="{y + r + dy}" r="13" fill="{fg}"/>'
-        out += f'<circle cx="{x + r}" cy="{y + r}" r="7.5" fill="{C["ink"]}"/>'
+        out += f'<circle cx="{x + r}" cy="{y + r}" r="7.5" fill="{bg}"/>'
         for dx, dy in ((0, -11), (11, 0), (0, 11), (-11, 0)):
-            out += f'<circle cx="{x + r + dx}" cy="{y + r + dy}" r="1.8" fill="{C["ink"]}"/>'
+            out += f'<circle cx="{x + r + dx}" cy="{y + r + dy}" r="1.8" fill="{bg}"/>'
     elif kind == 'eye':         # lens shape with a pupil
         out += f'<path d="M{x} {y + r}Q{x + r} {y - 6} {x + s} {y + r}Q{x + r} {y + s + 6} {x} {y + r}Z" fill="{fg}"/><circle cx="{x + r}" cy="{y + r}" r="8" fill="{bg}"/>'
     return out
@@ -69,7 +69,7 @@ TILES = {
 }
 STRIP = [('quarter', 'red', 'pink'), ('circle', 'ink', 'yellow'), ('arch', 'blue', 'cream'), ('half', 'yellow', 'ink'),
          ('star', 'green', 'mint'), ('quarter2', 'pink', 'red'), ('rainbow', 'ink', 'orange'), ('dots', 'lilac', 'blue'),
-         ('poppy', 'sky', 'red'), ('halfdown', 'mint', 'green'), ('arrow', 'yellow', 'ink'), ('circle', 'blue', 'pink')]
+         ('poppy', 'ink', 'red'), ('halfdown', 'mint', 'green'), ('arrow', 'yellow', 'ink'), ('circle', 'blue', 'pink')]
 
 # The site's name as a panel of azulejos, 8 tiles wide, in the same vocabulary as the strip.
 # (letter, shape, background, shape colour, letter colour); letter None = a tile with no letter.
