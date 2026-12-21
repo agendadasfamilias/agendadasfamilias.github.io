@@ -23,7 +23,7 @@ def age(ev):
     r = re.search(r'(\d{1,2})\s*\+', ev['price'])
     if r:
         lo = int(r.group(1))
-        return buckets_for(lo, 99), 'indicado', f'{lo}+' if lo else 'todas as idades'
+        return buckets_for(lo, 99), 'indicado', f'{lo}+ anos' if lo else 'Todas as idades'
     t = norm(' '.join([ev['title'], ev['subtitle'], ev['desc'], ev['price']]))
     m = re.search(r'\b(?:dos|entre os|de)\s*(\d{1,2})\s*(?:meses)?\s*(?:aos|e os|a)\s*(\d{1,2})\s*anos', t) \
         or re.search(r'\b(\d{1,2})\s*(?:-|–|a)\s*(\d{1,2})\s*anos', t)
@@ -36,12 +36,12 @@ def age(ev):
     m = re.search(r'\bm\s*/\s*(\d{1,2})\b', t) or re.search(r'(?:a partir d[oa]s?|maiores de|mais de)\s*(\d{1,2})\s*anos', t)
     if m:
         lo = int(m.group(1))
-        return buckets_for(lo, 99), 'indicado', f'a partir dos {lo}'
+        return buckets_for(lo, 99), 'indicado', f'{lo}+ anos' if lo else 'Todas as idades'
     if re.search(r'\bbebes?\b|primeira infancia|0 aos 3', t):
-        return ['0-3'], 'indicado', 'bebés'
+        return ['0-3'], 'indicado', '0–3 anos'
     if re.search(r'todos os publicos|todas as idades|toda a familia|maiores de 0|m/0', t):
-        return [b for b, _, _ in BUCKETS], 'indicado', 'todas as idades'
-    return [b for b, _, _ in BUCKETS], 'estimado', 'idade não indicada'
+        return [b for b, _, _ in BUCKETS], 'indicado', 'Todas as idades'
+    return [b for b, _, _ in BUCKETS], 'estimado', 'Idade não indicada'
 
 
 def price(ev):
@@ -78,28 +78,40 @@ def space(ev):
     return 'Não indicado', 'estimado'
 
 
-TYPE_MAP = {
-    'teatro': 'Teatro e marionetas', 'marionetas': 'Teatro e marionetas', 'espetaculo': 'Espetáculo',
-    'oficina': 'Oficina', 'workshop': 'Oficina', 'conto': 'Histórias e leitura', 'leitura': 'Histórias e leitura',
-    'cinema': 'Cinema', 'filme': 'Cinema', 'musica': 'Música', 'concerto': 'Música',
-    'exposicao': 'Exposição e museu', 'visita': 'Visita', 'desporto': 'Desporto e movimento',
-    'danca': 'Dança', 'natureza': 'Natureza', 'feira': 'Feira e mercado', 'mercado': 'Feira e mercado',
-    'circo': 'Circo', 'festa': 'Festa',
-}
+# Groups a parent would choose between; the source's own tags are finer and overlap.
+TYPE_RULES = [
+    ('Palco', r'teatro|marioneta|espetaculo|circo|magia|magico|danca|musica|concerto|musical|clown|palhac'),
+    ('Oficina', r'oficina|workshop|atelier'),
+    ('Histórias', r'\bconto|historia|leitura|livro'),
+    ('Cinema', r'cinema|filme'),
+    ('Exposição e visita', r'exposi|visita|museu'),
+    ('Ar livre e desporto', r'desporto|corrida|caminhada|natureza|bicicleta|jogos tradicionais|parque infantil'),
+    ('Feira e festa', r'feira|mercado|festa|desfile|parada|festival'),
+]
 
 
 def kind(ev):
-    out = []
-    for t in ev['tags']:
-        k = TYPE_MAP.get(norm(t).split()[0] if t else '')
-        if k and k not in out:
-            out.append(k)
-    if not out:
-        n = norm(ev['title'] + ' ' + ev['subtitle'])
-        for w, k in TYPE_MAP.items():
-            if w in n and k not in out:
-                out.append(k)
-    return out or ['Outro']
+    tags = norm(' '.join(ev['tags']))
+    text = norm(ev['title'] + ' ' + ev['subtitle'])
+    for src in (tags, text):
+        out = [k for k, rx in TYPE_RULES if re.search(rx, src)]
+        if out:
+            return out[:2]
+    return ['Outro']
+
+
+def extras(ev):
+    d = norm(ev['desc'] + ' ' + ev['price'])
+    booking = bool(re.search(r'inscri[cç]|reserva (?:previa |e )?obrigat|marcacao (?:previa|obrigat)|mediante (?:inscricao|reserva|marcacao)|sujeit[oa] a (?:inscricao|reserva)', d))
+    m = re.search(r'dura[cç]a?o\W{0,3}(?:aproximad[ao]\w*\W+(?:de\W+)?)?(\d+)\s*(min|h)', d) or re.search(r'\b(\d{2,3})\s*min(?:utos)?\b', d)
+    dur = ''
+    if m:
+        n = int(m.group(1))
+        unit = m.group(2) if m.lastindex and m.lastindex >= 2 else 'min'
+        dur = f'{n} h' if unit == 'h' else (f'{n} min' if n < 240 else '')
+    m = re.search(r'lota[cç]a?o\W{0,3}(?:maxima\W+(?:de\W+)?)?(\d{1,4})', d)
+    cap = int(m.group(1)) if m else None
+    return booking, dur, cap
 
 
 def main(src, dst):
@@ -117,6 +129,7 @@ def main(src, dst):
         pmin, plabel, psrc = price(e)
         plabel = re.sub(r'\s*\b\d{1,2}\s*\+\s*$', '', plabel).strip() or ('Gratuito' if pmin == 0 else 'Preço não indicado')
         sp, ssrc = space(e)
+        ex = extras(e)
         out.append({
             't': e['title'], 'st': e['subtitle'], 'u': e['url'], 'm': e['more'],
             's': e['start'], 'e': e['end'], 'h': e['time'],
@@ -125,6 +138,7 @@ def main(src, dst):
             'p': pmin, 'pl': plabel, 'ps': psrc,
             'sp': sp, 'sps': ssrc,
             'k': kind(e), 'd': e['desc'],
+            'ins': ex[0], 'dur': ex[1], 'cap': ex[2],
             'i': e.get('img', ''),
             'id': e['url'].rstrip('/').rsplit('/', 1)[-1],
             'src': 'Agenda Porto',

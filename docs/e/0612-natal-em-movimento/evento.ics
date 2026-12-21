@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0612-natal-em-movimento@agenda-familias-porto
-DTSTAMP:20261221T003442Z
+DTSTAMP:20261221T004628Z
 DTSTART;TZID=Europe/Lisbon:20261206T170000
 DTEND;TZID=Europe/Lisbon:20261206T183000
 SUMMARY:Natal em Movimento

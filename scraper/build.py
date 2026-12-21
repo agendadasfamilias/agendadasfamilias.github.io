@@ -83,18 +83,65 @@ def ics(e, url):
 def tags(e):
     out = []
     if e.get('p') == 0:
-        out.append(('free', 'Grátis'))
-    elif e.get('pl'):
-        out.append(('', e['pl']))
+        out.append(('free', ('≈ ' if e.get('ps') == 'estimado' else '') + 'Grátis'))
     if e.get('ags') == 'indicado':
-        out.append(('', 'Idade: ' + e['agl']))
+        out.append(('', e['agl']))
+    else:
+        out.append(('est', 'Idade não indicada'))
     if e.get('sp') and e['sp'] != 'Não indicado':
-        out.append(('est' if e.get('sps') == 'estimado' else '', e['sp'] + (' (estimado)' if e.get('sps') == 'estimado' else '')))
+        out.append(('est', '≈ ' + e['sp']))
+    if e.get('ins'):
+        out.append(('warn', 'Inscrição'))
     out += [('', k) for k in e.get('k', []) if k != 'Outro']
-    return ''.join(f'<span class="tag {c}">{esc(t)}</span>' for c, t in out)
+    return ''.join(f'<span class="badge {c}">{esc(t)}</span>' for c, t in out)
 
 
-def event_page(tpl, e):
+def extra_rows(e):
+    rows = []
+    if e.get('ags') == 'indicado':
+        rows.append(('Idade', e['agl']))
+    if e.get('dur'):
+        rows.append(('Duração', e['dur']))
+    if e.get('ins'):
+        rows.append(('Inscrição', 'Necessária — vê a página original'))
+    if e.get('cap'):
+        rows.append(('Lotação', f'{e["cap"]} pessoas'))
+    return ''.join(f'<div><dt>{esc(a)}</dt><dd>{esc(b)}</dd></div>' for a, b in rows)
+
+
+def mini(e):
+    letter = esc((e['t'] or '?').strip()[:1] or '?')
+    img = f'<img src="{esc(e["i"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if e.get('i') else ''
+    sub = ' · '.join(x for x in [short_when(e), e.get('v')] if x)
+    return (f'<li><a href="../{quote(e["id"])}/"><span class="th" aria-hidden="true">{letter}{img}</span>'
+            f'<span><b>{esc(e["t"])}</b><small>{esc(sub)}</small></span></a></li>')
+
+
+def short_when(e):
+    s = day(e['s'])
+    en = day(e.get('e')) or s
+    if not s:
+        return ''
+    if en and en > s:
+        return f'até {en.day} {MON[en.month - 1][:3]}'
+    return f'{s.day} {MON[s.month - 1][:3]}' + (f', {e["h"]}' if e.get('h') else '')
+
+
+def related(e, upcoming):
+    s = day(e['s'])
+    en = day(e.get('e')) or s
+    same_day = [x for x in upcoming if x['id'] != e['id'] and day(x['s']) <= en and (day(x.get('e')) or day(x['s'])) >= s][:4]
+    ids = {x['id'] for x in same_day}
+    same_place = [x for x in upcoming if x['id'] != e['id'] and x['id'] not in ids and x.get('v') and x.get('v') == e.get('v')][:4]
+    out = ''
+    if same_day:
+        out += '<h2>No mesmo dia</h2><ul class="mini">' + ''.join(mini(x) for x in same_day) + '</ul>'
+    if same_place:
+        out += f'<h2>Mais em {esc(e["v"])}</h2><ul class="mini">' + ''.join(mini(x) for x in same_place) + '</ul>'
+    return out
+
+
+def event_page(tpl, e, upcoming):
     url = f'{SITE}/e/{e["id"]}/'
     where = ', '.join(x for x in [e.get('v'), e.get('a')] if x)
     maps = 'https://www.google.com/maps/search/?api=1&query=' + quote(where + ', Porto') if where else ''
@@ -109,6 +156,9 @@ def event_page(tpl, e):
         'END': esc((day(e.get('e')) or day(e['s'])).isoformat()),
         'WA': esc('https://wa.me/?text=' + quote(share_text + '\n' + url)),
         'SHARE_TEXT': esc(share_text),
+        'START': esc(day(e['s']).isoformat()), 'ID': esc(e['id']),
+        'PRICE': esc('Gratuito' if e.get('p') == 0 else (e.get('pl') or 'Por confirmar')),
+        'EXTRA': extra_rows(e), 'RELATED': related(e, upcoming),
     }
     out = tpl
     for k, v in rep.items():
@@ -133,6 +183,7 @@ def main():
     open(os.path.join(DOCS, 'index.html'), 'w', encoding='utf-8').write(t)
 
     # One page per event.
+    upcoming = [e for e in events if ((e.get('e') or e['s'])[:10]) >= today]
     tpl = open(os.path.join(TPL, 'event.html'), encoding='utf-8').read()
     edir = os.path.join(DOCS, 'e')
     os.makedirs(edir, exist_ok=True)
@@ -141,7 +192,7 @@ def main():
         ids.add(e['id'])
         d = os.path.join(edir, e['id'])
         os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(event_page(tpl, e))
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(event_page(tpl, e, upcoming))
         open(os.path.join(d, 'evento.ics'), 'w', encoding='utf-8', newline='').write(ics(e, f'{SITE}/e/{e["id"]}/'))
     for name in os.listdir(edir):
         if name not in ids and ID_RE.match(name):
