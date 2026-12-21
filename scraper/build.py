@@ -141,12 +141,12 @@ def related(e, upcoming):
     return out
 
 
-COLORS = {'Palco': 'pink', 'Oficina': 'lime', 'Histórias': 'sun', 'Cinema': 'sky', 'Exposição e visita': 'clay',
-          'Ar livre e desporto': 'leaf', 'Feira e festa': 'lilac', 'Férias escolares': 'sun'}
+COLORS = {'Palco': 'pink', 'Oficina': 'yellow', 'Histórias': 'lilac', 'Cinema': 'sky', 'Exposição e visita': 'peach',
+          'Ar livre e desporto': 'mint', 'Feira e festa': 'pink', 'Férias escolares': 'yellow'}
 
 
 def color(e):
-    return next((COLORS[k] for k in e.get('k', []) if k in COLORS), 'sky')
+    return next((COLORS[k] for k in e.get('k', []) if k in COLORS), 'sand')
 
 
 def event_page(tpl, e, upcoming):
@@ -188,7 +188,7 @@ def main():
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     t = t.replace('/*DATA*/[]', data).replace('/*UPDATED*/', stamp).replace('{{SITE}}', esc(SITE))
     os.makedirs(DOCS, exist_ok=True)
-    for sub in ('vendor', 'fonts', 'doodles'):
+    for sub in ('vendor', 'fonts', 'shapes'):
         src = os.path.join(TPL, sub)
         if os.path.isdir(src):
             shutil.copytree(src, os.path.join(DOCS, sub), dirs_exist_ok=True)

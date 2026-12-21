@@ -18,7 +18,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára **sem publicar uma ag
 | `site/template.html` | Modelo da agenda |
 | `site/event.html` | Modelo da página de cada evento |
 | `site/vendor/minisearch.js` | Biblioteca de pesquisa (MiniSearch 7.2.0, licença MIT), copiada para não depender de servidores externos |
-| `site/fonts/` | Tipos de letra (Bricolage Grotesque e Shantell Sans, licença OFL), guardados no site para não depender do Google |
-| `site/doodles/` | Bonecos e rabiscos desenhados para este site (SVG) |
+| `site/fonts/` | Tipos de letra (Big Shoulders Display, Instrument Serif e Bricolage Grotesque, licença OFL), guardados no site para não depender do Google |
+| `scraper/shapes.py` → `site/shapes/` | Desenha os mosaicos geométricos de cada tipo de evento e a faixa do cabeçalho (correr à mão se se quiser mudar) |
 | `data/events.json` | Eventos atuais |
 | `docs/` | Site publicado (agenda e páginas dos eventos) |

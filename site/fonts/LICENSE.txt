@@ -1,4 +1,3 @@
-Bricolage Grotesque (Mathieu Triay) e Shantell Sans (Shantell Martin, Arrow Type),
-descarregadas do Google Fonts. Ambas sob a SIL Open Font License 1.1:
-https://openfontlicense.org
+Big Shoulders Display (Patric King), Instrument Serif (Instrument) e Bricolage Grotesque (Mathieu Triay),
+descarregadas do Google Fonts. Todas sob a SIL Open Font License 1.1: https://openfontlicense.org
 Guardadas aqui para que o site não precise de pedir nada ao Google.
