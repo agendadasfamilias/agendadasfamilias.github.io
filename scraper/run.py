@@ -52,6 +52,8 @@ def main():
             if e.get('id'):
                 merged[e['id']] = e
     for e in events:
+        # 'f' = first day this event was seen, for «Novidades».
+        e['f'] = (merged.get(e['id']) or {}).get('f') or today.isoformat()
         merged[e['id']] = e
     keep = sorted((e for e in merged.values() if end_day(e) >= cutoff), key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

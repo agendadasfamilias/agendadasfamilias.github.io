@@ -198,6 +198,7 @@ dialog.sheet::backdrop{background:rgb(0 0 0/.45)}
 <form method="dialog" id="sheet-form">
 <header><h2 id="sheet-title">Filtros</h2><button type="button" class="x" aria-label="Fechar">×</button></header>
 <div class="body">
+<div class="grp" role="group" aria-label="Destaques"><h3>Destaques</h3><p class="hint">Novidades: entraram na agenda nos últimos 7 dias. Últimos dias: exposições e programas que acabam nos próximos 3 dias.</p><div class="opts" data-k="hl"></div></div>
 <div class="grp" role="group" aria-label="Idade das crianças"><h3>Idade das crianças</h3><p class="hint">Eventos sem idade indicada aparecem à parte, no fim da lista.</p><div class="opts" data-k="age"></div></div>
 <div class="grp" role="group" aria-label="Preço"><h3>Preço</h3><div class="opts" data-k="price"></div></div>
 <div class="grp" role="group" aria-label="Espaço"><h3>Espaço</h3><p class="hint">Deduzido do nome do local; pode falhar.</p><div class="opts" data-k="space"></div></div>
@@ -339,13 +340,16 @@ const LABEL = {
   space: {Interior:'Interior', Exterior:'Exterior'},
   part: {m:'Manhã', t:'Tarde', n:'Noite'},
   book: {no:'Sem inscrição', yes:'Com inscrição'},
+  hl: {new:'Novidades', last:'Últimos dias'},
   price: {free:'Grátis', '5':'Até 5 €', '10':'Até 10 €', '20':'Até 20 €', '50':'Até 50 €'},
   kind: {},
 };
 for (const k of new Set(evs.flatMap(e => e.k))) if (k !== 'Outro') LABEL.kind[k] = k;
 const SINGLE = new Set(['price','book']);
-const MULTI = ['age','space','part','kind'];
-const defaults = () => ({preset:'all', from:'', to:'', age:[], price:'', space:[], part:[], kind:[], book:''});
+const MULTI = ['hl','age','space','part','kind'];
+const defaults = () => ({preset:'all', from:'', to:'', hl:[], age:[], price:'', space:[], part:[], kind:[], book:''});
+const isNew = e => !!e.f && e.f >= addDays(today, -7);
+const endsSoon = e => e.multi && e.ed <= addDays(today, 3);
 
 const passPrice = (e, p) => !p || (p === 'free' ? e.p === 0 : e.p !== null && e.p <= +p);
 function tests(s, text){
@@ -357,6 +361,7 @@ function tests(s, text){
     e => !spaces.length || spaces.includes(e.sp),
     e => !s.part.length || (e.part ? s.part.includes(e.part) : e.multi),
     e => !s.kind.length || s.kind.some(k => e.k.includes(k)),
+    e => !s.hl.length || s.hl.some(h => h === 'new' ? isNew(e) : endsSoon(e)),
     e => !s.book || (s.book === 'yes' ? e.ins : !e.ins),
     e => !text || text.ids.has(e.id),
     e => location.hash !== '#guardados' || saved.has(e.id),
@@ -429,24 +434,70 @@ async function loadWeather(){
 }
 
 let currentSugs = [];
-function has(s, k, v){ return Array.isArray(s[k]) ? s[k].includes(v) : s[k] === v; }
-function countWith(s, text, k, v){ const t = {...s, [k]: SINGLE.has(k) ? v : [...new Set([...s[k], v])]}; const r = run(t, text); return k === 'age' ? r.main.length : total(r); }
+function has(s, k, v){
+  if (k === 'date') return v.preset ? (!s.from && s.preset === v.preset) : s.from === v.from && (s.to || s.from) === v.to;
+  return Array.isArray(s[k]) ? s[k].includes(v) : s[k] === v;
+}
+function withSug(s, x){
+  const t = JSON.parse(JSON.stringify(s));
+  if (x.k === 'date'){ if (x.v.preset){ t.preset = x.v.preset; t.from = ''; t.to = ''; } else { t.preset = 'all'; t.from = x.v.from; t.to = x.v.to; } }
+  else if (SINGLE.has(x.k)) t[x.k] = x.v;
+  else t[x.k] = [...new Set([...t[x.k], x.v])];
+  return t;
+}
+function countWith(s, text, k, v){ const r = run(withSug(s, {k, v}), text); return k === 'age' ? r.main.length : total(r); }
+
+// Portuguese public holidays (plus Porto's São João), computed for any year.
+function easter(y){ const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1; return ymd(new Date(y, mo-1, da)); }
+function holidays(y){
+  const e = easter(y), at = n => addDays(e, n);
+  const fixed = [['01-01','Ano Novo'],['04-25','25 de Abril'],['05-01','Dia do Trabalhador'],['06-10','Dia de Portugal'],['06-24','São João'],['08-15','Assunção'],['10-05','Implantação da República'],['11-01','Todos os Santos'],['12-01','Restauração da Independência'],['12-08','Imaculada Conceição'],['12-25','Natal']];
+  return [...fixed.map(([md, n]) => [`${y}-${md}`, n]), [at(-47),'Carnaval'], [at(-2),'Sexta-feira Santa'], [e,'Páscoa'], [at(60),'Corpo de Deus']];
+}
+
+// Every signal proposes filters with a score and a reason; the best 3 are shown, at most one per signal.
 function suggestions(s, text){
-  const out = [];
-  const push = (k, v, reason) => {
-    if (out.length >= 3 || has(s, k, v) || out.some(x => x.k === k && x.v === v)) return;
-    if (SINGLE.has(k) && s[k]) return;
-    if (!(LABEL[k] && LABEL[k][v])) return;
-    const n = countWith(s, text, k, v);
-    if (n) out.push({k, v, label: LABEL[k][v], reason, n});
-  };
-  const w = weatherFor(s);
-  if (w && w.kind === 'rain' && !s.space.length) push('space', 'Interior', w.reason);
-  if (w && w.kind === 'dry' && !s.space.length) push('space', 'Exterior', w.reason.trim());
-  const hol = run({...s, kind: ['Férias escolares']}, text);
-  if (total(hol)) push('kind', 'Férias escolares', `${total(hol)} ${total(hol) === 1 ? 'atividade' : 'atividades'} de férias`);
-  for (const [k, v] of recent) push(k, v, 'usaste antes');
-  if (!out.length) push('price', 'free', `${countWith(s, text, 'price', 'free')} eventos`);
+  const cands = [];
+  const add = (score, sig, k, v, label, reason) => cands.push({score, sig, k, v, label, reason});
+  const anyDate = s.from || s.preset !== 'all';
+  const w = parseDay(today).getDay();
+
+  // context: weather
+  const wxs = weatherFor(s);
+  if (wxs && wxs.kind === 'rain' && !s.space.length) add(95, 'wx', 'space', 'Interior', 'Interior', wxs.reason);
+  if (wxs && wxs.kind === 'dry' && !s.space.length) add(55, 'wx', 'space', 'Exterior', 'Exterior', wxs.reason.trim());
+  // context: calendar
+  if (!anyDate){
+    const y = parseDay(today).getFullYear();
+    const hol = [...holidays(y), ...holidays(y + 1)].filter(([d]) => d > today && d <= addDays(today, 6)).sort()[0];
+    if (hol){ const n = Math.round((parseDay(hol[0]) - parseDay(today)) / 864e5); add(85, 'cal', 'date', {from: hol[0], to: hol[0]}, hol[1], `feriado · ${n === 1 ? 'amanhã' : rangeLabel(hol[0], hol[0])}`); }
+    if (w >= 4 && w <= 5) add(80, 'cal', 'date', {preset: 'weekend'}, 'Fim de semana', w === 5 ? 'é já amanhã' : 'faltam 2 dias');
+    if (new Date().getHours() >= 17) add(60, 'cal', 'date', {preset: 'tomorrow'}, 'Amanhã', 'já é fim de tarde');
+  }
+  // supply: what the agenda has right now
+  const pool = run({...s, hl: []}, text); const list = [...pool.main, ...pool.unk];
+  const soon = list.filter(endsSoon).length, fresh = list.filter(isNew).length;
+  if (soon >= 1) add(70, 'last', 'hl', 'last', 'Últimos dias', `${soon} ${soon === 1 ? 'acaba' : 'acabam'} até ${fmtDay(addDays(today, 3))}`);
+  if (fresh >= 1 && fresh <= list.length / 2) add(65, 'new', 'hl', 'new', 'Novidades', `${fresh} ${fresh === 1 ? 'entrou' : 'entraram'} esta semana`);
+  const hol = list.filter(e => e.k.includes('Férias escolares')).length;
+  if (hol) add(75, 'hol', 'kind', 'Férias escolares', 'Férias escolares', `${hol} ${hol === 1 ? 'atividade' : 'atividades'} de férias`);
+  // this person
+  recent.forEach(([k, v], i) => { if (LABEL[k] && LABEL[k][v]) add(50 - i, 'me', k, v, LABEL[k][v], 'usaste antes'); });
+  // fallback
+  add(10, 'free', 'price', 'free', 'Grátis', 'só eventos gratuitos');
+
+  const out = [], usedSig = new Set();
+  for (const x of cands.sort((a, b) => b.score - a.score)){
+    if (out.length >= 3) break;
+    if (x.sig !== 'me' && usedSig.has(x.sig)) continue;
+    if (out.filter(o => o.sig === 'me').length >= 2 && x.sig === 'me') continue;
+    if (has(s, x.k, x.v) || out.some(o => o.k === x.k && JSON.stringify(o.v) === JSON.stringify(x.v))) continue;
+    if (SINGLE.has(x.k) && s[x.k]) continue;
+    if (x.sig === 'free' && out.length) continue;
+    const n = countWith(s, text, x.k, x.v);
+    if (!n) continue;
+    usedSig.add(x.sig); out.push({...x, n});
+  }
   return out;
 }
 function reasonFor(k, v){ const x = currentSugs.find(x => x.k === k && x.v === v); return x ? x.reason : ''; }
@@ -457,6 +508,7 @@ try { Object.assign(st, JSON.parse(localStorage.getItem('afp3') || '{}')); } cat
 if (st.to && st.to < today) { st.from = ''; st.to = ''; }
 if (st.rain) st.space = [...new Set([...(st.space || []), 'Interior'])];
 delete st.rain;
+for (const k of MULTI) if (!Array.isArray(st[k])) st[k] = [];
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem('afp-saved') || '[]')); } catch (e) {}
 const persist = () => { try { localStorage.setItem('afp3', JSON.stringify(st)); localStorage.setItem('afp-saved', JSON.stringify([...saved])); } catch (e) {} };
@@ -529,7 +581,7 @@ function emptyHelp(s, text){
   if (query) add('Limpar pesquisa', {}, true);
   if (s.from || s.preset !== 'all') add('Ver todas as datas', {preset:'all', from:'', to:''});
   if (s.price) add('Tirar «' + LABEL.price[s.price] + '»', {price:''});
-  for (const k of MULTI) if (s[k].length) add('Tirar filtro de ' + {age:'idade',space:'espaço',part:'hora',kind:'tipo'}[k], {[k]: []});
+  for (const k of MULTI) if (s[k].length) add('Tirar filtro de ' + {hl:'destaques',age:'idade',space:'espaço',part:'hora',kind:'tipo'}[k], {[k]: []});
   if (s.book) add('Tirar filtro de inscrição', {book:''});
   tries.sort((a,b) => b[0]-a[0]);
   return tries.slice(0,3);
@@ -557,7 +609,7 @@ function render(){
     `<button type="button" class="pill" data-k="${k}" data-v="${esc(v)}" aria-label="Remover filtro ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join('');
   currentSugs = suggestions(st, textMatch(intent.rest));
   document.getElementById('suggs').innerHTML = currentSugs.map((x, i) =>
-    `<button type="button" class="sugchip" data-sug="${i}" aria-label="Adicionar filtro ${esc(x.label)} — ${esc(x.reason)}"><b>${esc(x.label)}</b><small>${esc(x.reason)}</small></button>`).join('');
+    `<button type="button" class="sugchip" data-sug="${i}" aria-label="${x.k === 'date' ? 'Ver datas' : 'Adicionar filtro'} ${esc(x.label)} — ${esc(x.reason)}"><b>${esc(x.label)}</b><small>${esc(x.reason)}</small></button>`).join('');
 
   const u = document.getElementById('understood');
   u.hidden = !intent.labels.length;
@@ -690,7 +742,13 @@ const ICON = {
   place: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
 };
 const VENUES = [...new Set(evs.map(e => e.v).filter(Boolean))];
-const IDEAS = ['dia de chuva','fim de semana','teatro','oficina','histórias','grátis','bebés','sábado de manhã'];
+const THEMES = (() => {
+  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto']);
+  const n = new Map();
+  for (const e of evs) for (const w of new Set(norm(e.t + ' ' + e.st).split(/[^a-z]+/))) if (w.length > 3 && !GENERIC.has(w) && !STOP.has(w)) n.set(w, (n.get(w) || 0) + 1);
+  return [...n].filter(([, c]) => c >= 3).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w]) => w);
+})();
+const IDEAS = [...THEMES, 'dia de chuva', 'fim de semana', 'teatro', 'oficina', 'grátis', 'bebés', 'sábado de manhã'].slice(0, 9);
 function mark(text, words){
   const n = norm(text);
   for (const w of words.filter(w => w.length > 1)){
@@ -772,7 +830,7 @@ document.addEventListener('click', ev => {
   if (t.dataset.preset){ st.preset = t.dataset.preset; st.from = ''; st.to = ''; }
   else if (t.id === 'open-cal'){ openCal(); return; }
   else if (t.id === 'open-filters'){ openSheet(); return; }
-  else if (t.dataset.sug){ const x = currentSugs[+t.dataset.sug]; const before = JSON.parse(JSON.stringify(st)); if (SINGLE.has(x.k)) st[x.k] = x.v; else st[x.k] = [...new Set([...st[x.k], x.v])]; remember(before, st); }
+  else if (t.dataset.sug){ const x = currentSugs[+t.dataset.sug]; const before = st; st = withSug(st, x); if (x.k !== 'date') remember(before, st); }
   else if (t.id === 'apply-intent'){ applyIntent(); return; }
   else if (t.classList.contains('pill')){ const k = t.dataset.k, v = t.dataset.v; if (Array.isArray(st[k])) st[k] = st[k].filter(x => x !== v); else st[k] = ''; }
   else if (t.dataset.try){ const [, , patch, dropText] = lastTries[+t.dataset.try]; Object.assign(st, patch); if (dropText){ setQuery(''); return; } }
