@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2912-casa-do-pai-natal@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261224
+SUMMARY:Casa do Pai Natal
+LOCATION:Largo Amor de Perdição
+DESCRIPTION:Mais uma vez\, o velhinho das barbas brancas instala-se em ple
+ no Mercado de Natal para ouvir os desejos dos mais pequenos para esta ép
+ oca festiva. O Pai Natal abrirá a porta a todos\, miúdos e graúdos\, p
+ ara uma palavra especial e um sem número de fotografias.\n\nhttps://dani
+ eltsantos.github.io/agenda-familias-porto/e/2912-casa-do-pai-natal/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2912-casa-do-p
+ ai-natal/
+END:VEVENT
+END:VCALENDAR

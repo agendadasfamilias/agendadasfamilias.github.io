@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:oficina-de-brinquedos-sonoros@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261226T110000
+DTEND;TZID=Europe/Lisbon:20261226T123000
+SUMMARY:Oficina de Brinquedos Sonoros
+LOCATION:Mercado do Bolhão\, R. Formosa\, 322
+DESCRIPTION:Nesta oficina\, crianças e famílias são convidadas a descob
+ rir como\, ao longo de gerações\, elementos da natureza deram origem a 
+ brinquedos e instrumentos sonoros tradicionais. A partir de materiais nat
+ urais disponíveis na época do ano\, os participantes aprendem a constru
+ ir alguns destes objetos\, explorando técnicas simples e os sons produzi
+ dos por gaitas de palha\, flautas de cana\, apitos de bugalhos e outros b
+ rinquedos tradicionais. Ao longo da atividade\, a equipa do Zuca Truca pa
+ rtilha histórias\, curiosidades e saberes ligados a estas práticas\, pr
+ omovendo o contacto com o património cultural…\n\nhttps://danieltsanto
+ s.github.io/agenda-familias-porto/e/oficina-de-brinquedos-sonoros/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/oficina-de-bri
+ nquedos-sonoros/
+END:VEVENT
+END:VCALENDAR

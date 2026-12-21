@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2112-we-dance-muito-mais-que-uma-escola-de-danca@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261221T183000
+DTEND;TZID=Europe/Lisbon:20261221T200000
+SUMMARY:We Dance
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Num quarto de criança\, entre brinquedos e sonhos\, há um mu
+ ndo à espera de despertar. Quando a magia do Natal se revela\, os brinqu
+ edos ganham vida e cada brincadeira abre caminho a uma nova aventura. A W
+ e Dance convida o público a descobrir este universo através de um espet
+ áculo que cruza dança\, expressão teatral e um medley de temas natalí
+ cios. Personagens e histórias sucedem-se em palco\, numa criação que c
+ onjuga o encanto da infância com a energia e o brilho de uma abordagem m
+ usical da atualidade. Concebido para toda a família\, o espetáculo cele
+ bra a imaginação\, a descoberta e a alegria de…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/2112-we-dance-muito-mais-que-uma-es
+ cola-de-danca/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2112-we-dance-
+ muito-mais-que-uma-escola-de-danca/
+END:VEVENT
+END:VCALENDAR

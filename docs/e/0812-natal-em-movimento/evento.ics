@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0812-natal-em-movimento@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Natal em Movimento
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:A magia do Natal vai percorrer as ruas da Baixa do Porto\, do 
+ Largo Amor de Perdição até à Árvore de Natal\, numa parada repleta d
+ e música\, cor e luz. Ao som de melodias natalícias bem conhecidas\, in
+ terpretadas ao vivo por percussionistas e músicos de sopro\, personagens
+  natalícias\, artistas em pernas de pau e malabaristas dão vida a um de
+ sfile cheio de surpresas. Com centenas de luzes a iluminar os instrumento
+ s e animação em constante movimento\, o percurso transforma-se num cen
+ ário de encanto e fantasia. Um convite a miúdos e graúdos para acompan
+ har a parada e partilhar a alegria e o espírito…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/0812-natal-em-movimento/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0812-natal-em-
+ movimento/
+END:VEVENT
+END:VCALENDAR

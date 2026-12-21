@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:jubilant-oficina-prendas-ultima-hora@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261220T103000
+DTEND;TZID=Europe/Lisbon:20261220T120000
+SUMMARY:Oficina das Prendas de Última Hora
+LOCATION:Espaço Cultural Jubilant\, Av. de Fernão de Magalhães\, 619
+DESCRIPTION:A Oficina das Prendas de Última Hora é a oportunidade perfei
+ ta para passares uma manhã em família à volta das manualidades\, com p
+ ropostas natalícias feitas com materiais reciclados que facilmente poder
+ ás replicar em casa. No dia 20 de dezembro (domingo\, 10h30-13h00)\, vam
+ os reabilitar caixas de ovos para fazer retratos de família inspirados n
+ as renas do Pai Natal\, e ainda aproveitar outros materiais reciclados pa
+ ra fazer enfeites. Podem participar nas oficinas famílias com crianças 
+ a partir dos 6 anos. Todos os materiais necessários serão fornecidos. A
+ s sessões terão a duração de 3 horas. A…\n\nhttps://danieltsantos.g
+ ithub.io/agenda-familias-porto/e/jubilant-oficina-prendas-ultima-hora/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/jubilant-ofici
+ na-prendas-ultima-hora/
+END:VEVENT
+END:VCALENDAR

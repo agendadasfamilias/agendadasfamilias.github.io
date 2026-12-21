@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1612-aprender-a-brincar-constroi-e-pinta-o-teu-brinquedo@agenda-famili
+ as-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261220
+SUMMARY:Aprender a Brincar: Constrói e Pinta o teu Brinquedo
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Nas oficinas da NOC Studio\, vamos pôr as mãos na madeira! C
+ ada criança recebe um kit individual e é convidada a explorar todo o pr
+ ocesso do seu próprio brinquedo de madeira: separar as peças\, lixar\, 
+ pintar e montar\, passo a passo. No final\, cada pequeno criador leva par
+ a casa um brinquedo único\, personalizado e montado por si. Idade recome
+ ndada: a partir dos 3 anos (deve estar acompanhado de um adulto) Lotaçã
+ o: 15 crianças por sessão (por ordem de chegada). A oficina realiza-se 
+ de 16 a 19 de dezembro\, entre as 11h00 e as 13h00 e as 15h00 e as 18h00.
+  A programação de Natal do Porto conta com…\n\nhttps://danieltsantos.
+ github.io/agenda-familias-porto/e/1612-aprender-a-brincar-constroi-e-pint
+ a-o-teu-brinquedo/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1612-aprender-
+ a-brincar-constroi-e-pinta-o-teu-brinquedo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2612-a-aldeia-do-comboio-magico@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261226T110000
+DTEND;TZID=Europe/Lisbon:20261226T123000
+SUMMARY:O Comboio Mágico
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Na véspera de Natal\, a pequena estação da aldeia espera o 
+ lendário Comboio das Dez — um comboio que\, dizem\, só aparece quando
+  os corações acreditam de verdade. Enquanto a neve cai\, cruzam-se quat
+ ro vidas: uma Florista que espalha perfumes de inverno\, um Revisor que e
+ squeceu a alegria das partidas\, uma Criança que sonha com destinos de n
+ eve e estrelas\, e um Passageiro à procura de algo que deixou para trás
+ . Mas os relógios avançam… e o comboio não chega. Será que alguém\
+ , nesta noite\, ousa escutar o silêncio da neve e seguir o tilintar dist
+ ante dos sinos? Num surpreendente one woman show\,…\n\nhttps://danielts
+ antos.github.io/agenda-familias-porto/e/2612-a-aldeia-do-comboio-magico/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2612-a-aldeia-
+ do-comboio-magico/
+END:VEVENT
+END:VCALENDAR

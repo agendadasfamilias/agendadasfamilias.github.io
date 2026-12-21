@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:teca-oficina-natal-no-teatro@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261221
+SUMMARY:À Barca\, à Barca\, Houlá\, Crianças!
+LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
+DESCRIPTION:Inspirada no universo de Gil Vicente\, esta oficina convida as
+  crianças a experimentar a prática teatral através do jogo\, da imagin
+ ação e da improvisação. Entre personagens rezingonas\, algumas mais m
+ atreiras e outras muito trapalhonas\, partimos rumo à invenção de nova
+ s histórias e formas de ver o mundo\, com o humor mordaz e o sentido cr
+ ítico do maior dramaturgo português. orientação: Ana Afonso Lourenço
+ \, Patrícia Queirós destinatários: crianças dos 6 aos 9 anos duraçã
+ o: 27 horas\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/te
+ ca-oficina-natal-no-teatro/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/teca-oficina-n
+ atal-no-teatro/
+END:VEVENT
+END:VCALENDAR

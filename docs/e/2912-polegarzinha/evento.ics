@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2912-polegarzinha@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261229T183000
+DTEND;TZID=Europe/Lisbon:20261229T200000
+SUMMARY:Polegarzinha
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:Baseado no conto de Hans Christian Andersen\, "Polegarzinha" c
+ onta a história de uma menina do tamanho de um polegar\, que acredita qu
+ e se seguir o seu coração\, o seu sonho irá concretizar-se. Entre gafa
+ nhotos\, sapos e andorinhas\, é no Reino fantástico das Fadas que vai e
+ ncontrar o seu Príncipe. Duração: 20 minutos Faixa Etária: M/3 A prog
+ ramação de Natal do Porto conta com uma Sala de Regulação Sensorial\,
+  destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No me
+ smo local haverá um espaço de brincadeira para crianças de diferentes 
+ idades. O Playground SIRCULOS terá um circuito…\n\nhttps://danieltsant
+ os.github.io/agenda-familias-porto/e/2912-polegarzinha/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2912-polegarzi
+ nha/
+END:VEVENT
+END:VCALENDAR

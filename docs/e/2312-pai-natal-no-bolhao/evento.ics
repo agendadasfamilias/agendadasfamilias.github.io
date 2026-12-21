@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2312-pai-natal-no-bolhao@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Pai Natal no Bolhão
+LOCATION:Mercado do Bolhão\, R. Formosa\, 322
+DESCRIPTION:O Mercado do Bolhão recebe uma visita muito esperada: o Pai N
+ atal vem partilhar a alegria desta época com os mais pequenos e as suas 
+ famílias. Entre sorrisos\, desejos e surpresas\, este encontro promete t
+ ornar o passeio pelo mercado ainda mais especial.\n\nhttps://danieltsanto
+ s.github.io/agenda-familias-porto/e/2312-pai-natal-no-bolhao/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2312-pai-natal
+ -no-bolhao/
+END:VEVENT
+END:VCALENDAR

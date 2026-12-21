@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tsb-estas-duende-da-cabeca@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261220T160000
+DTEND;TZID=Europe/Lisbon:20261220T173000
+SUMMARY:Estás Duende da Cabeça
+LOCATION:Teatro Sá da Bandeira
+DESCRIPTION:"No meio de tanta agitação natalícia\, existe sempre um flo
+ co de neve que nos demonstra a verdadeira essência do que deveria ser o 
+ Natal. Nesta história\, Bernardo Gaspar viaja até à Lapónia na tentat
+ iva de encontrar o Pai Natal. Algo o incomoda e apesar de todos os anos e
+ nviar o seu pedido natalício\, nenhum deles foi concretizado. O que pode
+  ser tão importante? Que mensagem é essa\, que leva uma criança aventu
+ rar-se em pleno dezembro? Será que o presente que tanto deseja é tão d
+ ifícil de ser feito ou é tão simples ao ponto de o ser humano de hoje 
+ já não estar habituado? Sem dúvida que vai ter…\n\nhttps://danieltsa
+ ntos.github.io/agenda-familias-porto/e/tsb-estas-duende-da-cabeca/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/tsb-estas-duen
+ de-da-cabeca/
+END:VEVENT
+END:VCALENDAR

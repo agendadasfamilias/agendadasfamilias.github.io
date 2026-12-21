@@ -8,6 +8,7 @@ Agenda de eventos para crianças e famílias no Porto, com filtros por idade, pr
 
 - Duas vezes por semana (segunda e quinta de manhã), o GitHub corre a recolha sozinho (`.github/workflows/update.yml`).
 - A recolha lê as páginas de eventos da secção Famílias da [Agenda Porto](https://www.agenda-porto.pt/seccao/familias/), classifica cada evento e gera a página `docs/index.html`.
+- Cada evento tem a sua própria página (`docs/e/<evento>/`), com imagem, botões para partilhar e enviar por WhatsApp e um ficheiro para adicionar ao calendário. Quando se partilha o link, a pré-visualização mostra o título, a data e a imagem do evento. As páginas ficam online até 60 dias depois do fim do evento, com o aviso "Este evento já terminou".
 - Idade e preço vêm do próprio evento quando estão indicados. Interior/exterior é estimado a partir do nome do local. As etiquetas estimadas aparecem com contorno tracejado.
 
 ## O que tens de fazer uma vez
@@ -29,8 +30,9 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára **sem publicar uma ag
 | `scraper/classify.py` | Classifica idade, preço, interior/exterior, tipo |
 | `scraper/build.py` | Junta os dados ao modelo da página |
 | `scraper/run.py` | Corre tudo e verifica se o resultado faz sentido |
-| `site/template.html` | Modelo da página |
+| `site/template.html` | Modelo da agenda |
+| `site/event.html` | Modelo da página de cada evento |
 | `data/events.json` | Eventos atuais |
-| `docs/index.html` | Página publicada |
+| `docs/` | Site publicado (agenda e páginas dos eventos) |
 
 Uso pessoal, sem fins comerciais. Os eventos e descrições pertencem à Agenda Porto e aos organizadores; cada evento tem ligação para a página original.

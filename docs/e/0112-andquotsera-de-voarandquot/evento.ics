@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0112-andquotsera-de-voarandquot@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261201T110000
+DTEND;TZID=Europe/Lisbon:20261201T123000
+SUMMARY:OP.4 Será de Voar?
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:De pés assentes nas nossas raízes e tradições\, vamos abri
+ r as asas e ver o mundo bem lá do alto. O que nos traz o canto dos páss
+ aros? O que nos diz sobre eles? Serão humanos e pássaros assim tão dif
+ erentes? Escutamos o canto dos pássaros\, aprendemos que nascem de um ov
+ o e percebemos que\, às vezes\, o inesperado acontece. Esta sessão leva
+ -nos nas asas de um passarinho\, para descobrirmos a beleza de voar em ba
+ ndo. Duração: 60 min Faixa Etária: Todas as idades Limite: 50 pessoas 
+ A programação de Natal do Porto conta com uma Sala de Regulação Senso
+ rial\, destinada a pessoas neurodivergentes ou mais…\n\nhttps://danielt
+ santos.github.io/agenda-familias-porto/e/0112-andquotsera-de-voarandquot/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0112-andquotse
+ ra-de-voarandquot/
+END:VEVENT
+END:VCALENDAR

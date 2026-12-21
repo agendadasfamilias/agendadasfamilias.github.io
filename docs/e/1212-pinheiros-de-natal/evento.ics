@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1212-pinheiros-de-natal@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Pinheiros de Natal
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Nesta oficina vamos elaborar pinheirinhos de Natal\, tendo com
+ o base o brigadeiro tradicional. Cada participante terá acesso a todo o 
+ material necessário para colocar as mãos na massa e preparar dois pinhe
+ irinhos de Natal\, que poderá levar consigo no final da atividade. Os pi
+ nheirinhos serão acondicionados em sacos de papel simples\, que cada par
+ ticipante poderá personalizar com marcadores\, tornando a sua criação 
+ ainda mais especial. Faixa Etária: + 5 anos (menores desta idade necessi
+ tam apoio dos pais\, mas também podem e devem participar em família) Lo
+ tação: 10 a 12 pessoas a cada 30 minutos A…\n\nhttps://danieltsantos.
+ github.io/agenda-familias-porto/e/1212-pinheiros-de-natal/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1212-pinheiros
+ -de-natal/
+END:VEVENT
+END:VCALENDAR

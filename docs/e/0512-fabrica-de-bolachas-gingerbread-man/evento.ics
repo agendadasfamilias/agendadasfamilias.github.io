@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0512-fabrica-de-bolachas-gingerbread-man@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Fábrica de Bolachas Gingerbread Man
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Neste Natal\, os mais pequenos são convidados a transformar-s
+ e em verdadeiros pasteleiros! Nesta oficina criativa e divertida\, cada p
+ articipante terá a oportunidade de decorar bolachas de gengibre (gingerb
+ read)\, utilizando glacés coloridos e diferentes decorações comestíve
+ is. Entre cores\, formas e muita imaginação\, as crianças poderão dar
+  vida às suas próprias criações natalícias e descobrir um pouco da m
+ agia da pastelaria artesanal. No final\, cada pequeno pasteleiro levará 
+ para casa as suas bolachas decoradas\, prontas para saborear ou partilhar
+  com a família. A oficina acontece na Tenda Natal…\n\nhttps://danielts
+ antos.github.io/agenda-familias-porto/e/0512-fabrica-de-bolachas-gingerbr
+ ead-man/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0512-fabrica-d
+ e-bolachas-gingerbread-man/
+END:VEVENT
+END:VCALENDAR

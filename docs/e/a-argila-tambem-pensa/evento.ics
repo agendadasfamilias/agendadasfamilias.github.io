@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:a-argila-tambem-pensa@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261220T110000
+DTEND;TZID=Europe/Lisbon:20261220T123000
+SUMMARY:A Argila Também Pensa
+LOCATION:Núcleo da Alfândega do Museu do Porto\, Edifício da Alfândega
+ \, R. Nova da Alfândega
+DESCRIPTION:O desenho ganha corpo. Inspirados no universo da exposição 
+ «Homem Raiz\, de Agostinho Santos»\, exploramos o traço\, a matéria e
+  a imaginação para dar vida a figuras e monstros que parecem emergir do
+  papel. Começamos por desenhar na argila e\, através do gesto e da tran
+ sformação da matéria\, damos forma a pequenas criaturas tridimensionai
+ s\, únicas e inesperadas. Entrada gratuita\, mediante inscrição atrav
+ és do formulário.\n\nhttps://danieltsantos.github.io/agenda-familias-po
+ rto/e/a-argila-tambem-pensa/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/a-argila-tambe
+ m-pensa/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sba-natal-ao-vivo@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261220T113000
+DTEND;TZID=Europe/Lisbon:20261220T130000
+SUMMARY:Natal ao Vivo
+LOCATION:Super Bock Arena — Pavilhão Rosa Mota\, Jardins do Palácio de
+  Cristal\, R. de Dom Manuel II
+DESCRIPTION:O espetáculo “Natal Ao Vivo” regressa nesta época natal
+ ícia\, com espetáculo na Super Bock Arena dia 20 de dezembro. Toda a fa
+ mília vai ter a oportunidade de salvar o Natal\, num espetáculo em que 
+ crianças e adultos vão ficar deliciados. Na Aldeia do Pai Natal\, tudo 
+ parece preparado para mais um Natal mágico… até que\, entre milhares 
+ de cartas\, aparece uma muito especial. Não tem nome\, não tem morada e
+  traz apenas um misterioso pedido: “Pai Natal\, este Natal gostava de r
+ eceber um presente que não cabe numa caixa.”. O Pai Natal e os seus in
+ separáveis duendes entram\, assim\, numa nova missão com a…\n\nhttps:
+ //danieltsantos.github.io/agenda-familias-porto/e/sba-natal-ao-vivo/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/sba-natal-ao-v
+ ivo/
+END:VEVENT
+END:VCALENDAR

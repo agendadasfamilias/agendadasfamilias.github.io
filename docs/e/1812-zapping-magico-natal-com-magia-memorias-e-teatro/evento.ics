@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1812-zapping-magico-natal-com-magia-memorias-e-teatro@agenda-familias-
+ porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261218T183000
+DTEND;TZID=Europe/Lisbon:20261218T200000
+SUMMARY:Zapping Mágico — Natal com magia\, memórias e teatro
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:A Academia Juvenil de Teatro do TIPAR revela um presente muito
+  especial: um espetáculo original que cruza gerações através do teatr
+ o\, da música e da memória coletiva. As canções de HELÍRIA inspirada
+ s no universo literário de Alice Vieira e na obra Leandro\, Rei da Helí
+ ria\, integrada no Plano Nacional de Leitura\, dão voz a personagens\, h
+ istórias e emoções que saltam das páginas dos livros para o palco. De
+  seguida\, atravessamos décadas e viajamos pelas memórias da televisão
+  e dos inesquecíveis anúncios de Natal dos anos 80\, 90 e 2000 — um t
+ empo de jingles que todos sabiam de cor\, imagens que…\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/1812-zapping-magico-natal-com-
+ magia-memorias-e-teatro/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1812-zapping-m
+ agico-natal-com-magia-memorias-e-teatro/
+END:VEVENT
+END:VCALENDAR

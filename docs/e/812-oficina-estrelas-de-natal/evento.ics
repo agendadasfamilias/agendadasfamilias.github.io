@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:812-oficina-estrelas-de-natal@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Oficina de Reutilização — Estrelas de Natal
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:A oficina de reutilização Estrelas Natalícias\, criada e di
+ namizada por Patrícia Azevedo\, para a iniciativa do programa de Natal d
+ o Porto\, elegem o rolo de papel higiénico como protagonista nesta époc
+ a natalícia. É um facto que a época natalícia está em volta de muita
+  magia e também em volta de muito consumo e descarte. Quisemos trazer es
+ ta magia através da reutilização\, onde simples rolos passam a ser lin
+ das estrelas em que os participantes poderão construir\, de acordo com a
+  sua idade\, ritmo\, capacidades e interesse. Lotação: 12 participantes
+  em simultâneo\n\nhttps://danieltsantos.github.io/agenda-familias-porto/
+ e/812-oficina-estrelas-de-natal/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/812-oficina-es
+ trelas-de-natal/
+END:VEVENT
+END:VCALENDAR

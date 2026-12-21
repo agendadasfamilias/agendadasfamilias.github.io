@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1212-coro-crescendi@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261212T190000
+DTEND;TZID=Europe/Lisbon:20261212T203000
+SUMMARY:Coro Crescendi
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:"Um Natal para Todos Nós"\, um espetáculo para pequenos e gr
+ aúdos\, onde a música nos lembra aquilo que verdadeiramente nos aproxim
+ a. E se tivéssemos de preparar um Natal verdadeiramente especial\, onde 
+ houvesse lugar para todos? É este o desafio das crianças que\, entre li
+ stas\, decorações e ideias inesperadas\, se aventuram na organização 
+ do Natal perfeito. Mas\, à medida que os preparativos avançam\, descobr
+ em que nem tudo cabe numa lista e que aquilo que torna o Natal especial p
+ ode ser muito diferente para cada pessoa. Entre momentos de alegria\, hum
+ or e emoção\, o Crescendi convida-nos a olhar…\n\nhttps://danieltsant
+ os.github.io/agenda-familias-porto/e/1212-coro-crescendi/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1212-coro-cres
+ cendi/
+END:VEVENT
+END:VCALENDAR

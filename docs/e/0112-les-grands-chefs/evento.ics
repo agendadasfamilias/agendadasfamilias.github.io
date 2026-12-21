@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0112-les-grands-chefs@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Les Grands Chefs
+LOCATION:Vários locais
+DESCRIPTION:Tudo estava pronto para a grande ceia de Natal\, mas os chefs 
+ esqueceram-se da receita. Para salvar a festa\, transformam tachos\, pane
+ las e formas em instrumentos\, e os ingredientes em malabares e truques d
+ e magia cómica. O resultado é uma explosão de acrobacias\, música ao 
+ vivo e ideias criativas. É comédia do princípio ao fim\, para miúdos 
+ e graúdos.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/01
+ 12-les-grands-chefs/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0112-les-grand
+ s-chefs/
+END:VEVENT
+END:VCALENDAR

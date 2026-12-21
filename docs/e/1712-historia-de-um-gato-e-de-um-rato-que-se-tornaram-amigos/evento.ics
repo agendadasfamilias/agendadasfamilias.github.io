@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1712-historia-de-um-gato-e-de-um-rato-que-se-tornaram-amigos@agenda-fa
+ milias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261217T150000
+DTEND;TZID=Europe/Lisbon:20261217T163000
+SUMMARY:História de um gato e de um rato que se tornaram amigos
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
+DESCRIPTION:Max o humano\, e Mix o gato\, são amigos desde a infância e 
+ quando Max decide sair de casa dos pais e partir para uma grande cidade l
+ eva o seu fiel amigo consigo. Mas Max estuda e Mix\, que está a envelhec
+ er e a perder a visão\, sente-se cada vez mais sozinho. Certo dia\, Mix 
+ ouve uns passinhos suaves no chão e descobre que há um ladrão a comer 
+ os cereais crocantes de Max. Esperto\, Mix deixa-se ficar quieto e\, de r
+ epente\, com a rapidez de outros tempos\, estica a pata e apanha um ratin
+ ho minúsculo. Mex\, como é batizado\, é um ratinho medroso e charlatã
+ o. Mas os verdadeiros amigos apoiam-se um ao…\n\nhttps://danieltsantos.
+ github.io/agenda-familias-porto/e/1712-historia-de-um-gato-e-de-um-rato-q
+ ue-se-tornaram-amigos/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1712-historia-
+ de-um-gato-e-de-um-rato-que-se-tornaram-amigos/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1612-hora-do-conto@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261216T150000
+DTEND;TZID=Europe/Lisbon:20261216T163000
+SUMMARY:Hora do Conto
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
+DESCRIPTION:A programação de Natal do Porto conta com uma Sala de Regula
+ ção Sensorial\, destinada a pessoas neurodivergentes ou mais sensíveis
+  ao ruído. No mesmo local haverá um espaço de brincadeira para crianç
+ as de diferentes idades. O Playground SIRCULOS terá um circuito preparad
+ o por uma equipa de terapeutas que trabalham o desenvolvimento motor e se
+ nsorial. Todas as crianças poderão participar\, com ou sem necessidades
+  específicas\, e os familiares serão convidados a integrar as atividade
+ s. Ambos os espaços estarão instalados no Largo do Amor de Perdição e
+  terão acesso livre.\n\nhttps://danieltsantos.github.io/agenda-familias-
+ porto/e/1612-hora-do-conto/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1612-hora-do-c
+ onto/
+END:VEVENT
+END:VCALENDAR

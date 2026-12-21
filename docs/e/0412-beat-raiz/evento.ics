@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0412-beat-raiz@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261204T183000
+DTEND;TZID=Europe/Lisbon:20261204T200000
+SUMMARY:Beat Raiz
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:Este projeto parte da Portugalidade como território vivo de m
+ emória\, corpo e identidade\, cruzando-a com a energia contemporânea da
+ s danças urbanas. A proposta cria um diálogo entre tradição e present
+ e\, entre o coletivo e o individual\, entre o gesto herdado e o impulso c
+ riativo da rua. Num palco que acolhe a diversidade de linguagens do nosso
+  tempo\, o movimento torna-se ponte entre gerações e realidades sociais
+ \, revelando como as danças urbanas podem afirmar pertença\, resistênc
+ ia\, comunidade e transformação. Através de uma linguagem fisicamente 
+ intensa\, simples do ponto de vista técnico e com…\n\nhttps://danielts
+ antos.github.io/agenda-familias-porto/e/0412-beat-raiz/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0412-beat-raiz
+ /
+END:VEVENT
+END:VCALENDAR

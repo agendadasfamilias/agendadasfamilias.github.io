@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0612-teleduendes-praca-gomes-teixeira@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261206T170000
+DTEND;TZID=Europe/Lisbon:20261206T183000
+SUMMARY:Teleduendes
+LOCATION:Praça de Carlos Alberto\, Praça de Carlos Alberto
+DESCRIPTION:Três duendes traquinas e hiperativos\, membros da equipa de e
+ lite de entregas do Pai Natal\, decidiram fazer-se à estrada para agiliz
+ ar a noite mais mágica do ano. Estas criaturas transformam as ruas num a
+ utêntico centro logístico da Lapónia em movimento. Entre manobras dive
+ rtidas\, interações diretas com o público e muitas traquinices\, os tr
+ ês ajudantes tentam garantir que nenhum presente fica para trás. Uma pe
+ rformance itinerante sobre rodas cheia de ritmo\, humor e espírito natal
+ ício\, que promete espalhar sorrisos e a urgência festiva do Natal por 
+ onde quer que passe. Horários: 15H00 - FAMÍLIA…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/0612-teleduendes-praca-gomes-teixei
+ ra/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0612-teleduend
+ es-praca-gomes-teixeira/
+END:VEVENT
+END:VCALENDAR

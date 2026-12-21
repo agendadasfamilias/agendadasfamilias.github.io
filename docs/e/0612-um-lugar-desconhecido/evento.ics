@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0612-um-lugar-desconhecido@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261206T110000
+DTEND;TZID=Europe/Lisbon:20261206T123000
+SUMMARY:Um Lugar Desconhecido
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:O Amor\, seja lá isso o que for\, chegou em força à Mata do
+ s Medos. O Ouriço foi o primeiro a ser apanhado (sim\, o Amor «é uma c
+ oisa que se apanha») e encontrou a Ouriça da sua vida. Uma alegria. E u
+ ma aflição também. Afinal\, o que é o Amor? O Rato Apaixonado\, que a
+ nda a tentar apanhar a Lua a pedido da namorada (e\, acreditem\, vai cons
+ eguir)\, diz que o Amor é o Lugar Desconhecido\, onde tudo pode acontece
+ r. A programação de Natal do Porto conta com uma Sala de Regulação Se
+ nsorial\, destinada a pessoas neurodivergentes ou mais sensíveis ao ruí
+ do. No mesmo local haverá um espaço de brincadeira para…\n\nhttps://d
+ anieltsantos.github.io/agenda-familias-porto/e/0612-um-lugar-desconhecido
+ /
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0612-um-lugar-
+ desconhecido/
+END:VEVENT
+END:VCALENDAR

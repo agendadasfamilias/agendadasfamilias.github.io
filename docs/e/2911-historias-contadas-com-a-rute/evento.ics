@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2911-historias-contadas-com-a-rute@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261129T110000
+DTEND;TZID=Europe/Lisbon:20261129T123000
+SUMMARY:Histórias Cantadas com a Rute
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Neste espetáculo\, os livros ganham vida através da música\
+ , convidando as crianças e as famílias a mergulharem num universo de hi
+ stórias\, canções e imaginação. Através de uma abordagem dinâmica 
+ e participativa\, a Rute combina a narração de histórias com música\,
+  movimento e diferentes momentos de interação com o público. Uma exper
+ iência que promove o gosto pela leitura e pela música\, estimula a cria
+ tividade e proporciona momentos de descoberta e diversão para toda a fam
+ ília. A programação de Natal do Porto conta com uma Sala de Regulaçã
+ o Sensorial\, destinada a pessoas neurodivergentes ou mais…\n\nhttps://
+ danieltsantos.github.io/agenda-familias-porto/e/2911-historias-contadas-c
+ om-a-rute/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2911-historias
+ -contadas-com-a-rute/
+END:VEVENT
+END:VCALENDAR

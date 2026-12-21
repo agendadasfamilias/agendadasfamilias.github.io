@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2912-ah-ah-ah@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261229T150000
+DTEND;TZID=Europe/Lisbon:20261229T163000
+SUMMARY:AH AH AH
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Curiosidade\, riso\, surpresa\, descobertas... Um espetáculo 
+ para sonhar acordado com os mais novos na descoberta de pequenos momentos
+  mágicos. Com instrumentos tão diversos como o berimbau\, violoncelo\, 
+ efeitos sonoros animalescos\, clarinete ou udu\, dança e música levam o
+  público numa viagem inesperada. Uma proposta que funde música e dança
+ \, sonoridades tradicionais e criação contemporânea para o público in
+ fantil e familiar. AH! AH! AH! – uma coleção de pequenos momentos má
+ gicos criado a partir de múltiplas experiências realizadas com criança
+ s de diferentes escolas. Duração: 40 minutos Faixa…\n\nhttps://daniel
+ tsantos.github.io/agenda-familias-porto/e/2912-ah-ah-ah/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2912-ah-ah-ah/
+END:VEVENT
+END:VCALENDAR

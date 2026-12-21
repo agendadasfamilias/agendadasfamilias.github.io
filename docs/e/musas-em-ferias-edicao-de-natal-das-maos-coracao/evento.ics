@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:musas-em-ferias-edicao-de-natal-das-maos-coracao@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261224
+SUMMARY:Musas em Férias — Edição de Natal — Das Mãos\, Coração
+LOCATION:Museu Romântico\, R. de Entre-Quintas\, 220
+DESCRIPTION:Uma oficina de criação de presentes de Natal a partir das me
+ mórias\, dos afetos e da inspiração no mundo natural. Ao longo de trê
+ s dias\, as crianças serão convidadas a imaginar\, experimentar e const
+ ruir objetos únicos com materiais naturais e reutilizados\, descobrindo 
+ o valor dos presentes sustentáveis\, feitos pelas próprias mãos e com 
+ significado pessoal. Notas: A inscrição não inclui alimentação. As c
+ rianças devem levar lanche da manhã/tarde\, almoço e água. As ativida
+ des decorrem na sua maioria no interior dos espaços\, no entanto\, as cr
+ ianças devem trazer roupa confortável e ajustada às…\n\nhttps://dani
+ eltsantos.github.io/agenda-familias-porto/e/musas-em-ferias-edicao-de-nat
+ al-das-maos-coracao/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/musas-em-feria
+ s-edicao-de-natal-das-maos-coracao/
+END:VEVENT
+END:VCALENDAR

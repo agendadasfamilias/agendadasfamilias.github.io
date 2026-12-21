@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0812-os-reporteres-natal-no-largo@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261208T150000
+DTEND;TZID=Europe/Lisbon:20261208T163000
+SUMMARY:Os Repórteres
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:O Natal está a precisar de publicidade!!! Da boa\, de prefer
+ ência! A Mãe Natal\, responsável pela Comunicação&Marketing da Pai N
+ atal Lda\, envia para o terreno dois dos seus melhores trabalhadores para
+  captar os momentos que marcam o Natal: as gargalhadas\, os encontros\, o
+ s abraços\, a partilha... No entanto\, ainda que ambos muito competentes
+ \, um não percebe nada de tecnologia e o outro não percebe nada de pess
+ oas. Perguntas inconvenientes\, situações caricatas e desafios impossí
+ veis vão marcar as reportagens destes duendes!\n\nhttps://danieltsantos.
+ github.io/agenda-familias-porto/e/0812-os-reporteres-natal-no-largo/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0812-os-report
+ eres-natal-no-largo/
+END:VEVENT
+END:VCALENDAR

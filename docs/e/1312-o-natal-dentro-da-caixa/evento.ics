@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1312-o-natal-dentro-da-caixa@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261213T110000
+DTEND;TZID=Europe/Lisbon:20261213T123000
+SUMMARY:O Natal Dentro da Caixa
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Há muitas maneiras de dizer «gosto de ti». Há quem o diga 
+ com palavras\, com abraços ou com presentes. E há quem o diga através 
+ de caixas. Nesta história\, um pai e uma filha descobrem que uma simples
+  caixa pode transformar-se num avião\, num castelo ou num lugar onde cab
+ em os maiores afetos. Entre surpresas\, imaginação e pequenos gestos\, 
+ descobrimos que a magia do Natal não está naquilo que compramos\, mas n
+ aquilo que partilhamos. Duração: aproximadamente 45 minutos. Faixa etá
+ ria: para todos os públicos. A programação de Natal do Porto conta com
+  uma Sala de Regulação Sensorial\, destinada a…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/1312-o-natal-dentro-da-caixa/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1312-o-natal-d
+ entro-da-caixa/
+END:VEVENT
+END:VCALENDAR

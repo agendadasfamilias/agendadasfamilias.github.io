@@ -124,7 +124,9 @@ def main(src, dst):
             'ag': ages, 'ags': asrc, 'agl': alabel,
             'p': pmin, 'pl': plabel, 'ps': psrc,
             'sp': sp, 'sps': ssrc,
-            'k': kind(e), 'd': e['desc'][:400],
+            'k': kind(e), 'd': e['desc'],
+            'i': e.get('img', ''),
+            'id': e['url'].rstrip('/').rsplit('/', 1)[-1],
             'src': 'Agenda Porto',
         })
     out.sort(key=lambda x: x['s'])

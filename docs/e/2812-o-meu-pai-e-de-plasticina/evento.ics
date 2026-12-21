@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2812-o-meu-pai-e-de-plasticina@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261228T150000
+DTEND;TZID=Europe/Lisbon:20261228T163000
+SUMMARY:O meu pai é de plasticina
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:Inspirado pelo livro "My father is made of rubber”\, este es
+ petáculo leva o público a descobrir o ioga e a dança que estão presen
+ tes no nosso dia-a-dia. A palavra funde-se com o movimento e com as difer
+ entes paisagens sonoras e leva o público a ser parte ativa de uma histó
+ ria que vai crescendo de intensidade\, composição musical e coreográfi
+ ca\, terminando com o convite para cantar e dançar um baile muito especi
+ al. Um espetáculo participativo de música | dança | palavra para nos m
+ anter a todos em forma\, experimentando com o corpo tantas formas como as
+  que podemos fazer\, também\, com um pouco de…\n\nhttps://danieltsanto
+ s.github.io/agenda-familias-porto/e/2812-o-meu-pai-e-de-plasticina/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2812-o-meu-pai
+ -e-de-plasticina/
+END:VEVENT
+END:VCALENDAR

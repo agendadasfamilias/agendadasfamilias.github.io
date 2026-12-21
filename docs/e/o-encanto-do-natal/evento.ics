@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:o-encanto-do-natal@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261221
+SUMMARY:O Encanto do Natal
+LOCATION:Shopping Cidade do Porto\, Rua de Gonçalo Sampaio\, 350
+DESCRIPTION:O Shopping Cidade do Porto recebe «O Encanto do Natal»\, um 
+ programa para crianças e famílias com teatro infantil\, oficinas criati
+ vas\, contos e música ao vivo. A 1 de dezembro\, às 16h30\, o programa 
+ abre com um espetáculo de teatro no piso -1\, seguido da chegada do Pai 
+ Natal. Ao longo de oito dias de atividades\, as crianças podem escrever 
+ cartas ao Pai Natal\, conhecer os Duendes Malucos e participar na Academi
+ a de Elfos\, colecionando um carimbo no passaporte de Natal por cada ativ
+ idade em que participem. As atividades e as visitas ao Pai Natal são gra
+ tuitas\, por ordem de chegada. O serviço de…\n\nhttps://danieltsantos.
+ github.io/agenda-familias-porto/e/o-encanto-do-natal/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/o-encanto-do-n
+ atal/
+END:VEVENT
+END:VCALENDAR

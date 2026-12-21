@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pequenos-grandes-artistas@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Pequenos Grandes Artistas
+LOCATION:Galeria Nicolau Nasoni II\, Rua do Rosário\, 100
+DESCRIPTION:Como pode uma obra de arte dar origem a novas ideias? Na prime
+ ira oficina de «Pequenos Grandes Artistas»\, o Atelier Claraboia convid
+ a as crianças a descobrir o universo de José de Guimarães a partir das
+  suas obras patentes na Galeria Nicolau Nasoni. Cores\, formas e símbolo
+ s tornam-se pontos de partida para observar\, conversar e experimentar ma
+ teriais e linguagens\, dando espaço à imaginação e ao processo criati
+ vo de cada participante. Integrada no eixo de Serviço Educativo e Media
+ ção do Bom(Barda) Natal 2026\, esta oficina aproxima as crianças da ar
+ te contemporânea e dos espaços culturais do…\n\nhttps://danieltsantos
+ .github.io/agenda-familias-porto/e/pequenos-grandes-artistas/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/pequenos-grand
+ es-artistas/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2712-oficina-de-construcao-de-brinquedos-sonoros-conversa-concerto-sob
+ re-os-instrumentos-populares-do-alto-minho@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Oficina de construção de brinquedos sonoros + Conversa-concerto 
+ sobre os instrumentos populares do Alto Minho
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
+DESCRIPTION:A oficina é dedicada a todas as idades. Montamos uma mesa com
+  os vários materiais naturais\, ferramentas e instrumentos necessários 
+ e ensinamos a construir de forma contínua durante esse tempo. Nesta ativ
+ idade explicamos como se construíam alguns brinquedos sonoros do passado
+  como apitos de bugalhos\, tocar folhas\, chamarizes de loureiro\, flauta
+ s de cana\, gaitas de palha.... entre outros. Na conversa-concerto que vi
+ aja por milénios de música popular minhota\, revelamos o lado menos con
+ hecido dos sons e dos instrumentos que guardamos na nossa memória coleti
+ va. Fazemos a ligação dos brinquedos…\n\nhttps://danieltsantos.github
+ .io/agenda-familias-porto/e/2712-oficina-de-construcao-de-brinquedos-sono
+ ros-conversa-concerto-sobre-os-instrumentos-populares-do-alto-minho/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2712-oficina-d
+ e-construcao-de-brinquedos-sonoros-conversa-concerto-sobre-os-instrumento
+ s-populares-do-alto-minho/
+END:VEVENT
+END:VCALENDAR

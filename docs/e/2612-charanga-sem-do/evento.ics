@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2612-charanga-sem-do@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Charanga Sem Dó
+LOCATION:Vários locais
+DESCRIPTION:Com origem na Zona Oeste\, no final de 2022\, a Charanga sem D
+ ó é formada por cinco músicos que se encontram na música e na vontade
+  de levar animação por onde passam. Este Natal\, preparam-se para uma m
+ issão muito especial: levar a magia da quadra a todos os cantos\, ao som
+  da Charanga dos Soldadinhos! Com muita energia\, melodias natalícias e 
+ uma boa dose de irreverência\, estes soldadinhos prometem marchar ao rit
+ mo da diversão\, conquistar sorrisos e espalhar o verdadeiro espírito d
+ e Natal por onde passam.\n\nhttps://danieltsantos.github.io/agenda-famili
+ as-porto/e/2612-charanga-sem-do/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2612-charanga-
+ sem-do/
+END:VEVENT
+END:VCALENDAR

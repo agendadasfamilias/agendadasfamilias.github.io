@@ -60,6 +60,8 @@ main .wrap{padding-block:12px 48px}
 .tag.est{background:transparent;border:1px dashed var(--line);color:var(--mute)}
 .body{padding:0 0 16px 64px;font-size:15px}
 .body p{margin:0 0 10px;max-width:68ch}
+.pic{display:block;width:100%;max-width:560px;aspect-ratio:1200/630;object-fit:cover;border-radius:10px;margin:0 0 12px;background:var(--blue2)}
+.body .links a.go{background:var(--blue);color:#fff;padding:0 18px;border-radius:999px}
 .body .links{display:flex;gap:16px;flex-wrap:wrap}
 .body .links a{font-weight:600;color:var(--blue);min-height:44px;display:inline-flex;align-items:center}
 :root:not([data-theme=light]) .body .links a{color:light-dark(var(--blue),#9dbbff)}
@@ -181,11 +183,12 @@ function card(e, d){
     <span><h3>${esc(e.t)}</h3><span class="sub">${esc(e.st ? e.st + ' · ' : '')}${esc(e.v)}</span></span>
     <span class="tags">${priceTag(e)}${ageTag(e)}${spaceTag(e)}${e.k.map(k=>`<span class="tag">${esc(k)}</span>`).join('')}</span>
   </summary><div class="body">
+    ${e.i ? `<img class="pic" src="${esc(e.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
     ${multi ? `<p><b>Decorre de ${+e.sd.slice(8)} ${MON[+e.sd.slice(5,7)-1]} a ${+e.ed.slice(8)} ${MON[+e.ed.slice(5,7)-1]}</b>${e.h ? ', ' + esc(e.h) : ''}</p>` : ''}
     ${e.d ? `<p>${esc(e.d)}${e.d.length >= 400 ? '…' : ''}</p>` : ''}
     ${e.a ? `<p class="sub">${esc(e.v)} · ${esc(e.a)}</p>` : ''}
     <p class="sub">Preço: ${esc(e.pl)}${e.agl && e.ags==='indicado' ? ' · Idade: ' + esc(e.agl) : ''}</p>
-    <div class="links"><a href="${esc(e.u)}" target="_blank" rel="noopener">Ver na Agenda Porto</a>${e.m ? `<a href="${esc(e.m)}" target="_blank" rel="noopener">Site do organizador</a>` : ''}</div>
+    <div class="links">${e.id ? `<a class="go" href="e/${encodeURIComponent(e.id)}/">Página do evento e partilhar</a>` : ''}<a href="${esc(e.u)}" target="_blank" rel="noopener">Ver na Agenda Porto</a>${e.m ? `<a href="${esc(e.m)}" target="_blank" rel="noopener">Site do organizador</a>` : ''}</div>
   </div></details>`;
 }
 

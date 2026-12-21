@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:o-peru-que-votou-a-favor-do-natal-1797415508308@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261220T110000
+DTEND;TZID=Europe/Lisbon:20261220T123000
+SUMMARY:O perú que votou a favor do Natal\, de O Bicho Papelão
+LOCATION:Junta de Freguesia do Bonfim\, Campo 24 de Agosto\, 294
+DESCRIPTION:O Bicho Papelão regressa à Junta de Freguesia do Bonfim no p
+ róximo domingo\, 20 de dezembro de 2026\, às 11h00\, para o último esp
+ etáculo do ano! É um cromo repetido do Natal passado\, a pedido de muit
+ as famílias (vá\, algumas... mas como é dos nossos favoritos\, não re
+ sistimos!) Juntem-se a nós\, miúdos e graúdos! O Peru Timóteo adorari
+ a que se celebrasse o Natal na Quinta da Pereira. Mas há um pequeno sen
+ ão: a família dos Perus vota sempre “não!”. Então\, decide reunir
+  todos os outros bichos e lançar uma campanha extraordinária para traze
+ r luzes\, canções e doces natalícios! Com muitos cartazes\,…\n\nhttp
+ s://danieltsantos.github.io/agenda-familias-porto/e/o-peru-que-votou-a-fa
+ vor-do-natal-1797415508308/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/o-peru-que-vot
+ ou-a-favor-do-natal-1797415508308/
+END:VEVENT
+END:VCALENDAR

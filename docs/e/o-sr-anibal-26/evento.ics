@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:o-sr-anibal-26@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:O Sr. Aníbal
+LOCATION:Teatro de Belomonte\, R. de Belomonte\, 57
+DESCRIPTION:O senhor Aníbal é um senhor idoso que vive sozinho numa casa
+ -toca. A sua companhia são os objetos que habitam uma casa e as memória
+ s que cada um deles carrega. No meio de tanta solidão\, tanto silêncio\
+ , será que o senhor Aníbal se sente sozinho? Ou as memórias baralhadas
+  de 80 anos de vida se tornam em momentos vertiginosamente divertidos? Se
+ rá que os objetos de uma casa podem ganhar vida apenas para fazer compan
+ hia a este velhinho? As Marionetas do Porto propõem um espetáculo que r
+ eflete sobre a velhice e associada a ela alguma solidão. Ao acompanhar e
+ ste personagem fazemos uma viagem sobre…\n\nhttps://danieltsantos.githu
+ b.io/agenda-familias-porto/e/o-sr-anibal-26/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/o-sr-anibal-26
+ /
+END:VEVENT
+END:VCALENDAR

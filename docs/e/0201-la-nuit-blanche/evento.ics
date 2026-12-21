@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0201-la-nuit-blanche@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20270102T170000
+DTEND;TZID=Europe/Lisbon:20270102T183000
+SUMMARY:La Nuit Blanche
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:Uma noite aparentemente calma e sossegada na padaria\, o padei
+ ro descansa enquanto chegar a hora para preparar as encomendas\, mas de r
+ epente instala-se o caos e a desordem vindo da misteriosa noite. "Farinha
+  Mágica" é a história de um pasteleiro solitário que é apanhado desp
+ revenido e tem de usar a imaginação para conseguir dar assas ao seu tra
+ balho! Pelo meio diverte-se e diverte quem o vê! Vai encontrar vários a
+ migos no caminho que o vão ajudar ou não. No entanto não deixa de ser 
+ um espetáculo para toda a família provar! Duração: 60 minutos A progr
+ amação de Natal do Porto conta com uma Sala…\n\nhttps://danieltsantos
+ .github.io/agenda-familias-porto/e/0201-la-nuit-blanche/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0201-la-nuit-b
+ lanche/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2612-marionetas-da-sombra@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Marionetas de Sombra
+LOCATION:Largo Amor de Perdição
+DESCRIPTION:As crianças recortam silhuetas natalícias em cartão — Pai
+  Natal\, renas\, bonecos de neve e pinheiros — e constroem as suas mari
+ onetas de sombra\, que ganham vida num ecrã iluminado por trás. Cada cr
+ iança leva a sua marioneta para casa. A programação de Natal do Porto 
+ conta com uma Sala de Regulação Sensorial\, destinada a pessoas neurodi
+ vergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço
+  de brincadeira para crianças de diferentes idades. O Playground SIRCULO
+ S terá um circuito preparado por uma equipa de terapeutas que trabalham 
+ o desenvolvimento motor e sensorial. Todas as…\n\nhttps://danieltsantos
+ .github.io/agenda-familias-porto/e/2612-marionetas-da-sombra/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2612-marioneta
+ s-da-sombra/
+END:VEVENT
+END:VCALENDAR

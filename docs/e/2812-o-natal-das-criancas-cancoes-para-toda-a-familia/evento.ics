@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2812-o-natal-das-criancas-cancoes-para-toda-a-familia@agenda-familias-
+ porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261228T183000
+DTEND;TZID=Europe/Lisbon:20261228T200000
+SUMMARY:O Natal das Crianças Canções Para Toda a Família
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:Um concerto de Natal é sempre motivo para sentir as mais bela
+ s emoções\,harmonia\, paz e alegria ... A canção de Natal é como um 
+ rio luminoso que vaianimando a alma ao longo dos dias até chegar ao gran
+ de momento que nos une emtorno do nascimneto de Jesus\, a Chama Viva do g
+ rande e imenso Amor. A voz revela esse tempo e essa fonte de esperança\,
+  embelezada pela harmonia dopiano e pelas vozes das crianças que são na
+ turalmente a expressão do sublime\, ostimbres dos coralistas\, desde os 
+ 4 aos 77 anos de idade\, criam um colorido no espaçoque evoca a grande h
+ armonia que transcende o tempo. Ao longo do…\n\nhttps://danieltsantos.g
+ ithub.io/agenda-familias-porto/e/2812-o-natal-das-criancas-cancoes-para-t
+ oda-a-familia/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2812-o-natal-d
+ as-criancas-cancoes-para-toda-a-familia/
+END:VEVENT
+END:VCALENDAR

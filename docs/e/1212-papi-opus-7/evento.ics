@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1212-papi-opus-7@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Papi — Opus 7\, da Companhia de Música Teatral
+LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
+ 17
+DESCRIPTION:"Papi Opus - 7" é um espetáculo que une teatro e música. Nu
+ m jardim de flores sonívoras\, as abelhas valsam\, o vento murmura e a c
+ huva canta. As estrelas brilham e cintilam em caixas de música\; os pás
+ saros passam e param sem pressa. Uma borboleta pousa e diz que esta é a 
+ melhor forma de aprender a voar. Um jardineiro floresce e ensina a sua ar
+ te a outros cuidadores de plantas.\n\nhttps://danieltsantos.github.io/age
+ nda-familias-porto/e/1212-papi-opus-7/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1212-papi-opus
+ -7/
+END:VEVENT
+END:VCALENDAR

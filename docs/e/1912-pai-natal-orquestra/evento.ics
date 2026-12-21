@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1912-pai-natal-orquestra@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pai Natal Orquestra
+LOCATION:Vários locais
+DESCRIPTION:O Pai Natal Orquestra não veste o vermelho da Coca-cola\, mas
+  sim o traje tradicional da Lapónia\, as suas prendas não são brinqued
+ os\, são prendas imateriais\, são as emoções e a alegria que a músic
+ a transmite. Às costas\, não traz um saco com brinquedos mas antes uma 
+ geringonça musical com a qual toca em andamento um conjunto de 14 instru
+ mentos. O repertório do espetáculo é muito eclético\, sendo composto 
+ por canções de natal em vários idiomas e estilos musicais\, com destaq
+ ue para a música tradicional portuguesa e espanhola\, passando ainda pel
+ o jazz\, rock e blues. O espetáculo inclui ainda…\n\nhttps://danieltsa
+ ntos.github.io/agenda-familias-porto/e/1912-pai-natal-orquestra/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1912-pai-natal
+ -orquestra/
+END:VEVENT
+END:VCALENDAR

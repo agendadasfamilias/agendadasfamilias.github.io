@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0201-hora-do-conto@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20270102T110000
+DTEND;TZID=Europe/Lisbon:20270102T123000
+SUMMARY:Hora do Conto
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:No dia 2 de janeiro\, a Joana Teixeira conduz-nos nesta Hora d
+ o Conto. Duração: 60 minutos Faixa Etária: M/3 A programação de Nata
+ l do Porto conta com uma Sala de Regulação Sensorial\, destinada a pess
+ oas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá
+  um espaço de brincadeira para crianças de diferentes idades. O Playgro
+ und SIRCULOS terá um circuito preparado por uma equipa de terapeutas que
+  trabalham o desenvolvimento motor e sensorial. Todas as crianças poder
+ ão participar\, com ou sem necessidades específicas\, e os familiares s
+ erão convidados a integrar as atividades. Ambos…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/0201-hora-do-conto/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0201-hora-do-c
+ onto/
+END:VEVENT
+END:VCALENDAR

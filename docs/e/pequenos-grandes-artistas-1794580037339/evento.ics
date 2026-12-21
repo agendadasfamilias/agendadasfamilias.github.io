@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pequenos-grandes-artistas-1794580037339@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Pequenos Grandes Artistas
+LOCATION:Galeria Presença\, R. de Miguel Bombarda\, 570
+DESCRIPTION:Uma floresta imaginária\, figuras que se transformam e encont
+ ros entre o humano\, o animal e o vegetal: a obra de Diogo Nogueira é o 
+ ponto de partida para a segunda oficina de «Pequenos Grandes Artistas».
+  Na Galeria Presença\, o Atelier Claraboia convida as crianças a descob
+ rir a exposição «As sereias vão cantar mais alto»\, observar as pint
+ uras e experimentar materiais e linguagens a partir das suas cores\, form
+ as e universos imaginados. A sessão contará com a presença de Diogo No
+ gueira\, criando uma oportunidade de encontro com o artista e com o seu p
+ rocesso de criação. A observação das obras dá…\n\nhttps://danielts
+ antos.github.io/agenda-familias-porto/e/pequenos-grandes-artistas-1794580
+ 037339/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/pequenos-grand
+ es-artistas-1794580037339/
+END:VEVENT
+END:VCALENDAR

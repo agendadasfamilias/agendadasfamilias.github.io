@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2911-os-sons-de-inverno@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261129T150000
+DTEND;TZID=Europe/Lisbon:20261129T163000
+SUMMARY:Concerto de Natal - Os Sons de Inverno
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:A Academia A Pauta fará o concerto de abertura da programaç
+ ão do Natal em Palco. “Concerto de Natal - Os Sons de Inverno” apres
+ enta um percurso musical que atravessa obras do período barroco até à 
+ atualidade\, onde não poderia faltar o repertório natalício. O concert
+ o é interpretado por jovens instrumentistas da academia\, a partir dos 8
+  anos de idade\, e celebra o prazer de fazer música em conjunto num dos 
+ espaços mais emblemáticos do Natal no Porto. Uma oportunidade de começ
+ ar a época festiva com a força e a alegria sonora dos nossos alunos. Du
+ ração da atuação: 60 min Classificação etária do…\n\nhttps://dan
+ ieltsantos.github.io/agenda-familias-porto/e/2911-os-sons-de-inverno/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2911-os-sons-d
+ e-inverno/
+END:VEVENT
+END:VCALENDAR

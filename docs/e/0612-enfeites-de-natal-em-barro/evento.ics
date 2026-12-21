@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0612-enfeites-de-natal-em-barro@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Enfeites de Natal em Barro
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:Crianças e pais desenham juntos o enfeite que querem criar 
+ — estrelas\, bonecos de neve\, pinheiros ou sinos — e dão-lhe forma 
+ em barro de secagem rápida\, pintando e decorando à sua maneira. Cada f
+ amília leva o enfeite para casa\, pronto a pendurar na árvore. Faixa Et
+ ária: a partir dos 4 anos\, com acompanhamento de um adulto A programaç
+ ão de Natal do Porto conta com uma Sala de Regulação Sensorial\, desti
+ nada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo lo
+ cal haverá um espaço de brincadeira para crianças de diferentes idades
+ . O Playground SIRCULOS terá um circuito preparado por…\n\nhttps://dan
+ ieltsantos.github.io/agenda-familias-porto/e/0612-enfeites-de-natal-em-ba
+ rro/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0612-enfeites-
+ de-natal-em-barro/
+END:VEVENT
+END:VCALENDAR

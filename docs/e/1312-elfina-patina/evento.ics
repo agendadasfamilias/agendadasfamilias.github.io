@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1312-elfina-patina@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Elfina Patina
+LOCATION:Vários locais
+DESCRIPTION:Uma Elfa sobre rodas\, desliza pelas ruas carregada com uma to
+ rre de presentes\, os ultímos presentes a chegarem ao trenó do Pai Nata
+ l! A torre balança\, inclina-se e quase\, quase que cai\, arrancando sus
+ piros de suspense e gargalhadas do público. Para evitar o desastre e cum
+ prir a sua missão\, a Elfa vai recrutar a ajuda dos transeuntes. Uma ani
+ mação itinerante cheia de destreza\, altamente interativa e irresistív
+ el para toda a família!\n\nhttps://danieltsantos.github.io/agenda-famili
+ as-porto/e/1312-elfina-patina/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/1312-elfina-pa
+ tina/
+END:VEVENT
+END:VCALENDAR

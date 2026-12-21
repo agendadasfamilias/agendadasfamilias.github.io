@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:marionetas-de-papel@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261219T143000
+DTEND;TZID=Europe/Lisbon:20261219T160000
+SUMMARY:Marionetas de papel
+LOCATION:CCBombarda\, R. de Miguel Bombarda\, 285
+DESCRIPTION:As Oupas! convidam crianças e adultos a criar a sua própria 
+ marioneta de papel — ou até uma família inteira. Formas\, cores e per
+ sonagens dão lugar a uma experiência de criação manual\, em que o pap
+ el se transforma num objeto para brincar e inventar histórias. Dinamizad
+ a por Cidália e Sofia\, designers do estúdio Oupas!\, a oficina propõe
+  um momento de experimentação e partilha entre gerações\, com partici
+ pação faseada. Cada pessoa pode desenvolver a sua criação ao seu ritm
+ o\, num período aproximado de 30 a 40 minutos. Integrada no Serviço Edu
+ cativo do Bom(Barda) Natal 2026\, esta atividade da…\n\nhttps://danielt
+ santos.github.io/agenda-familias-porto/e/marionetas-de-papel/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/marionetas-de-
+ papel/
+END:VEVENT
+END:VCALENDAR

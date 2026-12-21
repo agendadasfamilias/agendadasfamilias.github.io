@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2612-buddy-um-elfo-fora-do-sitio@agenda-familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;TZID=Europe/Lisbon:20261226T170000
+DTEND;TZID=Europe/Lisbon:20261226T183000
+SUMMARY:Buddy\, Um Elfo Fora do Sítio
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:E se um elfo\, criado no mundo mágico do Pai Natal\, descobri
+ sse que não pertencia ali e em busca da sua verdadeira família\, aterra
+ sse em Nova Iorque\, onde o espírito natalício parece ter desaparecido?
+  Buddy é diferente\, acredita na magia\, espalha alegria por onde passa 
+ e está determinado a encontrar o seu lugar no mundo. Pelo caminho\, vai 
+ provocar algumas confusões\, desafiar rotinas e mostrar a todos que o Na
+ tal é muito mais do que prendas\, trabalho e correrias. Entre música\, 
+ dança\, gargalhadas e muitas surpresas\, Buddy vai lembrar-nos de que a 
+ verdadeira magia do Natal está nas pessoas\, nos…\n\nhttps://danieltsa
+ ntos.github.io/agenda-familias-porto/e/2612-buddy-um-elfo-fora-do-sitio/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2612-buddy-um-
+ elfo-fora-do-sitio/
+END:VEVENT
+END:VCALENDAR

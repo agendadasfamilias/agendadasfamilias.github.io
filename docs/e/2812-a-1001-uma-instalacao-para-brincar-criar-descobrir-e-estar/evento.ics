@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2812-a-1001-uma-instalacao-para-brincar-criar-descobrir-e-estar@agenda
+ -familias-porto
+DTSTAMP:20261221T003442Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270111
+SUMMARY:Uma instalação para brincar\, criar\, descobrir e estar
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
+DESCRIPTION:Neste Natal\, há uma tenda onde brincar é também criar\, de
+ scobrir e estar em conjunto. Concebida pelo Aurora – Espaço Artístico
+  de Aprendizagem\, esta instalação artística convida crianças e famí
+ lias a explorar materiais\, experimentar movimentos\, brincar com luzes e
+  sombras e encontrar um lugar para escutar histórias ou simplesmente abr
+ andar. Entre as áreas Obra em Aberto\, Movimento e Exploração\, Luz e 
+ Reflexos e Contos e Abrigo\, cada pessoa pode descobrir o espaço ao seu 
+ ritmo\, sem um percurso obrigatório. As mãos desenham e constroem\, o c
+ orpo inventa caminhos e a imaginação transforma o que…\n\nhttps://dan
+ ieltsantos.github.io/agenda-familias-porto/e/2812-a-1001-uma-instalacao-p
+ ara-brincar-criar-descobrir-e-estar/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2812-a-1001-um
+ a-instalacao-para-brincar-criar-descobrir-e-estar/
+END:VEVENT
+END:VCALENDAR
