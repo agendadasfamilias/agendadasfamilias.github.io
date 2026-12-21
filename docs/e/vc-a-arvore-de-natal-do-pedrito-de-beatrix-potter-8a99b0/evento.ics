@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-a-arvore-de-natal-do-pedrito-de-beatrix-potter-8a99b0@agenda-famili
+ as-porto
+DTSTAMP:20261221T025748Z
+DTSTART;TZID=Europe/Lisbon:20261205T160000
+DTEND;TZID=Europe/Lisbon:20261205T173000
+SUMMARY:“A Árvore de Natal do Pedrito” de Beatrix Potter
+LOCATION:Biblioteca Municipal José Régio Rua Dr. António José Sousa Pe
+ reira\, Biblioteca Municipal José Régio Rua Dr. António José Sousa Pe
+ reira
+DESCRIPTION:No próximo 5 de dezembro\, pelas 16h00\, a Biblioteca Municip
+ al convida os mais pequenos e as suas famílias para mais uma sessão dos
+  Contos ao Sábado.Desta vez\, vamos descobrir a história “A Árvore d
+ e Natal do Pedrito”\, de Beatrix Potter\,...\n\nhttps://danieltsantos.g
+ ithub.io/agenda-familias-porto/e/vc-a-arvore-de-natal-do-pedrito-de-beatr
+ ix-potter-8a99b0/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/vc-a-arvore-de
+ -natal-do-pedrito-de-beatrix-potter-8a99b0/
+END:VEVENT
+END:VCALENDAR

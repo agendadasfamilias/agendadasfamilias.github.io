@@ -208,7 +208,7 @@ dialog.sheet::backdrop{background:rgb(20 20 20/.6)}
 </div></main>
 
 <footer class="site"><img class="strip" src="shapes/faixa.svg" alt=""><div class="wrap">
-<p>Fonte: <a href="https://www.agenda-porto.pt/seccao/familias/">Agenda Porto — Famílias</a>. Confirma sempre data, hora e preço na página original antes de sair de casa.</p>
+<p>Fontes: <a href="https://www.agenda-porto.pt/seccao/familias/">Agenda Porto — Famílias</a>, <a href="https://www.gaiacultura.pt/infancia/">Gaia Cultura</a>, <a href="https://www.visitmaia.pt/eventos">Visit Maia</a> e <a href="https://agenda.cm-viladoconde.pt/seccao/toda-a-familia/">Agenda Vila do Conde</a>. Em Gaia e na Maia, os eventos para famílias são escolhidos automaticamente pelo texto e podem escapar alguns. Confirma sempre data, hora e preço na página original antes de sair de casa.</p>
 <p>Etiquetas com «≈» e contorno tracejado são deduzidas automaticamente (por exemplo, interior ou exterior a partir do nome do local) e podem estar erradas.</p>
 <p>Os eventos guardados ficam só neste telemóvel ou computador.</p>
 </div></footer>
@@ -217,6 +217,7 @@ dialog.sheet::backdrop{background:rgb(20 20 20/.6)}
 <form method="dialog" id="sheet-form">
 <header><h2 id="sheet-title">Filtros</h2><button type="button" class="x" aria-label="Fechar">×</button></header>
 <div class="body">
+<div class="grp" role="group" aria-label="Concelho"><h3>Concelho</h3><div class="opts" data-k="cc"></div></div>
 <div class="grp" role="group" aria-label="Destaques"><h3>Destaques</h3><p class="hint">Novidades: entraram na agenda nos últimos 7 dias. Últimos dias: exposições e programas que acabam nos próximos 3 dias.</p><div class="opts" data-k="hl"></div></div>
 <div class="grp" role="group" aria-label="Idade das crianças"><h3>Idade das crianças</h3><p class="hint">Eventos sem idade indicada aparecem à parte, no fim da lista.</p><div class="opts" data-k="age"></div></div>
 <div class="grp" role="group" aria-label="Preço"><h3>Preço</h3><div class="opts" data-k="price"></div></div>
@@ -269,7 +270,7 @@ const evs = DATA.map(e => {
   let ed = dayOf(e.e) || sd; if (ed < sd) ed = sd;
   const hh = parseInt((e.h || '').slice(0,2), 10);
   const part = isNaN(hh) ? '' : hh < 13 ? 'm' : hh < 19 ? 't' : 'n';
-  return {...e, sd, ed, part, multi: sd !== ed, plain: norm([e.t, e.st, e.v, e.a, e.k.join(' '), e.agl, e.d].join(' '))};
+  return {...e, cc: e.cc || 'Porto', sd, ed, part, multi: sd !== ed, plain: norm([e.t, e.st, e.v, e.a, e.cc, e.k.join(' '), e.agl, e.d].join(' '))};
 }).filter(e => e.sd && e.ed >= today);
 const byId = new Map(evs.map(e => [e.id, e]));
 const lastDay = evs.reduce((m, e) => e.ed > m ? e.ed : m, today);
@@ -300,10 +301,10 @@ let mini = null;
 try {
   mini = new MiniSearch({
     idField: 'id',
-    fields: ['t','st','v','k','agl','d','a'],
+    fields: ['t','st','v','cc','k','agl','d','a'],
     storeFields: ['id'],
     processTerm: t => { const w = norm(t); return !w || STOP.has(w) ? null : stem(w); },
-    searchOptions: {boost: {t: 4, st: 2, v: 2, k: 2}, prefix: true, fuzzy: t => t.length > 4 ? 0.2 : 0, combineWith: 'AND'},
+    searchOptions: {boost: {t: 4, st: 2, v: 2, cc: 2, k: 2}, prefix: true, fuzzy: t => t.length > 4 ? 0.2 : 0, combineWith: 'AND'},
   });
   mini.addAll(evs.map(e => ({...e, k: e.k.join(' ')})));
 } catch (err) { mini = null; }
@@ -334,6 +335,10 @@ function understand(raw){
   take(/ (de manha|manha) /g, () => { patch.part = ['m']; labels.push('Manhã'); });
   take(/ (a tarde|tarde) /g, () => { patch.part = [...(patch.part||[]), 't']; labels.push('Tarde'); });
   take(/ (a noite|noite) /g, () => { patch.part = [...(patch.part||[]), 'n']; labels.push('Noite'); });
+  take(/ (vila nova de gaia|gaia|maia|vila do conde|porto) /g, m => {
+    const c = Object.keys(LABEL.cc).find(x => norm(x) === m[1].replace('vila nova de ', ''));
+    if (c){ patch.cc = [...new Set([...(patch.cc||[]), c])]; labels.push(c); }
+  });
   take(/ (sem inscricao|sem reserva) /g, () => { patch.book = 'no'; labels.push('Sem inscrição'); });
   const rest = t.replace(/\s+/g, ' ').trim();
   return {patch, labels, rest};
@@ -362,11 +367,14 @@ const LABEL = {
   hl: {new:'Novidades', last:'Últimos dias'},
   price: {free:'Grátis', '5':'Até 5 €', '10':'Até 10 €', '20':'Até 20 €', '50':'Até 50 €'},
   kind: {},
+  cc: {},
 };
+// Municipalities: Porto first, then the rest by name.
+for (const c of [...new Set(evs.map(e => e.cc))].sort((a, b) => (a !== 'Porto') - (b !== 'Porto') || a.localeCompare(b))) LABEL.cc[c] = c;
 for (const k of new Set(evs.flatMap(e => e.k))) if (k !== 'Outro') LABEL.kind[k] = k;
 const SINGLE = new Set(['price','book']);
-const MULTI = ['hl','age','space','part','kind'];
-const defaults = () => ({preset:'all', from:'', to:'', hl:[], age:[], price:'', space:[], part:[], kind:[], book:''});
+const MULTI = ['cc','hl','age','space','part','kind'];
+const defaults = () => ({preset:'all', from:'', to:'', cc:[], hl:[], age:[], price:'', space:[], part:[], kind:[], book:''});
 const isNew = e => !!e.f && e.f >= addDays(today, -7);
 const endsSoon = e => e.multi && e.ed <= addDays(today, 3);
 
@@ -380,6 +388,7 @@ function tests(s, text){
     e => !spaces.length || spaces.includes(e.sp),
     e => !s.part.length || (e.part ? s.part.includes(e.part) : e.multi),
     e => !s.kind.length || s.kind.some(k => e.k.includes(k)),
+    e => !s.cc.length || s.cc.includes(e.cc),
     e => !s.hl.length || s.hl.some(h => h === 'new' ? isNew(e) : endsSoon(e)),
     e => !s.book || (s.book === 'yes' ? e.ins : !e.ins),
     e => !text || text.ids.has(e.id),
@@ -567,7 +576,7 @@ function card(e){
   return `<li class="card" style="--c:var(--${lookOf(e)[0]})">${thumb(e)}<div>
     <div class="when">${whenLine(e)}</div>
     <h3>${esc(e.t)}</h3>
-    <div class="where">${esc(e.v || '')}</div>
+    <div class="where">${esc(e.v || '')}${e.cc !== 'Porto' ? ` · <b>${esc(e.cc)}</b>` : ''}</div>
     <div class="badges">${badges(e)}</div></div>
     <a class="hit" href="e/${encodeURIComponent(e.id)}/" aria-label="${esc(e.t)}, ${esc(e.v || '')}"></a>
     <button class="save" type="button" data-id="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? 'Tirar dos guardados' : 'Guardar'}: ${esc(e.t)}">${BM}</button>
@@ -604,7 +613,7 @@ function emptyHelp(s, text){
   if (query) add('Limpar pesquisa', {}, true);
   if (s.from || s.preset !== 'all') add('Ver todas as datas', {preset:'all', from:'', to:''});
   if (s.price) add('Tirar «' + LABEL.price[s.price] + '»', {price:''});
-  for (const k of MULTI) if (s[k].length) add('Tirar filtro de ' + {hl:'destaques',age:'idade',space:'espaço',part:'hora',kind:'tipo'}[k], {[k]: []});
+  for (const k of MULTI) if (s[k].length) add('Tirar filtro de ' + {cc:'concelho',hl:'destaques',age:'idade',space:'espaço',part:'hora',kind:'tipo'}[k], {[k]: []});
   if (s.book) add('Tirar filtro de inscrição', {book:''});
   tries.sort((a,b) => b[0]-a[0]);
   return tries.slice(0,3);

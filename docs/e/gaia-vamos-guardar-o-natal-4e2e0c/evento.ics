@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gaia-vamos-guardar-o-natal-4e2e0c@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261231
+SUMMARY:Vamos guardar o Natal!
+LOCATION:Biblioteca Pública Municipal de Gaia
+DESCRIPTION:– Informamos que nos dias 23 e 30 não haverá oficinas de n
+ atal em virtude de concessão de tolerância de ponto – Neste Natal\, a
+  Biblioteca Municipal de Gaia convida os mais novos a entrar no mundo das
+  histórias\, da música e da criatividade! As Oficinas de Natal "Vamos g
+ uardar o Natal!" são uma iniciativa dirigida a crianças dos 6 aos 9 ano
+ s\, que decorre durante as interrupções letivas e tem nos livros o pont
+ o de partida para momentos de descoberta\, imaginação e expressão. Cad
+ a sessão\, com a duração de duas horas\, começa com uma Hora do Conto
+ \, onde as histórias ganham vida e dão início a uma…\n\nhttps://dani
+ eltsantos.github.io/agenda-familias-porto/e/gaia-vamos-guardar-o-natal-4e
+ 2e0c/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/gaia-vamos-gua
+ rdar-o-natal-4e2e0c/
+END:VEVENT
+END:VCALENDAR

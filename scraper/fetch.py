@@ -43,7 +43,8 @@ def main(out_dir, previous_json):
         time.sleep(DELAY)
     if os.path.exists(previous_json):
         for e in json.load(open(previous_json, encoding='utf-8')):
-            queue.append(e['u'].replace(BASE, ''))
+            if e['u'].startswith(BASE):
+                queue.append(e['u'].replace(BASE, ''))
 
     seen, ok = set(), 0
     while queue and len(seen) < LIMIT:

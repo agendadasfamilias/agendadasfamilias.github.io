@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:coliseu-carta-branca-a-miguel-araujo@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;TZID=Europe/Lisbon:20261227T110000
+DTEND;TZID=Europe/Lisbon:20261227T123000
+SUMMARY:Carta Branca a Miguel Araújo
+LOCATION:Coliseu Porto Ageas\, R. de Passos Manuel\, 137
+DESCRIPTION:Carta Branca a Miguel Araújo Orquestra Clássica de Espinho D
+ ireção: Cesário Costa Neste concerto\, Miguel Araújo participa como c
+ onvidado e será apresentado um programa inteiramente escolhido por ele. 
+ Para além de interpretar algumas das suas canções\, dará a conhecer a
+ s obras clássicas de que mais gosta. Sobre os Concertos Promenade: Com o
+  propósito de aproximar públicos de todas as idades às melhores histó
+ rias e melodias da música clássica\, os Concertos Promenade foram intro
+ duzidos em Portugal pelo Coliseu em 2005. Com direção artística do Mae
+ stro Cesário Costa\, comentários de Jorge Castro…\n\nhttps://danielts
+ antos.github.io/agenda-familias-porto/e/coliseu-carta-branca-a-miguel-ara
+ ujo/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/coliseu-carta-
+ branca-a-miguel-araujo/
+END:VEVENT
+END:VCALENDAR

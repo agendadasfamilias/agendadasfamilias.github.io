@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-branca-de-neve-f825f0@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:Branca de Neve
+LOCATION:Espaço AlfaCena Rua António Sérgio nº 10 - 4480-927 Vila do C
+ onde\, Espaço AlfaCena Rua António Sérgio nº 10 - 4480-927 Vila do Co
+ nde
+DESCRIPTION:Ingredientes para um Conto Uma cozinha\, uma receita e uma his
+ tória que todos julgamos conhecer.Entre tachos\, frascos e outros utens
+ ílios\, uma receita transformam-se no enredo de um dos mais conhecidos c
+ ontos dos irmãos Grimm.Mas\, por detrás da aparente simplicidade desta 
+ história\, esconde-se um conflito bem menos inocente. Uma Rainha obcecad
+ a pela beleza e pela juventude\, incapaz de aceitar a passagem do tempo\,
+  vê na menina uma ameaça à sua própria existência. Não porque Branc
+ a de Neve queira ocupar o seu lugar\, mas porque a su...\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/vc-branca-de-neve-f825f0/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/vc-branca-de-n
+ eve-f825f0/
+END:VEVENT
+END:VCALENDAR

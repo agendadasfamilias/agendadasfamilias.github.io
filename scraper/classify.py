@@ -86,11 +86,11 @@ TYPE_RULES = [
     ('Cinema', r'cinema|filme'),
     ('Exposição e visita', r'exposi|visita|museu'),
     ('Ar livre e desporto', r'desporto|corrida|caminhada|natureza|bicicleta|jogos tradicionais|parque infantil'),
-    ('Feira e festa', r'feira|mercado|festa|desfile|parada|festival'),
+    ('Feira e festa', r'feira|mercad|festa|desfile|parada|festival|carrossel|pista de gelo|aldeia de natal|casa do pai natal'),
 ]
 
 
-HOLIDAY_RX = r'\bferias\b|interrupcao letiva|pausa letiva|campo de ferias|colonia de ferias|\batl\b|tempos livres'
+HOLIDAY_RX = r'\bferias\b|\bcolonias?\b|interrupcao letiva|pausa letiva|campo de ferias|colonia de ferias|\batl\b|tempos livres'
 
 
 def kind(ev):
@@ -126,7 +126,7 @@ def main(src, dst):
     out = []
     seen = set()
     for e in evs:
-        if e.get('section') != 'Famílias' or not e.get('start'):
+        if not (e.get('section') == 'Famílias' or e.get('family')) or not e.get('start'):
             continue
         key = (e['title'], e['start'], e['venue'])
         if key in seen:
@@ -147,8 +147,9 @@ def main(src, dst):
             'k': kind(e), 'd': e['desc'],
             'ins': ex[0], 'dur': ex[1], 'cap': ex[2],
             'i': e.get('img', ''),
-            'id': e['url'].rstrip('/').rsplit('/', 1)[-1],
-            'src': 'Agenda Porto',
+            'id': e.get('id') or e['url'].rstrip('/').rsplit('/', 1)[-1],
+            'src': e.get('src') or 'Agenda Porto',
+            'cc': e.get('cc') or 'Porto',
         })
     out.sort(key=lambda x: x['s'])
     json.dump(out, open(dst, 'w', encoding='utf-8'), ensure_ascii=False)

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:maia-aldeia-de-natal-pedroucos-e08eb5@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270111
+SUMMARY:Aldeia de Natal - Pedrouços
+LOCATION:Junta de Freguesia de Pedrouços
+DESCRIPTION:A Junta de Freguesia de Pedrouços convida toda a população\
+ , famílias e amigos a visitar a Aldeia de Natal\, um lugar mágico onde 
+ a tradição\, a luz e o verdadeiro espírito natalício se unem para cri
+ ar momentos inesquecíveis! Preparem-se para entrar num mundo de encanto\
+ , alegria e muita magia\, num cenário especial pensado para fazer brilha
+ r os olhos de miúdos e graúdos. Venham passear\, descobrir cada recanto
+ \, desfrutar da atmosfera natalícia e viver momentos únicos em família
+ . Porque são os pequenos momentos\, os sorrisos e a partilha que tornam 
+ esta época tão especial! Das 15:30 às 24:00 Tragam…\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/maia-aldeia-de-natal-pedroucos
+ -e08eb5/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/maia-aldeia-de
+ -natal-pedroucos-e08eb5/
+END:VEVENT
+END:VCALENDAR

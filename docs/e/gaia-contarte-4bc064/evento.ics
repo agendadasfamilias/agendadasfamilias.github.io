@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gaia-contarte-4bc064@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Cont’Arte
+LOCATION:Câmara Municipal de Vila Nova de Gaia
+DESCRIPTION:5\, 6\, 8\, 12\, 13\, 19\, 20\, 26 e 27 de dezembro\, e 2 e 3 
+ de janeiro. Sessões de leitura\, histórias e contos de Natal dirigidas 
+ a crianças e famílias\, promovendo a imaginação\, a criatividade\, o 
+ gosto pela leitura e a partilha de momentos em família. No Palco Praça.
+  Acesso gratuito.\n\nhttps://danieltsantos.github.io/agenda-familias-port
+ o/e/gaia-contarte-4bc064/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/gaia-contarte-
+ 4bc064/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:coliseu-uma-sinfonia-alpina-de-r-strauss@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;TZID=Europe/Lisbon:20261129T110000
+DTEND;TZID=Europe/Lisbon:20261129T123000
+SUMMARY:Uma Sinfonia Alpina\, de R. Strauss
+LOCATION:Coliseu Porto Ageas\, R. de Passos Manuel\, 137
+DESCRIPTION:Com o propósito de aproximar públicos de todas as idades às
+  melhores histórias e melodias da música clássica\, os Concertos Prome
+ nade foram introduzidos em Portugal pelo Coliseu em 2005. Com direção a
+ rtística do Maestro Cesário Costa\, comentários de Jorge Castro Ribeir
+ o e design multimédia de Sara Botelho\, miúdos e graúdos são convidad
+ os a entrar\, ao ritmo de um domingo por mês\, no ambiente de uma ou mai
+ s obras emblemáticas e a descobrir todas as suas curiosidades. Uma Sinfo
+ nia Alpina\, de R. Strauss Orquestra Sinfónica da ESMAE Direção: Cesá
+ rio Costa Uma Sinfonia Alpina\, de Richard Strauss\, é…\n\nhttps://dan
+ ieltsantos.github.io/agenda-familias-porto/e/coliseu-uma-sinfonia-alpina-
+ de-r-strauss/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/coliseu-uma-si
+ nfonia-alpina-de-r-strauss/
+END:VEVENT
+END:VCALENDAR

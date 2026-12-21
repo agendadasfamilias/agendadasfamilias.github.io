@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:maia-casa-do-pai-natal-maia-natal-2026-8e45d3@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261225
+SUMMARY:Casa do Pai Natal – Maia Natal 2026
+LOCATION:Praça Dr. José Vieira de Carvalho
+DESCRIPTION:De 6 a 24 de dezembro\, a magia do Natal tem morada na Maia! A
+  Casa do Pai Natal abre as suas portas para receber famílias e visitante
+ s num ambiente encantado\, onde a fantasia\, a alegria e o espírito nata
+ lício se encontram para proporcionar momentos inesquecíveis a miúdos e
+  graúdos. Neste espaço especialmente preparado para celebrar a quadra n
+ atalícia\, os mais pequenos terão a oportunidade de conhecer o Pai Nata
+ l\, entregar-lhe pessoalmente a sua carta\, partilhar os seus desejos e r
+ egistar este encontro tão especial numa fotografia para mais tarde recor
+ dar. Aos sábados e domingos\, das 15:00 às…\n\nhttps://danieltsantos.
+ github.io/agenda-familias-porto/e/maia-casa-do-pai-natal-maia-natal-2026-
+ 8e45d3/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/maia-casa-do-p
+ ai-natal-maia-natal-2026-8e45d3/
+END:VEVENT
+END:VCALENDAR

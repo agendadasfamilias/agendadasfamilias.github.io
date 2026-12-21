@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:maia-colonias-de-natal-2026-do-zoo-da-maia-inscricoes-abertas-a51c92@a
+ genda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261224
+SUMMARY:Colónias de Natal 2026 do Zoo da Maia - Inscrições abertas
+LOCATION:Zoo da Maia
+DESCRIPTION:As inscrições para as Colónias de Natal 2026 do Zoo da Maia
+  estão abertas! Três dias de aventura\, diversão e experiências únic
+ as\, com atividades dedicadas à descoberta dos animais e da biodiversida
+ de do Zoo da Maia! As Colónias de Natal realizam-se de 16 a 18 ou de 21 
+ a 23 de dezembro\, das 9:00 às 17:00\, e destinam-se a crianças dos 6 a
+ os 14 anos. Faça aqui a sua inscrição.\n\nhttps://danieltsantos.github
+ .io/agenda-familias-porto/e/maia-colonias-de-natal-2026-do-zoo-da-maia-in
+ scricoes-abertas-a51c92/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/maia-colonias-
+ de-natal-2026-do-zoo-da-maia-inscricoes-abertas-a51c92/
+END:VEVENT
+END:VCALENDAR

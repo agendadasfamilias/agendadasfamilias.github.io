@@ -152,7 +152,7 @@ def color(e):
 def event_page(tpl, e, upcoming):
     url = f'{SITE}/e/{e["id"]}/'
     where = ', '.join(x for x in [e.get('v'), e.get('a')] if x)
-    maps = 'https://www.google.com/maps/search/?api=1&query=' + quote(where + ', Porto') if where else ''
+    maps = 'https://www.google.com/maps/search/?api=1&query=' + quote(where + ', ' + (e.get('cc') or 'Porto')) if where else ''
     wtext = when_text(e)
     desc_meta = short(f'{wtext} · {e.get("v", "")}. {e.get("d", "")}', 190)
     share_text = f'{e["t"]} — {wtext}, {e.get("v", "")}'
@@ -166,7 +166,7 @@ def event_page(tpl, e, upcoming):
         'SHARE_TEXT': esc(share_text),
         'START': esc(day(e['s']).isoformat()), 'ID': esc(e['id']),
         'PRICE': esc('Gratuito' if e.get('p') == 0 else (e.get('pl') or 'Por confirmar')),
-        'EXTRA': extra_rows(e), 'RELATED': related(e, upcoming), 'COLOR': color(e),
+        'EXTRA': extra_rows(e), 'SRCNAME': esc(e.get('src') or 'Agenda Porto'), 'CC': esc(e.get('cc') or 'Porto'), 'RELATED': related(e, upcoming), 'COLOR': color(e),
     }
     out = tpl
     for k, v in rep.items():

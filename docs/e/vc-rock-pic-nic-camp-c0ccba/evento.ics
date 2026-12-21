@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-rock-pic-nic-camp-c0ccba@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;TZID=Europe/Lisbon:20270730T123000
+DTEND;TZID=Europe/Lisbon:20270730T140000
+SUMMARY:Rock Pic Nic Camp
+LOCATION:Parque João Paulo ||\, Parque João Paulo ||
+DESCRIPTION:O Parque da Cidade João Paulo II transforma-se num verdadeiro
+  festival ao ar livre! O Rock Picnic Camp é um evento comunitário abert
+ o a todos\, que alia o convívio de um grande piquenique de famílias à 
+ energia contagiante da música ao vivo. O grande destaque vai para o palc
+ o principal\, onde os alunos...\n\nhttps://danieltsantos.github.io/agenda
+ -familias-porto/e/vc-rock-pic-nic-camp-c0ccba/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/vc-rock-pic-ni
+ c-camp-c0ccba/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alameda-mercado-natal@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261228
+SUMMARY:Alameda Market
+LOCATION:Alameda Shop & Spot\, R. dos Campeões Europeus\, 28
+DESCRIPTION:De 1 a 27 de dezembro\, o Alameda Shop&Spot recebe mais uma ed
+ ição do Mercado de Natal com propostas de moda\, acessórios\, beleza\,
+  decoração e lifestyle\, reunindo diferentes marcas e projetos criativo
+ s. ​ Este ano\, a experiência do Alameda Market ultrapassa o espaço f
+ ísico com a criação de uma plataforma digital dedicada à iniciativa. 
+ Através da funcionalidade Gift Finder\, os visitantes podem indicar a qu
+ em se destina o presente\, definir o orçamento e selecionar o estilo pre
+ tendido\, recebendo sugestões de marcas ajustadas às suas preferências
+ .\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/alameda-merc
+ ado-natal/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/alameda-mercad
+ o-natal/
+END:VEVENT
+END:VCALENDAR

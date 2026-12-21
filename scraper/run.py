@@ -31,13 +31,21 @@ def main():
         new = os.path.join(tmp, 'events.json')
         py('fetch.py', pages, DATA)
         py('parse.py', pages, raw)
+        # Neighbouring municipalities: a failure there is reported but never blocks publishing.
+        nearby = os.path.join(tmp, 'nearby.json')
+        try:
+            py('others.py', nearby)
+            both = json.load(open(raw, encoding='utf-8')) + json.load(open(nearby, encoding='utf-8'))
+            json.dump(both, open(raw, 'w', encoding='utf-8'), ensure_ascii=False)
+        except Exception as err:
+            print(f'Nearby municipalities skipped: {err}')
         py('classify.py', raw, new)
         events = json.load(open(new, encoding='utf-8'))
 
     today = datetime.date.today()
-    upcoming = [e for e in events if end_day(e) >= today.isoformat()]
+    upcoming = [e for e in events if end_day(e) >= today.isoformat() and e.get('cc', 'Porto') == 'Porto']
     missing_dates = sum(1 for e in events if not e['s'])
-    print(f'{len(events)} family events, {len(upcoming)} upcoming')
+    print(f'{len(events)} family events, {len(upcoming)} upcoming in Porto')
     if len(upcoming) < MIN_UPCOMING:
         sys.exit(f'Only {len(upcoming)} upcoming events found (minimum {MIN_UPCOMING}). '
                  'The site layout may have changed. Nothing was published.')

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-oficinas-agua-vai-dezembro-2026-4f3906@agenda-familias-porto
+DTSTAMP:20261221T025748Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+SUMMARY:OFICINAS "ÁGUA VAI!" DEZEMBRO 2026
+LOCATION:Av. Bernardino Machado 96\, 4480-657 Vila do Conde\, Av. Bernardi
+ no Machado 96\, 4480-657 Vila do Conde
+DESCRIPTION:O Água Vai! está de volta com novas experiências para desco
+ brir em família!Em dezembro\, os sábados voltam a ser sinónimo de ciê
+ ncia\, criatividade e muita diversão no Centro Ciência Viva de Vila do 
+ Conde! Este mês\, vamos explorar o fascinante mundo das algas\, dar asas
+  à criatividade com a construção de um globo de neve e entrar no espí
+ rito natalício com desafios de programação e...\n\nhttps://danieltsant
+ os.github.io/agenda-familias-porto/e/vc-oficinas-agua-vai-dezembro-2026-4
+ f3906/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/vc-oficinas-ag
+ ua-vai-dezembro-2026-4f3906/
+END:VEVENT
+END:VCALENDAR
