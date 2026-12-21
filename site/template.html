@@ -13,14 +13,16 @@
 <link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#141414">
-<!-- The design is light only: tells browsers with automatic dark mode (Chrome, Samsung Internet) not to invert it. -->
-<meta name="color-scheme" content="only light">
+<!-- Own light and dark themes: browsers with automatic dark mode (Chrome, Samsung Internet) should not invert the page. -->
+<meta name="color-scheme" content="light dark">
+<!-- Theme before first paint: the choice saved with the strip button, otherwise the phone's setting. -->
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}var d=t?t==='escuro':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d)})()</script>
 <style>
 @font-face{font-family:Bricolage;src:url(fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
 @font-face{font-family:Shoulders;src:url(fonts/bigshoulders.woff2) format('woff2');font-weight:700 900;font-display:swap}
 @font-face{font-family:Instrument;src:url(fonts/instrument.woff2) format('woff2');font-display:swap}
 @font-face{font-family:Instrument;src:url(fonts/instrument-italic.woff2) format('woff2');font-style:italic;font-display:swap}
-:root{color-scheme:only light;--strip:clamp(44px,8.3vw,72px);--mini:46px;--top:calc(var(--strip) + var(--mini));
+:root{--strip:clamp(44px,8.3vw,72px);--mini:46px;--top:calc(var(--strip) + var(--mini));
 --paper:#f3ece0;--white:#fffbf4;--ink:#141414;--soft:#55504a;
 --red:#e8402f;--orange:#f47a2c;--yellow:#fcd431;--pink:#f3a6c8;--green:#11865c;--blue:#2f63d8;--lilac:#c5b3f4;--mint:#a9dcc6;--sky:#a8c8f0;--peach:#f7b58f;--sand:#e4d9c6;--lime:#d6e872;--aqua:#9ad8e0;
 --ring:#2f63d8;
@@ -208,10 +210,28 @@ dialog.sheet::backdrop{background:rgb(20 20 20/.6)}
 .calsum{font-size:14px;font-weight:600;margin:12px 0 0}
 @media(min-width:700px){.card{grid-template-columns:140px minmax(0,1fr)}.thumb{width:140px;height:116px}.card h3{font-size:27px}}
 @media(prefers-reduced-motion:no-preference){dialog.sheet[open]{animation:up .22s cubic-bezier(.2,1.2,.4,1)}@keyframes up{from{translate:0 40px}}}
+/* Night mode button: the strip's second tile (a sun) turns into a moon. Tiles are square;
+   on screens wider than 12 tiles the strip image is scaled up, hence the max(). */
+.topstrip .go{width:max(var(--strip),100%/12)}
+.topstrip .theme{position:absolute;top:0;left:max(var(--strip),100%/12);width:max(var(--strip),100%/12);height:var(--strip);padding:0;border:0;background:#141414;cursor:pointer;overflow:hidden}
+.topstrip .theme svg{display:block;width:100%;height:100%}
+html.dark .topstrip .theme .bite{display:none}
+/* Dark theme */
+html{color-scheme:light}
+html.dark{color-scheme:dark;--paper:#16130f;--white:#25211b;--ink:#f3ece0;--soft:#b8afa2;--ring:#8fb0ff}
+html.dark .topstrip{background:#0b0a08}
+html.dark .top a{color:#141414}
+html.dark .brand,html.dark footer.site,html.dark .sheet header,html.dark .thumb{--ink:#0b0a08;--paper:#f3ece0;--soft:#55504a}
+html.dark .top{--ink:#0b0a08;--paper:#f3ece0}
+html.dark .btn[aria-pressed=true],html.dark .btn.primary,html.dark .opt[aria-pressed=true],html.dark .save[aria-pressed=true],html.dark .dd.sel{background:var(--yellow);color:#141414;border-color:var(--yellow)}
+html.dark .dd.sel i{background:#141414}
+html.dark .dd.in{background:#4d4012}
+html.dark .card,html.dark .opt.kt[aria-pressed=true],html.dark .pill,html.dark .brand a.saved[aria-current=page],html.dark .sugg [role=option][aria-selected=true],html.dark .sugg [role=option]:hover{--ink:#141414;--paper:#f3ece0;--white:#fffbf4;--soft:#4a453f;color:#141414}
+html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 </style>
 </head>
 <body>
-<div class="topstrip"><img class="strip" src="shapes/faixa.svg" alt=""><a class="go" id="topstrip" href="./" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a><button type="button" class="mini" id="mini" aria-haspopup="dialog"><span class="wrap"><span class="sum" id="mini-sum"></span><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros<span class="n" id="mini-n" hidden></span></span></span></button></div>
+<div class="topstrip"><img class="strip" src="shapes/faixa.svg" alt=""><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" id="topstrip" href="./" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a><button type="button" class="mini" id="mini" aria-haspopup="dialog"><span class="wrap"><span class="sum" id="mini-sum"></span><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros<span class="n" id="mini-n" hidden></span></span></span></button></div>
 <header class="brand">
 <div class="wrap">
 <div class="wm">
@@ -976,6 +996,24 @@ render();
 loadWeather().then(() => { if (wx) render(); });
 try { const y = +sessionStorage.getItem('afp-y'); if (back && y) requestAnimationFrame(() => scrollTo({top: y})); } catch (e) {}
 }
+</script>
+<script>
+// Night mode button in the strip: saves the choice; without one, follows the phone.
+(function () {
+  const b = document.querySelector('.topstrip .theme'), root = document.documentElement, mq = matchMedia('(prefers-color-scheme: dark)');
+  const show = () => b.setAttribute('aria-pressed', root.classList.contains('dark'));
+  b.addEventListener('click', () => {
+    const d = !root.classList.contains('dark');
+    root.classList.toggle('dark', d);
+    try { localStorage.setItem('tema', d ? 'escuro' : 'claro'); } catch (e) {}
+    show();
+  });
+  mq.addEventListener('change', () => {
+    let t; try { t = localStorage.getItem('tema'); } catch (e) {}
+    if (!t) { root.classList.toggle('dark', mq.matches); show(); }
+  });
+  show();
+})();
 </script>
 </body>
 </html>

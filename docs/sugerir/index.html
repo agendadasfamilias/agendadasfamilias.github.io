@@ -6,14 +6,16 @@
 <title>Sugerir evento · Agenda das famílias</title>
 <meta name="description" content="Conheces um programa para miúdos que não está na agenda? Conta-nos.">
 <meta name="theme-color" content="#141414">
-<!-- The design is light only: tells browsers with automatic dark mode (Chrome, Samsung Internet) not to invert it. -->
-<meta name="color-scheme" content="only light">
+<!-- Own light and dark themes: browsers with automatic dark mode (Chrome, Samsung Internet) should not invert the page. -->
+<meta name="color-scheme" content="light dark">
+<!-- Theme before first paint: the choice saved with the strip button, otherwise the phone's setting. -->
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}var d=t?t==='escuro':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d)})()</script>
 <style>
 @font-face{font-family:Bricolage;src:url(../fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
 @font-face{font-family:Shoulders;src:url(../fonts/bigshoulders.woff2) format('woff2');font-weight:700 900;font-display:swap}
 @font-face{font-family:Instrument;src:url(../fonts/instrument.woff2) format('woff2');font-display:swap}
 @font-face{font-family:Instrument;src:url(../fonts/instrument-italic.woff2) format('woff2');font-style:italic;font-display:swap}
-:root{color-scheme:only light;--strip:clamp(44px,8.3vw,72px);
+:root{--strip:clamp(44px,8.3vw,72px);
 --paper:#f3ece0;--white:#fffbf4;--ink:#141414;--soft:#55504a;--red:#e8402f;--yellow:#fcd431;--mint:#a9dcc6;--blue:#2f63d8;--ring:#2f63d8;
 --display:Shoulders,Impact,'Arial Narrow',sans-serif;--serif:Instrument,Georgia,serif;--body:Bricolage,system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -58,10 +60,28 @@ h1{font:400 clamp(40px,11vw,64px)/.98 var(--serif);margin:0;letter-spacing:-.01e
 .done .btn{background:transparent;color:var(--ink)}
 footer{background:var(--ink);color:var(--paper);font-size:14px}
 footer .wrap{padding-block:24px 44px}
+/* Night mode button: the strip's second tile (a sun) turns into a moon. Tiles are square;
+   on screens wider than 12 tiles the strip image is scaled up, hence the max(). */
+.topstrip .go{width:max(var(--strip),100%/12)}
+.topstrip .theme{position:absolute;top:0;left:max(var(--strip),100%/12);width:max(var(--strip),100%/12);height:var(--strip);padding:0;border:0;background:#141414;cursor:pointer;overflow:hidden}
+.topstrip .theme svg{display:block;width:100%;height:100%}
+html.dark .topstrip .theme .bite{display:none}
+/* Dark theme */
+html{color-scheme:light}
+html.dark{color-scheme:dark;--paper:#16130f;--white:#25211b;--ink:#f3ece0;--soft:#b8afa2;--ring:#8fb0ff}
+html.dark .topstrip{background:#0b0a08}
+html.dark .top a{color:#141414}
+html.dark .top,html.dark footer{--ink:#0b0a08;--paper:#f3ece0;--soft:#55504a}
+html.dark .btn{background:var(--yellow);color:#141414;border-color:var(--yellow)}
+html.dark .done{--ink:#141414;--soft:#4a453f;color:#141414}
+html.dark .done .btn{background:transparent;color:#141414;border-color:#141414}
+html.dark .f input::placeholder,html.dark .f textarea::placeholder{color:#9a9286}
+html.dark .err,html.dark .f > span b{color:#ff7a68}
+html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 </style>
 </head>
 <body>
-<div class="topstrip"><img class="strip" src="../shapes/faixa.svg" alt=""><a class="go" href="../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
+<div class="topstrip"><img class="strip" src="../shapes/faixa.svg" alt=""><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" href="../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
 <div class="top"><div class="wrap"><a href="../" id="back">← Agenda</a></div></div>
 <div class="wrap"><main>
 <h1>Sugerir evento</h1>
@@ -149,6 +169,24 @@ new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting 
 for (const a of [document.getElementById('back'), ts.querySelector('.go')]) a.addEventListener('click', ev => {
   try { if (document.referrer && new URL(document.referrer).pathname === new URL('../', location).pathname) { ev.preventDefault(); history.back(); } } catch (err) {}
 });
+</script>
+<script>
+// Night mode button in the strip: saves the choice; without one, follows the phone.
+(function () {
+  const b = document.querySelector('.topstrip .theme'), root = document.documentElement, mq = matchMedia('(prefers-color-scheme: dark)');
+  const show = () => b.setAttribute('aria-pressed', root.classList.contains('dark'));
+  b.addEventListener('click', () => {
+    const d = !root.classList.contains('dark');
+    root.classList.toggle('dark', d);
+    try { localStorage.setItem('tema', d ? 'escuro' : 'claro'); } catch (e) {}
+    show();
+  });
+  mq.addEventListener('change', () => {
+    let t; try { t = localStorage.getItem('tema'); } catch (e) {}
+    if (!t) { root.classList.toggle('dark', mq.matches); show(); }
+  });
+  show();
+})();
 </script>
 </body>
 </html>
