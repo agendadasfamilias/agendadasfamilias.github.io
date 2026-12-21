@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:mercado-alegria-passeio-alegre-jan27@agenda-familias-porto
-DTSTAMP:20261221T084048Z
+DTSTAMP:20261221T085431Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270201
 SUMMARY:Mercado da Alegria (Passeio Alegre)

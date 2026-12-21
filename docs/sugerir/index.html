@@ -39,6 +39,11 @@ h1{font:400 clamp(40px,11vw,64px)/.98 var(--serif);margin:0;letter-spacing:-.01e
 .f input::placeholder,.f textarea::placeholder{color:#8a847b}
 .f input[aria-invalid=true]{border-color:var(--red)}
 .err{color:var(--red);font-weight:700;font-size:15px;margin:8px 0 0 22px}
+.who{border:0;border-top:3px solid var(--ink);margin:30px 0 8px;padding:22px 0 0}
+.who legend{font:900 26px/1 var(--display);text-transform:uppercase;padding:0 10px 0 0}
+.who legend i{font:italic 400 20px/1 var(--serif);text-transform:none}
+.who p{margin:0 0 18px;color:var(--soft);font-size:15px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;padding:8px 18px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--yellow);font-weight:750;font-size:17px;cursor:pointer;text-decoration:none}
 .btn svg{width:20px;height:20px}
 .note{font-size:15px;color:var(--soft);margin:14px 0 0}
@@ -70,16 +75,25 @@ footer .wrap{padding-block:24px 44px}
 <label class="f"><span>Onde</span><input name="onde" autocomplete="off" placeholder="ex. Biblioteca Almeida Garrett, Porto"></label>
 <label class="f"><span>Idades e preço</span><small>Se souber.</small><input name="idade" autocomplete="off" placeholder="ex. a partir dos 4 anos, gratuito"></label>
 <label class="f"><span>Mais alguma coisa?</span><textarea name="notas"></textarea></label>
+<fieldset class="who">
+<legend>O seu contacto <i>(opcional)</i></legend>
+<p>Só para lhe perguntarmos alguma coisa sobre esta sugestão, se for preciso. Não aparece no site.</p>
+<label class="f"><span>Nome</span><input name="nome" autocomplete="name"></label>
+<label class="f"><span>Email ou telefone</span><input name="contacto" autocomplete="email"></label>
+</fieldset>
+<input name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12l16-8-6 16-3-7z"/></svg>Enviar sugestão</button>
 <p class="note">Vemos todas as sugestões antes de as pôr na agenda.</p>
 </form>
 </main></div>
 <footer><img class="strip" src="../shapes/faixa.svg" alt=""><div class="wrap"><p>Agenda das famílias</p></div></footer>
 <script>
-// Where suggestions go. Set SEND_TO to a form service address to receive them without leaving the site;
-// while it is empty, the form opens a GitHub issue already filled in (needs a GitHub account).
+// Where suggestions go: FormSubmit (formsubmit.co) emails them to the agenda's owner; nobody needs an account.
+// SEND_TO is the anonymous address FormSubmit gives after activation, so no email address appears in this public code.
+// While it is empty, the form opens a GitHub issue already filled in, without the contact fields (issues are public).
 const SEND_TO = '';
 const ISSUE = 'https://github.com/danieltsantos/agenda-familias-porto/issues/new?template=sugerir-evento.yml';
+const PRIVATE = ['nome', 'contacto', '_honey'];
 const form = document.getElementById('form');
 form.addEventListener('submit', async ev => {
   ev.preventDefault();
@@ -98,17 +112,25 @@ form.addEventListener('submit', async ev => {
   }
   if (bad) { bad.focus(); return; }
   const d = Object.fromEntries(new FormData(form));
+  if (d._honey) return;                      // filled only by spam robots
+  const btn = form.querySelector('button[type=submit]');
   if (SEND_TO) {
+    btn.disabled = true; btn.lastChild.textContent = 'A enviar…';
     try {
-      const r = await fetch(SEND_TO, {method: 'POST', headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}, body: JSON.stringify(d)});
-      if (!r.ok) throw 0;
+      const body = {_subject: 'Sugestão: ' + d.titulo, _template: 'table', _captcha: 'false',
+        'Nome do evento': d.titulo, 'Link': d.link, 'Dia e hora': d.quando, 'Onde': d.onde,
+        'Idades e preço': d.idade, 'Mais alguma coisa': d.notas, 'Nome': d.nome, 'Contacto': d.contacto};
+      const r = await fetch('https://formsubmit.co/ajax/' + SEND_TO, {method: 'POST', headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) !== 'true') throw 0;
       finish('Recebemos a sua sugestão. Se for para famílias, entra na agenda depois de confirmarmos os dados.');
     } catch (e) { alert('Não foi possível enviar. Tente de novo daqui a pouco.'); }
+    btn.disabled = false; btn.lastChild.textContent = 'Enviar sugestão';
     return;
   }
   const u = new URL(ISSUE);
   u.searchParams.set('title', 'Sugestão: ' + d.titulo);
-  for (const [k, v] of Object.entries(d)) if (v.trim()) u.searchParams.set(k, v.trim());
+  for (const [k, v] of Object.entries(d)) if (v.trim() && !PRIVATE.includes(k)) u.searchParams.set(k, v.trim());
   window.open(u, '_blank', 'noopener');
   finish('Abrimos o GitHub noutra janela com a sugestão já preenchida. Só falta carregar em «Create».');
 });
