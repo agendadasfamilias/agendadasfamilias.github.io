@@ -2,7 +2,7 @@
 import os
 
 C = dict(cream='#f3ece0', ink='#141414', red='#e8402f', orange='#f47a2c', yellow='#fcd431', pink='#f3a6c8',
-         green='#11865c', blue='#2f63d8', lilac='#c5b3f4', mint='#a9dcc6')
+         green='#11865c', blue='#2f63d8', lilac='#c5b3f4', mint='#a9dcc6', lime='#d6e872', aqua='#9ad8e0')
 
 
 def cell(kind, x, y, bg, fg, s=50):
@@ -52,7 +52,8 @@ TILES = {
     'cinema':   [('eye', 'ink', 'mint'), ('quarter', 'blue', 'mint'), ('circle', 'mint', 'ink'), ('half', 'ink', 'red')],
     'expo':     [('quarter2', 'cream', 'orange'), ('arch', 'orange', 'ink'), ('circle', 'ink', 'cream'), ('rainbow', 'green', 'cream')],
     'arlivre':  [('half', 'mint', 'green'), ('circle', 'green', 'yellow'), ('rainbow', 'yellow', 'green'), ('quarter', 'mint', 'ink')],
-    'festa':    [('dots', 'pink', 'red'), ('star', 'yellow', 'blue'), ('circle', 'red', 'pink'), ('halfdown', 'orange', 'ink')],
+    'festa':    [('dots', 'lime', 'red'), ('star', 'yellow', 'blue'), ('circle', 'red', 'lime'), ('halfdown', 'orange', 'ink')],
+    'ferias':   [('circle', 'yellow', 'aqua'), ('rainbow', 'aqua', 'blue'), ('quarter2', 'ink', 'yellow'), ('half', 'blue', 'aqua')],
     'outro':    [('circle', 'cream', 'blue'), ('quarter', 'yellow', 'ink'), ('half', 'ink', 'orange'), ('dots', 'mint', 'ink')],
 }
 STRIP = [('quarter', 'red', 'pink'), ('circle', 'ink', 'yellow'), ('arch', 'blue', 'cream'), ('half', 'yellow', 'ink'),

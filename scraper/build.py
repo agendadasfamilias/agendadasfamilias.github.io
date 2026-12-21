@@ -142,7 +142,7 @@ def related(e, upcoming):
 
 
 COLORS = {'Palco': 'pink', 'Oficina': 'yellow', 'Histórias': 'lilac', 'Cinema': 'sky', 'Exposição e visita': 'peach',
-          'Ar livre e desporto': 'mint', 'Feira e festa': 'pink', 'Férias escolares': 'yellow'}
+          'Ar livre e desporto': 'mint', 'Feira e festa': 'lime', 'Férias escolares': 'aqua'}
 
 
 def color(e):

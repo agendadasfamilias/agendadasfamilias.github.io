@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos@agenda-famili
  as-porto
-DTSTAMP:20261221T033525Z
+DTSTAMP:20261221T034002Z
 DTSTART;TZID=Europe/Lisbon:20270123T110000
 DTEND;TZID=Europe/Lisbon:20270123T123000
 SUMMARY:Tecelagem: dos fios fazemos tecidos

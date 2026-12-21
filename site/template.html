@@ -20,7 +20,7 @@
 @font-face{font-family:Instrument;src:url(fonts/instrument-italic.woff2) format('woff2');font-style:italic;font-display:swap}
 :root{color-scheme:light;
 --paper:#f3ece0;--white:#fffbf4;--ink:#141414;--soft:#55504a;
---red:#e8402f;--orange:#f47a2c;--yellow:#fcd431;--pink:#f3a6c8;--green:#11865c;--blue:#2f63d8;--lilac:#c5b3f4;--mint:#a9dcc6;--sky:#a8c8f0;--peach:#f7b58f;--sand:#e4d9c6;
+--red:#e8402f;--orange:#f47a2c;--yellow:#fcd431;--pink:#f3a6c8;--green:#11865c;--blue:#2f63d8;--lilac:#c5b3f4;--mint:#a9dcc6;--sky:#a8c8f0;--peach:#f7b58f;--sand:#e4d9c6;--lime:#d6e872;--aqua:#9ad8e0;
 --ring:#2f63d8;
 --display:Shoulders,Impact,'Arial Narrow',sans-serif;--serif:Instrument,Georgia,serif;--body:Bricolage,system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -105,6 +105,7 @@ section:nth-of-type(4n+4) .dayhead{--dot:var(--green)}
 .thumb{position:relative;width:100px;height:100px;border-radius:16px;overflow:hidden;background:var(--ink)}
 .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .when{font:800 13px/1.2 var(--body);text-transform:uppercase;letter-spacing:.06em;padding-top:2px}
+.when .kind{font-weight:500}.when .kind::after{content:" · "}
 .card h3{margin:4px 0 3px;font:400 23px/1.02 var(--serif);letter-spacing:-.005em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .where{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;margin-right:-36px}
@@ -559,7 +560,7 @@ function badges(e){
   const b = [];
   if (e.p === 0) b.push(`<span class="badge free">${e.ps === 'estimado' ? '≈ ' : ''}Grátis</span>`);
   else if (e.p === null) b.push('<span class="badge est">Preço por confirmar</span>');
-  else b.push(`<span class="badge">${esc(e.pl)}</span>`);
+  else b.push(`<span class="badge" title="${esc(e.pl)}">${esc((e.pl || '').length > 22 ? `${String(e.p).replace('.', ',')} €` : e.pl)}</span>`);
   b.push(e.ags === 'indicado' ? `<span class="badge">${esc(e.agl)}</span>` : '<span class="badge est">Idade não indicada</span>');
   if (e.sp !== 'Não indicado') b.push(`<span class="badge est" title="Deduzido do nome do local">≈ ${esc(e.sp)}</span>`);
   if (e.ins) b.push('<span class="badge warn">Inscrição</span>');
@@ -568,13 +569,14 @@ function badges(e){
 const BM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
 // Each type has a colour (always light, so text stays black) and a geometric tile.
 const LOOK = {'Palco':['pink','palco'], 'Oficina':['yellow','oficina'], 'Histórias':['lilac','historias'], 'Cinema':['sky','cinema'],
-  'Exposição e visita':['peach','expo'], 'Ar livre e desporto':['mint','arlivre'], 'Feira e festa':['pink','festa'], 'Férias escolares':['yellow','oficina']};
-const lookOf = e => LOOK[e.k.find(k => LOOK[k])] || ['sand','outro'];
+  'Exposição e visita':['peach','expo'], 'Ar livre e desporto':['mint','arlivre'], 'Feira e festa':['lime','festa'], 'Férias escolares':['aqua','ferias']};
+const kindOf = e => e.k.find(k => LOOK[k]);
+const lookOf = e => LOOK[kindOf(e)] || ['sand','outro'];
 function thumb(e){ return `<div class="thumb" aria-hidden="true"><img src="shapes/${lookOf(e)[1]}.svg" alt="">${e.i ? `<img src="${esc(e.i)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</div>`; }
 function card(e){
   const on = saved.has(e.id);
   return `<li class="card" style="--c:var(--${lookOf(e)[0]})">${thumb(e)}<div>
-    <div class="when">${whenLine(e)}</div>
+    <div class="when"><span class="kind">${esc(kindOf(e) || 'Outro')}</span>${whenLine(e)}</div>
     <h3>${esc(e.t)}</h3>
     <div class="where">${esc(e.v || '')}${e.cc !== 'Porto' ? ` · <b>${esc(e.cc)}</b>` : ''}</div>
     <div class="badges">${badges(e)}</div></div>
