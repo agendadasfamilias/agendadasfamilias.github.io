@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:flea-market-porto-1796659147829@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Flea Market Porto
+LOCATION:Silo Auto
+DESCRIPTION:Feira de compra\, venda e troca de segunda mão.\n\nhttps://da
+ nieltsantos.github.io/agenda-familias-porto/e/flea-market-porto-179665914
+ 7829/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/flea-market-po
+ rto-1796659147829/
+END:VEVENT
+END:VCALENDAR

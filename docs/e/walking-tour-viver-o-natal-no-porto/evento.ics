@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:walking-tour-viver-o-natal-no-porto@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Walking Tour: Viver o Natal no Porto
+LOCATION:Campo dos Mártires da Pátria
+DESCRIPTION:Descobre a magia do Natal no Porto com este walking tour\, uma
+  experiência especial para famílias e para todos os que gostam de viver
+  esta quadra de forma genuína. Visitaremos alguns dos locais mais emblem
+ áticos da cidade\, associados às tradições\, histórias e costumes de
+ sta época tão especial. Este passeio dá-te a conhecer o lado mais cult
+ ural e mágico do Natal portuense\, com curiosidades e memórias de outro
+ s tempos que\, de uma forma ou de outra\, perduram no tempo. Cada passo 
+ é uma oportunidade para sentir o espírito natalício\, descobrir tradi
+ ções locais e apreciar as decorações que…\n\nhttps://danieltsantos.
+ github.io/agenda-familias-porto/e/walking-tour-viver-o-natal-no-porto/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/walking-tour-v
+ iver-o-natal-no-porto/
+END:VEVENT
+END:VCALENDAR

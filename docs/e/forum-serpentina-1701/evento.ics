@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:forum-serpentina-1701@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270117T100000
+DTEND;TZID=Europe/Lisbon:20270117T113000
+SUMMARY:Fórum Serpentina
+LOCATION:Praça da Alegria\, Praça da Alegria
+DESCRIPTION:Bora brincar na rua? O primeiro Fórum Serpentina vai desenrol
+ ar-se ao longo de quatro encontros teórico-práticos\, dedicados a aprof
+ undar os temas e os lugares que sustentam a nossa visão de uma Cidade Br
+ incável. Uma vez por mês\, ao domingo\, juntamos famílias\, moradores 
+ e todas as pessoas interessadas para partilhar ideias\, trocar experiênc
+ ias e experimentar formas de apropriação e transformação do espaço p
+ úblico. Haverá instalações para brincar\, sessões de filmes e conver
+ sas com especialistas convidadas. Sessão seguinte: 21 Fevereiro\, Parque
+  das Fontaínhas Este ciclo tem o apoio do Pláka da…\n\nhttps://daniel
+ tsantos.github.io/agenda-familias-porto/e/forum-serpentina-1701/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/forum-serpenti
+ na-1701/
+END:VEVENT
+END:VCALENDAR

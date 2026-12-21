@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:o-meu-vizinho-totoro-play-1792593033622@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261227T151500
+DTEND;TZID=Europe/Lisbon:20261227T164500
+SUMMARY:O Meu Vizinho Totoro\, de Hayao Miyazaki
+LOCATION:Batalha Centro de Cinema\, Praça da Batalha\, 47
+DESCRIPTION:Duas irmãs\, Satsuki e Mei\, mudam-se com o pai para o interi
+ or do Japão para ficarem mais perto da mãe\, internada num hospital. Nu
+ ma floresta próxima\, descobrem um universo encantado habitado por criat
+ uras fantásticas. É aí que conhecem Totoro\, a maior delas\, e iniciam
+  uma amizade que transforma o seu dia a dia. Embora anterior à filmograf
+ ia de Satoshi Kon\, O Meu Vizinho Totoro evoca o mesmo momento de eferves
+ cência da animação japonesa\, quando artistas e animadores circulavam 
+ entre estúdios como o Ghibli e o Madhouse\, partilhando um contexto cria
+ tivo que viria a deixar uma marca duradoura no…\n\nhttps://danieltsanto
+ s.github.io/agenda-familias-porto/e/o-meu-vizinho-totoro-play-17925930336
+ 22/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/o-meu-vizinho-
+ totoro-play-1792593033622/
+END:VEVENT
+END:VCALENDAR

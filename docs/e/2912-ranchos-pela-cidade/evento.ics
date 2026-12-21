@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2912-ranchos-pela-cidade@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261229T183000
+DTEND;TZID=Europe/Lisbon:20261229T200000
+SUMMARY:Ranchos pela Cidade
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
+DESCRIPTION:No dia 29 de dezembro\,o Rancho Folclórico de Lordelo do Ouro
+  junta-se à programação de Natal da cidade do Porto.\n\nhttps://daniel
+ tsantos.github.io/agenda-familias-porto/e/2912-ranchos-pela-cidade/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2912-ranchos-p
+ ela-cidade/
+END:VEVENT
+END:VCALENDAR

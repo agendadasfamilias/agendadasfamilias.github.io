@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ensemble-iandampd@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270121T173000
+DTEND;TZID=Europe/Lisbon:20270121T190000
+SUMMARY:Ensemble I&D
+LOCATION:Teatro Helena Sá e Costa\, R. da Escola Normal\, 39
+DESCRIPTION:Programa: Ensemble I António Chagas Rosa (n. 1960) Tombeau de
+  Maria Stuart João Pedro Oliveira (n. 1959) Threads Ensemble II Ângela 
+ da Ponte (n. 1984) Kras en Momentum Pedro Amaral (n. 1972) Paraphrase\n\n
+ https://danieltsantos.github.io/agenda-familias-porto/e/ensemble-iandampd
+ /
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/ensemble-ianda
+ mpd/
+END:VEVENT
+END:VCALENDAR

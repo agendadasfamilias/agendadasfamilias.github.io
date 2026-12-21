@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2212-academia-de-musica-do-porto@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261222T183000
+DTEND;TZID=Europe/Lisbon:20261222T200000
+SUMMARY:Academia de Música do Porto
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:Fundada a 1 de Junho de 2019\, Academia de Música do Porto (A
+ MP) tem o objetivo de fornecer aos seus alunos uma formação diversifica
+ da. Além da formação de qualidade\, através dos nossos regimes de ens
+ ino\, preocupamo-nos ainda em permitir que os nossos alunos tenham contac
+ to com os palcos\, possibilitando-lhes a realização de concertos tanto 
+ nas audições internas de final de período como nos vários estágios. 
+ É neste âmbito que surge o projeto “AMP Live” que reúne os mais co
+ mpetentes Combos da Academia de Música do Porto na execução do seu rep
+ ertório num contexto ao vivo e com público. Duração:…\n\nhttps://da
+ nieltsantos.github.io/agenda-familias-porto/e/2212-academia-de-musica-do-
+ porto/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2212-academia-
+ de-musica-do-porto/
+END:VEVENT
+END:VCALENDAR

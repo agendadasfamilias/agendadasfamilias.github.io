@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2112-we-dance-muito-mais-que-uma-escola-de-danca@agenda-familias-porto
-DTSTAMP:20261221T083132Z
+DTSTAMP:20261221T084048Z
 DTSTART;TZID=Europe/Lisbon:20261221T183000
 DTEND;TZID=Europe/Lisbon:20261221T200000
 SUMMARY:We Dance

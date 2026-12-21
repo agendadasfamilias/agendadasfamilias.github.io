@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mercado-da-alegria-batalha-dez26@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261227
+SUMMARY:Mercado da Alegria (Batalha)
+LOCATION:Praça da Batalha\, Praça da Batalha
+DESCRIPTION:O Mercado da Alegria é um mercado urbano com atividades de ve
+ nda dinamizadas por um grupo de artesãos. Neste espaço\, são comercial
+ izados produtos de vestuário\, bijuteria\, acessórios de moda\, e ainda
+ \, produtos alimentares frescos e produtos gastronómicos regionais.\n\nh
+ ttps://danieltsantos.github.io/agenda-familias-porto/e/mercado-da-alegria
+ -batalha-dez26/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/mercado-da-ale
+ gria-batalha-dez26/
+END:VEVENT
+END:VCALENDAR

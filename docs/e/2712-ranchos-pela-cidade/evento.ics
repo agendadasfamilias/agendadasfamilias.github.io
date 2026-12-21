@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2712-ranchos-pela-cidade@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261227T183000
+DTEND;TZID=Europe/Lisbon:20261227T200000
+SUMMARY:Ranchos pela Cidade
+LOCATION:Praça de Carlos Alberto
+DESCRIPTION:No dia 27 de dezembro\, a Academia de Danças e Cantares do No
+ rte de Portugal junta-se à programação de Natal da cidade do Porto.\n\
+ nhttps://danieltsantos.github.io/agenda-familias-porto/e/2712-ranchos-pel
+ a-cidade/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2712-ranchos-p
+ ela-cidade/
+END:VEVENT
+END:VCALENDAR

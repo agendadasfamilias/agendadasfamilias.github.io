@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:crianca-de-ferro@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261225T173000
+DTEND;TZID=Europe/Lisbon:20261225T190000
+SUMMARY:Criança de Ferro\, de Louis Clichy
+LOCATION:Cinema Trindade\, R. do Almada\, 412
+DESCRIPTION:Beauce\, anos 80. Christophe\, de 11 anos\, quer ser tão fort
+ e e robusto como o seu pai\, um agricultor de poucas palavras\, mas está
+  sempre a inclinar-se e a cair. Preso a um colete ortopédico de ferro\, 
+ descobre a música\, o primeiro amor e a sua própria maneira de se mante
+ r de pé.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/cria
+ nca-de-ferro/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/crianca-de-fer
+ ro/
+END:VEVENT
+END:VCALENDAR

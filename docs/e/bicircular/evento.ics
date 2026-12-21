@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bicircular@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270206T100000
+DTEND;TZID=Europe/Lisbon:20270206T113000
+SUMMARY:Bicircular
+LOCATION:Estação de Metro Polo Universitário
+DESCRIPTION:Quem somos? Um grupo de amigxs que se reúne regularmente para
+  ajudar voluntariamente quem quer aprender a andar de bicicleta. Por que 
+ nos unimos? Porque acreditamos na bicicleta como um meio de transporte ef
+ icaz para a transformação do nosso planeta em um lugar mais livre e sus
+ tentável. E porque adoramos estar juntos… é uma turma muito divertida
+ . Como participar? É só preencheres este formulário aqui . Tanto apren
+ dizes quanto instrutores são bem-vindos. Lembramos que a tua participaç
+ ão é completamente voluntária e gratuita. Caso tenhas uma bicicleta e 
+ queiras trazê-la contigo\, ótimo. Nós…\n\nhttps://danieltsantos.gith
+ ub.io/agenda-familias-porto/e/bicircular/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/bicircular/
+END:VEVENT
+END:VCALENDAR

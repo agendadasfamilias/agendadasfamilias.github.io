@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:db-ceramica-livre@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270131
+SUMMARY:Cerâmica Livre
+LOCATION:doBarro\, R. da Alegria\, 246
+DESCRIPTION:Nesta oficina\, o ponto de partida és tu. Durante 3 horas\, p
+ odes explorar o barro livremente\, sem projeto pré-definido\, desenvolve
+ ndo as tuas próprias ideias ao teu ritmo\, com o nosso acompanhamento. V
+ ais poder experimentar diferentes formas\, volumes e abordagens\, seja at
+ ravés de peças mais funcionais ou mais intuitivas. Há também espaço 
+ para trabalhar a superfície com engobes\, explorando cor\, textura e ges
+ to. É um tempo para testar\, arriscar e descobrir o que acontece quando 
+ dás espaço ao processo. ​​A oficina tem a duração de 3 horas e é
+  aberta a todos os níveis de experiência\, perfeita…\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/db-ceramica-livre/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/db-ceramica-li
+ vre/
+END:VEVENT
+END:VCALENDAR

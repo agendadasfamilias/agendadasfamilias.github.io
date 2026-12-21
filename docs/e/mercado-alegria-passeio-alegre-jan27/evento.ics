@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mercado-alegria-passeio-alegre-jan27@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270201
+SUMMARY:Mercado da Alegria (Passeio Alegre)
+LOCATION:Jardim do Passeio Alegre\, R. do Passeio Alegre\, 828
+DESCRIPTION:O Mercado da Alegria é um mercado urbano com atividades de ve
+ nda dinamizadas por um grupo de artesãos. Neste espaço\, são comercial
+ izados produtos de vestuário\, bijuteria\, acessórios de moda\, e ainda
+ \, produtos alimentares frescos e produtos gastronómicos regionais.\n\nh
+ ttps://danieltsantos.github.io/agenda-familias-porto/e/mercado-alegria-pa
+ sseio-alegre-jan27/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/mercado-alegri
+ a-passeio-alegre-jan27/
+END:VEVENT
+END:VCALENDAR

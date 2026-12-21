@@ -12,7 +12,7 @@ Para eventos que nenhuma fonte publica (festivais com site próprio, por exemplo
 
 Campos obrigatórios: `titulo`, `data` (AAAA-MM-DD), `local`, `link`. Opcionais: `data_fim`, `hora` (HH:MM), `morada`, `concelho` (por omissão Porto), `preco` (ex. "Gratuito", "5 €"), `idade` (ex. "a partir dos 3 anos"), `tipo` (Palco, Oficina, Histórias, Cinema, Exposição, Feira, Festa…), `descricao`, `fonte` (nome da página do link), `imagem`.
 
-Se um evento tiver um erro, só esse fica de fora; os outros entram. A mensagem aparece em Actions → Atualizar agenda. Eventos que já passaram podem ficar no ficheiro: saem da agenda sozinhos. As sugestões enviadas pelo botão «Sugerir evento» chegam a Issues no GitHub.
+Se um evento tiver um erro, só esse fica de fora; os outros entram. A mensagem aparece em Actions → Atualizar agenda. Eventos que já passaram podem ficar no ficheiro: saem da agenda sozinhos. O botão «Sugerir evento» abre um formulário no site (`site/sugerir.html`). Por agora, ao enviar, abre um Issue no GitHub já preenchido.
 
 ## Se alguma coisa falhar
 
@@ -22,7 +22,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos 
 
 | Ficheiro | O que faz |
 |---|---|
-| `scraper/fetch.py` | Descarrega as páginas de eventos |
+| `scraper/fetch.py` | Descarrega as páginas de eventos: a secção Famílias e os eventos de outras secções com a etiqueta «Famílias» (exceto os de 13+ anos) |
 | `scraper/parse.py` | Extrai título, datas, local, preço, tipo |
 | `scraper/others.py` | Recolhe Gaia, Maia e Vila do Conde. Se um destes sites falhar, é ignorado nessa vez e o resto publica-se na mesma |
 | `scraper/classify.py` | Classifica idade, preço, interior/exterior, tipo |

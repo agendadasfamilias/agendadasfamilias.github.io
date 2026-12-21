@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:3012-frenesim@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261230T183000
+DTEND;TZID=Europe/Lisbon:20261230T200000
+SUMMARY:Frenesim
+LOCATION:Largo Amor de Perdição
+DESCRIPTION:Cantar para criar uma nova forma de estar. Cantar em grupo é 
+ um pretexto de relação\, num exercício contínuo de escuta e interven
+ ção. Num tempo em que a palavra falha como meio de diálogo\, cantar nu
+ m coro é também um ato de resistência\, uma ferramenta onde o exercíc
+ io democrático se torna matéria criativa. Neste concerto\, dedicamo-nos
+  a trazer referências musicais e culturais que nos estruturam como socie
+ dade\, que nos abriram olhos e que nos abrem caminho para um novo ano e p
+ otencial futuro de olhos postos na utopia realista. Trazemos músicas ori
+ ginais\, que misturamos com música tradicional\,…\n\nhttps://danieltsa
+ ntos.github.io/agenda-familias-porto/e/3012-frenesim/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/3012-frenesim/
+END:VEVENT
+END:VCALENDAR

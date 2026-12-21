@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:db-acrilico-livre-1797164744717@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Acrílico Livre
+LOCATION:doBarro\, R. da Alegria\, 246
+DESCRIPTION:Nesta oficina vais experimentar a pintura acrílica de forma l
+ ivre e acessível\, mesmo que nunca tenhas pintado antes. Começamos com 
+ um esboço simples e uma introdução leve à cor e aos contrastes\, apen
+ as como apoio ao processo criativo. A partir daí\, cada participante des
+ envolve a sua pintura em camadas\, explorando gesto\, composição e mist
+ ura de cores ao seu ritmo\, sem pressão por resultado. O foco está na e
+ xperimentação e na construção de uma imagem pessoal. A sessão decorr
+ e ao longo de cerca de três horas e é aberta a pessoas de todos os nív
+ eis de experiência.\n\nhttps://danieltsantos.github.io/agenda-familias-p
+ orto/e/db-acrilico-livre-1797164744717/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/db-acrilico-li
+ vre-1797164744717/
+END:VEVENT
+END:VCALENDAR

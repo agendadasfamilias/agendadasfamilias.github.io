@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2812-o-meu-pai-e-de-plasticina@agenda-familias-porto
-DTSTAMP:20261221T083132Z
+DTSTAMP:20261221T084048Z
 DTSTART;TZID=Europe/Lisbon:20261228T150000
 DTEND;TZID=Europe/Lisbon:20261228T163000
 SUMMARY:O meu pai é de plasticina

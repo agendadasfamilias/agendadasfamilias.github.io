@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:barbara-tinoco@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270103T190000
+DTEND;TZID=Europe/Lisbon:20270103T203000
+SUMMARY:Bárbara Tinoco
+LOCATION:Avenida dos Aliados\, Avenida dos Aliados
+DESCRIPTION:A cantora Bárbara Tinoco irá interpretar alguns dos seus mai
+ ores êxitos neste concerto na Avenida dos Aliados. Temas como Antes Dela
+  Dizer Que Sim ou o single Sei Lá \, farão parte do reportório. Em mai
+ o de 2026\, Bárbara Tinoco lançou o álbum Hormonal \, um disco que atr
+ avessa amor\, maternidade\, separação\, desejo\, identidade e as múlti
+ plas contradições emocionais de ser mulher\, contado quase como um diá
+ rio aberto à sua filha\, Masha. Os concertos de Natal na Avenida dos Ali
+ ados terão interpretação em Língua Gestual Portuguesa e os recintos c
+ ontarão com rampas de acesso para pessoas com…\n\nhttps://danieltsanto
+ s.github.io/agenda-familias-porto/e/barbara-tinoco/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/barbara-tinoco
+ /
+END:VEVENT
+END:VCALENDAR

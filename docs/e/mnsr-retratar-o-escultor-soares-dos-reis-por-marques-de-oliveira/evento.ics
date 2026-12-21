@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mnsr-retratar-o-escultor-soares-dos-reis-por-marques-de-oliveira@agend
+ a-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270117T103000
+DTEND;TZID=Europe/Lisbon:20270117T120000
+SUMMARY:Retratar o Escultor. Soares dos Reis por Marques de Oliveira
+LOCATION:Museu Nacional Soares dos Reis\, R. de Dom Manuel II\, 44
+DESCRIPTION:A partir do retrato de António Soares dos Reis\, pintado por 
+ Marques de Oliveira\, em 1881\, o Museu convida os participantes a descob
+ rir e a explorar a sua figura através da observação atenta do retrato\
+ , da sobriedade da pose e da intensidade psicológica que transmite. Apó
+ s a desconstrução da imagem\, através de recortes e da sua composiçã
+ o em cartão\, os participantes irão recriar e pintar a composição\, e
+ xplorando a sua imaginação e exercitando a criatividade através da cor
+ \, da forma e do movimento.\n\nhttps://danieltsantos.github.io/agenda-fam
+ ilias-porto/e/mnsr-retratar-o-escultor-soares-dos-reis-por-marques-de-oli
+ veira/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/mnsr-retratar-
+ o-escultor-soares-dos-reis-por-marques-de-oliveira/
+END:VEVENT
+END:VCALENDAR

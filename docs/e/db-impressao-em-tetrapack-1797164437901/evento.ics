@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:db-impressao-em-tetrapack-1797164437901@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Impressão em Tetrapack
+LOCATION:doBarro\, R. da Alegria\, 246
+DESCRIPTION:Nesta oficina\, exploramos a impressão artesanal a partir de 
+ materiais do quotidiano\, utilizando embalagens de leite recicladas e uma
+  máquina de massa como prensa. Ao longo da sessão\, vais criar a tua pr
+ ópria matriz\, trabalhar com tinta de gravura e imprimir os teus desenho
+ s em papel\, descobrindo diferentes possibilidades gráficas a partir de 
+ processos simples e acessíveis. Os materiais utilizados são comuns e fa
+ cilmente reaproveitados\, dando uma nova vida a objetos que\, de outra fo
+ rma\, iriam para o lixo. É uma técnica versátil e fácil de replicar e
+ m casa\, permitindo continuar a explorar e…\n\nhttps://danieltsantos.gi
+ thub.io/agenda-familias-porto/e/db-impressao-em-tetrapack-1797164437901/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/db-impressao-e
+ m-tetrapack-1797164437901/
+END:VEVENT
+END:VCALENDAR

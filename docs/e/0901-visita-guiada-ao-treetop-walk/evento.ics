@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:0901-visita-guiada-ao-treetop-walk@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
+SUMMARY:Treetop Walk
+LOCATION:Serralves\, R. de D. João de Castro\, 210
+DESCRIPTION:Percurso elevado ao nível da copa das árvores que proporcion
+ a uma experiência única de proximidade com o património natural\, arqu
+ itetónico e paisagístico do Parque. Este projeto foi concebido pelo Arq
+ uiteto Carlos Castanheira\, em colaboração com o Arquiteto Álvaro Siza
+  Vieira.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/0901-
+ visita-guiada-ao-treetop-walk/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/0901-visita-gu
+ iada-ao-treetop-walk/
+END:VEVENT
+END:VCALENDAR

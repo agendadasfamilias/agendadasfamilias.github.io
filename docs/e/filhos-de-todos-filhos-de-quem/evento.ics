@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:filhos-de-todos-filhos-de-quem@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270501
+SUMMARY:Filhos de todos… Filhos de quem
+LOCATION:MMIPO — Museu e Igreja da Misericórdia do Porto\, R. das Flore
+ s 15
+DESCRIPTION:Numa parceria com a Santa Casa da Misericórdia de Lisboa\, o 
+ MMIPO recupera memórias da infância abandonada no Porto\, entre os séc
+ ulos XVII e XIX\, e dá a conhecer o funcionamento da Casa da Roda\, admi
+ nistrada pela Misericórdia do Porto durante mais de 150 anos. Bilhetes e
+  objetos que testemunham a esperança de um reencontro integram o patrim
+ ónio documental cuja candidatura ao Registo da Memória do Mundo da UNES
+ CO está a ser promovida pela SCML. Patente na Sala 5 do MMIPO\, na Rua d
+ as Flores\, a exposição convida à reflexão sobre a proteção da inf
+ ância. Há objetos que falam por quem ainda não…\n\nhttps://danieltsa
+ ntos.github.io/agenda-familias-porto/e/filhos-de-todos-filhos-de-quem/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/filhos-de-todo
+ s-filhos-de-quem/
+END:VEVENT
+END:VCALENDAR

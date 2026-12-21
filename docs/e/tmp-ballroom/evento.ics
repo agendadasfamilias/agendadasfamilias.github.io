@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tmp-ballroom@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:Ballroom [Baile das Bolas]\, de Post Uit Hessdalen
+LOCATION:TMP — Campo Alegre\, R. das Estrelas
+DESCRIPTION:Dia após dia\, Alguém tem de colocar as mesmas bolas na mesm
+ a caixa\, e ninguém sabe porquê. Para não deixar que as paredes lhe ca
+ iam em cima\, Alguém começa a atirar as bolas contra elas. Fazendo-as p
+ ercorrer distâncias cada vez maiores pelo espaço\, Alguém tenta escapa
+ r à monotonia sem cor. E\, enquanto isso\, acontece algo que só pode se
+ r descrito como pura magia. Em Ballroom [ Baile das Bolas ]\, o público 
+ ocupa um camião transformado em sala de espetáculo. No interior\, o mal
+ abarista Stijn Grupping\, graças a muito treino e a um pouco de magia\, 
+ envolve o público numa dança de bolas em movimento.…\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/tmp-ballroom/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/tmp-ballroom/
+END:VEVENT
+END:VCALENDAR

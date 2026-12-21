@@ -133,6 +133,10 @@ def main(src, dst):
             continue
         seen.add(key)
         ages, asrc, alabel = age(e)
+        # Tagged «Famílias» in another section but the source says teens or adults only.
+        mlo = re.match(r'(\d+)', alabel)
+        if e.get('section') != 'Famílias' and asrc == 'indicado' and mlo and int(mlo.group(1)) >= 13:
+            continue
         pmin, plabel, psrc = price(e)
         plabel = re.sub(r'\s*\b\d{1,2}\s*\+\s*$', '', plabel).strip() or ('Gratuito' if pmin == 0 else 'Preço não indicado')
         sp, ssrc = space(e)

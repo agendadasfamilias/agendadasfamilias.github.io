@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lendas-das-ruas-do-porto@agenda-familias-porto
+DTSTAMP:20261221T084047Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270104
+SUMMARY:Lendas das Ruas do Porto\, de Nadine de Trevile
+LOCATION:GOSHA\, R. de Miguel Bombarda\, 150
+DESCRIPTION:Lendas das Ruas do Porto é uma exposição individual da arti
+ sta e ilustradora Nadine de Trevile\, que convida os visitantes a descobr
+ ir o Porto através da sua arquitetura\, história e lendas. Nas suas ilu
+ strações\, a artista representa ruas antigas\, fachadas\, recantos esco
+ ndidos e lugares que guardam memórias e histórias. Cada desenho é um c
+ onvite a olhar para o Porto com mais atenção e a descobrir os segredos 
+ que se escondem nas suas ruas. Formada em Design pela Academia Stroganov\
+ , em Moscovo\, Nadine de Trevile dedica-se há mais de dez anos ao desenh
+ o de arquitetura. Vive em Portugal desde 2023…\n\nhttps://danieltsantos
+ .github.io/agenda-familias-porto/e/lendas-das-ruas-do-porto/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/lendas-das-rua
+ s-do-porto/
+END:VEVENT
+END:VCALENDAR

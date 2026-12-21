@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cdm-concerto-ano-novo-1797242176807@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+SUMMARY:Concerto de Ano Novo
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:O ano começa com o tradicional concerto de boas-vindas em rit
+ mos de dança. Com a obra de Johann Strauss II em destaque\, num programa
+  que inclui também peças de bailado de Offenbach e Delibes\, a Orquestr
+ a Sinfónica propõe um percurso por diferentes formas musicais\, para um
+ a noite diversificada e exuberante em que revisita alguns dos repertório
+ s mais festivos da música europeia. A direção é de Mojca Lavrenčič\
+ , maestra eslovena que conquistou amplo destaque mundial ao ganhar o Conc
+ urso Internacional La Maestra 2026\, em Paris – não só o primeiro pr
+ émio\, mas também cinco dos sete prémios…\n\nhttps://danieltsantos.g
+ ithub.io/agenda-familias-porto/e/cdm-concerto-ano-novo-1797242176807/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/cdm-concerto-a
+ no-novo-1797242176807/
+END:VEVENT
+END:VCALENDAR

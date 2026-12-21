@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2112-coros-pela-cidade@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261221T180000
+DTEND;TZID=Europe/Lisbon:20261221T193000
+SUMMARY:Coro do Orfeão Universitário do Porto
+LOCATION:Praça de Mouzinho de Albuquerque
+DESCRIPTION:Este Natal\, a música de diferentes coros vai percorrer vári
+ os locais da cidade do Porto. Na sexta-feira\, 21 de dezembro\, os "Coros
+  pela Cidade" levam música à Praça da Fantasia\, na Praça Mouzinho de
+  Albuquerque (Rotunda da Boavista).\n\nhttps://danieltsantos.github.io/ag
+ enda-familias-porto/e/2112-coros-pela-cidade/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2112-coros-pel
+ a-cidade/
+END:VEVENT
+END:VCALENDAR

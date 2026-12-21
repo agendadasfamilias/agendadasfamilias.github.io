@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:passagem-ano-2627-os-quatro-e-meia@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Os Quatro e Meia
+LOCATION:Avenida dos Aliados\, Avenida dos Aliados
+DESCRIPTION:A Avenida dos Aliados volta a ser o ponto de encontro de milha
+ res de pessoas para celebrar a chegada de 2027. A festa inclui oito horas
+  de música\, fogo de artifício e espetáculo multimédia\, com entrada 
+ livre. Para assinalar a despedida de 2026 e dar as boas-vindas a 2027\, a
+  cidade do Porto preparou um programa de oito horas de música\, entre as
+  20 horas e as 4 horas da manhã. O cartaz reúne diferentes sonoridades 
+ e tem como ponto alto a passagem para o novo ano\, assinalada com um espe
+ táculo de fogo de artifício e multimédia. Já em 2027\, às 00h30\, se
+ rá a vez de Os Quatro e Meia subirem ao…\n\nhttps://danieltsantos.gith
+ ub.io/agenda-familias-porto/e/passagem-ano-2627-os-quatro-e-meia/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/passagem-ano-2
+ 627-os-quatro-e-meia/
+END:VEVENT
+END:VCALENDAR

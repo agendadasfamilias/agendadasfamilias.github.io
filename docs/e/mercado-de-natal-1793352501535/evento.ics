@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mercado-de-natal-1793352501535@agenda-familias-porto
+DTSTAMP:20261221T084047Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270107
+SUMMARY:Mercado de Natal do Mercado Ferreira Borges
+LOCATION:Hard Club\, Mercado Ferreira Borges
+DESCRIPTION:O Mercado de Natal do Mercado Ferreira Borges regressa ao Port
+ o para uma segunda edição repleta de magia\, cultura e diversão\, com 
+ uma programação pensada para toda a família e especial destaque para a
+ s atividades gratuitas. Ao longo do evento\, os visitantes poderão desfr
+ utar de espetáculos de magia\, música ao vivo\, workshops \, teatro\, p
+ inturas faciais\, animação infantil e diversas atividades dedicadas aos
+  mais pequenos. A programação inclui ainda momentos especiais de conví
+ vio e iniciativas que celebram o espírito natalício\, num ambiente acol
+ hedor e festivo. O mercado contará também com uma…\n\nhttps://danielt
+ santos.github.io/agenda-familias-porto/e/mercado-de-natal-1793352501535/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/mercado-de-nat
+ al-1793352501535/
+END:VEVENT
+END:VCALENDAR

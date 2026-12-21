@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lisbon-film-orchestra@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270116T213000
+DTEND;TZID=Europe/Lisbon:20270116T230000
+SUMMARY:Lisbon Film Orchestra
+LOCATION:Super Bock Arena — Pavilhão Rosa Mota\, Jardins do Palácio de
+  Cristal\, R. de Dom Manuel II
+DESCRIPTION:Our Stories marca o início da temporada comemorativa dos 20 a
+ nos da Lisbon Film Orchestra e o tão esperado regresso ao Porto\, ao fim
+  de vários anos. Sob a direção do Maestro Nuno de Sá\, mais de 120 ar
+ tistas em palco - músicos\, cantores\, coralistas e bailarinos - interpr
+ etam temas icónicos do cinema e da televisão\, numa viagem musical onde
+  cada música será a banda sonora de uma memória\, de uma emoção\, de
+  uma história pessoal. Num espetáculo onde a excelência visual e sonor
+ a se alia à emoção\, Our Stories convida cada espectador a mergulhar n
+ as histórias que a música transporta\, tornando a…\n\nhttps://danielt
+ santos.github.io/agenda-familias-porto/e/lisbon-film-orchestra/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/lisbon-film-or
+ chestra/
+END:VEVENT
+END:VCALENDAR

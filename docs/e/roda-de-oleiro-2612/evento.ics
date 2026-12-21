@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:roda-de-oleiro-2612@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Roda de Oleiro
+LOCATION:Oficina Vidra\, R. Pinheiro de Campanhã\, 548
+DESCRIPTION:Cada participante experimentará criar diferentes formas na ro
+ da: tigelas\, chávenas\, copos. No final escolherá duas peças que ser
+ ão posteriormente cozidas e esmaltadas em alta temperatura pela equipa d
+ e Fungi Cerâmica\, com um vidrado á escolha do participante\, e estarã
+ o prontas para serem levantadas duas ou três semanas depois do workshop 
+ . Turmas pequenas\, materiais incluidos. Não é necessária experiência
+  prévia.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/roda
+ -de-oleiro-2612/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/roda-de-oleiro
+ -2612/
+END:VEVENT
+END:VCALENDAR

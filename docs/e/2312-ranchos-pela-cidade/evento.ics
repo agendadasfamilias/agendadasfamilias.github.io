@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2312-ranchos-pela-cidade@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261223T183000
+DTEND;TZID=Europe/Lisbon:20261223T200000
+SUMMARY:Ranchos pela Cidade
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
+DESCRIPTION:No dia 23 de dezembro\, o Rancho Típico do Ilhéu junta-se à
+  programação de Natal da cidade do Porto.\n\nhttps://danieltsantos.gith
+ ub.io/agenda-familias-porto/e/2312-ranchos-pela-cidade/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2312-ranchos-p
+ ela-cidade/
+END:VEVENT
+END:VCALENDAR

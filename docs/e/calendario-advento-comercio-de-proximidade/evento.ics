@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:calendario-advento-comercio-de-proximidade@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270107
+SUMMARY:Calendário do Advento do Comércio de Proximidade
+LOCATION:Vários locais
+DESCRIPTION:Entre 11 de dezembro de 2026 e 6 de janeiro de 2027\, o Calend
+ ário do Advento do Concurso de Montras de Natal desafia os consumidores 
+ a descobrirem o comércio da cidade. A iniciativa consiste em visitar 24 
+ estabelecimentos comerciais distintos e\, em cada um\, recolher um autoco
+ lante e preencher cada uma das luzes da árvore ilustrada no calendário.
+  Os 175 participantes mais rápidos a completarem a árvore de Natal ser
+ ão premiados com uma experiência cultural\, que poderá incluir uma vis
+ ita a espaços emblemáticos da cidade\, como o Mercado do Bolhão\, o Pa
+ vilhão da Água e Museu do Porto. (Ateliê…\n\nhttps://danieltsantos.g
+ ithub.io/agenda-familias-porto/e/calendario-advento-comercio-de-proximida
+ de/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/calendario-adv
+ ento-comercio-de-proximidade/
+END:VEVENT
+END:VCALENDAR

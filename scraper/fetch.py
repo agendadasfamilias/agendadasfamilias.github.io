@@ -4,6 +4,9 @@ The family section lists only the first 20 events in its HTML; the rest come
 from the site's "load more" service (repeater.bondlayer.com), which we ask page
 by page. We also start from the other listing pages and every event we already
 knew, and follow each event's "Relacionados" links until no new events turn up.
+
+Events in other sections (music, cinema...) can carry the tag «Famílias»; the
+same service, asked for every section, tells us which ones (FAMILY_TAG).
 """
 import json, os, re, sys, time, urllib.request, urllib.error
 
@@ -33,6 +36,8 @@ def get(path):
 # The request the site's own "load more" button sends for the family section.
 # `hash` is the site version, read from the page each run.
 MORE_URL = 'https://repeater.bondlayer.com/fetch'
+# Id of the «Famílias» tag (checked on 2112-coros-pela-cidade and barbara-tinoco, Dec 2026).
+FAMILY_TAG = 'sNwTeNdrN1sTarKO'
 MORE_BODY = {
     'locale': 'pt', 'target': 'production', 'geoData': {}, 'searchQuery': '',
     'projectId': 'snmlouf5g8jmtqva', 'contentId': 'nG99KZNvGn', 'favorites': {},
@@ -54,28 +59,36 @@ MORE_BODY = {
 }
 
 
-def more_family(section_html):
-    """Event paths from pages 2, 3, ... of the family list. [] if anything fails."""
+def more_family(section_html, tagged=False):
+    """Event paths from pages 2, 3, ... of the family list. [] if anything fails.
+
+    tagged=True asks for every section instead (from page 1) and keeps only the
+    events with the «Famílias» tag."""
     m = re.search(r'boot\.js\?v=(\d+)', section_html)
     if not m:
         print('load more: site version not found, skipped')
         return []
-    paths, page, pages = [], 2, 2
+    paths, page, pages = [], 1 if tagged else 2, 2
     try:
-        while page <= pages and page <= 30:
+        while page <= pages and page <= 40:
             body = json.loads(json.dumps(MORE_BODY))
             body['hash'] = m.group(1)
             body['repeater']['page'] = page
+            if tagged:
+                body['repeater']['filters'] = body['repeater']['filters'][1:]
             req = urllib.request.Request(MORE_URL, data=json.dumps(body).encode(),
                                          headers={'User-Agent': UA, 'Content-Type': 'application/json'})
             d = json.load(urllib.request.urlopen(req, timeout=30))
             pages = int(d.get('totalPages') or 0)
-            paths += ['evento/' + i['_slug']['all'] + '/' for i in d.get('items', []) if i.get('_slug', {}).get('all')]
+            items = d.get('items', [])
+            if tagged:
+                items = [i for i in items if i.get('ref_tags_1o_nivel') == FAMILY_TAG or FAMILY_TAG in (i.get('multiRef_tags_1o_nivel') or {})]
+            paths += ['evento/' + i['_slug']['all'] + '/' for i in items if i.get('_slug', {}).get('all')]
             page += 1
             time.sleep(DELAY)
     except Exception as e:
         print(f'load more: failed on page {page} ({e}), kept {len(paths)}')
-    print(f'load more: {len(paths)} more family events')
+    print(f'load more: {len(paths)} more family events' + (' (tagged in other sections)' if tagged else ''))
     return paths
 
 
@@ -88,6 +101,9 @@ def main(out_dir, previous_json):
         queue += EVENT_RE.findall(h)
         if s == 'seccao/familias/':
             queue += more_family(h)
+            tagged = more_family(h, tagged=True)
+            queue += tagged
+            json.dump(tagged, open(os.path.join(out_dir, 'family_tagged.json'), 'w', encoding='utf-8'))
         ciclos.update(CICLO_RE.findall(h))
         time.sleep(DELAY)
     for c in sorted(ciclos):

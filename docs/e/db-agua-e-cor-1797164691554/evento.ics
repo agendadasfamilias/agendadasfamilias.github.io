@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:db-agua-e-cor-1797164691554@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Água e Cor
+LOCATION:doBarro\, R. da Alegria\, 246
+DESCRIPTION:Nesta oficina exploramos a água como principal ferramenta de 
+ criação\, num processo mais sensorial e contemplativo. Utilizando aquar
+ ela ou tinta da China diluída\, vais trabalhar com a técnica de molhado
+  sobre molhado\, deixando que a tinta se espalhe livremente sobre áreas 
+ preparadas com água. O foco está nas manchas\, nas fusões inesperadas 
+ e na aceitação do acaso como parte do processo criativo\, sem necessida
+ de de controlar o resultado final. A oficina tem a duração de cerca de 
+ duas horas e não requer experiência prévia.\n\nhttps://danieltsantos.g
+ ithub.io/agenda-familias-porto/e/db-agua-e-cor-1797164691554/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/db-agua-e-cor-
+ 1797164691554/
+END:VEVENT
+END:VCALENDAR

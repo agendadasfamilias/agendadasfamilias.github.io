@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:concerto-ano-novo-2027@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270101T160000
+DTEND;TZID=Europe/Lisbon:20270101T173000
+SUMMARY:Banda Sinfónica Portuguesa
+LOCATION:Avenida dos Aliados\, Avenida dos Aliados
+DESCRIPTION:Aliados recebem concertos de Calema e da Banda Sinfónica Port
+ uguesa As celebrações não terminam na noite de 31 de dezembro. A progr
+ amação prolonga-se pelos dias 1 e 2 de janeiro\, com mais dois espetác
+ ulos de entrada livre. Na tarde do primeiro dia do ano\, às 16 horas\, a
+  Banda Sinfónica Portuguesa apresenta o já habitual Concerto de Ano Nov
+ o. A atuação propõe uma viagem musical à volta do mundo\, com alguns 
+ dos clássicos associados a esta época festiva e sonoridades que dão as
+  boas-vindas a 2027. As festividades continuam ainda a 2 de janeiro\, às
+  18h00\, com um concerto especial dos Calema . A…\n\nhttps://danieltsan
+ tos.github.io/agenda-familias-porto/e/concerto-ano-novo-2027/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/concerto-ano-n
+ ovo-2027/
+END:VEVENT
+END:VCALENDAR

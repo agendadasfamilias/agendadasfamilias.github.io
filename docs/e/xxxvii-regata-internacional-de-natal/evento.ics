@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:xxxvii-regata-internacional-de-natal@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270109T113000
+DTEND;TZID=Europe/Lisbon:20270109T130000
+SUMMARY:XXXVII Regata Internacional de Natal
+LOCATION:Ribeiras de Porto e Gaia
+DESCRIPTION:Integrada nas comemorações dos 150 anos do Clube Fluvial Por
+ tuense\, a XXXVII Regata Internacional de Natal realiza-se no dia 9 de ja
+ neiro de 2027\, no Rio Douro\, entre a Afurada (Baía de São Paio\, em C
+ anidelo) e a Ponte Luís I. Organizada pela Associação de Remo do Norte
+ \, sob a égide da Federação Portuguesa de Remo\, esta competição re
+ úne atletas dos escalões Absolutos e Juniores\, em diferentes categoria
+ s de embarcações\, incluindo equipas mistas e clubes estrangeiros. Com 
+ um percurso de aproximadamente 4.500 metros\, em águas livres\, a prova 
+ terá a partida na Afurada e a chegada junto à ponte…\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/xxxvii-regata-internacional-de
+ -natal/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/xxxvii-regata-
+ internacional-de-natal/
+END:VEVENT
+END:VCALENDAR

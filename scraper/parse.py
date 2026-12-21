@@ -10,6 +10,11 @@ def txt(e):
     return e.get_text(' ', strip=True) if e else ''
 
 
+try:
+    TAGGED = set(json.load(open(sys.argv[1] + '/family_tagged.json', encoding='utf-8')))
+except (OSError, ValueError):
+    TAGGED = set()
+
 out = []
 for f in sorted(glob.glob(sys.argv[1] + '/evento_*.html')):
     h = open(f, encoding='utf-8').read()
@@ -39,6 +44,8 @@ for f in sorted(glob.glob(sys.argv[1] + '/evento_*.html')):
     ev['more'] = mi.get('href', '') if mi else ''
     te = [txt(x) for x in s.find_all(attrs={'data-bl-name': 'Title E1'})]
     ev['section'] = next((t.replace('Da secção', '').strip() for t in te if t.startswith('Da secção')), '')
+    # Events of other sections tagged «Famílias» by the Agenda Porto (list written by fetch.py).
+    ev['family'] = f.split('/')[-1][:-5].replace('_', '/') in TAGGED
     ev['img'] = og('image')
     out.append(ev)
 

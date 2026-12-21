@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2712-entre-o-sol-e-a-lua@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261227T150000
+DTEND;TZID=Europe/Lisbon:20261227T163000
+SUMMARY:Entre o Sol e a Lua
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:Entre o sol e a lua vive uma casa... Ali viveu desde sempre e\
+ , desde sempre\, deu colo a gerações e gerações\, com o seu lago\, de
+  mãos dadas. Os seus olhos - os olhos da casa - viram a vida acontecer d
+ ebaixo do sol e debaixo da lua. O sol traz o calor dos longos dias... E a
+  lua\, a magia - essa magia semelhante à de um lago banhado pela sua luz
+  Duração: 60 minutos Faixa Etária: M/3 A programação de Natal do Por
+ to conta com uma Sala de Regulação Sensorial\, destinada a pessoas neur
+ odivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espa
+ ço de brincadeira para crianças de diferentes…\n\nhttps://danieltsant
+ os.github.io/agenda-familias-porto/e/2712-entre-o-sol-e-a-lua/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2712-entre-o-s
+ ol-e-a-lua/
+END:VEVENT
+END:VCALENDAR

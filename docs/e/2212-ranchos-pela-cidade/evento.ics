@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2212-ranchos-pela-cidade@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261222T183000
+DTEND;TZID=Europe/Lisbon:20261222T200000
+SUMMARY:Ranchos pela Cidade
+LOCATION:Praça de Mouzinho de Albuquerque
+DESCRIPTION:No dia 22 de dezembro\, o Rancho Folclórico de Lordelo do Our
+ o junta-se à programação de Natal da cidade do Porto.\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/2212-ranchos-pela-cidade/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2212-ranchos-p
+ ela-cidade/
+END:VEVENT
+END:VCALENDAR

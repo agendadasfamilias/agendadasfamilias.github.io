@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:festa-fim-de-ano-a-lo-cubano@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261227T170000
+DTEND;TZID=Europe/Lisbon:20261227T183000
+SUMMARY:Festa de Fim de Ano A lo Cubano
+LOCATION:Porto com Salsa\, Av. da Boavista\, 267\, piso -1 (cave)\, loja 1
+ 6
+DESCRIPTION:FIM DE ANO A LO CUBANO! Vamos terminar o ano com muita música
+ \, alegria\, ritmo e sabor cubano! LOS CUBANITOS estão à vossa espera p
+ ara uma tarde de muita animação\, boa música e ambiente latino! Mais i
+ nformações: 968 849 127\n\nhttps://danieltsantos.github.io/agenda-famil
+ ias-porto/e/festa-fim-de-ano-a-lo-cubano/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/festa-fim-de-a
+ no-a-lo-cubano/
+END:VEVENT
+END:VCALENDAR

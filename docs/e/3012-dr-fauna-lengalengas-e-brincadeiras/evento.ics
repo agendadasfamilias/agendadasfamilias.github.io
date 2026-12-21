@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:3012-dr-fauna-lengalengas-e-brincadeiras@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20261230T150000
+DTEND;TZID=Europe/Lisbon:20261230T163000
+SUMMARY:Dr. Fauna - Lengalengas e Brincadeiras
+LOCATION:Largo do Amor de Perdição
+DESCRIPTION:É um projecto de música (e não só!) de Paulo Coelho DE Cas
+ tro (o do “Do Lixo se Faz Música”)\, que se destina aos mais pequeno
+ s com um “piscar de olhos” aos pais porque com eles ainda é mais div
+ ertido! Assenta num concerto recheado de canções com lengalengas e orig
+ inais de temas diversos\, onde se apela à criatividade e à interacção
+  em família\, explorando brinquedos e instrumentos inventados\, desperta
+ ndo talentos e muitos\, muitos sorrisos… Duração: 60 minutos Faixa Et
+ ária: Famílias (concerto para estar em família) + 3 anos A programaç
+ ão de Natal do Porto conta com uma Sala de Regulação…\n\nhttps://dan
+ ieltsantos.github.io/agenda-familias-porto/e/3012-dr-fauna-lengalengas-e-
+ brincadeiras/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/3012-dr-fauna-
+ lengalengas-e-brincadeiras/
+END:VEVENT
+END:VCALENDAR

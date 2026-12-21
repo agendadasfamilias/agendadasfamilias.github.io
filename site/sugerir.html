@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugerir evento · Agenda das famílias</title>
+<meta name="description" content="Conhece um programa para miúdos que não está na agenda? Conte-nos.">
+<meta name="theme-color" content="#141414">
+<style>
+@font-face{font-family:Bricolage;src:url(../fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Shoulders;src:url(../fonts/bigshoulders.woff2) format('woff2');font-weight:700 900;font-display:swap}
+@font-face{font-family:Instrument;src:url(../fonts/instrument.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Instrument;src:url(../fonts/instrument-italic.woff2) format('woff2');font-style:italic;font-display:swap}
+:root{color-scheme:light;--strip:clamp(44px,8.3vw,72px);
+--paper:#f3ece0;--white:#fffbf4;--ink:#141414;--soft:#55504a;--red:#e8402f;--yellow:#fcd431;--mint:#a9dcc6;--blue:#2f63d8;--ring:#2f63d8;
+--display:Shoulders,Impact,'Arial Narrow',sans-serif;--serif:Instrument,Georgia,serif;--body:Bricolage,system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.strip{display:block;width:100%;height:var(--strip);object-fit:cover;object-position:left}
+.topstrip{position:sticky;top:0;z-index:40;background:var(--ink)}
+.wrap{max-width:760px;margin:0 auto;padding-inline:max(16px,4vw)}
+.top{background:var(--ink)}
+.top .wrap{display:flex;align-items:center;min-height:64px}
+.top a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--paper);text-decoration:none;font-weight:700;font-size:15px}
+main{padding-block:28px 44px}
+h1{font:400 clamp(40px,11vw,64px)/.98 var(--serif);margin:0;letter-spacing:-.01em}
+.lead{margin:12px 0 26px;font:italic 400 22px/1.25 var(--serif);color:var(--soft)}
+.f{display:block;margin:0 0 20px}
+.f > span{display:block;font:800 14px/1.2 var(--body);text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px}
+.f > span b{color:var(--red)}
+.f small{display:block;font-size:15px;color:var(--soft);margin:-2px 0 8px}
+.f input,.f textarea{display:block;width:100%;min-height:56px;padding:12px 22px;border:3px solid var(--ink);border-radius:999px;background:var(--white);font-size:17px}
+.f textarea{border-radius:24px;min-height:120px;resize:vertical}
+.f input::placeholder,.f textarea::placeholder{color:#8a847b}
+.f input[aria-invalid=true]{border-color:var(--red)}
+.err{color:var(--red);font-weight:700;font-size:15px;margin:8px 0 0 22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;padding:8px 18px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--yellow);font-weight:750;font-size:17px;cursor:pointer;text-decoration:none}
+.btn svg{width:20px;height:20px}
+.note{font-size:15px;color:var(--soft);margin:14px 0 0}
+.done{background:var(--mint);border-radius:24px;padding:22px 24px;margin:0 0 20px}
+.done h2{font:900 28px/1 var(--display);text-transform:uppercase;margin:0 0 8px}
+.done p{margin:0 0 12px}
+.done .btn{background:transparent;color:var(--ink)}
+footer{background:var(--ink);color:var(--paper);font-size:14px}
+footer .wrap{padding-block:24px 44px}
+</style>
+</head>
+<body>
+<div class="topstrip"><img class="strip" src="../shapes/faixa.svg" alt=""></div>
+<div class="top"><div class="wrap"><a href="../" id="back">← Agenda</a></div></div>
+<div class="wrap"><main>
+<h1>Sugerir evento</h1>
+<p class="lead">Conhece um programa para miúdos que não está na agenda? Conte-nos.</p>
+
+<div class="done" id="done" hidden tabindex="-1">
+<h2>Obrigado!</h2>
+<p id="done-text"></p>
+<a class="btn" href="../">Voltar à agenda</a>
+</div>
+
+<form id="form" novalidate>
+<label class="f"><span>Nome do evento <b aria-hidden="true">*</b></span><input name="titulo" required autocomplete="off" placeholder="ex. Hora do conto de Natal"></label>
+<label class="f"><span>Link com a informação <b aria-hidden="true">*</b></span><small>Página do organizador, do bilhete ou da publicação onde viu o evento.</small><input name="link" type="url" inputmode="url" required autocomplete="off" placeholder="https://…"></label>
+<label class="f"><span>Dia e hora</span><input name="quando" autocomplete="off" placeholder="ex. sábado 10 de janeiro, 11h"></label>
+<label class="f"><span>Onde</span><input name="onde" autocomplete="off" placeholder="ex. Biblioteca Almeida Garrett, Porto"></label>
+<label class="f"><span>Idades e preço</span><small>Se souber.</small><input name="idade" autocomplete="off" placeholder="ex. a partir dos 4 anos, gratuito"></label>
+<label class="f"><span>Mais alguma coisa?</span><textarea name="notas"></textarea></label>
+<button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12l16-8-6 16-3-7z"/></svg>Enviar sugestão</button>
+<p class="note">Vemos todas as sugestões antes de as pôr na agenda.</p>
+</form>
+</main></div>
+<footer><img class="strip" src="../shapes/faixa.svg" alt=""><div class="wrap"><p>Agenda das famílias</p></div></footer>
+<script>
+// Where suggestions go. Set SEND_TO to a form service address to receive them without leaving the site;
+// while it is empty, the form opens a GitHub issue already filled in (needs a GitHub account).
+const SEND_TO = '';
+const ISSUE = 'https://github.com/danieltsantos/agenda-familias-porto/issues/new?template=sugerir-evento.yml';
+const form = document.getElementById('form');
+form.addEventListener('submit', async ev => {
+  ev.preventDefault();
+  form.querySelectorAll('.err').forEach(x => x.remove());
+  let bad = null;
+  for (const el of form.querySelectorAll('[required]')) {
+    let v = el.value.trim();
+    if (el.type === 'url' && v && !/^https?:\/\//i.test(v)) { v = 'https://' + v; el.value = v; }
+    const ok = v && el.checkValidity();
+    el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+    if (!ok) {
+      const p = document.createElement('p'); p.className = 'err'; p.id = 'e-' + el.name;
+      p.textContent = v ? 'Este link não parece válido.' : 'Falta preencher.';
+      el.setAttribute('aria-describedby', p.id); el.after(p); bad = bad || el;
+    }
+  }
+  if (bad) { bad.focus(); return; }
+  const d = Object.fromEntries(new FormData(form));
+  if (SEND_TO) {
+    try {
+      const r = await fetch(SEND_TO, {method: 'POST', headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}, body: JSON.stringify(d)});
+      if (!r.ok) throw 0;
+      finish('Recebemos a sua sugestão. Se for para famílias, entra na agenda depois de confirmarmos os dados.');
+    } catch (e) { alert('Não foi possível enviar. Tente de novo daqui a pouco.'); }
+    return;
+  }
+  const u = new URL(ISSUE);
+  u.searchParams.set('title', 'Sugestão: ' + d.titulo);
+  for (const [k, v] of Object.entries(d)) if (v.trim()) u.searchParams.set(k, v.trim());
+  window.open(u, '_blank', 'noopener');
+  finish('Abrimos o GitHub noutra janela com a sugestão já preenchida. Só falta carregar em «Create».');
+});
+function finish(msg) {
+  document.getElementById('done-text').textContent = msg;
+  form.hidden = true;
+  const box = document.getElementById('done'); box.hidden = false; box.focus();
+}
+document.getElementById('back').addEventListener('click', ev => {
+  try { if (document.referrer && new URL(document.referrer).pathname === new URL('../', location).pathname) { ev.preventDefault(); history.back(); } } catch (err) {}
+});
+</script>
+</body>
+</html>

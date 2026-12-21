@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:db-nerikomi-1796911625137@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270129
+SUMMARY:Nerikomi
+LOCATION:doBarro\, R. da Alegria\, 246
+DESCRIPTION:Nesta oficina mergulhamos na técnica japonesa de Nerikomi\, o
+ nde o barro é tingido e combinado em camadas para criar padrões diretam
+ ente no material. Ao longo da sessão\, vais dominar a preparação de ba
+ rro colorido com óxidos e aprender a estruturar padrões únicos\, com c
+ omposições gráficas e orgânicas. Depois\, transformamos esses padrõe
+ s em peças como pequenos pratos\, chávenas ou objetos decorativos. Cada
+  peça nasce do processo\, tornando-se única e irrepetível. A oficina t
+ em a duração de 3 horas e é ideal para quem tem curiosidade por cor\, 
+ padrão e experimentação. Não é necessária experiência…\n\nhttps:
+ //danieltsantos.github.io/agenda-familias-porto/e/db-nerikomi-17969116251
+ 37/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/db-nerikomi-17
+ 96911625137/
+END:VEVENT
+END:VCALENDAR

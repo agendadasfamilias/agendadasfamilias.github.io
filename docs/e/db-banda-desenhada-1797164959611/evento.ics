@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:db-banda-desenhada-1797164959611@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Banda Desenhada
+LOCATION:doBarro\, R. da Alegria\, 246
+DESCRIPTION:Nesta oficina vais criar personagens e desenvolver uma narrati
+ va visual de forma livre\, explorando a banda desenhada como meio de expr
+ essão. A partir de exercícios simples\, cada participante constrói a s
+ ua própria história\, trabalhando desenho\, sequência e ritmo de image
+ ns. O foco está na imaginação\, no gesto e no prazer de contar histór
+ ias através do desenho\, sem regras rígidas nem formatos fechados. A se
+ ssão tem a duração de cerca de duas horas e é pensada para quem quer 
+ experimentar a narrativa gráfica de forma leve e acessível\, independen
+ temente da experiência prévia.\n\nhttps://danieltsantos.github.io/agend
+ a-familias-porto/e/db-banda-desenhada-1797164959611/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/db-banda-desen
+ hada-1797164959611/
+END:VEVENT
+END:VCALENDAR

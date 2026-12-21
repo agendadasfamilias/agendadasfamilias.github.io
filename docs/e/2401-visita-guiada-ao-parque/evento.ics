@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:2401-visita-guiada-ao-parque@agenda-familias-porto
+DTSTAMP:20261221T084048Z
+DTSTART;TZID=Europe/Lisbon:20270124T150000
+DTEND;TZID=Europe/Lisbon:20270124T163000
+SUMMARY:Visita guiada ao Parque
+LOCATION:Parque de Serralves\, Rua Bartolomeu Velho\, 14
+DESCRIPTION:Uma oportunidade única para conhecer e contemplar o patrimón
+ io natural e paisagístico de alguns espaços singulares do Parque\, tais
+  como: Roseiral\; Parterres\; Arboreto séc. XIX\; Lago\; Mata\; Prado\; 
+ Charcos\; Jardim das Aromáticas\; Jardim Maria Nordman\; Horta\; Estufa.
+ \n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/2401-visita-g
+ uiada-ao-parque/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/2401-visita-gu
+ iada-ao-parque/
+END:VEVENT
+END:VCALENDAR
