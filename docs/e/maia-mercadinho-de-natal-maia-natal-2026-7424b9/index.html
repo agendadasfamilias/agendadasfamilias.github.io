@@ -34,11 +34,11 @@ body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--body)
 a{color:inherit}
 button,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--ring);outline-offset:2px}
-.strip{display:block;width:100%;height:auto;aspect-ratio:12/1;object-fit:cover;object-position:left}
+/* Same strip everywhere: square tiles, cropped on the right */
+.strip{display:block;width:100%;height:clamp(34px,8.3vw,72px);object-fit:cover;object-position:left}
 body{font-size:17px;line-height:1.55}
 .wrap{max-width:760px;margin:0 auto;padding-inline:max(16px,4vw)}
 .top{background:var(--ink)}
-.top .strip{height:clamp(30px,8.3vw,60px)}
 .top .wrap{display:flex;align-items:center;min-height:64px}
 .top a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--paper);text-decoration:none;font-weight:700;font-size:15px}
 .hero{position:relative;margin-top:20px;border-radius:24px;overflow:hidden;background:var(--c);aspect-ratio:1200/630}
@@ -86,7 +86,6 @@ h2{font:900 34px/.95 var(--display);text-transform:uppercase;margin:36px 0 12px}
 .mini b{display:block;font:400 21px/1.05 var(--serif)}
 .mini small{font-size:14px;font-weight:500}
 .src-note{background:var(--ink);color:var(--paper);font-size:14px;margin-top:44px}
-.src-note .strip{height:36px}
 .src-note .wrap{padding-block:24px 44px}
 .src-note p{margin:0 0 8px}
 .src-note a{color:var(--yellow);font-weight:700}
