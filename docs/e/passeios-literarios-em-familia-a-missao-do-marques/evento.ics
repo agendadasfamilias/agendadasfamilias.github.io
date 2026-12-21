@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:passeios-literarios-em-familia-a-missao-do-marques@agenda-familias-por
  to
-DTSTAMP:20261221T090654Z
+DTSTAMP:20261221T090800Z
 DTSTART;TZID=Europe/Lisbon:20270130T153000
 DTEND;TZID=Europe/Lisbon:20270130T170000
 SUMMARY:A Missão do Marquês

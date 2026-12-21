@@ -23,6 +23,9 @@ button,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--ring);outline-offset:2px}
 .strip{display:block;width:100%;height:var(--strip);object-fit:cover;object-position:left}
 .topstrip{position:sticky;top:0;z-index:40;background:var(--ink)}
+.topstrip .go{position:absolute;left:0;top:0;width:var(--strip);height:var(--strip);display:grid;place-items:center;background:var(--paper);color:var(--ink);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
+.topstrip.on .go{visibility:visible;opacity:1}
+.topstrip .go svg{width:55%;height:55%}
 .wrap{max-width:760px;margin:0 auto;padding-inline:max(16px,4vw)}
 .top{background:var(--ink)}
 .top .wrap{display:flex;align-items:center;min-height:64px}
@@ -56,7 +59,7 @@ footer .wrap{padding-block:24px 44px}
 </style>
 </head>
 <body>
-<div class="topstrip"><img class="strip" src="../shapes/faixa.svg" alt=""></div>
+<div class="topstrip"><img class="strip" src="../shapes/faixa.svg" alt=""><a class="go" href="../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
 <div class="top"><div class="wrap"><a href="../" id="back">← Agenda</a></div></div>
 <div class="wrap"><main>
 <h1>Sugerir evento</h1>
@@ -139,7 +142,9 @@ function finish(msg) {
   form.hidden = true;
   const box = document.getElementById('done'); box.hidden = false; box.focus();
 }
-document.getElementById('back').addEventListener('click', ev => {
+const ts = document.querySelector('.topstrip');
+new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), {rootMargin: '-72px 0px 0px 0px'}).observe(document.querySelector('.top'));
+for (const a of [document.getElementById('back'), ts.querySelector('.go')]) a.addEventListener('click', ev => {
   try { if (document.referrer && new URL(document.referrer).pathname === new URL('../', location).pathname) { ev.preventDefault(); history.back(); } } catch (err) {}
 });
 </script>

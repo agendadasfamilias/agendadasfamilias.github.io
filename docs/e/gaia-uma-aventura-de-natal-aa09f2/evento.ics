@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:gaia-uma-aventura-de-natal-aa09f2@agenda-familias-porto
-DTSTAMP:20261221T090654Z
+DTSTAMP:20261221T090759Z
 DTSTART;TZID=Europe/Lisbon:20261227T163000
 DTEND;TZID=Europe/Lisbon:20261227T180000
 SUMMARY:Uma Aventura de Natal
