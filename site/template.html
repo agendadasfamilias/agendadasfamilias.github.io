@@ -111,7 +111,7 @@ button,input{font:inherit;color:inherit}
 .btn svg{width:18px;height:18px}
 .pill{flex:none;display:inline-flex;align-items:center;gap:2px;min-height:44px;padding:0 6px 0 14px;border-radius:999px;background:var(--yellow);border:2px solid var(--ink);font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
 .pill span{display:inline-grid;place-items:center;width:28px;height:28px;font-size:20px}
-.sugchip{flex:none;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:44px;padding:2px 16px;border-radius:999px;border:2px dashed var(--ink);background:transparent;cursor:pointer;line-height:1.15;text-align:left}
+.sugchip{position:relative;flex:none;display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:44px;padding:2px 16px;border-radius:999px;border:2px dashed var(--ink);background:transparent;cursor:pointer;line-height:1.15;text-align:left}
 .sugchip b{font-size:14px;font-weight:750}
 .sugchip small{font-size:12px;color:var(--soft);font-weight:500}
 .sugchip b::before{content:"+ ";color:var(--red)}
@@ -685,7 +685,7 @@ function render(){
     `<button type="button" class="pill" data-k="${k}" data-v="${esc(v)}" aria-label="Remover filtro ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join('');
   currentSugs = suggestions(st, textMatch(intent.rest));
   document.getElementById('suggs').innerHTML = currentSugs.map((x, i) =>
-    `<button type="button" class="sugchip" data-sug="${i}" aria-label="${x.k === 'date' ? 'Ver datas' : 'Adicionar filtro'} ${esc(x.label)} — ${esc(x.reason)}"><b>${esc(x.label)}</b><small>${esc(x.reason)}</small></button>`).join('');
+    `<button type="button" class="sugchip" data-sug="${i}"><span class="vh">${x.k === 'date' ? 'Ver datas:' : 'Adicionar filtro:'} </span><b>${esc(x.label)}</b><small><span class="vh">, </span>${esc(x.reason)}</small></button>`).join('');
 
   const u = document.getElementById('understood');
   u.hidden = !intent.labels.length;
