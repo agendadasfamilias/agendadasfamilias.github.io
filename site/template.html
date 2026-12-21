@@ -18,7 +18,7 @@
 @font-face{font-family:Shoulders;src:url(fonts/bigshoulders.woff2) format('woff2');font-weight:700 900;font-display:swap}
 @font-face{font-family:Instrument;src:url(fonts/instrument.woff2) format('woff2');font-display:swap}
 @font-face{font-family:Instrument;src:url(fonts/instrument-italic.woff2) format('woff2');font-style:italic;font-display:swap}
-:root{color-scheme:light;--strip:clamp(34px,8.3vw,72px);
+:root{color-scheme:light;--strip:clamp(44px,8.3vw,72px);--mini:46px;--top:calc(var(--strip) + var(--mini));
 --paper:#f3ece0;--white:#fffbf4;--ink:#141414;--soft:#55504a;
 --red:#e8402f;--orange:#f47a2c;--yellow:#fcd431;--pink:#f3a6c8;--green:#11865c;--blue:#2f63d8;--lilac:#c5b3f4;--mint:#a9dcc6;--sky:#a8c8f0;--peach:#f7b58f;--sand:#e4d9c6;--lime:#d6e872;--aqua:#9ad8e0;
 --ring:#2f63d8;
@@ -38,6 +38,15 @@ button,input{font:inherit;color:inherit}
 .topstrip .go{position:absolute;left:0;top:0;width:var(--strip);height:var(--strip);display:grid;place-items:center;background:var(--paper);color:var(--ink);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
 .topstrip.on .go{visibility:visible;opacity:1}
 .topstrip .go svg{width:55%;height:55%}
+/* Compact filter line: replaces the date and filter rows once they have scrolled away. Tap = open filters. */
+.mini{position:absolute;left:0;right:0;top:100%;height:var(--mini);display:block;width:100%;padding:0;border:0;border-bottom:2px solid var(--ink);background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
+.topstrip.on .mini{visibility:visible;opacity:1}
+.mini .wrap{height:100%;display:flex;align-items:center;gap:10px}
+.mini .sum{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left;font-size:15px;font-weight:750}
+.mini .sum small{font-size:14px;font-weight:550;color:var(--soft);margin-left:6px}
+.mini .f{flex:none;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:2px solid var(--ink);border-radius:999px;font-size:14px;font-weight:650}
+.mini .f svg{width:16px;height:16px}
+.mini .n{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--red);color:#fff;font-size:12px;font-weight:800}
 .wrap{max-width:860px;margin:0 auto;padding-inline:max(16px,4vw)}
 
 /* Header */
@@ -84,8 +93,8 @@ button,input{font:inherit;color:inherit}
 .understood{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:14px;font-weight:600}
 .understood .btn{min-height:36px;font-size:14px;padding:0 12px}
 
-/* Sticky bar */
-.bar{position:sticky;top:var(--strip);z-index:20;background:color-mix(in srgb,var(--paper) 95%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+/* Date and filter bar (scrolls away; .mini takes its place) */
+.bar{position:relative;z-index:20;background:color-mix(in srgb,var(--paper) 95%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
 .bar .wrap{padding-block:10px;display:grid;gap:8px}
 .row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;align-items:center;padding:2px}
 .row::-webkit-scrollbar{display:none}
@@ -109,6 +118,9 @@ button,input{font:inherit;color:inherit}
 /* List */
 main .wrap{padding-bottom:56px}
 .dayhead{position:sticky;top:var(--top);z-index:10;background:var(--paper);margin:0;padding:20px 0 10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font:900 40px/.9 var(--display);text-transform:uppercase;border-bottom:2px solid var(--ink)}
+.dayhead.stuck{padding-top:8px;padding-bottom:8px;font-size:26px}
+.dayhead.stuck small{font-size:16px}
+.dayhead.stuck::before{width:14px;height:14px}
 .dayhead::before{content:"";align-self:center;width:22px;height:22px;border-radius:50%;background:var(--dot,var(--red))}
 section:nth-of-type(4n+2) .dayhead{--dot:var(--blue)}
 section:nth-of-type(4n+3) .dayhead{--dot:var(--yellow)}
@@ -195,7 +207,7 @@ dialog.sheet::backdrop{background:rgb(20 20 20/.6)}
 </style>
 </head>
 <body>
-<div class="topstrip"><img class="strip" src="shapes/faixa.svg" alt=""><a class="go" id="topstrip" href="./" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
+<div class="topstrip"><img class="strip" src="shapes/faixa.svg" alt=""><a class="go" id="topstrip" href="./" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a><button type="button" class="mini" id="mini" aria-haspopup="dialog"><span class="wrap"><span class="sum" id="mini-sum"></span><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros<span class="n" id="mini-n" hidden></span></span></span></button></div>
 <header class="brand">
 <div class="wrap">
 <div class="wm">
@@ -690,6 +702,10 @@ function render(){
   }
   document.getElementById('count').textContent = isSaved ? `${total(r)} guardados`
     : `${main.length} ${main.length === 1 ? 'evento' : 'eventos'}${unk.length ? ` (+${unk.length} sem idade indicada)` : ''}${s.from || s.preset !== 'all' ? ' · ' + rangeLabel(...rangeOf(s)) : ''}`;
+  const nm = document.getElementById('mini-n'); nm.hidden = !pills.length; nm.textContent = pills.length;
+  const q = document.getElementById('q').value.trim();
+  document.getElementById('mini-sum').innerHTML = esc([custom || (PRESETS.find(p => p[0] === st.preset) || PRESETS[0])[1], ...pills.map(p => p[2]), ...(q ? [`«${q}»`] : [])].join(' · '))
+    + `<small>${isSaved ? total(r) + ' guardados' : main.length + (main.length === 1 ? ' evento' : ' eventos')}</small>`;
   persist();
 }
 
@@ -891,7 +907,7 @@ document.addEventListener('click', ev => {
   if (!t || sheet.contains(t) || cal.contains(t)) return;
   if (t.dataset.preset){ st.preset = t.dataset.preset; st.from = ''; st.to = ''; }
   else if (t.id === 'open-cal'){ openCal(); return; }
-  else if (t.id === 'open-filters'){ openSheet(); return; }
+  else if (t.id === 'open-filters' || t.id === 'mini'){ openSheet(); return; }
   else if (t.dataset.sug){ const x = currentSugs[+t.dataset.sug]; const before = st; st = withSug(st, x); if (x.k !== 'date') remember(before, st); }
   else if (t.id === 'apply-intent'){ applyIntent(); return; }
   else if (t.classList.contains('pill')){ const k = t.dataset.k, v = t.dataset.v; if (Array.isArray(st[k])) st[k] = st[k].filter(x => x !== v); else st[k] = ''; }
@@ -914,17 +930,28 @@ document.addEventListener('click', ev => {
 addEventListener('hashchange', () => { render(); scrollTo({top:0}); });
 
 const bar = document.getElementById('bar');
-const ro = new ResizeObserver(() => document.documentElement.style.setProperty('--top', `calc(var(--strip) + ${bar.offsetHeight}px)`));
+// A day title stuck under the compact line gets smaller; its margin keeps the page from jumping.
+let dhTick = 0;
+const dayheads = () => {
+  dhTick = 0;
+  const top = document.querySelector('.topstrip').offsetHeight + document.querySelector('.mini').offsetHeight + 1;
+  for (const h of document.querySelectorAll('#list > section > .dayhead')) {
+    const stuck = scrollY > 0 && h.getBoundingClientRect().top <= top;
+    if (stuck === h.classList.contains('stuck')) continue;
+    if (stuck) { const before = h.offsetHeight; h.classList.add('stuck'); h.style.marginBottom = (before - h.offsetHeight) + 'px'; }
+    else { h.classList.remove('stuck'); h.style.marginBottom = ''; }
+  }
+};
+addEventListener('scroll', () => { if (!dhTick) dhTick = requestAnimationFrame(dayheads); }, {passive: true});
 // The strip's arrow tile shows only once the page has scrolled past the top block.
 (() => {
-  const ts = document.querySelector('.topstrip'), mark = document.querySelector('header.brand');
-  new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), {rootMargin: '-72px 0px 0px 0px'}).observe(mark);
+  const ts = document.querySelector('.topstrip'), mark = document.getElementById('bar');
+  new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), {rootMargin: `-${ts.offsetHeight + 46}px 0px 0px 0px`}).observe(mark);
 })();
 document.getElementById('topstrip').addEventListener('click', ev => {
   ev.preventDefault();
   if (location.hash) location.hash = ''; else scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
 });
-ro.observe(bar);
 
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 function keepY(){ try { sessionStorage.setItem('afp-y', String(scrollY)); sessionStorage.setItem('afp-q', q.value); } catch (e) {} }
