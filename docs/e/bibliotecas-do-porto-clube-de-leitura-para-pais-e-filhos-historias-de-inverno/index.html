@@ -44,7 +44,10 @@ body{font-size:17px;line-height:1.55}
 main{padding-block:20px 0}
 .ended{display:none;background:var(--ink);color:var(--yellow);font-weight:700;padding:12px 16px;border-radius:16px;margin:0 0 14px}
 .ended.on{display:block}
-.rel{display:inline-flex;align-items:center;gap:8px;font:900 22px/1 var(--display);text-transform:uppercase;margin:0 0 10px}
+.head{display:flex;align-items:center;gap:14px;margin:0 0 16px}
+.ktile{width:64px;height:64px;border-radius:14px;flex:none}
+.kind{margin:0;font:800 14px/1.2 var(--body);text-transform:uppercase;letter-spacing:.06em}
+.rel{display:flex;align-items:center;gap:8px;font:900 22px/1 var(--display);text-transform:uppercase;margin:6px 0 0}
 .rel::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--red)}
 .rel:empty{display:none}
 h1{font:400 clamp(40px,11vw,64px)/.98 var(--serif);margin:0;letter-spacing:-.01em}
@@ -93,10 +96,10 @@ h2{font:900 34px/.95 var(--display);text-transform:uppercase;margin:36px 0 12px}
 
 <main>
 <p class="ended" id="ended">Este evento já terminou.</p>
-<p class="rel" id="rel" data-start="2027-01-30" data-end="2027-01-30"></p>
+<div class="head"><img class="ktile" src="../../shapes/historias.svg" alt=""><div><p class="kind">Histórias</p><p class="rel" id="rel" data-start="2027-01-30" data-end="2027-01-30"></p></div></div>
 <h1>Frio e Aconchego: Histórias de Inverno</h1>
 <!--if SUB--><p class="sub">Clube de Leitura para Pais e Filhos com Helena Vieira e Verónica Magalhães</p><!--/if-->
-<div class="badges"><span class="badge free">Grátis</span><span class="badge ">4–6 anos</span><span class="badge est">≈ Interior</span><span class="badge warn">Inscrição</span><span class="badge ">Histórias</span></div>
+<div class="badges"><span class="badge free">Grátis</span><span class="badge ">4–6 anos</span><span class="badge est">≈ Interior</span><span class="badge warn">Inscrição</span></div>
 
 <dl class="facts">
 <div><dt>Quando</dt><dd>sábado, 30 de janeiro · 15:30</dd></div>

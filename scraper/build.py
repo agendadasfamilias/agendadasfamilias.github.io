@@ -92,7 +92,6 @@ def tags(e):
         out.append(('est', '≈ ' + e['sp']))
     if e.get('ins'):
         out.append(('warn', 'Inscrição'))
-    out += [('', k) for k in e.get('k', []) if k != 'Outro']
     return ''.join(f'<span class="badge {c}">{esc(t)}</span>' for c, t in out)
 
 
@@ -145,6 +144,18 @@ COLORS = {'Palco': 'pink', 'Oficina': 'yellow', 'Histórias': 'lilac', 'Cinema':
           'Ar livre e desporto': 'mint', 'Feira e festa': 'lime', 'Férias escolares': 'aqua'}
 
 
+TILES = {'Palco': 'palco', 'Oficina': 'oficina', 'Histórias': 'historias', 'Cinema': 'cinema', 'Exposição e visita': 'expo',
+         'Ar livre e desporto': 'arlivre', 'Feira e festa': 'festa', 'Férias escolares': 'ferias'}
+
+
+def tile(e):
+    return next((TILES[k] for k in e.get('k', []) if k in TILES), 'outro')
+
+
+def kinds(e):
+    return ' · '.join(k for k in e.get('k', []) if k != 'Outro') or 'Outro'
+
+
 def color(e):
     return next((COLORS[k] for k in e.get('k', []) if k in COLORS), 'sand')
 
@@ -166,7 +177,7 @@ def event_page(tpl, e, upcoming):
         'SHARE_TEXT': esc(share_text),
         'START': esc(day(e['s']).isoformat()), 'ID': esc(e['id']),
         'PRICE': esc('Gratuito' if e.get('p') == 0 else (e.get('pl') or 'Por confirmar')),
-        'EXTRA': extra_rows(e), 'SRCNAME': esc(e.get('src') or 'Agenda Porto'), 'CC': esc(e.get('cc') or 'Porto'), 'RELATED': related(e, upcoming), 'COLOR': color(e),
+        'EXTRA': extra_rows(e), 'SRCNAME': esc(e.get('src') or 'Agenda Porto'), 'CC': esc(e.get('cc') or 'Porto'), 'RELATED': related(e, upcoming), 'COLOR': color(e), 'TILE': tile(e), 'KINDS': esc(kinds(e)),
     }
     out = tpl
     for k, v in rep.items():
