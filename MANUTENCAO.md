@@ -12,7 +12,7 @@ Para eventos que nenhuma fonte publica (festivais com site próprio, por exemplo
 
 Campos obrigatórios: `titulo`, `data` (AAAA-MM-DD), `local`, `link`. Opcionais: `data_fim`, `hora` (HH:MM), `morada`, `concelho` (por omissão Porto), `preco` (ex. "Gratuito", "5 €"), `idade` (ex. "a partir dos 3 anos"), `tipo` (Palco, Oficina, Histórias, Cinema, Exposição, Feira, Festa…), `descricao`, `fonte` (nome da página do link), `imagem`.
 
-Se um evento tiver um erro, só esse fica de fora; os outros entram. A mensagem aparece em Actions → Atualizar agenda. Eventos que já passaram podem ficar no ficheiro: saem da agenda sozinhos. O botão «Sugerir evento» abre um formulário no site (`site/sugerir.html`). Por agora, ao enviar, abre um Issue no GitHub já preenchido.
+Se um evento tiver um erro, só esse fica de fora; os outros entram. A mensagem aparece em Actions → Atualizar agenda. Eventos que já passaram podem ficar no ficheiro: saem da agenda sozinhos. O botão «Sugerir evento» abre um formulário no site (`site/sugerir.html`). As sugestões chegam por email (serviço FormSubmit; o código em `SEND_TO` substitui o endereço de email, que não aparece no site). Se `SEND_TO` ficar vazio, o formulário volta a abrir um Issue no GitHub.
 
 ## Se alguma coisa falhar
 
