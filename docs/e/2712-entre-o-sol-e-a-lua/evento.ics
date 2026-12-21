@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2712-entre-o-sol-e-a-lua@agenda-familias-porto
-DTSTAMP:20261221T100901Z
+DTSTAMP:20261221T123615Z
 DTSTART;TZID=Europe/Lisbon:20261227T150000
 DTEND;TZID=Europe/Lisbon:20261227T163000
 SUMMARY:Entre o Sol e a Lua
-LOCATION:Largo do Amor de Perdição
+LOCATION:Largo Amor de Perdição
 DESCRIPTION:Entre o sol e a lua vive uma casa... Ali viveu desde sempre e\
  , desde sempre\, deu colo a gerações e gerações\, com o seu lago\, de
   mãos dadas. Os seus olhos - os olhos da casa - viram a vida acontecer d

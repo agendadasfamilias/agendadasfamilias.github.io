@@ -2312,6 +2312,42 @@
 "f": "2026-12-21"
 },
 {
+"t": "Caça às bolas de Natal",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
+"m": "",
+"s": "2026-12-16T12:00:00Z",
+"e": "2026-12-24T12:00:00Z",
+"h": "",
+"v": "Museu Neonia",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "Todas as idades",
+"p": 0.0,
+"pl": "0€ a 24€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Idade: Todos os públicos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-caca-as-bolas-de-natal-1e4023",
+"src": "revista Estrelas & Ouriços",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
 "t": "Hora do Conto",
 "st": "Bibliotecas Municipais do Porto",
 "u": "https://www.agenda-porto.pt/evento/1612-hora-do-conto/",
@@ -3021,6 +3057,40 @@
 "f": "2026-12-21"
 },
 {
+"t": "Rapunzel - O Musical no Gelo",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-espetaculos-para-ver-no-mes-do-natal/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2027-01-10T12:00:00Z",
+"h": "",
+"v": "MAR Shopping Matosinhos",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": 15.0,
+"pl": "15€ a 59€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-rapunzel-o-musical-no-gelo-7380cf",
+"src": "revista Estrelas & Ouriços",
+"cc": "Matosinhos",
+"f": "2026-12-21"
+},
+{
 "t": "O Dia Mais Curto: Amiguinhos",
 "st": "",
 "u": "https://odiamaiscurto.curtas.pt/",
@@ -3621,6 +3691,41 @@
 "f": "2026-12-21"
 },
 {
+"t": "Torre dos Clérigos",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/coisas-para-fazer-com-as-criancas-no-feriado/",
+"m": "",
+"s": "2026-12-25T12:00:00Z",
+"e": "2026-12-25T12:00:00Z",
+"h": "",
+"v": "Torre dos Clérigos",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 0.0,
+"pl": "0€ (até aos 10 anos), 8€ (geral)",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-torre-dos-clerigos-9a5b6c",
+"src": "revista Estrelas & Ouriços",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
 "t": "Criança de Ferro, de Louis Clichy",
 "st": "Animação",
 "u": "https://www.agenda-porto.pt/evento/crianca-de-ferro/",
@@ -3664,7 +3769,7 @@
 "s": "2026-12-26T11:00:00Z",
 "e": "2026-12-26T16:04:41Z",
 "h": "11:00",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "Campo dos Mártires da Pátria, 2117",
 "ag": [
 "3-6",
@@ -3693,7 +3798,7 @@
 },
 {
 "t": "Marionetas de Sombra",
-"st": "PAZ – Performing Arts Zone",
+"st": "Oficina com PAZ – Performing Arts Zone",
 "u": "https://www.agenda-porto.pt/evento/2612-marionetas-da-sombra/",
 "m": "",
 "s": "2026-12-26T11:00:00Z",
@@ -3728,7 +3833,7 @@
 },
 {
 "t": "Oficina de Brinquedos Sonoros",
-"st": "Sábados em Família",
+"st": "Sábados em Família, com Zuca Truca",
 "u": "https://www.agenda-porto.pt/evento/oficina-de-brinquedos-sonoros/",
 "m": "https://mercadobolhao.pt/eventos/1018-sabados-em-familia-oficina-de-brinquedos-sonoros/",
 "s": "2026-12-26T11:00:00Z",
@@ -3839,7 +3944,7 @@
 "s": "2026-12-26T17:00:00Z",
 "e": "2026-12-26T16:06:15Z",
 "h": "17:00",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "",
 "ag": [
 "3-6",
@@ -3974,13 +4079,13 @@
 },
 {
 "t": "OP. 0_ORUKAMI",
-"st": "Garibambi",
+"st": "Espetáculo infantil com Garibambi",
 "u": "https://www.agenda-porto.pt/evento/2712-op-0/orukami/",
 "m": "",
 "s": "2026-12-27T11:00:00Z",
 "e": "2026-12-27T16:08:40Z",
 "h": "11:00",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "",
 "ag": [
 "0-3",
@@ -4002,7 +4107,7 @@
 "ins": false,
 "dur": "60 min",
 "cap": null,
-"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1795090649171-banner-ap-evento-boas-festas.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
+"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/foto-garibambi.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
 "id": "orukami",
 "src": "Agenda Porto",
 "cc": "Porto",
@@ -4080,13 +4185,13 @@
 },
 {
 "t": "Entre o Sol e a Lua",
-"st": "Academia de Artes do palco",
+"st": "Academia de Artes do Palco",
 "u": "https://www.agenda-porto.pt/evento/2712-entre-o-sol-e-a-lua/",
 "m": "",
 "s": "2026-12-27T15:00:00Z",
 "e": "2026-12-27T16:11:16Z",
 "h": "15:00",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "",
 "ag": [
 "3-6",
@@ -4107,7 +4212,7 @@
 "ins": false,
 "dur": "60 min",
 "cap": null,
-"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1795090649171-banner-ap-evento-boas-festas.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
+"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1796384622174-tenda-natal-perdicao.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
 "id": "2712-entre-o-sol-e-a-lua",
 "src": "Agenda Porto",
 "cc": "Porto",
@@ -4115,7 +4220,7 @@
 },
 {
 "t": "O Meu Vizinho Totoro, de Hayao Miyazaki",
-"st": "Cinema de animação",
+"st": "Sessões para Famílias",
 "u": "https://www.agenda-porto.pt/evento/o-meu-vizinho-totoro-play-1792593033622/",
 "m": "https://www.batalhacentrodecinema.pt/program/o-meu-vizinho-totoro-1784282153184/",
 "s": "2026-12-27T15:15:00Z",
@@ -4191,7 +4296,7 @@
 "s": "2026-12-27T18:00:00Z",
 "e": "2026-12-27T16:14:40Z",
 "h": "18:00",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "",
 "ag": [
 "3-6",
@@ -4212,7 +4317,7 @@
 "ins": false,
 "dur": "60 min",
 "cap": null,
-"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1795090649171-banner-ap-evento-boas-festas.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
+"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/vocare.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
 "id": "2712-cantar-o-natal-do-barroco-a-broadway",
 "src": "Agenda Porto",
 "cc": "Porto",
@@ -4255,14 +4360,14 @@
 "f": "2026-12-21"
 },
 {
-"t": "O meu pai é de plasticina",
-"st": "Takatum",
+"t": "O meu Pai é de Plasticina",
+"st": "Espetáculo participativo com Takatum",
 "u": "https://www.agenda-porto.pt/evento/2812-o-meu-pai-e-de-plasticina/",
 "m": "",
 "s": "2026-12-28T15:00:00Z",
 "e": "2026-12-28T16:17:37Z",
 "h": "15:00",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "",
 "ag": [
 "6-10",
@@ -4278,7 +4383,7 @@
 "k": [
 "Palco"
 ],
-"d": "Inspirado pelo livro \"My father is made of rubber”, este espetáculo leva o público a descobrir o ioga e a dança que estão presentes no nosso dia-a-dia. A palavra funde-se com o movimento e com as diferentes paisagens sonoras e leva o público a ser parte ativa de uma história que vai crescendo de intensidade, composição musical e coreográfica, terminando com o convite para cantar e dançar um baile muito especial. Um espetáculo participativo de música | dança | palavra para nos manter a todos em forma, experimentando com o corpo tantas formas como as que podemos fazer, também, com um pouco de plasticina... Duração: 40 minutos Faixa Etária: 6 – 12 anos A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito preparado por uma equipa de terapeutas que trabalham o desenvolvimento motor e sensorial. Todas as crianças poderão participar, com ou sem necessidades específicas, e os familiares serão convidados a integrar as atividades. Ambos os espaços estarão instalados no Largo do Amor de Perdição e terão acesso livre.",
+"d": "Inspirado pelo livro My father is made of rubber , este espetáculo leva o público a descobrir o ioga e a dança que estão presentes no nosso dia-a-dia. A palavra funde-se com o movimento e com as diferentes paisagens sonoras e leva o público a ser parte ativa de uma história que vai crescendo de intensidade, composição musical e coreográfica, terminando com o convite para cantar e dançar um baile muito especial. Um espetáculo participativo de música | dança | palavra para nos manter a todos em forma, experimentando com o corpo tantas formas como as que podemos fazer, também, com um pouco de plasticina... Duração: 40 minutos Faixa Etária: 6 – 12 anos A programação de Natal do Porto conta com uma Sala de Regulação Sensorial, destinada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira para crianças de diferentes idades. O Playground SIRCULOS terá um circuito preparado por uma equipa de terapeutas que trabalham o desenvolvimento motor e sensorial. Todas as crianças poderão participar, com ou sem necessidades específicas, e os familiares serão convidados a integrar as atividades. Ambos os espaços estarão instalados no Largo do Amor de Perdição e terão acesso livre.",
 "ins": false,
 "dur": "40 min",
 "cap": null,
@@ -4289,14 +4394,14 @@
 "f": "2026-12-01"
 },
 {
-"t": "O Natal das Crianças Canções Para Toda a Família",
+"t": "O Natal das Crianças: Canções Para Toda a Família",
 "st": "Novaterra, Associação Cultural Arte e Ambiente",
 "u": "https://www.agenda-porto.pt/evento/2812-o-natal-das-criancas-cancoes-para-toda-a-familia/",
 "m": "",
 "s": "2026-12-28T18:30:00Z",
 "e": "2026-12-28T16:21:16Z",
 "h": "18:30",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "",
 "ag": [
 "0-3",
@@ -4318,7 +4423,7 @@
 "ins": false,
 "dur": "60 min",
 "cap": null,
-"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1795090649171-banner-ap-evento-boas-festas.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
+"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/1796384622174-tenda-natal-perdicao.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
 "id": "2812-o-natal-das-criancas-cancoes-para-toda-a-familia",
 "src": "Agenda Porto",
 "cc": "Porto",
@@ -6875,6 +6980,41 @@
 "cap": null,
 "i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nrQeB1KtXU.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
 "id": "indiejunior-cineconcerto-tum-tum-plim-plom",
+"src": "Agenda Porto",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
+"t": "Cineconcerto FRRR-VUUUUM",
+"st": "Encerramento do IndieJúnior Porto",
+"u": "https://www.agenda-porto.pt/evento/indiejunior-cineconcerto-frrr-vuuuum/",
+"m": "https://indiejunior.com/",
+"s": "2027-01-31T16:00:00Z",
+"e": "2027-01-31T18:00:00Z",
+"h": "16:00",
+"v": "Batalha Centro de Cinema",
+"a": "Praça da Batalha, 47",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "A encerrar o festival IndieJúnior Porto, o Cineconcerto FRRR-VUUUUM propõe uma viagem por quatro filmes de arquivo do Quebeque, Canadá, acompanhados ao vivo pela viola d’arco de José Valente. Exibição dos filmes: Em Pouca Terra - Pouca Terra ; Todas as Crianças ; Jantar a Dois e Era uma Vez uma Cadeira .",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nrQeB1KtXU.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
+"id": "indiejunior-cineconcerto-frrr-vuuuum",
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"

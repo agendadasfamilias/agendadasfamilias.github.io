@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:indiejunior-cineconcerto-frrr-vuuuum@agenda-familias-porto
+DTSTAMP:20261221T123615Z
+DTSTART;TZID=Europe/Lisbon:20270131T160000
+DTEND;TZID=Europe/Lisbon:20270131T173000
+SUMMARY:Cineconcerto FRRR-VUUUUM
+LOCATION:Batalha Centro de Cinema\, Praça da Batalha\, 47
+DESCRIPTION:A encerrar o festival IndieJúnior Porto\, o Cineconcerto FRRR
+ -VUUUUM propõe uma viagem por quatro filmes de arquivo do Quebeque\, Can
+ adá\, acompanhados ao vivo pela viola d’arco de José Valente. Exibiç
+ ão dos filmes: Em Pouca Terra - Pouca Terra \; Todas as Crianças \; Jan
+ tar a Dois e Era uma Vez uma Cadeira .\n\nhttps://danieltsantos.github.io
+ /agenda-familias-porto/e/indiejunior-cineconcerto-frrr-vuuuum/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/indiejunior-ci
+ neconcerto-frrr-vuuuum/
+END:VEVENT
+END:VCALENDAR

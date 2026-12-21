@@ -34,7 +34,8 @@ jobs:
       - name: Fetch and build
         env:
           TZ: Europe/Lisbon
-        run: python scraper/run.py
+        # A push that only edits data/manuais.json just adds those events (quick); the rest reads every source.
+        run: python scraper/run.py ${{ github.event_name == 'push' && '--manual-only' || '' }}
 
       - name: Commit if changed
         run: |

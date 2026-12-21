@@ -24,6 +24,54 @@ def end_day(e):
     return (e.get('e') or e.get('s') or '')[:10]
 
 
+STOP = set('natal ferias familia familias criancas crianca oficina oficinas teatro musical concerto visita '
+           'espetaculo cinema sessao porto para com sobre entre todos todas mais pequenos'.split())
+
+
+def words(t):
+    import unicodedata, re
+    t = unicodedata.normalize('NFKD', t or '').encode('ascii', 'ignore').decode().lower()
+    return {w for w in re.findall(r'[a-z]{5,}', t) if w not in STOP}
+
+
+def drop_magazine_repeats(events):
+    """A magazine suggestion is left out when another source has an event on overlapping days
+    that shares a distinctive word in the title or the place (e.g. «Hmm… já cheira a chocolate!»
+    at Serralves = «Chocolate Quente» in the Agenda Porto)."""
+    mag = [e for e in events if e['id'].startswith('eo-')]
+    rest = [e for e in events if not e['id'].startswith('eo-')]
+    keep = []
+    for m in mag:
+        ms, me = m['s'][:10], end_day(m)
+        if any(o['s'][:10] <= me and end_day(o) >= ms and o.get('cc') == m.get('cc')
+               and (words(m['t']) & words(o['t'] + ' ' + o.get('st', '')) or
+                    (words(m['v']) & words(o['v']) and words(m['t']) & words(o['d'][:400])))
+               for o in rest):
+            continue
+        keep.append(m)
+    print(f'Magazine suggestions: {len(mag)}, {len(mag) - len(keep)} already in other sources')
+    return rest + keep
+
+
+def manual_only():
+    """Only data/manuais.json changed: swap the hand-added events in data/events.json and rebuild,
+    without reading every source again (about a minute instead of ten)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        raw, new = os.path.join(tmp, 'manual.json'), os.path.join(tmp, 'events.json')
+        py('manual.py', os.path.join(ROOT, 'data', 'manuais.json'), raw)
+        py('classify.py', raw, new)
+        fresh = json.load(open(new, encoding='utf-8'))
+    old = json.load(open(DATA, encoding='utf-8'))
+    first = {e['id']: e.get('f') for e in old}
+    today = datetime.date.today().isoformat()
+    for e in fresh:
+        e['f'] = first.get(e['id']) or today
+    keep = [e for e in old if not e['id'].startswith('m-')] + fresh
+    keep.sort(key=lambda e: e['s'])
+    json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    py('build.py', ROOT)
+
+
 def main():
     with tempfile.TemporaryDirectory() as tmp:
         pages = os.path.join(tmp, 'pages')
@@ -48,10 +96,10 @@ def main():
         except Exception as err:
             print(f'Manual events skipped: {err}')
         py('classify.py', raw, new)
-        events = json.load(open(new, encoding='utf-8'))
+        events = drop_magazine_repeats(json.load(open(new, encoding='utf-8')))
 
     today = datetime.date.today()
-    upcoming = [e for e in events if end_day(e) >= today.isoformat() and e.get('cc', 'Porto') == 'Porto' and not e['id'].startswith('m-')]
+    upcoming = [e for e in events if end_day(e) >= today.isoformat() and e.get('cc', 'Porto') == 'Porto' and not e['id'].startswith(('m-', 'eo-'))]
     missing_dates = sum(1 for e in events if not e['s'])
     print(f'{len(events)} family events, {len(upcoming)} upcoming in Porto')
     if len(upcoming) < MIN_UPCOMING:
@@ -77,4 +125,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    manual_only() if '--manual-only' in sys.argv else main()

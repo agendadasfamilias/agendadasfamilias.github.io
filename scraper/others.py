@@ -1,4 +1,5 @@
-"""Family events from neighbouring municipalities: Gaia, Maia and Vila do Conde.
+"""Family events from neighbouring municipalities (Gaia, Maia, Vila do Conde) and from the
+Estrelas & Ouriços magazine (facts only, see estrelas_ouricos).
 
 Each source returns raw events in the same shape as parse.py, plus:
   cc      municipality shown on the page
@@ -12,7 +13,7 @@ they end.
 
 Usage: others.py OUT.json
 """
-import hashlib, html as htmllib, json, re, sys, time, unicodedata, urllib.request, urllib.error
+import datetime, hashlib, html as htmllib, json, re, sys, time, unicodedata, urllib.request, urllib.error
 from bs4 import BeautifulSoup
 
 UA = 'Mozilla/5.0 (agenda-familias-porto; uso pessoal, sem fins comerciais)'
@@ -265,7 +266,161 @@ def vila_do_conde(limit=160):
     return events
 
 
-SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde)]
+# ---------------------------------------------------------------- Estrelas & Ouriços
+# A family magazine (SAPO). Only facts are taken (title, dates, place, price, age) plus a link to
+# the article: never its text or photos. Two kinds of page, both listed in the site's sitemaps:
+#   - weekly/monthly round-ups, where each suggestion ends with lines 📅 dates, 💰 price, 📍 place, 🙋 age;
+#   - single activity pages with «Datas» and «Morada» boxes.
+# Only suggestions with a real date range in the Porto area are kept; places that are only a city
+# name, open-ended runs («a partir de…») and dates that cannot be read are left out.
+EO = 'https://estrelaseouricos.sapo.pt'
+EO_DAYS = 45            # pages changed in the last EO_DAYS days
+EO_MAX = 180            # pages read per run, at most
+EO_CC = [('Vila do Conde', r'vila do conde'), ('Matosinhos', r'matosinhos|leca da palmeira|senhora da hora'),
+         ('Gaia', r'\bgaia\b'), ('Maia', r'\bmaia\b'), ('Gondomar', r'gondomar'), ('Valongo', r'valongo|ermesinde'),
+         ('Porto', r'\bporto\b(?! (?:de mos|santo|moniz|e norte))')]
+# Porto venues that round-ups name without the city.
+EO_VENUES = r'casa da musica|serralves|rivoli|coliseu do porto|coliseu porto|sa da bandeira|cinema batalha|alfandega do porto|sea life|planetario do porto|palacio de cristal|world of discoveries|teatro campo alegre|mosteiro de sao bento da vitoria'
+
+
+def eo_cc(place):
+    p = norm(place)
+    if re.search(r'lisboa|coimbra|braga|aveiro|algarve|cascais|oeiras|sintra|amarante', p):
+        return ''
+    if re.search(EO_VENUES, p):
+        return 'Porto'
+    for cc, rx in EO_CC:
+        if re.search(rx, p):
+            return cc
+    return ''
+
+
+def eo_year(month, today):
+    return today.year + 1 if month < today.month - 2 else today.year
+
+
+def eo_dates(t, today):
+    """'20 dez.: 11h', '16 a 24 dez.', '21, 22, 23, 28 dez.', '1 dez. a 6 jan.', 'Até 10 jan.' → (start, end, time) or None."""
+    t = norm(t)
+    if re.match(r'\s*(a partir d|desde)', t):
+        return None
+    M = r'(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z]*\.?'
+    s = e = None
+    m = re.search(r'(\d{1,2})\s*(?:de\s*)?' + M + r'\s*(?:a|-)\s*(\d{1,2})\s*(?:de\s*)?' + M, t)
+    if m:
+        s, e = (int(m.group(1)), MON[m.group(2)]), (int(m.group(3)), MON[m.group(4)])
+    elif re.search(r'(\d{1,2})\s*(?:a|-)\s*(\d{1,2})\s*(?:de\s*)?' + M, t):
+        m = re.search(r'(\d{1,2})\s*(?:a|-)\s*(\d{1,2})\s*(?:de\s*)?' + M, t)
+        s, e = (int(m.group(1)), MON[m.group(3)]), (int(m.group(2)), MON[m.group(3)])
+    elif re.search(r'((?:\d{1,2}\s*,\s*)+\d{1,2})(?:\s*e\s*(\d{1,2}))?\s*(?:de\s*)?' + M, t):
+        m = re.search(r'((?:\d{1,2}\s*,\s*)+\d{1,2})(?:\s*e\s*(\d{1,2}))?\s*(?:de\s*)?' + M, t)
+        days = [int(x) for x in re.findall(r'\d{1,2}', m.group(1))] + ([int(m.group(2))] if m.group(2) else [])
+        s, e = (days[0], MON[m.group(3)]), (days[-1], MON[m.group(3)])
+    elif re.search(r'\bate\s*(\d{1,2})\s*(?:de\s*)?' + M, t):
+        m = re.search(r'\bate\s*(\d{1,2})\s*(?:de\s*)?' + M, t)
+        e = (int(m.group(1)), MON[m.group(2)])
+    elif re.search(r'(\d{1,2})\s*(?:de\s*)?' + M, t):
+        m = re.search(r'(\d{1,2})\s*(?:de\s*)?' + M, t)
+        s = e = (int(m.group(1)), MON[m.group(2)])
+    else:
+        return None
+    try:
+        end = datetime.date(eo_year(e[1], today), e[1], e[0])
+        start = datetime.date(eo_year(s[1], today), s[1], s[0]) if s else today
+        if start > end:
+            start = start.replace(year=start.year - 1)
+    except ValueError:
+        return None
+    if end < today or (end - start).days > 120:
+        return None
+    tm = hhmm(t[m.end():m.end() + 25]) if start == end and re.match(r'[^a-z]{0,4}\d{1,2}\s*h', t[m.end():m.end() + 8]) else ''
+    return start, end, tm
+
+
+def eo_clean(line):
+    line = htmllib.unescape(re.sub(r'<[^>]+>', '', line)).replace('\u200d', '').replace('\ufe0f', '')
+    line = re.sub(r'^[^\w«"“(]+', '', line.strip())          # leading emoji / bullets
+    return re.sub(r'^\d{1,2}\.\s*', '', line).strip(' -–|')
+
+
+def eo_item(url, title, dates, place, price, age, today, tags):
+    d = eo_dates(dates, today)
+    cc = eo_cc(place)
+    venue = re.sub(r'\s*,\s*(porto|matosinhos|vila nova de gaia|gaia|maia|gondomar|valongo|vila do conde)\s*$', '', place, flags=re.I).strip()
+    if not (d and cc and title and venue) or norm(venue) in ('porto', 'gaia', 'vila nova de gaia', 'matosinhos', 'maia', 'gondomar', 'valongo', 'vila do conde'):
+        return None
+    start, end, tm = d
+    facts = ' '.join(x for x in [f'Idade: {age}.' if age else '', 'Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.'] if x)
+    return raw(url=url, title=title[:140], start=iso(start.year, start.month, start.day), end=iso(end.year, end.month, end.day),
+               time=tm, venue=venue, price=price, tags=tags, desc=facts, cc=cc, src='revista Estrelas & Ouriços',
+               id=slug_id('eo', f'{url}|{title}|{start}', title), family=True)
+
+
+def eo_roundup(url, h, today, tags):
+    """Rendered article: each suggestion is a heading (h2-h4), a description and <p> lines with 📅 💰 📍 🙋."""
+    out, title, facts = [], '', {}
+
+    def flush():
+        if title and '📅' in facts:
+            it = eo_item(url, title, facts['📅'], facts.get('📍', ''), facts.get('💰', ''), facts.get('🙋', ''), today, tags)
+            if it:
+                out.append(it)
+
+    for m in re.finditer(r'<h([2-4])[^>]*>(.*?)</h\1>|<p[^>]*>(.*?)</p>', h, re.S):
+        if m.group(1):
+            flush()
+            title, facts = eo_clean(m.group(2)).strip('«»"“” '), {}
+            continue
+        para = m.group(3)
+        for k in ('📅', '💰', '📍', '🙋'):
+            if k in para:
+                facts[k] = eo_clean(para)
+    flush()
+    return out
+
+
+def eo_single(url, h, today, tags):
+    def box(name):
+        m = re.search(r'eeoContentBlockTitle">\s*' + name + r'\s*</h5>.*?eeoCodeBlockBody">(.*?)</div>', h, re.S)
+        return re.sub(r'\s+', ' ', htmllib.unescape(re.sub(r'<[^>]+>', ' ', m.group(1)))).strip() if m else ''
+    t = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
+    title = eo_clean(t.group(1)) if t else ''
+    dates = box('Datas')
+    if not dates or re.search(r'\b(2\.ª|3\.ª|4\.ª|5\.ª|6\.ª|sáb|dom)\b', dates.split(':')[0]) and not re.search(r'\d{1,2}\s*(?:a|,)', dates.split(':')[0]):
+        return []
+    place = box('Local') or box('Morada')
+    it = eo_item(url, title, dates, place, '', box('Idade'), today, tags)
+    return [it] if it else []
+
+
+def estrelas_ouricos():
+    today = datetime.date.today()
+    since = (today - datetime.timedelta(days=EO_DAYS)).isoformat()
+    urls = []
+    for n in ('', '2', '3', '4', '5'):
+        x = get(f'{EO}/job_listing-sitemap{n}.xml')
+        urls += [u for u, d in re.findall(r'<loc><!\[CDATA\[(https://estrelaseouricos\.sapo\.pt/atividade/[^\]]+)\]\]></loc>\s*<lastmod><!\[CDATA\[([^\]]+)', x) if d[:10] >= since]
+    if not urls:
+        raise RuntimeError('no recent pages in the sitemaps')
+    out = []
+    for u in urls[:EO_MAX]:
+        h = get(u)
+        if not h:
+            continue
+        slug = u.rstrip('/').rsplit('/', 1)[-1]
+        tags = ['Teatro'] if 'teatro' in slug else ['Cinema'] if 'cinema' in slug else []
+        out += eo_roundup(u, h, today, tags) if '📅' in h else eo_single(u, h, today, tags)
+    # The same suggestion can appear in several round-ups: keep one per title and start day.
+    seen, uniq = set(), []
+    for e in out:
+        k = (norm(e['title']), e['start'][:10])
+        if k not in seen:
+            seen.add(k)
+            uniq.append(e)
+    return uniq
+
+
+SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Estrelas & Ouriços', estrelas_ouricos)]
 
 
 def main(dst):

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-caca-as-bolas-de-natal-1e4023@agenda-familias-porto
+DTSTAMP:20261221T123615Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261225
+SUMMARY:Caça às bolas de Natal
+LOCATION:Museu Neonia
+DESCRIPTION:Idade: Todos os públicos. Sugestão da revista Estrelas & Our
+ iços: datas\, horários e preços na página do artigo.\n\nhttps://danie
+ ltsantos.github.io/agenda-familias-porto/e/eo-caca-as-bolas-de-natal-1e40
+ 23/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/eo-caca-as-bol
+ as-de-natal-1e4023/
+END:VEVENT
+END:VCALENDAR

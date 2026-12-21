@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2812-a-1001-uma-instalacao-para-brincar-criar-descobrir-e-estar@agenda
  -familias-porto
-DTSTAMP:20261221T100901Z
+DTSTAMP:20261221T123615Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270111
 SUMMARY:Uma instalação para brincar\, criar\, descobrir e estar

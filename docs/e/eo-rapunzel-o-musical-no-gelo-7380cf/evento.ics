@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-rapunzel-o-musical-no-gelo-7380cf@agenda-familias-porto
+DTSTAMP:20261221T123615Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270111
+SUMMARY:Rapunzel - O Musical no Gelo
+LOCATION:MAR Shopping Matosinhos
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://danieltsantos.g
+ ithub.io/agenda-familias-porto/e/eo-rapunzel-o-musical-no-gelo-7380cf/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/eo-rapunzel-o-
+ musical-no-gelo-7380cf/
+END:VEVENT
+END:VCALENDAR
