@@ -4,7 +4,7 @@ Each event page has its own title, description and image in the link preview
 (Open Graph), so a link sent by WhatsApp or Messenger shows the event, plus an
 .ics file to add it to a phone calendar.
 """
-import datetime, html, json, os, re, shutil, sys
+import collections, datetime, html, json, os, re, shutil, sys
 from urllib.parse import quote
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -177,6 +177,15 @@ def event_page(tpl, e, upcoming):
     return out
 
 
+def tagline(lst):
+    """E.g. '82 programas para miúdos no Porto, na Maia, em Gaia e em Vila do Conde. Atualizado à segunda e à quinta.'"""
+    n = collections.Counter(e.get('cc') or 'Porto' for e in lst)
+    ccs = sorted(n, key=lambda c: (c != 'Porto', -n[c], c))
+    pre = [{'Porto': 'no Porto', 'Maia': 'na Maia'}.get(c, 'em ' + c) for c in ccs]
+    where = pre[0] if len(pre) == 1 else ', '.join(pre[:-1]) + ' e ' + pre[-1]
+    return f'{len(lst)} programas para miúdos {where}. Atualizado à segunda e à quinta.'
+
+
 def main():
     events = [e for e in json.load(open(DATA, encoding='utf-8')) if ID_RE.match(e.get('id', '')) and day(e.get('s'))]
     today = datetime.date.today().isoformat()
@@ -186,6 +195,7 @@ def main():
     t = open(os.path.join(TPL, 'template.html'), encoding='utf-8').read()
     data = json.dumps(lst, ensure_ascii=False).replace('</', '<\\/')
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    t = t.replace('{{TAGLINE}}', esc(tagline(lst)))
     t = t.replace('/*DATA*/[]', data).replace('/*UPDATED*/', stamp).replace('{{SITE}}', esc(SITE))
     os.makedirs(DOCS, exist_ok=True)
     for sub in ('vendor', 'fonts', 'shapes'):
