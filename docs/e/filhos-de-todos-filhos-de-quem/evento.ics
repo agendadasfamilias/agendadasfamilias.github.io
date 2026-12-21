@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:filhos-de-todos-filhos-de-quem@agenda-familias-porto
-DTSTAMP:20261221T135258Z
+DTSTAMP:20261221T170719Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270501
 SUMMARY:Filhos de todos… Filhos de quem

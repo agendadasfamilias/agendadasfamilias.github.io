@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2401-visita-guiada-ao-parque@agenda-familias-porto
-DTSTAMP:20261221T135258Z
+DTSTAMP:20261221T170719Z
 DTSTART;TZID=Europe/Lisbon:20270124T150000
 DTEND;TZID=Europe/Lisbon:20270124T163000
 SUMMARY:Visita guiada ao Parque
