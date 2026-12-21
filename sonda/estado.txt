@@ -1,0 +1,12 @@
+000 0  https://iporto.amp.pt/robots.txt
+falhou https://iporto.amp.pt/robots.txt
+000 0  https://iporto.amp.pt/wp-json/
+falhou https://iporto.amp.pt/wp-json/
+000 0  https://iporto.amp.pt/wp-json/wp/v2/types
+falhou https://iporto.amp.pt/wp-json/wp/v2/types
+000 0  https://iporto.amp.pt/?s=&category=jovem&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date=
+falhou https://iporto.amp.pt/?s=&category=jovem&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date=
+000 0  https://iporto.amp.pt/?s=&category=servico-educativo&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date=
+falhou https://iporto.amp.pt/?s=&category=servico-educativo&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date=
+000 0  https://iporto.amp.pt/?s=&category=etc&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date=
+falhou https://iporto.amp.pt/?s=&category=etc&search_terms=&county=&search_terms=&equipment=&search_terms=&start_date=&end_date=
