@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:vc-a-arvore-de-natal-do-pedrito-de-beatrix-potter-8a99b0@agenda-famili
  as-porto
-DTSTAMP:20261221T082249Z
+DTSTAMP:20261221T083132Z
 DTSTART;TZID=Europe/Lisbon:20261205T160000
 DTEND;TZID=Europe/Lisbon:20261205T173000
 SUMMARY:“A Árvore de Natal do Pedrito” de Beatrix Potter
