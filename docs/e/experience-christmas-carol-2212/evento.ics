@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:experience-christmas-carol-2212@agenda-familias-porto
-DTSTAMP:20261222T111156Z
+DTSTAMP:20261222T111219Z
 DTSTART;TZID=Europe/Lisbon:20261222T210000
 DTEND;TZID=Europe/Lisbon:20261222T223000
 SUMMARY:Experience Christmas Carol: A Magia do Natal na Trindade
