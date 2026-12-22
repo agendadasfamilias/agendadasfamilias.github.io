@@ -271,7 +271,7 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 </div></main>
 
 <footer class="site"><img class="strip" src="shapes/faixa.svg" alt=""><div class="wrap">
-<p>Fontes: <a href="https://www.agenda-porto.pt/seccao/familias/">Agenda Porto — Famílias</a>, <a href="https://www.gaiacultura.pt/infancia/">Gaia Cultura</a>, <a href="https://www.visitmaia.pt/eventos">Visit Maia</a> e <a href="https://agenda.cm-viladoconde.pt/seccao/toda-a-familia/">Agenda Vila do Conde</a>. Em Gaia e na Maia, os eventos para famílias são escolhidos automaticamente pelo texto e podem escapar alguns. Confirma sempre data, hora e preço na página original antes de sair de casa.</p>
+<p>Fontes: <a href="https://www.agenda-porto.pt/seccao/familias/">Agenda Porto — Famílias</a>, <a href="https://www.gaiacultura.pt/infancia/">Gaia Cultura</a>, <a href="https://www.visitmaia.pt/eventos">Visit Maia</a>, <a href="https://agenda.cm-viladoconde.pt/seccao/toda-a-familia/">Agenda Vila do Conde</a> e <a href="https://www.culturamatosinhos.pt/eventos-9">Cultura Matosinhos</a>. Em Gaia, na Maia e em Matosinhos, os eventos para famílias são escolhidos automaticamente pelo texto e podem escapar alguns. Confirma sempre data, hora e preço na página original antes de sair de casa.</p>
 <p>Etiquetas com «≈» e contorno tracejado são deduzidas automaticamente (por exemplo, interior ou exterior a partir do nome do local) e podem estar erradas.</p>
 <p>Os eventos guardados ficam só neste telemóvel ou computador.</p>
 </div></footer>
@@ -398,7 +398,7 @@ function understand(raw){
   take(/ (de manha|manha) /g, () => { patch.part = ['m']; labels.push('Manhã'); });
   take(/ (a tarde|tarde) /g, () => { patch.part = [...(patch.part||[]), 't']; labels.push('Tarde'); });
   take(/ (a noite|noite) /g, () => { patch.part = [...(patch.part||[]), 'n']; labels.push('Noite'); });
-  take(/ (vila nova de gaia|gaia|maia|vila do conde|porto) /g, m => {
+  take(/ (vila nova de gaia|gaia|maia|vila do conde|matosinhos|gondomar|valongo|porto) /g, m => {
     const c = Object.keys(LABEL.cc).find(x => norm(x) === m[1].replace('vila nova de ', ''));
     if (c){ patch.cc = [...new Set([...(patch.cc||[]), c])]; labels.push(c); }
   });

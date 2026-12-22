@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-i-centenario-do-farol-de-leca-3139ef@agenda-familias-porto
+DTSTAMP:20261222T111156Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270426
+SUMMARY:I Centenário do Farol de Leça
+LOCATION:Museu da Memória de Matosinhos
+DESCRIPTION:É uma exposição para o público em geral\, não é específ
+ ica para crianças. Fotografias\, documentos e objetos contam os 100 anos
+  do Farol de Leça da Palmeira e o trabalho dos faroleiros. Há também u
+ m Jogo das Escadas inspirado no farol. Entrada gratuita ao domingo. Horá
+ rio: terça a sexta\, 10h–13h e 15h–18h\; sábado\, domingo e feriado
+ \, 15h–18h.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/
+ m-i-centenario-do-farol-de-leca-3139ef/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/m-i-centenario
+ -do-farol-de-leca-3139ef/
+END:VEVENT
+END:VCALENDAR

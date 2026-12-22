@@ -4,9 +4,9 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:maia-workshop-mini-chefs-auchan-live-maia-mini-chefs-3008ff@agenda-fam
  ilias-porto
-DTSTAMP:20261221T195924Z
-DTSTART;TZID=Europe/Lisbon:20261221T090000
-DTEND;TZID=Europe/Lisbon:20261221T103000
+DTSTAMP:20261222T111156Z
+DTSTART;TZID=Europe/Lisbon:20261222T090000
+DTEND;TZID=Europe/Lisbon:20261222T103000
 SUMMARY:Workshop Mini Chefs – Auchan Live Maia - Mini Chefs
 LOCATION:Auchan Live
 DESCRIPTION:Uma semana repleta de aprendizagem\, criatividade e diversão\

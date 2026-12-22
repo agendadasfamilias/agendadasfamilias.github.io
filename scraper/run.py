@@ -53,6 +53,25 @@ def drop_magazine_repeats(events):
     return rest + keep
 
 
+def drop_manual_repeats(events):
+    """An event added by hand wins over the same page read from a source."""
+    hand = {e['u'].rstrip('/') for e in events if e['id'].startswith('m-') and e.get('u')}
+    return [e for e in events if e['id'].startswith('m-') or (e.get('u') or '').rstrip('/') not in hand]
+
+
+def keep_magazine_ids(events, old):
+    """A suggestion that only says «until 10 January» starts today in every update. Keep the id and
+    the start it had the first time, so it is not repeated and shared links keep working."""
+    first = {}
+    for o in old.values():
+        if o['id'].startswith('eo-'):
+            first.setdefault((o['u'], o['t'], o['v'], end_day(o)), o)
+    for e in events:
+        o = first.get((e['u'], e['t'], e['v'], end_day(e))) if e['id'].startswith('eo-') else None
+        if o and o['s'] < e['s']:
+            e['id'], e['s'] = o['id'], o['s']
+
+
 def manual_only():
     """Only data/manuais.json changed: swap the hand-added events in data/events.json and rebuild,
     without reading every source again (about a minute instead of ten)."""
@@ -66,7 +85,7 @@ def manual_only():
     today = datetime.date.today().isoformat()
     for e in fresh:
         e['f'] = first.get(e['id']) or today
-    keep = [e for e in old if not e['id'].startswith('m-')] + fresh
+    keep = drop_manual_repeats([e for e in old if not e['id'].startswith('m-')] + fresh)
     keep.sort(key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     py('build.py', ROOT)
@@ -91,12 +110,13 @@ def main():
         manual = os.path.join(tmp, 'manual.json')
         try:
             py('manual.py', os.path.join(ROOT, 'data', 'manuais.json'), manual)
-            both = json.load(open(raw, encoding='utf-8')) + json.load(open(manual, encoding='utf-8'))
+            # By hand first: classify.py keeps the first of two equal events.
+            both = json.load(open(manual, encoding='utf-8')) + json.load(open(raw, encoding='utf-8'))
             json.dump(both, open(raw, 'w', encoding='utf-8'), ensure_ascii=False)
         except Exception as err:
             print(f'Manual events skipped: {err}')
         py('classify.py', raw, new)
-        events = drop_magazine_repeats(json.load(open(new, encoding='utf-8')))
+        events = drop_magazine_repeats(drop_manual_repeats(json.load(open(new, encoding='utf-8'))))
 
     today = datetime.date.today()
     upcoming = [e for e in events if end_day(e) >= today.isoformat() and e.get('cc', 'Porto') == 'Porto' and not e['id'].startswith(('m-', 'eo-'))]
@@ -115,11 +135,12 @@ def main():
         for e in json.load(open(DATA, encoding='utf-8')):
             if e.get('id'):
                 merged[e['id']] = e
+    keep_magazine_ids(events, merged)
     for e in events:
         # 'f' = first day this event was seen, for «Novidades».
         e['f'] = (merged.get(e['id']) or {}).get('f') or today.isoformat()
         merged[e['id']] = e
-    keep = sorted((e for e in merged.values() if end_day(e) >= cutoff), key=lambda e: e['s'])
+    keep = sorted((e for e in drop_manual_repeats(list(merged.values())) if end_day(e) >= cutoff), key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     py('build.py', ROOT)
 

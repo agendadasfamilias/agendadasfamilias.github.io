@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0301-o-natal-dentro-da-caixa@agenda-familias-porto
-DTSTAMP:20261221T195924Z
+DTSTAMP:20261222T111156Z
 DTSTART;TZID=Europe/Lisbon:20270103T110000
 DTEND;TZID=Europe/Lisbon:20270103T123000
 SUMMARY:O Natal Dentro da Caixa

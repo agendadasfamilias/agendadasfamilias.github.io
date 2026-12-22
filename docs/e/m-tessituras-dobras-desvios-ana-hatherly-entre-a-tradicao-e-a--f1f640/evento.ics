@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-tessituras-dobras-desvios-ana-hatherly-entre-a-tradicao-e-a--f1f640@
+ agenda-familias-porto
+DTSTAMP:20261222T111156Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270208
+SUMMARY:Tessituras\, dobras\, desvios: Ana Hatherly entre a tradição e a
+  vanguarda
+LOCATION:Galeria Municipal de Matosinhos
+DESCRIPTION:É uma exposição para o público em geral\, não é específ
+ ica para crianças. Mostra trabalhos de Ana Hatherly (1929–2015)\, figu
+ ra central da poesia experimental portuguesa\, que cruzam escrita\, desen
+ ho\, performance e cinema. Curadoria de Óscar Faria. Horário: terça a 
+ sexta\, 10h–13h e 15h–18h\; fim de semana e feriados\, 15h–18h.\n\n
+ https://danieltsantos.github.io/agenda-familias-porto/e/m-tessituras-dobr
+ as-desvios-ana-hatherly-entre-a-tradicao-e-a--f1f640/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/m-tessituras-d
+ obras-desvios-ana-hatherly-entre-a-tradicao-e-a--f1f640/
+END:VEVENT
+END:VCALENDAR

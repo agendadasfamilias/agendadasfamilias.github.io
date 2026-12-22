@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-passagem-de-ano-2026-2027-vila-do-conde-190ef5@agenda-familias-port
+ o
+DTSTAMP:20261222T111156Z
+DTSTART;TZID=Europe/Lisbon:20261226T223000
+DTEND;TZID=Europe/Lisbon:20261227T000000
+SUMMARY:Passagem de Ano 2026/2027 | Vila do Conde
+LOCATION:Cais da Alfândega\, Cais da Alfândega
+DESCRIPTION:Venha dar as boas-vindas a 2027Vila do Conde prepara uma noite
+  especial para celebrar a chegada do novo ano\, com música\, animação 
+ e fogo de artifício!📍 Cais da Alfândega🗓️ 31 de dezembro🕥 A 
+ partir das 22h30🎧 DJ’s e live act🎆 Fogo de artifício🎄 Tenda a
+ quecidaA entrada é livre. Traga a família e os amigos...\n\nhttps://dan
+ ieltsantos.github.io/agenda-familias-porto/e/vc-passagem-de-ano-2026-2027
+ -vila-do-conde-190ef5/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/vc-passagem-de
+ -ano-2026-2027-vila-do-conde-190ef5/
+END:VEVENT
+END:VCALENDAR

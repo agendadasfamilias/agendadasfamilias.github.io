@@ -1,4 +1,4 @@
-"""Family events from neighbouring municipalities (Gaia, Maia, Vila do Conde) and from the
+"""Family events from neighbouring municipalities (Gaia, Maia, Vila do Conde, Matosinhos) and from the
 Estrelas & Ouriços magazine (facts only, see estrelas_ouricos).
 
 Each source returns raw events in the same shape as parse.py, plus:
@@ -266,6 +266,79 @@ def vila_do_conde(limit=160):
     return events
 
 
+# ---------------------------------------------------------------- Matosinhos
+# Two sites of the same municipality, on the same CMS: the culture portal (museums, theatre, library;
+# newest dates first) and the general agenda. The portal goes first because it has prices.
+MAT = [('https://www.culturamatosinhos.pt', '/eventos-9', '?events_list_118_page=%d&paginating=true', 'Cultura Matosinhos'),
+       ('https://www.cm-matosinhos.pt', '/eventos', '', 'Câmara Municipal de Matosinhos')]
+MAT_PAGES = 4
+MAT_FAMILY = r'em familia\b|convida\w* (?:as criancas|os mais novos)|crianca traz adulto|historias (?:de encantar|magicas)|oficinas? (?:de|da) (?:natal|pascoa|carnaval|verao|primavera)'
+# Birthday parties, visits only for schools and groups, contests and sold-out events are not a plan for the weekend.
+MAT_NOT = r'festas? de aniversario|grupos organizados|grupos escolares|\bconcurso\b|evento esgotado'
+
+
+def matosinhos_event(url, src, today):
+    """→ (raw event, has it ended?) or (None, None) when the page has no event."""
+    s = soup(get(url))
+    box = s.find(class_='event_detail')
+    start, end = (text(s.find('var', class_=c))[:10] for c in ('atc_date_start', 'atc_date_end'))
+    title = text(s.find('var', class_='atc_title')) or meta(s, 'og:title')
+    if not (box and title and re.fullmatch(r'\d{4}-\d\d-\d\d', start)):
+        return None, None
+    end = max(start, end)
+
+    def field(name):
+        e = box.find('div', class_=name)
+        v = e.find(class_='widget_value') if e else None
+        return unicodedata.normalize('NFKC', text(v or e))
+    body, hours, price, summary = (field(c) for c in ('text', 'schedule', 'price', 'summary'))
+    info = norm(' '.join((title, summary, body, price)))
+    if not price:
+        m = re.search(r'\d+(?:[.,]\d{2})?\s*€(?: por \w+)?', body)
+        price = m.group(0) if m else 'Gratuito' if re.search(r'(?:entrada|acesso|participacao) (?:e )?(?:livre|gratuita|gratuito)', info) else ''
+    # Hours that change with the day of the week go to the description, not to the card.
+    varies = re.search(r'segunda|terca|quarta|quinta|sexta|sabado|domingo|fim.de.semana', norm(hours))
+    desc = ' '.join(x for x in (summary if summary and summary not in body else '', body, f'Horário: {hours}' if varies else '') if x)
+    venue = field('location') or text(s.find('var', class_='atc_location'))
+    return raw(
+        url=url, title=title, start=start + 'T12:00:00Z', end=end + 'T12:00:00Z',
+        venue='' if venue == 'Evento' else venue,  # «Evento» is the CMS's filler for "no place given"
+        time='' if varies else hhmm(hours),
+        price=price, desc=desc[:3000], img=meta(s, 'og:image'), cc='Matosinhos', src=src,
+        id=slug_id('mat', url, title),
+        family=bool((is_family(title, summary, body) or re.search(MAT_FAMILY, info)) and not re.search(MAT_NOT + '|' + ADULT, info))), end < today
+
+
+def matosinhos():
+    today, events, seen = datetime.date.today().isoformat(), [], set()
+
+    def words(t):
+        return {w for w in re.findall(r'[a-z]{4,}', norm(t)) if w != 'natal'}
+    for base, path, more, src in MAT:
+        for page in range(1, MAT_PAGES + 1 if more else 2):
+            h = get(base + path + (more % page if page > 1 else ''))
+            urls = [u for u in dict.fromkeys(re.findall(r'href="(?:%s)?(/eventos?/[^"#?]+)"' % re.escape(base), h)) if u not in seen]
+            seen.update(urls)
+            current = 0
+            for u in urls:
+                e, ended = matosinhos_event(base + u, src, today)
+                if not e or ended:
+                    continue
+                current += 1
+                # The same event on both sites: overlapping dates and a shared title word (or the same title).
+                twin = next((o for o in events if o['src'] != src and o['start'] <= e['end'] and e['start'] <= o['end'] and
+                             (norm(o['title']) == norm(e['title']) or words(o['title']) & words(e['title'])
+                              or (o['start'], o['end'], o['venue']) == (e['start'], e['end'], e['venue']))), None)
+                if twin:
+                    for k in ('venue', 'time', 'price'):
+                        twin[k] = twin[k] or e[k]
+                    continue
+                events.append(e)
+            if not current:
+                break
+    return events
+
+
 # ---------------------------------------------------------------- Estrelas & Ouriços
 # A family magazine (SAPO). Only facts are taken (title, dates, place, price, age) plus a link to
 # the article: never its text or photos. Two kinds of page, both listed in the site's sitemaps:
@@ -445,7 +518,7 @@ def estrelas_ouricos():
     return uniq
 
 
-SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Estrelas & Ouriços', estrelas_ouricos)]
+SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Matosinhos', matosinhos), ('Estrelas & Ouriços', estrelas_ouricos)]
 
 
 def main(dst):

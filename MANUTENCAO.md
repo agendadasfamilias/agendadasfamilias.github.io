@@ -24,7 +24,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos 
 |---|---|
 | `scraper/fetch.py` | Descarrega as páginas de eventos: a secção Famílias e os eventos de outras secções com a etiqueta «Famílias» (exceto os de 13+ anos) |
 | `scraper/parse.py` | Extrai título, datas, local, preço, tipo |
-| `scraper/others.py` | Recolhe Gaia, Maia, Vila do Conde e as sugestões da revista Estrelas & Ouriços (só factos e link). Se um destes sites falhar, é ignorado nessa vez e o resto publica-se na mesma |
+| `scraper/others.py` | Recolhe Gaia, Maia, Vila do Conde, Matosinhos e as sugestões da revista Estrelas & Ouriços (só factos e link). Se um destes sites falhar, é ignorado nessa vez e o resto publica-se na mesma |
 | `scraper/classify.py` | Classifica idade, preço, interior/exterior, tipo |
 | `scraper/build.py` | Junta os dados ao modelo da página |
 | `scraper/run.py` | Corre tudo e verifica se o resultado faz sentido |

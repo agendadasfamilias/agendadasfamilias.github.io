@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mat-e-natal-na-biblioteca-49c4b9@agenda-familias-porto
+DTSTAMP:20261222T111156Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261224
+SUMMARY:É Natal na Biblioteca!
+LOCATION:Biblioteca Municipal Florbela Espanca
+DESCRIPTION:O Natal chegou à Biblioteca Municipal Florbela Espanca e trou
+ xe consigo histórias mágicas\, momentos de partilha\, muita criatividad
+ e\, alegria e surpresas para descobrir! Preparamos um programa especial p
+ ara celebrar esta época tão bonita\, com histórias de encantar\, sess
+ ões especiais e oficinas criativas\, onde o espírito natalício se vive
+  em cada momento. Há um Natal inteiro à espera de ser descoberto na Bib
+ lioteca! Venham fazer parte desta magia! Todas as atividades requerem ins
+ crição prévia via formulário.\n\nhttps://danieltsantos.github.io/agen
+ da-familias-porto/e/mat-e-natal-na-biblioteca-49c4b9/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/mat-e-natal-na
+ -biblioteca-49c4b9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mat-aldeia-de-natal-db60c5@agenda-familias-porto
+DTSTAMP:20261222T111156Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261224
+SUMMARY:Aldeia de Natal
+LOCATION:Praça Guilherme Pinto
+DESCRIPTION:A magia do Natal está de regresso a Matosinhos! De 27 de nove
+ mbro a 23 de dezembro\, a Praça Guilherme Pinto transforma-se numa verda
+ deira Aldeia de Natal\, repleta de magia\, diversão e espírito natalíc
+ io. Entre a pista de gelo\, o carrossel\, o comboio de Natal\, os espaço
+ s temáticos e a visita ao Pai Natal\, há experiências para toda a fam
+ ília e muitos motivos para viver esta época tão especial. A magia do N
+ atal mora aqui. Venha descobrir a Aldeia Natal e viver momentos inesquec
+ íveis em família. Horário: • Segunda a quinta-feira: 16h00–20h00 
+ • Sexta-feira: 16h00–22h00 • Sábado: 15h00–22h00 •…\n\nhttps
+ ://danieltsantos.github.io/agenda-familias-porto/e/mat-aldeia-de-natal-db
+ 60c5/
+URL:https://danieltsantos.github.io/agenda-familias-porto/e/mat-aldeia-de-
+ natal-db60c5/
+END:VEVENT
+END:VCALENDAR
