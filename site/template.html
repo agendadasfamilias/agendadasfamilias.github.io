@@ -166,6 +166,8 @@ footer.site{background:var(--ink);color:var(--paper);font-size:14px;margin-top:1
 footer.site .wrap{padding-block:26px 44px}
 footer.site p{margin:0 0 10px;max-width:70ch}
 footer.site a{color:var(--yellow);font-weight:700}
+footer.site .links{display:flex;gap:24px;margin:4px 0 0}
+footer.site .links a{display:inline-flex;align-items:center;min-height:44px}
 
 /* Sheets (filters and calendar) */
 dialog.sheet{position:fixed;inset:auto 0 0 0;margin:0 auto;width:100%;max-width:640px;max-height:90dvh;padding:0;border:0;border-radius:28px 28px 0 0;background:var(--paper);color:var(--ink);overflow:hidden}
@@ -271,9 +273,9 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 </div></main>
 
 <footer class="site"><img class="strip" src="shapes/faixa.svg" alt=""><div class="wrap">
-<p>Fontes: <a href="https://www.agenda-porto.pt/seccao/familias/">Agenda Porto — Famílias</a>, <a href="https://www.gaiacultura.pt/infancia/">Gaia Cultura</a>, <a href="https://www.visitmaia.pt/eventos">Visit Maia</a>, <a href="https://agenda.cm-viladoconde.pt/seccao/toda-a-familia/">Agenda Vila do Conde</a> e <a href="https://www.culturamatosinhos.pt/eventos-9">Cultura Matosinhos</a>. Em Gaia, na Maia e em Matosinhos, os eventos para famílias são escolhidos automaticamente pelo texto e podem escapar alguns. Confirma sempre data, hora e preço na página original antes de sair de casa.</p>
-<p>Etiquetas com «≈» e contorno tracejado são deduzidas automaticamente (por exemplo, interior ou exterior a partir do nome do local) e podem estar erradas.</p>
-<p>Os eventos guardados ficam só neste telemóvel ou computador.</p>
+<p>Projeto pessoal de um pai, sem publicidade e sem ligação às câmaras. O mérito é de quem organiza os eventos e de quem faz as agendas de onde eles vêm.</p>
+<p>Confirma sempre data, hora e preço na página original. Etiquetas com «≈» são deduzidas e podem estar erradas.</p>
+<p class="links"><a href="sobre/">Sobre a agenda</a><a href="sugerir/">Sugerir evento</a></p>
 </div></footer>
 
 <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">

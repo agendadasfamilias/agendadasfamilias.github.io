@@ -26,6 +26,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos 
 | `scraper/parse.py` | Extrai título, datas, local, preço, tipo |
 | `scraper/others.py` | Recolhe Gaia, Maia, Vila do Conde, Matosinhos e as sugestões da revista Estrelas & Ouriços (só factos e link). Se um destes sites falhar, é ignorado nessa vez e o resto publica-se na mesma |
 | `scraper/classify.py` | Classifica idade, preço, interior/exterior, tipo |
+| `site/sobre.html` | Página «Sobre a agenda». Se juntares uma fonte nova, acrescenta-a à lista desta página |
 | `scraper/build.py` | Junta os dados ao modelo da página |
 | `scraper/run.py` | Corre tudo e verifica se o resultado faz sentido |
 | `site/template.html` | Modelo da agenda |

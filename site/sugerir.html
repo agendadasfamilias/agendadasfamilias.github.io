@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sugerir evento · Agenda das famílias</title>
-<meta name="description" content="Conheces um programa para miúdos que não está na agenda? Conta-nos.">
+<meta name="description" content="Conheces um programa para miúdos que não está na agenda? Conta-me.">
 <meta name="theme-color" content="#141414">
 <!-- Own light and dark themes: browsers with automatic dark mode (Chrome, Samsung Internet) should not invert the page. -->
 <meta name="color-scheme" content="light dark">
@@ -60,6 +60,7 @@ h1{font:400 clamp(40px,11vw,64px)/.98 var(--serif);margin:0;letter-spacing:-.01e
 .done .btn{background:transparent;color:var(--ink)}
 footer{background:var(--ink);color:var(--paper);font-size:14px}
 footer .wrap{padding-block:24px 44px}
+footer a{color:var(--yellow);font-weight:700;display:inline-block;padding-block:6px}
 /* Night mode button: the strip's second tile (a sun) turns into a moon. Tiles are square;
    on screens wider than 12 tiles the strip image is scaled up, hence the max(). */
 .topstrip .go{width:max(var(--strip),100%/12)}
@@ -85,7 +86,7 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 <div class="top"><div class="wrap"><a href="../" id="back">← Agenda</a></div></div>
 <div class="wrap"><main>
 <h1>Sugerir evento</h1>
-<p class="lead">Conheces um programa para miúdos que não está na agenda? Conta-nos.</p>
+<p class="lead">Conheces um programa para miúdos que não está na agenda? Conta-me.</p>
 
 <div class="done" id="done" hidden tabindex="-1">
 <h2>Obrigado!</h2>
@@ -102,16 +103,16 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 <label class="f"><span>Mais alguma coisa?</span><textarea name="notas"></textarea></label>
 <fieldset class="who">
 <legend>O teu contacto <i>(opcional)</i></legend>
-<p>Só para te perguntarmos alguma coisa sobre esta sugestão, se for preciso. Não aparece no site.</p>
+<p>Só para te perguntar alguma coisa sobre esta sugestão, se for preciso. Não aparece no site.</p>
 <label class="f"><span>Nome</span><input name="nome" autocomplete="name"></label>
 <label class="f"><span>Email ou telefone</span><input name="contacto" autocomplete="email"></label>
 </fieldset>
 <input name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12l16-8-6 16-3-7z"/></svg>Enviar sugestão</button>
-<p class="note">Vemos todas as sugestões antes de as pôr na agenda.</p>
+<p class="note">Vejo todas as sugestões antes de as pôr na agenda.</p>
 </form>
 </main></div>
-<footer><img class="strip" src="../shapes/faixa.svg" alt=""><div class="wrap"><p>Agenda das famílias</p></div></footer>
+<footer><img class="strip" src="../shapes/faixa.svg" alt=""><div class="wrap"><p>Projeto pessoal de um pai, sem publicidade. <a href="../sobre/">Sobre a agenda</a></p></div></footer>
 <script>
 // Where suggestions go: FormSubmit (formsubmit.co) emails them to the agenda's owner; nobody needs an account.
 // SEND_TO is the anonymous address FormSubmit gives after activation, so no email address appears in this public code.
@@ -148,7 +149,7 @@ form.addEventListener('submit', async ev => {
       const r = await fetch('https://formsubmit.co/ajax/' + SEND_TO, {method: 'POST', headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}, body: JSON.stringify(body)});
       const j = await r.json().catch(() => ({}));
       if (!r.ok || String(j.success) !== 'true') throw 0;
-      finish('Recebemos a tua sugestão. Se for para famílias, entra na agenda depois de confirmarmos os dados.');
+      finish('Recebi a tua sugestão. Se for para famílias, entra na agenda depois de eu confirmar os dados.');
     } catch (e) { alert('Não foi possível enviar. Tenta de novo daqui a pouco.'); }
     btn.disabled = false; btn.lastChild.textContent = 'Enviar sugestão';
     return;

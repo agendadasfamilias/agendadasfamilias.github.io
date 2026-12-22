@@ -217,8 +217,9 @@ def main():
             shutil.copytree(src, os.path.join(DOCS, sub), dirs_exist_ok=True)
     open(os.path.join(DOCS, 'index.html'), 'w', encoding='utf-8').write(t)
     # Suggestion form: a static page.
-    os.makedirs(os.path.join(DOCS, 'sugerir'), exist_ok=True)
-    shutil.copy(os.path.join(TPL, 'sugerir.html'), os.path.join(DOCS, 'sugerir', 'index.html'))
+    for page in ('sugerir', 'sobre'):
+        os.makedirs(os.path.join(DOCS, page), exist_ok=True)
+        shutil.copy(os.path.join(TPL, page + '.html'), os.path.join(DOCS, page, 'index.html'))
 
     # One page per event.
     upcoming = [e for e in events if ((e.get('e') or e['s'])[:10]) >= today]
