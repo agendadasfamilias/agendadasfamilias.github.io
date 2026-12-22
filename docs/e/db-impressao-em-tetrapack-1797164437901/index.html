@@ -41,7 +41,7 @@ button,input{font:inherit;color:inherit}
 /* Same strip everywhere: square tiles, cropped on the right. It stays at the top while scrolling,
    and once the page has scrolled its first tile turns into a button
    (agenda: back to the top; event page: back to the agenda). Everything else scrolls under it. */
-.strip{display:block;width:100%;height:var(--strip);object-fit:cover;object-position:left}
+.strip{height:var(--strip);background:url(../../shapes/faixa.svg) 0 0/auto 100% repeat-x}
 .topstrip{position:sticky;top:0;z-index:40;background:var(--ink)}
 .topstrip .go{position:absolute;left:0;top:0;width:var(--strip);height:var(--strip);display:grid;place-items:center;background:var(--paper);color:var(--ink);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
 .topstrip.on .go{visibility:visible;opacity:1}
@@ -100,11 +100,11 @@ h2{font:900 34px/.95 var(--display);text-transform:uppercase;margin:36px 0 12px}
 .src-note p{margin:0 0 8px}
 .src-note a{color:var(--yellow);font-weight:700}
 /* Night mode button: the strip's second tile (a sun) turns into a moon. Tiles are square;
-   on screens wider than 12 tiles the strip image is scaled up, hence the max(). */
-.topstrip .go{width:max(var(--strip),100%/12)}
-.topstrip .theme{position:absolute;top:0;left:max(var(--strip),100%/12);width:max(var(--strip),100%/12);height:var(--strip);padding:0;border:0;background:#141414;cursor:pointer;overflow:hidden}
+   wide screens repeat the strip instead of enlarging it. */
+.topstrip .theme{position:absolute;top:0;left:var(--strip);width:var(--strip);height:var(--strip);padding:0;border:0;background:#141414;cursor:pointer;overflow:hidden}
 .topstrip .theme svg{display:block;width:100%;height:100%}
 html.dark .topstrip .theme .bite{display:none}
+@media(min-width:900px){:root{--strip:56px}}
 /* Dark theme */
 html{color-scheme:light}
 html.dark{color-scheme:dark;--paper:#16130f;--white:#25211b;--ink:#f3ece0;--soft:#b8afa2;--ring:#8fb0ff}
@@ -116,7 +116,7 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
 </style>
 </head>
 <body style="--c:var(--yellow)">
-<div class="topstrip"><img class="strip" src="../../shapes/faixa.svg" alt=""><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" href="../../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
+<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" href="../../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
 <div class="top"><div class="wrap"><a href="../../" id="back">← Agenda</a></div></div>
 <div class="wrap">
 <!--if IMG--><div class="hero"><img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nFZtOHm3xh.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div><!--/if-->
@@ -151,7 +151,7 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
 
 </main>
 </div>
-<footer class="src-note"><img class="strip" src="../../shapes/faixa.svg" alt=""><div class="wrap">
+<footer class="src-note"><div class="strip"></div><div class="wrap">
 <p>Informação da <a href="https://www.agenda-porto.pt/evento/db-impressao-em-tetrapack-1797164437901/" target="_blank" rel="noopener">Agenda Porto</a><!--if MORE--> e do <a href="https://dobarro.art/" target="_blank" rel="noopener">site do organizador</a><!--/if-->. Confirma data, hora e preço antes de sair de casa.</p>
 <p>Etiquetas com «≈» são deduzidas automaticamente e podem estar erradas.</p>
 <p><a href="../../sobre/">Sobre a agenda</a></p>

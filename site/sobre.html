@@ -28,7 +28,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body
 a{color:inherit}
 button,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--ring);outline-offset:2px}
-.strip{display:block;width:100%;height:var(--strip);object-fit:cover;object-position:left}
+.strip{height:var(--strip);background:url(../shapes/faixa.svg) 0 0/auto 100% repeat-x}
 .topstrip{position:sticky;top:0;z-index:40;background:var(--ink)}
 .topstrip .go{position:absolute;left:0;top:0;width:var(--strip);height:var(--strip);display:grid;place-items:center;background:var(--paper);color:var(--ink);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
 .topstrip.on .go{visibility:visible;opacity:1}
@@ -55,11 +55,11 @@ footer{background:var(--ink);color:var(--paper);font-size:14px}
 footer .wrap{padding-block:24px 44px}
 footer a{color:var(--yellow);font-weight:700;display:inline-block;padding-block:6px}
 /* Night mode button: the strip's second tile (a sun) turns into a moon. Tiles are square;
-   on screens wider than 12 tiles the strip image is scaled up, hence the max(). */
-.topstrip .go{width:max(var(--strip),100%/12)}
-.topstrip .theme{position:absolute;top:0;left:max(var(--strip),100%/12);width:max(var(--strip),100%/12);height:var(--strip);padding:0;border:0;background:#141414;cursor:pointer;overflow:hidden}
+   wide screens repeat the strip instead of enlarging it. */
+.topstrip .theme{position:absolute;top:0;left:var(--strip);width:var(--strip);height:var(--strip);padding:0;border:0;background:#141414;cursor:pointer;overflow:hidden}
 .topstrip .theme svg{display:block;width:100%;height:100%}
 html.dark .topstrip .theme .bite{display:none}
+@media(min-width:900px){:root{--strip:56px}}
 /* Dark theme */
 html{color-scheme:light}
 html.dark{color-scheme:dark;--paper:#16130f;--white:#25211b;--ink:#f3ece0;--soft:#b8afa2;--ring:#8fb0ff}
@@ -70,7 +70,7 @@ html.dark .btn{background:var(--yellow);color:#141414;border-color:var(--yellow)
 </style>
 </head>
 <body>
-<div class="topstrip"><img class="strip" src="../shapes/faixa.svg" alt=""><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" href="../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
+<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" href="../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
 <div class="top"><div class="wrap"><a href="../" id="back">← Agenda</a></div></div>
 <div class="wrap"><main>
 <h1>Sobre a agenda</h1>
@@ -104,7 +104,7 @@ html.dark .btn{background:var(--yellow);color:#141414;border-color:var(--yellow)
 <p>Se conheces um programa para miúdos que não está aqui, conta-me.</p>
 <a class="btn" href="../sugerir/">Sugerir evento</a>
 </main></div>
-<footer><img class="strip" src="../shapes/faixa.svg" alt=""><div class="wrap"><p>Agenda das famílias</p></div></footer>
+<footer><div class="strip"></div><div class="wrap"><p>Agenda das famílias</p></div></footer>
 <script>
 const ts = document.querySelector('.topstrip');
 new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), {rootMargin: '-72px 0px 0px 0px'}).observe(document.querySelector('.top'));
