@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-o-teatro-do-futuro-comeca-hoje-workshop-6c9a2d@agenda-familias-por
+ to
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20261229T103000
+DTEND;TZID=Europe/Lisbon:20261229T120000
+SUMMARY:O Teatro do Futuro Começa Hoje | Workshop
+LOCATION:Theatro Gil Vicente
+DESCRIPTION:E se as crianças de hoje pudessem imaginar as personagens de 
+ uma peça de teatro que só será criada daqui a 30 anos? Neste workshop\
+ , os participantes serão convidados a sonhar o futuro através do desenh
+ o\, criando personagens imaginárias\, seres\, figuras ou habitantes de u
+ m tempo ainda por vir. Cada criança dará forma visual à sua personagem
+ \, podendo atribuir-lhe um nome\, características\, poderes\, desejos ou
+  uma pequena história. No final\, os desenhos serão guardados numa arca
+  simbólica — uma cápsula de memória e imaginação — com o comprom
+ isso de ser aberta no futuro. Estas personagens poderão\,…\n\nhttps://
+ agendadasfamilias.github.io/e/bar-o-teatro-do-futuro-comeca-hoje-workshop
+ -6c9a2d/
+URL:https://agendadasfamilias.github.io/e/bar-o-teatro-do-futuro-comeca-ho
+ je-workshop-6c9a2d/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-moldar-o-barro-sentir-a-arte-nova-sabados-em-familia-507feb@agenda
+ -familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270123T150000
+DTEND;TZID=Europe/Lisbon:20270123T163000
+SUMMARY:Moldar o barro\, sentir a Arte Nova | Sábados em Família
+LOCATION:Museu da Cidade
+DESCRIPTION:Inspirada nas linhas orgânicas\, plantas e animais que marcam
+  o património Arte Nova de Aveiro\, esta oficina convida crianças e adu
+ ltos a pôr as mãos no barro. Cada participante terá a oportunidade de 
+ conhecer o movimento Arte Nova e\, em particular\, a Casa Major Pessoa pa
+ ra que a partir da observação de detalhes arquitetónicos e decorativos
+ \, modele a sua própria peça em relevo — como um pequeno azulejo\, um
+ a moldura orgânica ou um elemento decorativo — explorando texturas e c
+ omposições livres. Público em geral\n\nhttps://agendadasfamilias.githu
+ b.io/e/ave-moldar-o-barro-sentir-a-arte-nova-sabados-em-familia-507feb/
+URL:https://agendadasfamilias.github.io/e/ave-moldar-o-barro-sentir-a-arte
+ -nova-sabados-em-familia-507feb/
+END:VEVENT
+END:VCALENDAR

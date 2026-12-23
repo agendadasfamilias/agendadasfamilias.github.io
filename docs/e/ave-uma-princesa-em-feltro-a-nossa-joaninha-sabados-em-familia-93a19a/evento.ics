@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-uma-princesa-em-feltro-a-nossa-joaninha-sabados-em-familia-93a19a@
+ agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270206T150000
+DTEND;TZID=Europe/Lisbon:20270206T163000
+SUMMARY:Uma princesa em feltro – a Nossa Joaninha | Sábados em Família
+LOCATION:Museu da Cidade
+DESCRIPTION:Para celebrar o nascimento de Santa Joana\, uma princesa muito
+  especial para Aveiro\, convidamos as famílias a conhecerem a sua histó
+ ria e a descobrirem um pouco mais sobre a sua vida. Depois de ouvirmos as
+  suas aventuras e desejos\, vamos pôr mãos à obra e criar uma boneca d
+ e feltro inspirada nesta figura tão importante da história e identidade
+  da nossa cidade! Terá a nossa Joana sonhado com Aveiro? A Princesinha e
+ ra ainda tão jovem quando para cá veio... Público em geral\n\nhttps://
+ agendadasfamilias.github.io/e/ave-uma-princesa-em-feltro-a-nossa-joaninha
+ -sabados-em-familia-93a19a/
+URL:https://agendadasfamilias.github.io/e/ave-uma-princesa-em-feltro-a-nos
+ sa-joaninha-sabados-em-familia-93a19a/
+END:VEVENT
+END:VCALENDAR

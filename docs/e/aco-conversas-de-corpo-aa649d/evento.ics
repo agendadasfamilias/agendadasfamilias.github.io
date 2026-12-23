@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-conversas-de-corpo-aa649d@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Conversas de Corpo
+LOCATION:
+DESCRIPTION:Espetáculo-instalação por Baileia. Classificação etária:
+  dos 0 aos 3 anos. Duração: 45 minutos Criado numa relação direta com
+  o público\, este espetáculo-instalação é um acontecimento aberto\, 
+ permeável ao encontro\, no qual os gestos da dança contagiam os corpos 
+ das crianças e de quem as acompanha\, gerando um momento único de conex
+ ão entre todos. Ao longo do espetáculo acompanhamos o encontro entre do
+ is seres e as suas ressonâncias no tempo\, no espaço e em nós próprio
+ s. Neste lugar não há hierarquias entre quem dança e quem acompanha\, 
+ há um fazer-acontecer em conjunto. O chão é coberto por…\n\nhttps://
+ agendadasfamilias.github.io/e/aco-conversas-de-corpo-aa649d/
+URL:https://agendadasfamilias.github.io/e/aco-conversas-de-corpo-aa649d/
+END:VEVENT
+END:VCALENDAR

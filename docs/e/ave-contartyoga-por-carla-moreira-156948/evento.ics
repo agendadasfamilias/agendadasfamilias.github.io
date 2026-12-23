@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-contartyoga-por-carla-moreira-156948@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270123T110000
+DTEND;TZID=Europe/Lisbon:20270123T123000
+SUMMARY:ContArtYoga por Carla Moreira
+LOCATION:ATLAS Aveiro – Biblioteca Municipal
+DESCRIPTION:Nesta sessão exploram-se histórias e contos através do Yoga
+  e da Música. As crianças são as personagens principais com a particip
+ ação ativa onde serão convidadas a conhecer e desenvolver o seu corpo\
+ , emoções e criatividade. Destinatários: Famílias com crianças dos 3
+  aos 12 anos\n\nhttps://agendadasfamilias.github.io/e/ave-contartyoga-por
+ -carla-moreira-156948/
+URL:https://agendadasfamilias.github.io/e/ave-contartyoga-por-carla-moreir
+ a-156948/
+END:VEVENT
+END:VCALENDAR

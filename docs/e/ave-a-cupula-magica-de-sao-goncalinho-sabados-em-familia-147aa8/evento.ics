@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-a-cupula-magica-de-sao-goncalinho-sabados-em-familia-147aa8@agenda
+ -familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
+SUMMARY:A Cúpula Mágica de São Gonçalinho | Sábados em Família
+LOCATION:Museu da Cidade
+DESCRIPTION:A planta hexagonal da Capela de São Gonçalinho é o ponto de
+  partida desta oficina que convida crianças e adultos a construírem uma
+  figura geométrica articulada que gira continuamente sobre si mesma. Atr
+ avés do corte\, dobragem e ilustração\, cada participante dará forma 
+ a uma pequena estrutura em papel que ganha movimento. Uma atividade lúdi
+ ca que cruza geometria\, património e tradição popular para criar e le
+ var para casa. Público em geral\n\nhttps://agendadasfamilias.github.io/e
+ /ave-a-cupula-magica-de-sao-goncalinho-sabados-em-familia-147aa8/
+URL:https://agendadasfamilias.github.io/e/ave-a-cupula-magica-de-sao-gonca
+ linho-sabados-em-familia-147aa8/
+END:VEVENT
+END:VCALENDAR

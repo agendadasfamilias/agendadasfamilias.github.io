@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tci-umi-e9981b@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:UMI – Música para uma plateia de palmo e meio
+LOCATION:Theatro Circo
+DESCRIPTION:O espaço é o oceano profundo e convida os mais pequenos a na
+ dar numa descoberta musical. Mergulha connosco e descobre UMI \, o mar on
+ de a cor e o som são a casa de incríveis aventuras marítimas. Vamos me
+ rgulhar? O espaço é o oceano profundo e convida os mais pequenos a nada
+ r numa descoberta musical. Mergulha connosco e descobre UMI \, o mar onde
+  a cor e o som são a casa de incríveis aventuras marítimas. Vamos merg
+ ulhar? Horário: 10h (sessão dos 0 aos 2 anos) e 11h30 (sessão dos 3 ao
+ s 5 anos)\n\nhttps://agendadasfamilias.github.io/e/tci-umi-e9981b/
+URL:https://agendadasfamilias.github.io/e/tci-umi-e9981b/
+END:VEVENT
+END:VCALENDAR

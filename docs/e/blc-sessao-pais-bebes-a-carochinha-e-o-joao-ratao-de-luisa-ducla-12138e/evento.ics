@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:blc-sessao-pais-bebes-a-carochinha-e-o-joao-ratao-de-luisa-ducla-12138
+ e@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270130T160000
+DTEND;TZID=Europe/Lisbon:20270130T173000
+SUMMARY:Sessão Pais & Bebés: "A Carochinha e o João Ratão" de Luísa D
+ ucla Soares (conto adaptado)
+LOCATION:Biblioteca Lúcio Craveiro da Silva
+DESCRIPTION:Bebés e crianças dos 12 aos 48 meses. Um conto tradicional\,
+  mágico e intemporal\, que continua a encantar gerações\, repleto de s
+ ons\, música\, cor\, movimento\, emoções e personagens divertidas! Era
+  uma vez uma formosa Carochinha\, vaidosa e encantadora\, depois de encon
+ trar uma moeda\, decide arranjar-se e procurar um noivo. Depois de recebe
+ r vários pretendentes\, acaba por encontrar no pequeno e simpático Joã
+ o Ratão o amor que tanto procurava. Apaixonados\, decidem casar e partem
+  felizes a caminho da igreja. Mas\, a meio do caminho\, a Carochinha lemb
+ ra-se de que se esqueceu do seu lindo véu de noiva!…\n\nhttps://agenda
+ dasfamilias.github.io/e/blc-sessao-pais-bebes-a-carochinha-e-o-joao-ratao
+ -de-luisa-ducla-12138e/
+URL:https://agendadasfamilias.github.io/e/blc-sessao-pais-bebes-a-carochin
+ ha-e-o-joao-ratao-de-luisa-ducla-12138e/
+END:VEVENT
+END:VCALENDAR

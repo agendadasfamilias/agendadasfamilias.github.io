@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-a-princesa-e-a-ervilha-8a2416@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:A Princesa e a Ervilha
+LOCATION:
+DESCRIPTION:Teatro musical por ADN de Palco. Classificação etária: M/ 6
+  anos. Duração: 50 minutos Organização Animateatro Companhia de Teatr
+ o. Sinopse Num reino onde tudo parece seguir as regras da etiqueta\, da t
+ radição e das aparências\, vive um príncipe à procura de uma verdade
+ ira princesa para casar. Mas encontrar o amor não é tarefa fácil\, sob
+ retudo quando a rainha\, sua mãe\, acredita que nenhuma candidata está 
+ à altura do trono. Exigente\, desconfiada e determinada a proteger o fut
+ uro do reino\, a rainha cria testes impossíveis para todas as princesas 
+ que chegam ao castelo. Umas são demasiado vaidosas\,…\n\nhttps://agend
+ adasfamilias.github.io/e/aco-a-princesa-e-a-ervilha-8a2416/
+URL:https://agendadasfamilias.github.io/e/aco-a-princesa-e-a-ervilha-8a241
+ 6/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ilh-festa-de-natal-grupo-de-jovens-a-tulha-3eb076@agenda-familias-port
+ o
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20270103T150000
+DTEND;TZID=Europe/Lisbon:20270103T163000
+SUMMARY:Festa de Natal - Grupo de jovens "A TULHA"
+LOCATION:Sede do Grupo de Jovens "A Tulha"
+DESCRIPTION:A Festa de Natal está a chegar! No dia 3 de janeiro\, às 15h
+ 00\, a Sede da Tulha abre as portas para uma tarde muito especial\, prepa
+ rada com todo o carinho pelos grupos de catequese da Gafanha de Aquém. H
+ á semanas que as crianças e os jovens andam a ensaiar\, com a ajuda dos
+  catequistas\, para nos trazerem teatro\, música\, dança e muito mais. 
+ A Escola de Música junta-se também à festa com alguns momentos musicai
+ s. Venham vê-los brilhar e começar o novo ano juntos\, em família e em
+  comunidade. A entrada é gratuita: tragam os avós\, os tios\, os vizinh
+ os... quanto mais formos\, melhor! Sede do Grupo de…\n\nhttps://agendad
+ asfamilias.github.io/e/ilh-festa-de-natal-grupo-de-jovens-a-tulha-3eb076/
+URL:https://agendadasfamilias.github.io/e/ilh-festa-de-natal-grupo-de-jove
+ ns-a-tulha-3eb076/
+END:VEVENT
+END:VCALENDAR

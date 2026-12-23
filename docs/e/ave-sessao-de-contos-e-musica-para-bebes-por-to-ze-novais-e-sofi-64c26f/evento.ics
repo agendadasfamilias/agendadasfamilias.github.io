@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-sessao-de-contos-e-musica-para-bebes-por-to-ze-novais-e-sofi-64c26
+ f@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270220T110000
+DTEND;TZID=Europe/Lisbon:20270220T123000
+SUMMARY:Sessão de contos e música para bebés por Tó Zé Novais e Sofia
+  Morais
+LOCATION:ATLAS Aveiro – Biblioteca Municipal
+DESCRIPTION:Sessões que juntam a narração oral e a experimentação son
+ ora para bebés e famílias\, onde se pode vivenciar um ambiente de imers
+ ão musical rico e estimulante\, que visa desenvolver o pensamento musica
+ l e despertar sensibilidade e entusiasmo pela música. Destinatários: Fa
+ mílias com crianças dos 3 aos 36 meses\n\nhttps://agendadasfamilias.git
+ hub.io/e/ave-sessao-de-contos-e-musica-para-bebes-por-to-ze-novais-e-sofi
+ -64c26f/
+URL:https://agendadasfamilias.github.io/e/ave-sessao-de-contos-e-musica-pa
+ ra-bebes-por-to-ze-novais-e-sofi-64c26f/
+END:VEVENT
+END:VCALENDAR

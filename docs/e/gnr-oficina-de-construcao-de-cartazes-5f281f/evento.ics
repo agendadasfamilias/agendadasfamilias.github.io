@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gnr-oficina-de-construcao-de-cartazes-5f281f@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20270109T103000
+DTEND;TZID=Europe/Lisbon:20270109T120000
+SUMMARY:Oficina de construção de cartazes
+LOCATION:gnration
+DESCRIPTION:A convite da Noite dos Reis da Bazuuca \, o Circuito propõe u
+ ma oficina para famílias e crianças\, orientada pelo e stúdio Mina –
+  Mole. Partindo do programa e das bandas que fazem parte desta edição\,
+  vamos explorar o universo dos concertos através da criação de imagens
+  e cartazes. Entre desenhos\, colagens\, cópias e transformações\, vam
+ os brincar com letras\, formas e texturas\, cruzando técnicas analógica
+ s e ferramentas tecnológicas. O desafio é criar vários cartazes\, expe
+ rimentar sem medo e descobrir como uma imagem pode dar origem a muitas ou
+ tras. duração 2h público-alvo crianças a partir dos 6…\n\nhttps://a
+ gendadasfamilias.github.io/e/gnr-oficina-de-construcao-de-cartazes-5f281f
+ /
+URL:https://agendadasfamilias.github.io/e/gnr-oficina-de-construcao-de-car
+ tazes-5f281f/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-sabados-a-ler-em-familia-os-fantasmas-nao-batem-a-porta-de-e-486c4
+ 0@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270116T153000
+DTEND;TZID=Europe/Lisbon:20270116T170000
+SUMMARY:Sábados a ler em família – “Os fantasmas não batem à porta
+ ”\, de Eulália Canal e Ilustrações Por Rocio Bonilla
+LOCATION:Biblioteca Municipal Bento Jesus Caraça - Moita
+DESCRIPTION:O Urso e a Marmota são muito amigos e brincam sempre juntos. 
+ Adoram procurar tesouros escondidos\, e cantam e dançam como se fossem g
+ randes estrelas. Mas\, numa certa tarde\, o Urso diz à Marmota que convi
+ dou o Pato para brincar com eles. Ora\, nem pensar! A Marmota não gosta 
+ do Pato\, nem de qualquer outro animal que atrapalhe a sua amizade exclus
+ iva com o Urso. Então resolve manter o Pato longe das brincadeiras. E n
+ ão se poupa a esforços! As suas tentativas desesperadas de excluir o Pa
+ to dão para o torto\, mas\, no final\, será que o resultado é assim t
+ ão mau? Se calhar\, ter uma data de amigos é…\n\nhttps://agendadasfam
+ ilias.github.io/e/moi-sabados-a-ler-em-familia-os-fantasmas-nao-batem-a-p
+ orta-de-e-486c40/
+URL:https://agendadasfamilias.github.io/e/moi-sabados-a-ler-em-familia-os-
+ fantasmas-nao-batem-a-porta-de-e-486c40/
+END:VEVENT
+END:VCALENDAR

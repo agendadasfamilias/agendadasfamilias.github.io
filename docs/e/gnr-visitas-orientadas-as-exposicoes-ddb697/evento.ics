@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gnr-visitas-orientadas-as-exposicoes-ddb697@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270227T110000
+DTEND;TZID=Europe/Lisbon:20270227T123000
+SUMMARY:Visitas orientadas às exposições
+LOCATION:gnration
+DESCRIPTION:O que sabes sobre a relação entre ciência\, arte e tecnolog
+ ia? O Circuito – Serviço Educativo Braga Media Arts convida-te a desco
+ brir o universo de infinitas possibilidades das Media Arts através das e
+ xposições do gnration. Ao longo do ano\, as galerias zero e um acolhem 
+ artistas nacionais e internacionais\, que apresentam obras originais em m
+ últiplos formatos – sonoros\, visuais e interativos – expandindo pos
+ sibilidades artísticas e tecnológicas. mediadora joana patrão duraçã
+ o 50 min. aprox. público-alvo público geral\, famílias com crianças p
+ equenas são bem-vindas apoios república portuguesa –…\n\nhttps://ag
+ endadasfamilias.github.io/e/gnr-visitas-orientadas-as-exposicoes-ddb697/
+URL:https://agendadasfamilias.github.io/e/gnr-visitas-orientadas-as-exposi
+ coes-ddb697/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-oficina-das-emocoes-14a800@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
+SUMMARY:Oficina das Emoções
+LOCATION:
+DESCRIPTION:– INSCRIÇÕES ESGOTADAS – Ioga\, mindfullness e inteligê
+ ncia emocional para crianças\, em que a dinâmica é inspirada na histó
+ ria de um livro infantil que combina elementos do ioga\, movimento e arte
+ s plásticas\, para promover a literacia emocional. Nesta sessão vai-se 
+ abordar e trabalhar o tema a pertença\, a partir da história do livro 
+ «Um dragão em apuros»\, de Robert Starling. Dinamização: Diana Silva
+ \, do projeto Pirilampos Ed. Horário Sábado\, das 17.30 às 18.15 horas
+ . Público-alvo Crianças dos 4 aos 6 anos. Lotação máxima: 8 criança
+ s.\n\nhttps://agendadasfamilias.github.io/e/aco-oficina-das-emocoes-14a80
+ 0/
+URL:https://agendadasfamilias.github.io/e/aco-oficina-das-emocoes-14a800/
+END:VEVENT
+END:VCALENDAR

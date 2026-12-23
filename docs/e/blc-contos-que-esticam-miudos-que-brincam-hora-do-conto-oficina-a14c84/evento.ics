@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:blc-contos-que-esticam-miudos-que-brincam-hora-do-conto-oficina-a14c84
+ @agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270123T110000
+DTEND;TZID=Europe/Lisbon:20270123T123000
+SUMMARY:Contos que Esticam\, Miúdos que Brincam – hora do conto + ofici
+ na de yoga
+LOCATION:Biblioteca Lúcio Craveiro da Silva
+DESCRIPTION:Crianças dos 3 aos 6 anos. Prepara-te para entrar numa aventu
+ ra onde os livros ganham vida e o corpo entra no ritmo! Em "Contos que Es
+ ticam\, Miúdos que Brincam"\, vamos abrir as páginas de uma história m
+ ágica e transformá-la em movimento. Através de posturas de yoga divert
+ idas\, jogos de respiração e muitos desafios\, as crianças vão rir\, 
+ esticar-se e relaxar enquanto dão vida às personagens. Traz roupa confo
+ rtável e muita imaginação! Dinamização: Ana Silva (Professora de Yog
+ a) N.º mínimo de participantes: 5 Participação gratuita\, sujeita a i
+ nscrição prévia através do e-mail HYPERLINK…\n\nhttps://agendadasfa
+ milias.github.io/e/blc-contos-que-esticam-miudos-que-brincam-hora-do-cont
+ o-oficina-a14c84/
+URL:https://agendadasfamilias.github.io/e/blc-contos-que-esticam-miudos-qu
+ e-brincam-hora-do-conto-oficina-a14c84/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-contar-historias-salgadas-sabados-em-familia-ae8c6b@agenda-familia
+ s-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270206T150000
+DTEND;TZID=Europe/Lisbon:20270206T163000
+SUMMARY:Contar histórias salgadas | Sábados em Família
+LOCATION:Museu da Cidade
+DESCRIPTION:Contar histórias salgadas com curiosidades das gentes da Beir
+ a-Mar Sabia que... António Correia de Oliveira foi um grande poeta que s
+ e lembrou de comparar o travo das nossas lágrimas com o sabor do sal. Qu
+ e levado pelo seu arreigado patriotismo afirmou que muito do sal do mar f
+ oi originado pelas lágrimas choradas pela nação portuguesa\, aquando d
+ a epopeia sem par dos Descobrimentos e da sua história trágico-marítim
+ a? E que a poetisa brasileira D. Lisette de Lucena Tacla\, tece um elogio
+  à nossa ria\, ao afirmar: - “Vem devolver à terra estremecida / O sa
+ l de tanta lágrima vertida.” Histórias das…\n\nhttps://agendadasfam
+ ilias.github.io/e/ave-contar-historias-salgadas-sabados-em-familia-ae8c6b
+ /
+URL:https://agendadasfamilias.github.io/e/ave-contar-historias-salgadas-sa
+ bados-em-familia-ae8c6b/
+END:VEVENT
+END:VCALENDAR

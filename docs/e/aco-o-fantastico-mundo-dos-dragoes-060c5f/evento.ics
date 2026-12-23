@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-o-fantastico-mundo-dos-dragoes-060c5f@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:O fantástico mundo dos dragões
+LOCATION:
+DESCRIPTION:1 a 31 dez Mostra Bibliográfica O fantástico mundo dos drag
+ ões Os dragões fascinam-te? Não percas mais tempo e prepara-te para de
+ scobrir o incrível e misterioso mundo destes animais míticos! Descobre 
+ livros com ilustrações muito coloridas e divertidas que estimulam a ima
+ ginação e vive aventuras extraordinárias! Sala de Leitura\, Piso 2\, B
+ iblioteca Municipal de Sesimbra\n\nhttps://agendadasfamilias.github.io/e/
+ aco-o-fantastico-mundo-dos-dragoes-060c5f/
+URL:https://agendadasfamilias.github.io/e/aco-o-fantastico-mundo-dos-drago
+ es-060c5f/
+END:VEVENT
+END:VCALENDAR

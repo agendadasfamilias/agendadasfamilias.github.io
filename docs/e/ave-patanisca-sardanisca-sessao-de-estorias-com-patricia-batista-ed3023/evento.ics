@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-patanisca-sardanisca-sessao-de-estorias-com-patricia-batista-ed302
+ 3@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270130T110000
+DTEND;TZID=Europe/Lisbon:20270130T123000
+SUMMARY:Patanisca & Sardanisca | Sessão de estórias com Patrícia Batist
+ a Monteiro
+LOCATION:ATLAS Aveiro – Biblioteca Municipal
+DESCRIPTION:Nesta sessão de medição de leitura\, as histórias ganham v
+ ida através da voz\, da imaginação e da participação das crianças. 
+ Entre livros\, personagens e momentos de interação\, os participantes s
+ ão convidados a descobrir o prazer da leitura de forma divertida e envol
+ vente\, despertando a curiosidade\, a criatividade e o gosto pelos livros
+ . Destinatários: Famílias com crianças dos 3 aos 36 meses.\n\nhttps://
+ agendadasfamilias.github.io/e/ave-patanisca-sardanisca-sessao-de-estorias
+ -com-patricia-batista-ed3023/
+URL:https://agendadasfamilias.github.io/e/ave-patanisca-sardanisca-sessao-
+ de-estorias-com-patricia-batista-ed3023/
+END:VEVENT
+END:VCALENDAR

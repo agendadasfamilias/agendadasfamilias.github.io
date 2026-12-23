@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:fam-etnobotanica-de-famalicao-839e25@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270124T150000
+DTEND;TZID=Europe/Lisbon:20270124T163000
+SUMMARY:Etnobotânica de Famalicão
+LOCATION:
+DESCRIPTION:Devesa em Família Domingo 24 – 15h00 | Parque da Devesa | C
+ asa do Território Entrada gratuita | Com Vasco Flores Cruz | Público al
+ vo: Família com crianças (a partir dos 6 anos) | Inscrições até 20 d
+ e janeiro em www.parquedadevesa.com Sabias que as plantas espontâneas t
+ êm histórias e utilidades surpreendentes? Convidamos famílias com cria
+ nças a visitar a exposição de Etnobotânica de Famalicão e a partir 
+ à descoberta num percurso de observação ao ar livre. Uma atividade par
+ a despertar a curiosidade\, partilhar saberes e explorar o património na
+ tural em família!\n\nhttps://agendadasfamilias.github.io/e/fam-etnobotan
+ ica-de-famalicao-839e25/
+URL:https://agendadasfamilias.github.io/e/fam-etnobotanica-de-famalicao-83
+ 9e25/
+END:VEVENT
+END:VCALENDAR

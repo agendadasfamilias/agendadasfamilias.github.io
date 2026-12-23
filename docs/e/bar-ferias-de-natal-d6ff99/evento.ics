@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-ferias-de-natal-d6ff99@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261231
+SUMMARY:Férias de Natal
+LOCATION:Viatodos
+DESCRIPTION:A EDOC – Associação Cultural e Recreativa\, sediada em Via
+ todos\, apresenta o Calendário de Natal – Férias EDOC. Uma iniciativa
+  preparada para proporcionar às crianças e jovens umas férias de Natal
+  preenchidas com um programa de atividades lúdicas\, culturais e recreat
+ ivas\, workshops\, visitas\, experiências culturais e momentos especiais
+  de celebração do Natal. Os interessados já se podem inscrever. Inform
+ ações principais • Morada: Rua Nova\, Edifício Serafim de Carvalho\,
+  Loja n.º 7\, 4775-269 Viatodos • Telefone: +351 912 959 763 Cartaz | 
+ Imagens calendário calendário Permanente 16 dez. • 30 dez.…\n\nhttp
+ s://agendadasfamilias.github.io/e/bar-ferias-de-natal-d6ff99/
+URL:https://agendadasfamilias.github.io/e/bar-ferias-de-natal-d6ff99/
+END:VEVENT
+END:VCALENDAR

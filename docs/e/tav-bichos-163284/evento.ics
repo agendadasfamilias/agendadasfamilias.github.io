@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tav-bichos-163284@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270220T213000
+DTEND;TZID=Europe/Lisbon:20270220T230000
+SUMMARY:Bichos
+LOCATION:Teatro Aveirense – Sala Principal
+DESCRIPTION:BICHOS\, é um espetáculo trabalhado a partir da obra homóni
+ ma de Miguel Torga\, que pretende abordar questões fundamentais sobre a 
+ sociedade e a própria existência. Animais humanizados ou humanos quase 
+ animalizados\, aparecem aqui em luta consigo mesmos\, com o meio em que v
+ ivem e com o Divino. Diferentes entre si\, estes bichos são todos parte 
+ da mesma Arca de Noé\, onde caminham numa luta igual pela vida e pela li
+ berdade. Em Torga\, a evolução afastou o homem da natureza condenando-o
+  à perdição.\n\nhttps://agendadasfamilias.github.io/e/tav-bichos-16328
+ 4/
+URL:https://agendadasfamilias.github.io/e/tav-bichos-163284/
+END:VEVENT
+END:VCALENDAR

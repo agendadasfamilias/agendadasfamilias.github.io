@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tci-um-poeta-em-forma-de-assim-visita-guiada-a-cabeca-de-alexand-b4e1e
+ c@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
+SUMMARY:Um poeta em forma de assim: visita guiada à cabeça de Alexandre 
+ O’Neill
+LOCATION:Theatro Circo
+DESCRIPTION:Uma guia do Museu do Pensamento Poético leva-nos numa viagem 
+ pelo interior de Alexandre O’Neill. Na visita guiada pelos objetos dest
+ a invulgar “cabeça-museu”\, vamos conhecer de perto a forma de ser e
+  escrever do poeta. Como funciona a Máquina de Fazer Poemas? Para que se
+ rve o Dicionário Gigante? E por que motivo há um coração partido numa
+  das prateleiras? Todas estas perguntas são respondidas por Ana\, uma jo
+ vem que sofre da mesma “doença das palavras” de que O’Neill sofria
+ \, e que pode estar a ficar contaminada por outras manias do poeta. Uma g
+ uia do Museu do Pensamento Poético leva-nos numa…\n\nhttps://agendadas
+ familias.github.io/e/tci-um-poeta-em-forma-de-assim-visita-guiada-a-cabec
+ a-de-alexand-b4e1ec/
+URL:https://agendadasfamilias.github.io/e/tci-um-poeta-em-forma-de-assim-v
+ isita-guiada-a-cabeca-de-alexand-b4e1ec/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-natal-em-sesimbra-2610f8@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261225
+SUMMARY:Natal em Sesimbra
+LOCATION:
+DESCRIPTION:Neste Natal\, descubra o concelho de Sesimbra de uma forma dif
+ erente. Entre 1 e 24 de dezembro\, o Calendário do Advento de Sesimbra r
+ evela diariamente uma nova surpresa\, entre eventos\, espetáculos\, trad
+ ições\, património\, comércio local\, sugestões de visita e muitas o
+ utras experiências para toda a família. A cada dia\, uma nova janela ab
+ re-se para revelar o que torna esta época tão especial em Sesimbra\, nu
+ m convite diário para conhecer melhor os lugares\, as iniciativas e as t
+ radições que dão vida ao Natal no concelho de Sesimbra. Calendário do
+  Advento de Sesimbra Programa Completo 27 NOV a 27…\n\nhttps://agendada
+ sfamilias.github.io/e/ses-natal-em-sesimbra-2610f8/
+URL:https://agendadasfamilias.github.io/e/ses-natal-em-sesimbra-2610f8/
+END:VEVENT
+END:VCALENDAR

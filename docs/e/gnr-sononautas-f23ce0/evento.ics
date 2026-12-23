@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gnr-sononautas-f23ce0@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270324T143000
+DTEND;TZID=Europe/Lisbon:20270324T160000
+SUMMARY:Sononautas
+LOCATION:gnration
+DESCRIPTION:Esta oficina nasce de uma instalação sonora da Sonoscopia di
+ rigida a crianças\, adultos e a todos os que se recusam a crescer. Parti
+ ndo deste universo\, os participantes são convidados a entrar num objeto
+  que é simultaneamente armário\, nave espacial e laboratório de experi
+ ências\, propondo uma viagem de descoberta e experimentação através d
+ os diferentes elementos da instalação\, explorando as suas possibilidad
+ es sonoras\, os seus mecanismos e as relações que se estabelecem entre 
+ eles. Através de jogos de escuta\, experiências sonocientíficas\, cons
+ trução de instrumentos\, sinais de rádio pirata e…\n\nhttps://agenda
+ dasfamilias.github.io/e/gnr-sononautas-f23ce0/
+URL:https://agendadasfamilias.github.io/e/gnr-sononautas-f23ce0/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-rapsodias-de-historias-rui-ramos-d555d5@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270213T110000
+DTEND;TZID=Europe/Lisbon:20270213T123000
+SUMMARY:Rapsódias de Histórias | Rui Ramos
+LOCATION:ATLAS Aveiro – Biblioteca Municipal
+DESCRIPTION:Rapsódia de histórias\, para a infância\, interativas e div
+ ertidas\, com recurso a livros ilustrados\, pop-up\, fantoches\, truques 
+ de magia e música tocada ao vivo. Destinatários: Famílias com criança
+ s maiores de 4 anos.\n\nhttps://agendadasfamilias.github.io/e/ave-rapsodi
+ as-de-historias-rui-ramos-d555d5/
+URL:https://agendadasfamilias.github.io/e/ave-rapsodias-de-historias-rui-r
+ amos-d555d5/
+END:VEVENT
+END:VCALENDAR

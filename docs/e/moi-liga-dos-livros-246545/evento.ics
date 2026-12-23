@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-liga-dos-livros-246545@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270227T160000
+DTEND;TZID=Europe/Lisbon:20270227T173000
+SUMMARY:Liga dos livros
+LOCATION:Biblioteca Municipal da Baixa da Banheira
+DESCRIPTION:Desafio à leitura\, aqui podes dar voz à tua personagem. Nes
+ te espaço há lugar para leituras\, representação e jogos de escrita c
+ riativa. Junta-te a nós! Destinatários: crianças e jovens dos 6 aos 14
+  anos.\n\nhttps://agendadasfamilias.github.io/e/moi-liga-dos-livros-24654
+ 5/
+URL:https://agendadasfamilias.github.io/e/moi-liga-dos-livros-246545/
+END:VEVENT
+END:VCALENDAR

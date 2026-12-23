@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vag-a-fabrica-dos-duendes-traquinas-natal-no-museu-do-brincar-1ef5f4@a
+ genda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261231
+SUMMARY:A Fábrica dos Duendes Traquinas | Natal no Museu do Brincar
+LOCATION:Museu do Brincar
+DESCRIPTION:De 2 a 30 de dezembro\, o Museu do Brincar\, em Vagos\, aprese
+ nta «A Fábrica dos Duendes Traquinas» \, uma programação especial de
+ dicada à época natalícia\, que convida crianças e famílias a descobr
+ ir um universo de criatividade\, imaginação e brincadeira. Ao longo do 
+ mês\, os visitantes poderão explorar exposições temporárias\, partic
+ ipar em oficinas para famílias e oficinas especiais\, assistir a contos 
+ e atuações ao vivo e descobrir algumas surpresas preparadas pelo Museu.
+  Uma proposta para celebrar o Natal em família\, através de experiênci
+ as lúdicas e momentos de partilha. Para consultar os dias\,…\n\nhttps:
+ //agendadasfamilias.github.io/e/vag-a-fabrica-dos-duendes-traquinas-natal
+ -no-museu-do-brincar-1ef5f4/
+URL:https://agendadasfamilias.github.io/e/vag-a-fabrica-dos-duendes-traqui
+ nas-natal-no-museu-do-brincar-1ef5f4/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tci-elefante-na-sala-fe014d@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Elefante na Sala
+LOCATION:Theatro Circo
+DESCRIPTION:Após vários projetos para a infância dedicados a conceitos 
+ abstratos\, nomeadamente Micro Micro Coisas \, apresentado no Theatro Cir
+ co em 2025\, esta nova criação debruça-se sobre os “elefantes na sal
+ a” – essas presenças simbólicas que chegam sem pedir licença\, se 
+ fazem notar e invadem o pensamento com perguntas sem resposta. Elefante n
+ a Sala é uma criação de Raimundo Cosme\, desenvolvida em colaboração
+  com uma equipa artística multidisciplinar que cruza o teatro\, as artes
+  visuais e a música. Através de uma linguagem plástica\, sensorial e l
+ údica\, o espetáculo convida as crianças e os adultos que…\n\nhttps:
+ //agendadasfamilias.github.io/e/tci-elefante-na-sala-fe014d/
+URL:https://agendadasfamilias.github.io/e/tci-elefante-na-sala-fe014d/
+END:VEVENT
+END:VCALENDAR

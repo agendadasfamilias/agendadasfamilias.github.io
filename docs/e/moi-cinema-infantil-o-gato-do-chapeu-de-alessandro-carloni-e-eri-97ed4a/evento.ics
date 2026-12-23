@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-cinema-infantil-o-gato-do-chapeu-de-alessandro-carloni-e-eri-97ed4
+ a@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270131T110000
+DTEND;TZID=Europe/Lisbon:20270131T123000
+SUMMARY:Cinema infantil | O Gato do chapéu\, de Alessandro Carloni e Eric
+ a Rivinoja
+LOCATION:Fórum Cultural José Manuel Figueiredo (Auditório) – Baixa da
+  Banheira
+DESCRIPTION:Na tradição maravilhosamente fantasiosa do Dr. Seuss\, o Gat
+ o do Chapéu chega ao grande ecrã na sua primeira longa-metragem de anim
+ ação - uma aventura totalmente nova\, épica e com um toque irreverente
+ \, onde reinam a traquinice\, a magia e o caos. A fazer aquilo que sabe m
+ elhor\, o Gato - com a voz de Bill Hader - espalha alegria junto das cria
+ nças de forma hilariante\, única e descaradamente irreverente\, levando
+ -as\, assim como o público\, numa viagem fantástica por um mundo nunca 
+ visto. No filme\, o nosso herói enfrenta a sua missão mais difícil at
+ é agora\, ao serviço do I.I.I.I. (Instituto para a…\n\nhttps://agenda
+ dasfamilias.github.io/e/moi-cinema-infantil-o-gato-do-chapeu-de-alessandr
+ o-carloni-e-eri-97ed4a/
+URL:https://agendadasfamilias.github.io/e/moi-cinema-infantil-o-gato-do-ch
+ apeu-de-alessandro-carloni-e-eri-97ed4a/
+END:VEVENT
+END:VCALENDAR

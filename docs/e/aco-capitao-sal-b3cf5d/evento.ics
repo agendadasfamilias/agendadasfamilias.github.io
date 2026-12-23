@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-capitao-sal-b3cf5d@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Capitão Sal
+LOCATION:
+DESCRIPTION:Estreia da 40.a criação para infância pela Animateatro Comp
+ anhia de Teatro. Classificação etária: M/ 6 anos. Duração: 50 minuto
+ s Sinopse Capitão Sal\, um velho lobo do mar\, vive agora nas margens do
+  pacato e belo rio Claro\, rodeado pela natureza e amigos. Foi ali que de
+ cidiu abrir uma pequena loja\, contar as suas aventuras e viver em paz. E
+ m paz!? Quase sempre... não fosse o ambicioso Mestre Lodo querer constru
+ ir uma fábrica nas margens do rio\, fazendo de tudo para o conseguir\, n
+ em que isso signifique a sua total destruição. Desviando-se destes plan
+ os maldosos\, o Capitão Sal e os seus amigos…\n\nhttps://agendadasfami
+ lias.github.io/e/aco-capitao-sal-b3cf5d/
+URL:https://agendadasfamilias.github.io/e/aco-capitao-sal-b3cf5d/
+END:VEVENT
+END:VCALENDAR

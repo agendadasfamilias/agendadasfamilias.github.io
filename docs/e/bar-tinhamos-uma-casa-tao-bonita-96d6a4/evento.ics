@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-tinhamos-uma-casa-tao-bonita-96d6a4@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270124T160000
+DTEND;TZID=Europe/Lisbon:20270124T173000
+SUMMARY:Tínhamos uma Casa tão Bonita
+LOCATION:Theatro Gil Vicente
+DESCRIPTION:Numa aldeia junto ao mar\, a vida corre em equilíbrio entre a
+  comunidade\, os animais\, as árvores e um oceano cheio de mistério. Ma
+ s tudo muda quando uma entidade sem rosto decide transformar a paisagem: 
+ corta as árvores\, remove o coral e ergue um paredão para vender aos tu
+ ristas a ilusão de uma natureza mais segura e domesticada. Perante a des
+ truição\, uma heroína-marioneta ergue-se para defender aquilo que aind
+ a resta. Entre marionetas\, imagem e poesia visual\, este espetáculo fal
+ a da crise climática\, da memória dos lugares e da responsabilidade ent
+ re gerações. M6 45’ 5\,00€ 2\,50€ Cartão…\n\nhttps://agendadas
+ familias.github.io/e/bar-tinhamos-uma-casa-tao-bonita-96d6a4/
+URL:https://agendadasfamilias.github.io/e/bar-tinhamos-uma-casa-tao-bonita
+ -96d6a4/
+END:VEVENT
+END:VCALENDAR

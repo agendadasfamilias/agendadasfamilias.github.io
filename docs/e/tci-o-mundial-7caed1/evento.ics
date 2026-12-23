@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tci-o-mundial-7caed1@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:O Mundial – Mala Voadora
+LOCATION:Theatro Circo
+DESCRIPTION:Sentado a uma mesa\, Jorge Andrade folheia cadernetas de cromo
+ s de futebol. Analisa os pequenos retratos dos jogadores\, explica a hist
+ ória das suas vidas\, mas começa a alterar alguns detalhes – os detal
+ hes necessários a que essas vidas tivessem tido um outro curso\, a que a
+  constituição das equipas não fosse a mesma\, e a que os resultados do
+ s jogos fossem muito diferentes. Tudo isto é feito sob o olhar de uma c
+ âmara e as imagens são transmitidas em tempo real num grande ecrã\, co
+ mo se fossem cinema. Com esta especulação sobre a vida de jogadores de 
+ diferentes partes do mundo\, produz-se também um…\n\nhttps://agendadas
+ familias.github.io/e/tci-o-mundial-7caed1/
+URL:https://agendadasfamilias.github.io/e/tci-o-mundial-7caed1/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-com-papel-e-cartao-fazemos-uma-embarcacao-sabados-em-familia-8d8f9
+ 2@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270220T150000
+DTEND;TZID=Europe/Lisbon:20270220T163000
+SUMMARY:Com papel e cartão fazemos uma embarcação! | Sábados em Famíl
+ ia
+LOCATION:Museu da Cidade
+DESCRIPTION:Vamos falar das embarcações tão características da Ria de 
+ Aveiro – os moliceiros! Depois de conhecermos um pouco da sua história
+ \, da sua função\, das suas cores e pinturas tão particulares. Vamos d
+ ar asas à imaginação e construir o nosso próprio moliceiro em papel e
+  pintar as suas proas. Uma viagem pela tradição e criatividade de Aveir
+ o! Público em geral\n\nhttps://agendadasfamilias.github.io/e/ave-com-pap
+ el-e-cartao-fazemos-uma-embarcacao-sabados-em-familia-8d8f92/
+URL:https://agendadasfamilias.github.io/e/ave-com-papel-e-cartao-fazemos-u
+ ma-embarcacao-sabados-em-familia-8d8f92/
+END:VEVENT
+END:VCALENDAR

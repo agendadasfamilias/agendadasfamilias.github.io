@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-mip-mop-musica-para-bebes-por-beatriz-direito-91d873@agenda-famili
+ as-porto
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20270109T110000
+DTEND;TZID=Europe/Lisbon:20270109T123000
+SUMMARY:MIP MOP: Música para Bebés por Beatriz Direito
+LOCATION:ATLAS Aveiro – Biblioteca Municipal
+DESCRIPTION:O MIP MOP é um projeto que nasce da paixão e vontade de part
+ ilhar música com a comunidade que me rodeia. É um espaço de cresciment
+ o\, partilha e empatia\, onde a música serve de meio para chegar a todos
+  e a cada um. Neste projeto o foco é o uso da música como ferramenta pa
+ ra o desenvolvimento pessoal e social de todos os envolvidos. Destinatár
+ ios: Famílias com crianças dos 6 aos 36 meses\n\nhttps://agendadasfamil
+ ias.github.io/e/ave-mip-mop-musica-para-bebes-por-beatriz-direito-91d873/
+URL:https://agendadasfamilias.github.io/e/ave-mip-mop-musica-para-bebes-po
+ r-beatriz-direito-91d873/
+END:VEVENT
+END:VCALENDAR

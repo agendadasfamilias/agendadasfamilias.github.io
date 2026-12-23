@@ -26,8 +26,14 @@ REGIONS = {
                   towns=['Porto', 'Gaia', 'Matosinhos', 'Maia', 'Gondomar', 'Valongo', 'Vila do Conde', 'Póvoa de Varzim', 'Espinho',
                          'Santa Maria da Feira', 'Santo Tirso', 'Trofa', 'Paredes', 'São João da Madeira', 'Oliveira de Azeméis', 'Arouca', 'Vale de Cambra']),
     'lisboa': dict(name='Lisboa e arredores', at='latitude=38.72&longitude=-9.14', inside='em Lisboa e arredores',
-                   towns=['Lisboa', 'Oeiras', 'Cascais', 'Sintra', 'Amadora', 'Odivelas', 'Loures', 'Almada', 'Seixal', 'Mafra',
-                          'Vila Franca de Xira', 'Barreiro', 'Montijo', 'Palmela', 'Setúbal', 'Sesimbra', 'Moita', 'Alcochete']),
+                   towns=['Lisboa', 'Oeiras', 'Cascais', 'Sintra', 'Amadora', 'Odivelas', 'Loures', 'Mafra', 'Vila Franca de Xira', 'Azambuja']),
+    'setubal': dict(name='Setúbal e Margem Sul', at='latitude=38.52&longitude=-8.89', inside='em Setúbal e na Margem Sul',
+                    towns=['Setúbal', 'Almada', 'Seixal', 'Barreiro', 'Moita', 'Montijo', 'Alcochete', 'Palmela', 'Sesimbra', 'Grândola', 'Alcácer do Sal', 'Santiago do Cacém', 'Sines']),
+    'braga': dict(name='Braga e arredores', at='latitude=41.55&longitude=-8.42', inside='em Braga e arredores',
+                  towns=['Braga', 'Guimarães', 'Barcelos', 'Famalicão', 'Vila Nova de Famalicão', 'Esposende', 'Fafe', 'Vizela', 'Vila Verde', 'Amares',
+                         'Póvoa de Lanhoso', 'Terras de Bouro', 'Vieira do Minho', 'Cabeceiras de Basto', 'Celorico de Basto']),
+    'aveiro': dict(name='Aveiro e arredores', at='latitude=40.64&longitude=-8.65', inside='em Aveiro e arredores',
+                   towns=['Aveiro', 'Ílhavo', 'Vagos', 'Ovar', 'Murtosa', 'Estarreja', 'Águeda', 'Albergaria-a-Velha', 'Oliveira do Bairro', 'Anadia', 'Mealhada', 'Sever do Vouga']),
     'outras': dict(name='Outras zonas', at='', inside='noutras zonas', towns=[]),
 }
 LANGS = {'pt': '', 'en': 'en/'}
@@ -331,10 +337,10 @@ def event_page(tpl, e, upcoming, lang):
 
 
 def tagline(lst, lang):
-    """E.g. '252 programas para miúdos no Porto, em Lisboa e arredores. Atualizado à segunda e à quinta.'"""
+    """E.g. '252 programas para miúdos no Porto, em Lisboa, Setúbal, Braga, Aveiro e arredores. Atualizado à segunda e à quinta.'"""
     if lang == 'en':
-        return f'{len(lst)} things to do with kids in and around Porto and Lisbon. Updated on Mondays and Thursdays.'
-    return f'{len(lst)} programas para miúdos no Porto, em Lisboa e arredores. Atualizado à segunda e à quinta.'
+        return f'{len(lst)} things to do with kids in and around Porto, Lisbon, Setúbal, Braga and Aveiro. Updated on Mondays and Thursdays.'
+    return f'{len(lst)} programas para miúdos no Porto, em Lisboa, Setúbal, Braga, Aveiro e arredores. Atualizado à segunda e à quinta.'
 
 
 # Start page only: opens in the language chosen last time. Links with something after the address
@@ -378,13 +384,13 @@ def agenda_page(tpl, lst, lang, stamp):
     name = 'Agenda das famílias'
     if lang == 'en':
         title = f'{name} · Things to do with kids in Portugal'
-        desc = 'Family events in and around Porto and Lisbon by day, with filters for place, age, price, rainy days and type of activity.'
+        desc = 'Family events in and around Porto, Lisbon, Setúbal, Braga and Aveiro by day, with filters for place, age, price, rainy days and type of activity.'
         for e in lst:
             tr = english(e)
             e.update(d=short(tr['d'] or e.get('d'), 1500), **({'tt': tr['t']} if tr['t'] else {}))
     else:
         title = f'{name} · O que fazer com os miúdos'
-        desc = 'Eventos para famílias no Porto, em Lisboa e arredores, por dia, com filtros de zona, idade, preço, dia de chuva e tipo de atividade.'
+        desc = 'Eventos para famílias no Porto, em Lisboa, Setúbal, Braga, Aveiro e arredores, por dia, com filtros de zona, idade, preço, dia de chuva e tipo de atividade.'
     show = {t for e in lst for t in [e.get('cc') or 'Porto', e.get('agl'), e.get('sp'), *e.get('k', [])] if t} | {'Outro', 'Férias escolares'}
     tr = {t: L(t, lang) for t in sorted(show) if L(t, lang) != t}
     t = fill(tpl, {
@@ -420,7 +426,7 @@ def main():
         out = os.path.join(DOCS, pre)
         tpl = words(read('template.html').replace('{{WORDMARK}}', read('wordmark.html').strip()), lang)
         write(os.path.join(out, 'index.html'), agenda_page(tpl, [dict(e, d=short(e.get('d'), 1500)) for e in upcoming], lang, stamp))
-        for key in ('porto', 'lisboa'):
+        for key in [k for k in REGIONS if k != 'outras']:
             name = L(REGIONS[key]['name'], lang)
             write(os.path.join(out, key, 'index.html'), DOOR.format(
                 lang=lang, key=key, site=SITE, url=f'{SITE}/{pre}{key}/', title=esc(f'Agenda das famílias · {name}'),

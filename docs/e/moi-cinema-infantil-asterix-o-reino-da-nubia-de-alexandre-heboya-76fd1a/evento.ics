@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-cinema-infantil-asterix-o-reino-da-nubia-de-alexandre-heboya-76fd1
+ a@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270228T110000
+DTEND;TZID=Europe/Lisbon:20270228T123000
+SUMMARY:Cinema infantil | Astérix: O reino da Núbia\, de Alexandre Heboy
+ an
+LOCATION:Fórum Cultural José Manuel Figueiredo – Baixa da Banheira
+DESCRIPTION:Os irredutíveis gauleses são transformados em crianças inof
+ ensivas quando um raro elixir da juventude cai acidentalmente na poção 
+ mágica. Para encontrarem o antídoto e salvarem a aldeia do ataque dos r
+ omanos\, Astérix e Obélix embarcam numa louca aventura até ao reino di
+ stante da Núbia. Destinatários: M/6. Duração: 86 min.\n\nhttps://agen
+ dadasfamilias.github.io/e/moi-cinema-infantil-asterix-o-reino-da-nubia-de
+ -alexandre-heboya-76fd1a/
+URL:https://agendadasfamilias.github.io/e/moi-cinema-infantil-asterix-o-re
+ ino-da-nubia-de-alexandre-heboya-76fd1a/
+END:VEVENT
+END:VCALENDAR

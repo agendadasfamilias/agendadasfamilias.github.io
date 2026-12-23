@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-grandola-e-natal-casa-do-pai-natal-7a8a67@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261224
+SUMMARY:Grândola é natal | Casa do pai natal
+LOCATION:
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/aco-grandola-e-natal
+ -casa-do-pai-natal-7a8a67/
+URL:https://agendadasfamilias.github.io/e/aco-grandola-e-natal-casa-do-pai
+ -natal-7a8a67/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-oficina-centrifuga-esculturas-com-ciencia-3edf4a@agenda-familias-p
+ orto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270206T100000
+DTEND;TZID=Europe/Lisbon:20270206T113000
+SUMMARY:Oficina centrífuga – “Esculturas com ciência”
+LOCATION:Centro de Experimentação Artística – Vale da Amoreira
+DESCRIPTION:Nesta oficina os pequenos cientistas são convidados a realiza
+ r uma missão. Criar pequenas esculturas utilizando alguns conceitos bás
+ icos de ciência e materiais do dia a dia. Destinatários: Dos 4 aos 12 a
+ nos Lotação: 25 crianças acompanhadas por um adulto Duração: 3 horas
+ .\n\nhttps://agendadasfamilias.github.io/e/moi-oficina-centrifuga-escultu
+ ras-com-ciencia-3edf4a/
+URL:https://agendadasfamilias.github.io/e/moi-oficina-centrifuga-escultura
+ s-com-ciencia-3edf4a/
+END:VEVENT
+END:VCALENDAR

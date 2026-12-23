@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tci-avesso-as-avessas-d8513d@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Avesso às avessas
+LOCATION:Theatro Circo
+DESCRIPTION:Num mundo completamente às avessas\, onde as pessoas vivem co
+ mo máquinas cansadas e enferrujadas pelo caos\, a única habitante com a
+ sas nos tornozelos decide começar uma revolução. Entre planos improvis
+ ados\, tinta azul burocrática e trinchas\, alguém propõe resgatar as p
+ alavras\, a beleza e carimbar os rodapés dos muros\, das escolas e dos j
+ ardins. Este espetáculo-oficina\, dirigido a alunos do 3.º ciclo\, insp
+ ira-se no universo de José Gomes Ferreira e\, através da palavra\, da i
+ maginação e da desobediência poética\, cria um espaço para questiona
+ r o presente\, gritar ao futuro e imaginar\, em conjunto\,…\n\nhttps://
+ agendadasfamilias.github.io/e/tci-avesso-as-avessas-d8513d/
+URL:https://agendadasfamilias.github.io/e/tci-avesso-as-avessas-d8513d/
+END:VEVENT
+END:VCALENDAR

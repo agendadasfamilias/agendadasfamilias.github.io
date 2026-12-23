@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gnr-waka-ea3c5a@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270130T100000
+DTEND;TZID=Europe/Lisbon:20270130T113000
+SUMMARY:Waka
+LOCATION:gnration
+DESCRIPTION:Quando o Rei da selva não consegue comunicar com os animais\,
+  é necessária uma consulta com o Dr. Ótho\, especialista em Reinomusic
+ ologia. Com uma abordagem de melodias terapêuticas\, doses precisas de c
+ antorias e ritmos\, a música torna-se um remédio divino para um leão c
+ om dificuldades de expressão. Esta atividade é gratuita para portadores
+  de bilhete square\, através de reserva para info@squarefestival.pt . cr
+ iação e performance bruno estima e paulo neto cenografia e adereços pa
+ trícia costa coprodução serviço educativo casa da música (porto) e w
+ etumtum duração 50 min. público-alvo bebés e…\n\nhttps://agendadasf
+ amilias.github.io/e/gnr-waka-ea3c5a/
+URL:https://agendadasfamilias.github.io/e/gnr-waka-ea3c5a/
+END:VEVENT
+END:VCALENDAR

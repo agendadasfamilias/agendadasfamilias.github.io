@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:fam-bioblitz-biodevesa-582500@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270110T100000
+DTEND;TZID=Europe/Lisbon:20270110T113000
+SUMMARY:Bioblitz BioDevesa
+LOCATION:
+DESCRIPTION:Devesa em Família Domingo 10 – 10h00 | Parque da Devesa | E
+ xterior Entrada gratuita | Público alvo: Família com crianças (a parti
+ r dos 6 anos) | Inscrições até 06 de janeiro em www.parquedadevesa.com
+  O Parque da Devesa está repleto de vida à espera de ser descoberta. Pl
+ antas\, insetos\, aves e muitos outros seres vivos fazem parte da biodive
+ rsidade do nosso espaço\, e a tua ajuda é essencial para a conhecermos 
+ melhor! Não precisas de ser especialista em natureza! Basta trazer a cur
+ iosidade\, a vontade de explorar e o telemóvel para registar as tuas des
+ cobertas com recurso à plataforma iNaturalist.\n\nhttps://agendadasfamil
+ ias.github.io/e/fam-bioblitz-biodevesa-582500/
+URL:https://agendadasfamilias.github.io/e/fam-bioblitz-biodevesa-582500/
+END:VEVENT
+END:VCALENDAR

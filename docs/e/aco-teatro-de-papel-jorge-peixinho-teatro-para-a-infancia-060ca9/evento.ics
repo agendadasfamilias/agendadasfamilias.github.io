@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-teatro-de-papel-jorge-peixinho-teatro-para-a-infancia-060ca9@agend
+ a-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Teatro de Papel: Jorge Peixinho [teatro para a infância]
+LOCATION:
+DESCRIPTION:20 jan. Dom. 10h30 (público em geral) Companhia Mascarenhas-M
+ artins Teatro de Papel: Jorge Peixinho [teatro para a infância] Casa da 
+ Música Jorge Peixinho M/6 | Gratuito Através de um dispositivo inspirad
+ o no kamishibai japonês\, a Mascarenhas-Martins procura\, através do Te
+ atro de Papel\, trabalhar três eixos relacionados com a história local:
+  mitos e lendas\; atividades económicas\; personalidades. Esta sessão e
+ special será dedicada ao compositor e músico montijense\, e irá realiz
+ ar-se no Museu Jorge Peixinho. Programação/Bilheteira Telefone: 2180787
+ 60 | Email: bilheteira@mascarenhasmartins.pt…\n\nhttps://agendadasfamil
+ ias.github.io/e/aco-teatro-de-papel-jorge-peixinho-teatro-para-a-infancia
+ -060ca9/
+URL:https://agendadasfamilias.github.io/e/aco-teatro-de-papel-jorge-peixin
+ ho-teatro-para-a-infancia-060ca9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-lullaby-8964c1@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Lullaby
+LOCATION:Cineteatro Municipal João Mota\, Sesimbra
+DESCRIPTION:dia 27 | dom | 16h DOMINGOS EM FAMÍLIA | NOVO CIRCO Lullaby P
+ royecto Kavauri Faltam cinco minutos para o espetáculo começar e a ama 
+ não aparece. Um duo de acrobatas e pais de primeira viagem vê-se obriga
+ do a entrar em cena acompanhado pelo bebé e pelo carrinho. Entre a básc
+ ula coreana\, os portes acrobáticos e a manipulação de objetos\, o que
+  parecia estar perfeitamente controlado depressa se transforma num verdad
+ eiro desafio. Saltos frenéticos\, agarrões de última hora e muita trap
+ alhada dão lugar a uma corrida contra o tempo\, onde o maior desafio nã
+ o são os mortais nem as piruetas\, mas sim a…\n\nhttps://agendadasfami
+ lias.github.io/e/ses-lullaby-8964c1/
+URL:https://agendadasfamilias.github.io/e/ses-lullaby-8964c1/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-julieta-amp-romeu-837ac1@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Julieta & Romeu
+LOCATION:
+DESCRIPTION:Teatro e clown por Fernando Terra e Associação Meleca. Class
+ ificação etária: M/ 3 anos. Duração: 50 minutos Organização Animat
+ eatro Companhia de Teatro. Sinopse Dois palhaços chegaram à cidade para
+  contar a mais trágica e bela história de amor\, em que o jovem Romeu 
+ é apaixonado por Julieta. Mas os pais são inimigos e não querem esse a
+ mor. Este espetáculo é um resumo muito bem-humorado do clássico de Wil
+ liam Shakespeare. Sobre Um espetáculo que une o teatro e a arte do palha
+ ço\, integrando músicas e máscaras. Ficha técnica e artística Texto:
+  Fernando Terra | Encenação: Fernando Terra | Criação…\n\nhttps://a
+ gendadasfamilias.github.io/e/aco-julieta-amp-romeu-837ac1/
+URL:https://agendadasfamilias.github.io/e/aco-julieta-amp-romeu-837ac1/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mon-natal-com-arte-2026-e49105@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261225
+SUMMARY:Natal com Arte 2026
+LOCATION:Praça da República
+DESCRIPTION:A programação Natal com Arte 2026 decorre entre 27 de novemb
+ ro e 24 de dezembro\, trazendo ao centro da cidade um conjunto diversific
+ ado de iniciativas que celebram a magia e o espírito da época natalíci
+ a. A abertura oficial\, no dia 27 de novembro\, será assinalada com a in
+ auguração da iluminação e do Mercado de Natal \, acompanhada por um c
+ oncerto de gospel e pela inauguração da exposição coletiva «Instáve
+ l»\, na Galeria Municipal. A Praça da República será o principal palc
+ o de atividades para toda a família\, com especial destaque para a progr
+ amação dedicada às crianças\, que inclui oficinas…\n\nhttps://agend
+ adasfamilias.github.io/e/mon-natal-com-arte-2026-e49105/
+URL:https://agendadasfamilias.github.io/e/mon-natal-com-arte-2026-e49105/
+END:VEVENT
+END:VCALENDAR

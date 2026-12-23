@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-heqet-6ab6b1@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270110T160000
+DTEND;TZID=Europe/Lisbon:20270110T173000
+SUMMARY:Heqet
+LOCATION:Theatro Gil Vicente
+DESCRIPTION:Num espaço quimérico\, desprovido de realidade\, surgiram os
+  Heqets - entidades originadas nas dez pragas do Egito\, lançadas ao mun
+ do com o propósito de o destruir. Contudo\, ao longo dos séculos\, esta
+ s criaturas evoluíram\, formando uma espécie de «máfia» clandestina 
+ que age precisamente contra o propósito da sua criação. Em vez de seme
+ arem a destruição\, dedicam-se agora à cura de um planeta Terra à bei
+ ra do colapso. As suas ações desenrolam-se nas sombras\, através de um
+ a estratégia de infiltração no mundo humano\, com o intuito de alterar
+  o curso do futuro. No fim\, permanece a questão…\n\nhttps://agendadas
+ familias.github.io/e/bar-heqet-6ab6b1/
+URL:https://agendadasfamilias.github.io/e/bar-heqet-6ab6b1/
+END:VEVENT
+END:VCALENDAR

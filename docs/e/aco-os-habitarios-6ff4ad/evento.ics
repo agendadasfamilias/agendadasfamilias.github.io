@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-os-habitarios-6ff4ad@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Os Habitários
+LOCATION:
+DESCRIPTION:Teatro de marionetas e formas animadas por EmbalArte. Classifi
+ cação etária: M/ 3 anos. Duração: 40 minutos Organização Animateat
+ ro Companhia de Teatro. Sinopse Num pequeno país imaginário\, o Habitat
+ \, vivem os Habitários. Estas criaturas passam os dias no seu pequeno un
+ iverso\, cheio de objetos reutilizados\, onde comunicam através de uma l
+ inguagem própria\, apenas compreensível entre elas. Os Habitários pode
+ m ser temperamentais e destruir uma casa\, mas também carinhosos e salva
+ r uma flor. São um pouco como nós. Mas\, quando as diferenças de cada 
+ um começam a gerar desentendimentos\, pequenos…\n\nhttps://agendadasfa
+ milias.github.io/e/aco-os-habitarios-6ff4ad/
+URL:https://agendadasfamilias.github.io/e/aco-os-habitarios-6ff4ad/
+END:VEVENT
+END:VCALENDAR

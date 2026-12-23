@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-mercado-de-natal-na-moita-6c5f52@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261225
+SUMMARY:Mercado de Natal na Moita
+LOCATION:Praça da República\, Moita
+DESCRIPTION:A época mais mágica do ano está a chegar e o concelho da Mo
+ ita prepara-se para se encher de luz\, cor e celebração. Dezembro traz 
+ consigo uma programação especial concebida para viverem em família e c
+ om amigos\, repleta de espetáculos de rua\, animação\, tradição e mo
+ mentos inesquecíveis que prometem aquecer os corações de todas as idad
+ es. As celebrações arrancam no dia 1 de dezembro com a abertura do trad
+ icional Mercado de Natal\, que até ao dia 24 de dezembro será o ponto d
+ e encontro ideal para sentir o espírito natalício. Entre a venda de art
+ esanato\, produtos regionais e muita animação\, este é…\n\nhttps://a
+ gendadasfamilias.github.io/e/moi-mercado-de-natal-na-moita-6c5f52/
+URL:https://agendadasfamilias.github.io/e/moi-mercado-de-natal-na-moita-6c
+ 5f52/
+END:VEVENT
+END:VCALENDAR

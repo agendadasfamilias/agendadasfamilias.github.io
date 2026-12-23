@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tav-musica-na-escola-2027-7f3cfe@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270207T160000
+DTEND;TZID=Europe/Lisbon:20270207T173000
+SUMMARY:Música na Escola 2027
+LOCATION:Teatro Aveirense – Sala Principal
+DESCRIPTION:Na edição de 2027 a Orquestra das Beiras apresenta “Pedro 
+ e o Lobo”\, de Sergei Prokofiev. “Pedro e o Lobo” é uma história 
+ musical encantadora que dá a conhecer o universo da orquestra através d
+ as aventuras de um rapaz corajoso e dos seus amigos animais. Cada persona
+ gem ganha vida através de um instrumento musical\, numa viagem que combi
+ na música\, narrativa e imaginação. Este espetáculo convida os mais n
+ ovos a descobrir os sons da orquestra\, a reconhecer diferentes instrumen
+ tos e a deixar-se envolver pela magia de uma das mais célebres obras mus
+ icais para crianças.\n\nhttps://agendadasfamilias.github.io/e/tav-musica
+ -na-escola-2027-7f3cfe/
+URL:https://agendadasfamilias.github.io/e/tav-musica-na-escola-2027-7f3cfe
+ /
+END:VEVENT
+END:VCALENDAR

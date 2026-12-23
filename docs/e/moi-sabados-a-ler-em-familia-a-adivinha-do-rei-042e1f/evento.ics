@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-sabados-a-ler-em-familia-a-adivinha-do-rei-042e1f@agenda-familias-
+ porto
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
+SUMMARY:Sábados a ler em família - “A adivinha do rei”
+LOCATION:Biblioteca Municipal da Baixa da Banheira
+DESCRIPTION:Era uma vez um rei\, com todas as virtudes que um rei deve ter
+ . Não havia outro que se lhe comparasse. Um dia\, um dos seus criados fo
+ i contar-lhe que ouvira o conselheiro cantar estranha cantiga. O rei logo
+  mandou chamar o conselheiro\, e disse-lhe que para pessoas assim só hav
+ ia um castigo: a morte. Ele\, o rei\, concedeu ao conselheiro umas horas 
+ de vida. Se a sua filha conseguisse responder à adivinha do rei\, o cons
+ elheiro seria um homem livre. Destinatários: crianças e famílias.\n\nh
+ ttps://agendadasfamilias.github.io/e/moi-sabados-a-ler-em-familia-a-adivi
+ nha-do-rei-042e1f/
+URL:https://agendadasfamilias.github.io/e/moi-sabados-a-ler-em-familia-a-a
+ divinha-do-rei-042e1f/
+END:VEVENT
+END:VCALENDAR

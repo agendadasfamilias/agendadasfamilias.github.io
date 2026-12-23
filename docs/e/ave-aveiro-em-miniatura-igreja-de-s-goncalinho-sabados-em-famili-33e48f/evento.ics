@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-aveiro-em-miniatura-igreja-de-s-goncalinho-sabados-em-famili-33e48
+ f@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+SUMMARY:Aveiro em Miniatura - Igreja de S. Gonçalinho | Sábados em Famí
+ lia
+LOCATION:Museu da Cidade
+DESCRIPTION:Vamos conhecer a história de São Gonçalinho e descobrir alg
+ umas das tradições que fazem parte das festas em sua homenagem. Numa of
+ icina criativa\, iremos construir uma pequena maquete da sua capela\, que
+  cada família poderá levar para casa\, guardando uma recordação espec
+ ial desta celebração! Viva o São Gonçalinho de Aveiro!!! Público em 
+ geral\n\nhttps://agendadasfamilias.github.io/e/ave-aveiro-em-miniatura-ig
+ reja-de-s-goncalinho-sabados-em-famili-33e48f/
+URL:https://agendadasfamilias.github.io/e/ave-aveiro-em-miniatura-igreja-d
+ e-s-goncalinho-sabados-em-famili-33e48f/
+END:VEVENT
+END:VCALENDAR

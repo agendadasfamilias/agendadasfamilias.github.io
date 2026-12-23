@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-historias-sensoriais-por-soraia-picado-4ae631@agenda-familias-port
+ o
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270116T110000
+DTEND;TZID=Europe/Lisbon:20270116T123000
+SUMMARY:Histórias Sensoriais por Soraia Picado
+LOCATION:ATLAS Aveiro – Biblioteca Municipal
+DESCRIPTION:Histórias sensoriais onde o conto se alia à união dos pais 
+ e crianças na superação de desafios psicomotores em equipa\, terminand
+ o com a narrativa em movimento que envolve todas as famílias numa experi
+ ência criativa e alegre. Destinatários: Famílias com crianças dos 3 a
+ os 6 anos.\n\nhttps://agendadasfamilias.github.io/e/ave-historias-sensori
+ ais-por-soraia-picado-4ae631/
+URL:https://agendadasfamilias.github.io/e/ave-historias-sensoriais-por-sor
+ aia-picado-4ae631/
+END:VEVENT
+END:VCALENDAR

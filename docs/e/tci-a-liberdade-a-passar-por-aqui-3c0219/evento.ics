@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tci-a-liberdade-a-passar-por-aqui-3c0219@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:A liberdade a passar por aqui
+LOCATION:Theatro Circo
+DESCRIPTION:Tendemos a perceber o que é a liberdade e a importância que 
+ tem quando sentimos falta dela. Toma inúmeras formas\, mas muitas vezes 
+ é invisível. É um bem precioso que precisa da nossa atenção\, de ser
+  nutrido\, cuidado. Precisamos dela para sermos nós mesmos. Deve fazer p
+ arte do que nos acompanha quando crescemos. Como a música. Como se expli
+ ca ou fala dela aos mais pequeninos? Talvez com música. E com o envolvim
+ ento dos pais e avós\, que certamente se lembram do tempo em que era nec
+ essário ter muito cuidado com as palavras. Muitas delas deram origem a c
+ anções ou outras formas de organizar o som\,…\n\nhttps://agendadasfam
+ ilias.github.io/e/tci-a-liberdade-a-passar-por-aqui-3c0219/
+URL:https://agendadasfamilias.github.io/e/tci-a-liberdade-a-passar-por-aqu
+ i-3c0219/
+END:VEVENT
+END:VCALENDAR

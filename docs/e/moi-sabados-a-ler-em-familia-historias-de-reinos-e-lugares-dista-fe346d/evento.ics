@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-sabados-a-ler-em-familia-historias-de-reinos-e-lugares-dista-fe346
+ d@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270227T153000
+DTEND;TZID=Europe/Lisbon:20270227T170000
+SUMMARY:Sábados a ler em família – Histórias de reinos e lugares dist
+ antes\, sessão de contos seguida de oficina dinamizada por Andreia Gomes
+LOCATION:Biblioteca Municipal de Alhos Vedros
+DESCRIPTION:A princesa Inês perdeu o seu anel... Quem o terá levado? O r
+ ei que adorava flores ou o dragão que engoliu uma mosca? Nesta sessão\,
+  vamos viajar por reinos distantes e escutar histórias cheias de magia. 
+ Um\, dois\, três... era uma vez! Oficina: construção de uma marioneta 
+ de papel de um dragão. Destinatários: crianças e famílias. Lotação:
+  25 participantes.\n\nhttps://agendadasfamilias.github.io/e/moi-sabados-a
+ -ler-em-familia-historias-de-reinos-e-lugares-dista-fe346d/
+URL:https://agendadasfamilias.github.io/e/moi-sabados-a-ler-em-familia-his
+ torias-de-reinos-e-lugares-dista-fe346d/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:blc-magia-da-neve-oficina-de-fabricacao-de-neve-com-modelagem-de-a8c81
+ 9@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;TZID=Europe/Lisbon:20261228T143000
+DTEND;TZID=Europe/Lisbon:20261228T160000
+SUMMARY:Magia da Neve – oficina de fabricação de neve com modelagem de
+  boneco de neve
+LOCATION:Biblioteca Lúcio Craveiro da Silva
+DESCRIPTION:Crianças dos 6 aos 10 anos. Quem disse que é preciso esperar
+  pelos dias mais frios para brincar na neve? Nesta oficina cheia de encan
+ tamento e ciência divertida\, vamos transformar simples ingredientes num
+ a autêntica tempestade de flocos fofinhos e frescos ao toque! Com as mã
+ os na massa (ou melhor\, na neve!)\, vamos descobrir o segredo para criar
+  a sua própria neve mágica e dar asas à imaginação para esculpir\, d
+ ecorar e dar vida a um boneco de neve único. Entre risos\, texturas surp
+ reendentes e muita criatividade\, esta é a oportunidade perfeita para tr
+ azer toda a magia do inverno para dentro de…\n\nhttps://agendadasfamili
+ as.github.io/e/blc-magia-da-neve-oficina-de-fabricacao-de-neve-com-modela
+ gem-de-a8c819/
+URL:https://agendadasfamilias.github.io/e/blc-magia-da-neve-oficina-de-fab
+ ricacao-de-neve-com-modelagem-de-a8c819/
+END:VEVENT
+END:VCALENDAR

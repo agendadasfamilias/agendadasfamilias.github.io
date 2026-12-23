@@ -38,7 +38,8 @@ async function file(name){
 
 // Names that the model translates by mistake: when the Portuguese has the name, put it back.
 const NAMES = [['Maia', /\bMaya\b/g], ['Gaia', /\bGaya\b/g], ['Porto', /\bOporto\b/g], ['Porto', /\bPort\b/g], ['Valongo', /\bLongvale\b/g],
-  ['Batalha', /\bBattle\b/g], ['Passeio Alegre', /\bJoyful Walk\b/g]];
+  ['Batalha', /\bBattle\b/g], ['Passeio Alegre', /\bJoyful Walk\b/g],
+  ['Mala Voadora', /\bFlying Bag\b/g], ['Beatriz Direito', /\bBeatriz Right\b/g], ['TULHA', /\bTWO\b/g]];
 // Set phrases of these agendas, with the usual English ones.
 const PHRASES = [[/hora do conto/i, /\b(?:the )?(?:time of the tale|hour of the tale|tale time|tale hour|story hour)\b/gi, 'story time'], [/ranchos/i, /\branches\b/gi, 'folk dance groups'],
   [/col[óo]nias? de/i, /\bcolon(?:y|ies)\b/gi, 'camps']];

@@ -652,7 +652,7 @@ function countWith(s, text, k, v){ const r = run(withSug(s, {k, v}), text); retu
 function easter(y){ const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1; return ymd(new Date(y, mo-1, da)); }
 function holidays(y){
   const e = easter(y), at = n => addDays(e, n);
-  const fixed = [['01-01','{~Ano Novo~}'],['04-25','{~25 de Abril~}'],['05-01','{~Dia do Trabalhador~}'],['06-10','{~Dia de Portugal~}'],...({lisboa: [['06-13','{~Santo António~}']], porto: [['06-24','{~São João~}']]}[oneRegion(st.cc)] || []),['08-15','{~Assunção~}'],['10-05','{~Implantação da República~}'],['11-01','{~Todos os Santos~}'],['12-01','{~Restauração da Independência~}'],['12-08','{~Imaculada Conceição~}'],['12-25','{~Natal~}']];
+  const fixed = [['01-01','{~Ano Novo~}'],['04-25','{~25 de Abril~}'],['05-01','{~Dia do Trabalhador~}'],['06-10','{~Dia de Portugal~}'],...({lisboa: [['06-13','{~Santo António~}']], porto: [['06-24','{~São João~}']], braga: [['06-24','{~São João~}']]}[oneRegion(st.cc)] || []),['08-15','{~Assunção~}'],['10-05','{~Implantação da República~}'],['11-01','{~Todos os Santos~}'],['12-01','{~Restauração da Independência~}'],['12-08','{~Imaculada Conceição~}'],['12-25','{~Natal~}']];
   return [...fixed.map(([md, n]) => [`${y}-${md}`, n]), [at(-47),'{~Carnaval~}'], [at(-2),'{~Sexta-feira Santa~}'], [e,'{~Páscoa~}'], [at(60),'{~Corpo de Deus~}']];
 }
 
@@ -1009,7 +1009,7 @@ const ICON = {
 };
 const VENUES = [...new Set(evs.map(e => e.v).filter(Boolean))];
 const THEMES = (() => {
-  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa']);
+  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa','setubal','braga','aveiro']);
   const n = new Map();
   for (const e of evs) for (const w of new Set(norm(e.t + ' ' + e.st).split(/[^a-z]+/))) if (w.length > 3 && !GENERIC.has(w) && !STOP.has(w)) n.set(w, (n.get(w) || 0) + 1);
   return [...n].filter(([, c]) => c >= 3).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w]) => w);

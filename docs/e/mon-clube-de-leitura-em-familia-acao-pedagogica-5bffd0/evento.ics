@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mon-clube-de-leitura-em-familia-acao-pedagogica-5bffd0@agenda-familias
+ -porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270124T103000
+DTEND;TZID=Europe/Lisbon:20270124T120000
+SUMMARY:Clube de Leitura em Família [ação pedagógica]
+LOCATION:Casa da Música Jorge Peixinho
+DESCRIPTION:24 jan. Dom. 10h30 Companhia Mascarenhas-Martins Clube de Leit
+ ura em Família [ação pedagógica] Casa da Música Jorge Peixinho O Clu
+ be de Leitura em Família surgiu da vontade de a Mascarenhas-Martins cont
+ ribuir para que se leia cada vez mais e\, sobretudo\, com o maior prazer 
+ possível. A escolha dos livros é feita a partir de obras recomendadas n
+ o catálogo do Plano Nacional de Leitura. Para mais informações e marca
+ ções: acaopedagogica@mascarenhasmartins.pt Gratuito Apoio: Laboratório
+  Plano Nacional de Leitura\n\nhttps://agendadasfamilias.github.io/e/mon-c
+ lube-de-leitura-em-familia-acao-pedagogica-5bffd0/
+URL:https://agendadasfamilias.github.io/e/mon-clube-de-leitura-em-familia-
+ acao-pedagogica-5bffd0/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-sabados-a-ler-em-familia-a-princesa-do-sal-de-joao-santos-226541@a
+ genda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270220T153000
+DTEND;TZID=Europe/Lisbon:20270220T170000
+SUMMARY:Sábados a ler em família – “A Princesa do sal” de João Sa
+ ntos
+LOCATION:Biblioteca Municipal Bento de Jesus Caraça
+DESCRIPTION:Numa terra banhada pelo rio\, uma jovem Princesa é expulsa do
+  castelo pelo próprio pai\, o Rei\, depois de este lhe oferecer como pro
+ va de amor algo simples\, mas essencial: sal. Atravessando o rio num barc
+ o tradicional\, a Princesa deslumbra-se com a paisagem das margens. O arr
+ ais\, percebendo a sua curiosidade\, vai-lhe explicando os diferentes tip
+ os de moinhos que encontram pelo caminho. Ao longe\, a terra começa a br
+ ilhar intensamente de branco — são as Salinas da Moita... Destinatári
+ os: crianças a partir dos 3 anos e famílias. Lotação: 25.\n\nhttps://
+ agendadasfamilias.github.io/e/moi-sabados-a-ler-em-familia-a-princesa-do-
+ sal-de-joao-santos-226541/
+URL:https://agendadasfamilias.github.io/e/moi-sabados-a-ler-em-familia-a-p
+ rincesa-do-sal-de-joao-santos-226541/
+END:VEVENT
+END:VCALENDAR

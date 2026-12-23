@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-parque-encantado-9417db@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270110
+SUMMARY:Parque Encantado
+LOCATION:Parque de Merendas de Panque
+DESCRIPTION:O espírito natalício vai iluminar a freguesia de Panque\, no
+  concelho de Barcelos\, com a inauguração do Parque Encantado de Panque
+ \, marcada para o próximo dia 5 de dezembro. Um espaço de convívio e l
+ azer\, habitualmente associado aos momentos de encontro da comunidade\, p
+ repara-se para ganhar uma nova vida e transformar-se num verdadeiro cená
+ rio de Natal\, aberto a famílias e visitantes. Com cerca de 7 000 metros
+  quadrados\, o parque de merendas foi cuidadosamente preparado para receb
+ er quem procura viver a magia desta época\, num ambiente onde a luz\, a 
+ decoração e a tradição natalícia assumem…\n\nhttps://agendadasfami
+ lias.github.io/e/bar-parque-encantado-9417db/
+URL:https://agendadasfamilias.github.io/e/bar-parque-encantado-9417db/
+END:VEVENT
+END:VCALENDAR

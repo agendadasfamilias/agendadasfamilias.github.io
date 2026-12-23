@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-ninho-de-leitura-nota-a-nota-musica-em-familia-com-laura-fer-936d3
+ b@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270213T110000
+DTEND;TZID=Europe/Lisbon:20270213T123000
+SUMMARY:Ninho de leitura - “Nota a nota – Música em família” com L
+ aura Ferreira
+LOCATION:Biblioteca Municipal Bento de Jesus Caraça
+DESCRIPTION:Juntos à volta da música... momentos de partilha\, estimulan
+ do a linguagem musical\, a expressão\, o movimento\, a criatividade\, a 
+ interação e a diversão! Destinatários: famílias com bebés dos 12 ao
+ s 36 meses Lotação: 12 bebés e 2 acompanhantes.\n\nhttps://agendadasfa
+ milias.github.io/e/moi-ninho-de-leitura-nota-a-nota-musica-em-familia-com
+ -laura-fer-936d3b/
+URL:https://agendadasfamilias.github.io/e/moi-ninho-de-leitura-nota-a-nota
+ -musica-em-familia-com-laura-fer-936d3b/
+END:VEVENT
+END:VCALENDAR

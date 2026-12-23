@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tav-quebra-cabecas-41735f@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270116T160000
+DTEND;TZID=Europe/Lisbon:20270116T173000
+SUMMARY:Quebra-Cabeças
+LOCATION:Teatro Aveirense – Sala Estúdio
+DESCRIPTION:A cabeça é um lugar único. Por exemplo: podemos estar num s
+ ítio\, numa rua\, onde se encontram quatro cabeças. E estas quatro cabe
+ ças são objetivamente quatro lugares distintos. Andam\, correm\, pensam
+ \, cismam\, projetam\, imaginam coisas. Talvez despropositadas. O mundo e
+ xterior é bastante complexo\, está cheio de quebra-cabeças por resolve
+ r. Com música\, dança\, circo e ilustração\, este espetáculo para a 
+ infância\, é feito de cabeças com quebra-cabeças dentro. Um espetácu
+ lo que é também um livro\, para as crianças guardarem para sempre o qu
+ e viram e sentiram. Maiores de 3 anos Preço 3€ Pack Família…\n\nhtt
+ ps://agendadasfamilias.github.io/e/tav-quebra-cabecas-41735f/
+URL:https://agendadasfamilias.github.io/e/tav-quebra-cabecas-41735f/
+END:VEVENT
+END:VCALENDAR

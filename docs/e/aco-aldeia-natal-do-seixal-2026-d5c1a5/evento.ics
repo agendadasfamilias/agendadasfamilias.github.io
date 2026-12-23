@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-aldeia-natal-do-seixal-2026-d5c1a5@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270104
+SUMMARY:Aldeia Natal do Seixal 2026
+LOCATION:
+DESCRIPTION:Casa do Pai Natal | Pista de Gelo | Mercado de Natal | Carross
+ éis | Comboio de Natal | Espetáculos | Street Food | Passeios Horário 
+ De segunda a quinta-feira\, das 14 às 21 horas. Sexta-feira\, sábado e 
+ véspera de feriado\, das 12 às 23 horas. Domingo e feriado\, das 12 às
+  21 horas. 24 e 31 de dezembro\, das 12 às 17 horas. 25 de dezembro e 1 
+ de janeiro\, das 15 às 20 horas. Encerra: 2\, 3\, 9\, 10 e 14 de dezembr
+ o. Programa (em atualização) 28 de novembro\, sábado Das 11 às 12 e d
+ as 15 às 16 horas Natal à Vela no Seixal Passeios em embarcação tradi
+ cional do Tejo Participação gratuita\, sujeita a…\n\nhttps://agendada
+ sfamilias.github.io/e/aco-aldeia-natal-do-seixal-2026-d5c1a5/
+URL:https://agendadasfamilias.github.io/e/aco-aldeia-natal-do-seixal-2026-
+ d5c1a5/
+END:VEVENT
+END:VCALENDAR

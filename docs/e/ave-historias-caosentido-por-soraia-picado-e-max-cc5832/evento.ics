@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-historias-caosentido-por-soraia-picado-e-max-cc5832@agenda-familia
+ s-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270206T110000
+DTEND;TZID=Europe/Lisbon:20270206T123000
+SUMMARY:Histórias Cão’sentido por Soraia Picado e Max
+LOCATION:ATLAS Aveiro – Biblioteca Municipal
+DESCRIPTION:Uma sessão especial de histórias com o envolvimento do cão 
+ Max 🐶 No projeto Histórias Cão’Sentido\, as crianças e famílias 
+ são convidadas a viver os livros de forma interativa\, afetiva e sensori
+ al\, através da leitura\, do movimento e da relação com o cão. Uma ex
+ periência sensorial e afetiva onde as histórias ganham vida... e onde o
+  encontro entre crianças\, famílias e o Max se transforma numa oportuni
+ dade de desenvolvimento\, partilha e conexão com os animais e a natureza
+ . Destinatários: Famílias com crianças dos 3 aos 10 anos\n\nhttps://ag
+ endadasfamilias.github.io/e/ave-historias-caosentido-por-soraia-picado-e-
+ max-cc5832/
+URL:https://agendadasfamilias.github.io/e/ave-historias-caosentido-por-sor
+ aia-picado-e-max-cc5832/
+END:VEVENT
+END:VCALENDAR

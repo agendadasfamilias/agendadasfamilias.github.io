@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-exposicao-mariup-personagens-literarias-que-cativam-geracoes-39033
+ 5@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261224
+SUMMARY:Exposição | Mariup - Personagens literárias que cativam geraç
+ ões
+LOCATION:Biblioteca Municipal da Baixa da Banheira – Galeria de exposiç
+ ões
+DESCRIPTION:Uma exposição que convida a reencontrar algumas das personag
+ ens mais marcantes da literatura infantil\, através do olhar e das mãos
+  da MariUp. Personagens de histórias que atravessaram gerações são re
+ inventadas em tecido\, numa coleção de bonecos artesanais que procura p
+ reservar a essência de cada conto\, mas acrescentando uma nova dimensão
+ : a textura\, o detalhe e a singularidade do trabalho feito à mão. Entr
+ e contos\, aventuras\, medos\, sonhos e descobertas\, cada boneco é uma 
+ ponte entre o universo dos livros e o mundo real\, despertando memórias 
+ de infância e convidando crianças e adultos a…\n\nhttps://agendadasfa
+ milias.github.io/e/moi-exposicao-mariup-personagens-literarias-que-cativa
+ m-geracoes-390335/
+URL:https://agendadasfamilias.github.io/e/moi-exposicao-mariup-personagens
+ -literarias-que-cativam-geracoes-390335/
+END:VEVENT
+END:VCALENDAR

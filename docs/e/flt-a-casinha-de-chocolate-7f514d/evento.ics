@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:flt-a-casinha-de-chocolate-7f514d@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270110T110000
+DTEND;TZID=Europe/Lisbon:20270110T123000
+SUMMARY:A Casinha de Chocolate
+LOCATION:Fórum Municipal Luísa Todi
+DESCRIPTION:10 de janeiro . 11h00 Ópera para bebés Mariana Chaves e Rita
+  Cortez\n\nhttps://agendadasfamilias.github.io/e/flt-a-casinha-de-chocola
+ te-7f514d/
+URL:https://agendadasfamilias.github.io/e/flt-a-casinha-de-chocolate-7f514
+ d/
+END:VEVENT
+END:VCALENDAR

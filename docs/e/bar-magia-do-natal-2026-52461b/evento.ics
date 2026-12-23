@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-magia-do-natal-2026-52461b@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270101
+SUMMARY:Magia do Natal 2026
+LOCATION:Barcelos
+DESCRIPTION:O espírito natalício regressa a Barcelos\, de 28 de novembro
+  a 31 de dezembro\, com mais uma edição de “A Magia do Natal”. A in
+ iciativa\, promovida pela Câmara Municipal\, promete transformar a cidad
+ e num cenário de festa\, luz e tradição. A iluminação natalícia\, u
+ m dos grandes ex-líbris desta quadra festiva na cidade do galo\, volta\,
+  assim\, a assumir um papel de destaque\, dando ainda mais brilho ao Cent
+ ro Histórico e convidando barcelenses e visitantes a viver a magia do Na
+ tal. O programa reúne dezenas de atividades para todas as idades\, inclu
+ indo o Mercado de Natal\, concertos\, animação de rua\,…\n\nhttps://a
+ gendadasfamilias.github.io/e/bar-magia-do-natal-2026-52461b/
+URL:https://agendadasfamilias.github.io/e/bar-magia-do-natal-2026-52461b/
+END:VEVENT
+END:VCALENDAR

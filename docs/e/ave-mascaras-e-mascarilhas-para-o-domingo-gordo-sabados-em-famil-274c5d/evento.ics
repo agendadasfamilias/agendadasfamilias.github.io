@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-mascaras-e-mascarilhas-para-o-domingo-gordo-sabados-em-famil-274c5
+ d@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270130T150000
+DTEND;TZID=Europe/Lisbon:20270130T163000
+SUMMARY:Máscaras e Mascarilhas para o Domingo Gordo | Sábados em Famíli
+ a
+LOCATION:Museu da Cidade
+DESCRIPTION:Em 2027\, em Portugal\, o Domingo Gordo calha a 7 de fevereiro
+ \, a Terça-feira de Carnaval a 9 de fevereiro e a Quaresma decorre de 10
+  de fevereiro (Quarta-feira de Cinzas) a 25 de março (Quinta-feira Santa
+ )\, para depois vivermos a Páscoa na Primavera\, com muitas amêndoas. M
+ as primeiro vamos preparar\, com arte e imaginação\, as mascarilhas de 
+ carnaval e os petiscos do Domingo Gordo com plasticina e barro\, colorido
+ s e majestosos... vamos fazer “de conta” que é um banquete de mascar
+ ados no Museu. Público em geral\n\nhttps://agendadasfamilias.github.io/e
+ /ave-mascaras-e-mascarilhas-para-o-domingo-gordo-sabados-em-famil-274c5d/
+URL:https://agendadasfamilias.github.io/e/ave-mascaras-e-mascarilhas-para-
+ o-domingo-gordo-sabados-em-famil-274c5d/
+END:VEVENT
+END:VCALENDAR

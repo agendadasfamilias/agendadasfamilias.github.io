@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-ninho-de-leitura-com-little-things-913eab@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Ninho de Leitura com Little Things
+LOCATION:Biblioteca Municipal Bento Jesus Caraça (Sala do Conto) - Moita
+DESCRIPTION:Descrição: Quero um Abraço. Todos gostamos de ter amigos. O
+  cato Filipe também sonha ter alguém com quem partilhar os bons e maus 
+ momentos\, que o respeite e aceite com todas as suas diferenças\, mesmo 
+ quando não estão de acordo- Destinatários: Famílias com bebés dos 12
+  aos 36 meses. Lotação: 12 bebés e 2 acompanhantes.\n\nhttps://agendad
+ asfamilias.github.io/e/moi-ninho-de-leitura-com-little-things-913eab/
+URL:https://agendadasfamilias.github.io/e/moi-ninho-de-leitura-com-little-
+ things-913eab/
+END:VEVENT
+END:VCALENDAR

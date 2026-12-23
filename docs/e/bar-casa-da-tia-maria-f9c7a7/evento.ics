@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-casa-da-tia-maria-f9c7a7@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270214T100000
+DTEND;TZID=Europe/Lisbon:20270214T113000
+SUMMARY:Casa da Tia Maria
+LOCATION:Theatro Gil Vicente
+DESCRIPTION:Nesta oficina de exploração sensorial\, através de vários 
+ jogos\, vamos ajudar a Tia Maria que foi de férias. A Tia deixou-nos uma
+  lista de tarefas para conseguirmos tomar conta da sua casa enquanto est
+ á fora. Como a Tia Maria vive no campo\, temos alguns desafios\, mas ess
+ a é a parte mais divertida! Vamos juntos cuidar da casa\, da horta\, dos
+  animais e preparar-lhe uma surpresa! Mas não contes a ninguém\, porque
+  essa parte... é segredo! Dos 18 aos 36 meses 45’ 5\,00€ 2\,50€ Ca
+ rtão Pentágono | Menores de 10 anos | Pessoas com deficiência | Gratui
+ to para acompanhante fevereiro 14 fev. 2027 • 10h…\n\nhttps://agendad
+ asfamilias.github.io/e/bar-casa-da-tia-maria-f9c7a7/
+URL:https://agendadasfamilias.github.io/e/bar-casa-da-tia-maria-f9c7a7/
+END:VEVENT
+END:VCALENDAR

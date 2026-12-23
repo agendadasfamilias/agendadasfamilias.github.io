@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-sabados-a-ler-em-familia-o-invasor-de-daniel-cabral-ilustrac-f2b7e
+ a@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270123T153000
+DTEND;TZID=Europe/Lisbon:20270123T170000
+SUMMARY:Sábados a ler em família – “O invasor” de Daniel Cabral\; 
+ Ilustração: Fereshteh Najafi
+LOCATION:Biblioteca Municipal de Alhos Vedros
+DESCRIPTION:Há um barulho estranho na floresta e ninguém sabe de onde ve
+ m... Quem será o invasor? Onde estará escondido? Por vezes\, o desconhe
+ cido pode ser assustador e o medo de uns espalha-se pelos outros. Os anim
+ ais só pensam em fugir\, fugir\, mas será que o invasor não está mais
+  perto do que todos pensavam?\n\nhttps://agendadasfamilias.github.io/e/mo
+ i-sabados-a-ler-em-familia-o-invasor-de-daniel-cabral-ilustrac-f2b7ea/
+URL:https://agendadasfamilias.github.io/e/moi-sabados-a-ler-em-familia-o-i
+ nvasor-de-daniel-cabral-ilustrac-f2b7ea/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-natal-em-arcozelo-23e714@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261227
+SUMMARY:Natal em Arcozelo
+LOCATION:Arcozelo
+DESCRIPTION:18 dez. • 26 dez. • Arcozelo 🎄✨ O NATAL CHEGOU A ARCO
+ ZELO! ✨ A magia do Natal está de regresso à nossa freguesia\, com um 
+ programa preparado com muito carinho para proporcionar momentos de alegri
+ a\, convívio e diversão a todas as famílias. 🎅 De 18 a 24 de dezemb
+ ro\, convidamos miúdos e graúdos a viverem o espírito natalício na Al
+ deia de Natal na Praceta da Águia\, e no Parque Radical. 🎁 Pai Natal\
+ , pipocas\, chocolate quente\, insufláveis\, canhões de neve e muita m
+ úsica de Natal esperam por todos! 🎶 Mas a festa não fica por aqui! 
+ 📅 19 de dezembro – Animação de Rua\, com a participação dos grup
+ os…\n\nhttps://agendadasfamilias.github.io/e/bar-natal-em-arcozelo-23e7
+ 14/
+URL:https://agendadasfamilias.github.io/e/bar-natal-em-arcozelo-23e714/
+END:VEVENT
+END:VCALENDAR

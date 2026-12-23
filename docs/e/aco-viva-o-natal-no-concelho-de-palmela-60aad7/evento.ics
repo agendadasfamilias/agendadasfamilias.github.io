@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-viva-o-natal-no-concelho-de-palmela-60aad7@agenda-familias-porto
+DTSTAMP:20261223T203221Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270107
+SUMMARY:Viva o Natal no concelho de Palmela
+LOCATION:
+DESCRIPTION:O Natal está aí e o concelho de Palmela está preparado para
+  o receber com muita alegria. Da Quinta do Anjo ao Poceirão e Águas de 
+ Moura\, com passagem por Pinhal Novo e Palmela\, há iniciativas para tod
+ os os gostos. O programa «Viva o Natal»\, promovido pela Câmara Munici
+ pal de Palmela\, com o apoio de várias coletividades e associações\, d
+ ecorre entre 1 de dezembro e 6 de janeiro\, com propostas culturais\, mus
+ icais\, gastronómicas e de animação dirigidas a diferentes públicos\,
+  distribuídas pelas várias freguesias do concelho. Em Palmela\, o «Viv
+ a o Natal» decorre no Largo de São João\, entre 5 e 23…\n\nhttps://a
+ gendadasfamilias.github.io/e/aco-viva-o-natal-no-concelho-de-palmela-60aa
+ d7/
+URL:https://agendadasfamilias.github.io/e/aco-viva-o-natal-no-concelho-de-
+ palmela-60aad7/
+END:VEVENT
+END:VCALENDAR

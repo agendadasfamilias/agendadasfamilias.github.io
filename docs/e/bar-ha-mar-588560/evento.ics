@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-ha-mar-588560@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270117T100000
+DTEND;TZID=Europe/Lisbon:20270117T113000
+SUMMARY:Há Mar
+LOCATION:Theatro Gil Vicente
+DESCRIPTION:Embalados nas ondas\, dois habitantes das mesmas águas que se
+  conhecem\, reconhecem semelhanças e diferenças. Tons de cinzento deixa
+ m-se contagiar pela irreverência e frescura de muitas cores\, gerando um
+ a corrente de melodias e movimentos. Entre peripécias e surpresas subaqu
+ áticas\, bebés\, crianças e seus acompanhantes são convidados a exper
+ imentar diferentes ambientes marinhos que se encontram ameaçados mas que
+  podem ser salvos por comportamentos sustentáveis. Dos 0 aos 5 anos 45
+ ’ 5\,00€ 2\,50€ Cartão Pentágono | Menores de 10 anos | Pessoas c
+ om deficiência | Gratuito para acompanhante Cartaz…\n\nhttps://agendad
+ asfamilias.github.io/e/bar-ha-mar-588560/
+URL:https://agendadasfamilias.github.io/e/bar-ha-mar-588560/
+END:VEVENT
+END:VCALENDAR

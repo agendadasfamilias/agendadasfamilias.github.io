@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:odi-charlie-e-a-fabrica-de-chocolate-teatro-5ba8e3@agenda-familias-por
  to
-DTSTAMP:20261223T201008Z
+DTSTAMP:20261223T203221Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charlie e a fábrica de chocolate

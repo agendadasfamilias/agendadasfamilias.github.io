@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-exposicao-desenho-as-casas-da-vila-em-2d-onde-mora-a-familia-fc611
+ 1@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270131
+SUMMARY:Exposição desenho – “As casas da vila em 2d - Onde mora a fa
+ mília e a memória”\, pelos alunos da turma e4 da escola Básica Nº 1
+  da Moita
+LOCATION:Biblioteca Municipal Bento Jesus Caraça - Moita
+DESCRIPTION:A propósito do Dia do Pijama\, "Se temos família\, temos 1 c
+ asa"\, e enquadrada no Plano Cultural de Escola\, esta exposição aprese
+ nta a reconstituição em 2D de algumas fachadas da vila da Moita. Constr
+ uídas pelos alunos de 4.o ano\, da turma E4\, da Escola Básica n.o 1 da
+  Moita\, Agrupamento de Escolas Fragata do Tejo\, a partir de cartão\, c
+ artolinas\, musgami\, tintas\, papel fantasia...\, as maquetes unem a sen
+ sibilidade do lar ao valor da arquitetura e identidade local. Numa articu
+ lação com o trabalho desenvolvido pelas Bibliotecas Escolares\, esta in
+ iciativa valoriza também a memória\, as histórias e…\n\nhttps://agen
+ dadasfamilias.github.io/e/moi-exposicao-desenho-as-casas-da-vila-em-2d-on
+ de-mora-a-familia-fc6111/
+URL:https://agendadasfamilias.github.io/e/moi-exposicao-desenho-as-casas-d
+ a-vila-em-2d-onde-mora-a-familia-fc6111/
+END:VEVENT
+END:VCALENDAR

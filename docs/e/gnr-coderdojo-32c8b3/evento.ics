@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gnr-coderdojo-32c8b3@agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270417T103000
+DTEND;TZID=Europe/Lisbon:20270417T120000
+SUMMARY:Coderdojo
+LOCATION:gnration
+DESCRIPTION:O CoderDojo Braga é uma iniciativa sem fins lucrativos orient
+ ada pelo CeSIUM (Centro de Estudantes de Engenharia Informática da Unive
+ rsidade do Minho) com dez anos de história\, que tem como objetivo ensin
+ ar programação a crianças e jovens dos 7 aos 17 anos. Nestas sessões\
+ , os Ninjas – as crianças participantes – são desafiados a resolver
+  diversos problemas na área da informática consoante o seu nível de co
+ nhecimento\, contando sempre com o apoio dos Mentores (voluntários na in
+ iciativa). duração 2h público-alvo crianças e jovens a partir dos 7 a
+ os 17 anos parceiro cesium apoios república…\n\nhttps://agendadasfamil
+ ias.github.io/e/gnr-coderdojo-32c8b3/
+URL:https://agendadasfamilias.github.io/e/gnr-coderdojo-32c8b3/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-oficina-muito-de-mim-com-tata-machado-pelo-projeto-curumim-863949@
+ agenda-familias-porto
+DTSTAMP:20261223T203222Z
+DTSTART;TZID=Europe/Lisbon:20270206T110000
+DTEND;TZID=Europe/Lisbon:20270206T123000
+SUMMARY:Oficina - “Muito de mim” com Tata Machado\, pelo Projeto Curum
+ im
+LOCATION:FAVO - Fábrica de artes Visuais e Ofícios – Alhos Vedros
+DESCRIPTION:O Projeto Curumim promove oficinas de Expressão Plástica com
+  estímulos sensoriais aliados ao processo criativo. Neste atelier o olha
+ r é voltado para a identidade de cada criança\, encorajando-as à refle
+ xão sobre si mesmas e a projeção simbólica deste mergulho. Este é um
+  espaço exclusivamente para as crianças\, onde se promove a sua autonom
+ ia e liberdade criativa. Por isso\, os pais não estão presentes nas ses
+ sões\, salvo em situações previamente acordadas com a equipa. Destinat
+ ários: Crianças dos 4 aos 9 anos Duração: 60 min. Lotação: 8 partic
+ ipantes.\n\nhttps://agendadasfamilias.github.io/e/moi-oficina-muito-de-mi
+ m-com-tata-machado-pelo-projeto-curumim-863949/
+URL:https://agendadasfamilias.github.io/e/moi-oficina-muito-de-mim-com-tat
+ a-machado-pelo-projeto-curumim-863949/
+END:VEVENT
+END:VCALENDAR
