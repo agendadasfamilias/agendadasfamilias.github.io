@@ -1,9 +1,10 @@
 """Build the site in docs/: the agenda, one page per event (e/<id>/), the form and the about page.
 
-There is one agenda per area (docs/ for Porto, docs/lisboa/ for Lisbon) and everything exists twice:
-in Portuguese and, under docs/en/, in English. The templates in site/ are written in Portuguese with
-each phrase marked {~like this~}; site/en.json has the English for each one. Titles, descriptions and
-places of the events are always as the source wrote them, in Portuguese.
+One agenda (docs/) for the whole country, filtered by region on the page itself; docs/porto/ and
+docs/lisboa/ only open it with that region chosen. Everything exists twice: in Portuguese and, under
+docs/en/, in English. The templates in site/ are written in Portuguese with each phrase marked
+{~like this~}; site/en.json has the English for each one. The events come in Portuguese;
+data/traducoes.json has their automatic translation (see traducao/), shown on the English pages.
 
 Each event page has its own title, description and image in the link preview
 (Open Graph), so a link sent by WhatsApp or Messenger shows the event, plus an
@@ -18,13 +19,23 @@ DATA = os.path.join(ROOT, 'data', 'events.json')
 DOCS = os.path.join(ROOT, 'docs')
 TPL = os.path.join(ROOT, 'site')
 
-# Towns shown in the Lisbon agenda; everything else is in the Porto one.
-LISBON = {'Lisboa', 'Oeiras', 'Cascais', 'Sintra', 'Amadora', 'Odivelas', 'Loures', 'Almada', 'Seixal', 'Mafra',
-          'Vila Franca de Xira', 'Barreiro', 'Montijo', 'Palmela', 'Setúbal', 'Sesimbra', 'Moita', 'Alcochete'}
-AREAS = {'porto': dict(city='Porto', path='', coords='latitude=41.15&longitude=-8.61'),
-         'lisboa': dict(city='Lisboa', path='lisboa/', coords='latitude=38.72&longitude=-9.14')}
+# Regions, in the order shown. To add one: its name, where to read the weather, and its towns.
+# A town in no region goes to «Outras zonas», so nothing is lost.
+REGIONS = {
+    'porto': dict(name='Porto e arredores', at='latitude=41.15&longitude=-8.61', inside='no Porto e arredores',
+                  towns=['Porto', 'Gaia', 'Matosinhos', 'Maia', 'Gondomar', 'Valongo', 'Vila do Conde', 'Póvoa de Varzim', 'Espinho',
+                         'Santa Maria da Feira', 'Santo Tirso', 'Trofa', 'Paredes', 'São João da Madeira', 'Oliveira de Azeméis', 'Arouca', 'Vale de Cambra']),
+    'lisboa': dict(name='Lisboa e arredores', at='latitude=38.72&longitude=-9.14', inside='em Lisboa e arredores',
+                   towns=['Lisboa', 'Oeiras', 'Cascais', 'Sintra', 'Amadora', 'Odivelas', 'Loures', 'Almada', 'Seixal', 'Mafra',
+                          'Vila Franca de Xira', 'Barreiro', 'Montijo', 'Palmela', 'Setúbal', 'Sesimbra', 'Moita', 'Alcochete']),
+    'outras': dict(name='Outras zonas', at='', inside='noutras zonas', towns=[]),
+}
 LANGS = {'pt': '', 'en': 'en/'}
 EN = json.load(open(os.path.join(TPL, 'en.json'), encoding='utf-8'))
+try:
+    TRANSLATED = json.load(open(os.path.join(ROOT, 'data', 'traducoes.json'), encoding='utf-8'))
+except (OSError, ValueError):
+    TRANSLATED = {}
 
 MON = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto',
        'setembro', 'outubro', 'novembro', 'dezembro']
@@ -43,8 +54,9 @@ def day(iso):
         return None
 
 
-def area(e):
-    return 'lisboa' if e.get('cc') in LISBON else 'porto'
+def region(e):
+    cc = e.get('cc') or 'Porto'
+    return next((k for k, r in REGIONS.items() if cc in r['towns']), 'outras')
 
 
 def L(text, lang):
@@ -178,6 +190,8 @@ def tags(e, lang):
         out.append(('est', L('Idade não indicada', lang)))
     if e.get('sp') and e['sp'] != 'Não indicado':
         out.append(('est', '≈ ' + L(e['sp'], lang)))
+    if e.get('q'):
+        out.append(('est', '≈ ' + L('Para famílias', lang)))
     if e.get('ins'):
         out.append(('warn', L('Inscrição', lang)))
     return ''.join(f'<span class="badge {c}">{esc(t)}</span>' for c, t in out)
@@ -228,7 +242,7 @@ def during(e, a, b):
 def related(e, upcoming, lang):
     s = day(e['s'])
     en = day(e.get('e')) or s
-    near = [x for x in upcoming if x['id'] != e['id'] and area(x) == area(e)]
+    near = [x for x in upcoming if x['id'] != e['id'] and region(x) == region(e)]
     same_day = [x for x in near if (any(during(x, day(d), day(d)) for d in next_days(e)) if e.get('o') else during(x, s, en))][:4]
     ids = {x['id'] for x in same_day}
     same_place = [x for x in near if x['id'] not in ids and x.get('v') and x.get('v') == e.get('v')][:4]
@@ -263,6 +277,17 @@ def color(e):
     return next((COLORS[k] for k in e.get('k', []) if k in COLORS), 'sand')
 
 
+def paragraphs(text):
+    return ''.join(f'<p>{esc(p)}</p>' for p in re.split(r'(?<=[.!?»])\s+(?=[A-ZÁÉÍÓÚÂÊÔÀÇ«])', text or '') if p.strip())
+
+
+def english(e):
+    """The automatic translation of an event: {'t', 'st', 'd'}, with '' where there is none or it is the same."""
+    tr = TRANSLATED.get(e['id']) or {}
+    same = lambda a, b: re.sub(r'\W', '', a or '').lower() == re.sub(r'\W', '', b or '').lower()
+    return {k: '' if same(tr.get(k), e.get(k)) else tr[k] for k in ('t', 'st', 'd')} if tr else {'t': '', 'st': '', 'd': ''}
+
+
 def event_page(tpl, e, upcoming, lang):
     path = f'e/{e["id"]}/'
     url = f'{SITE}/{LANGS[lang]}{path}'
@@ -270,22 +295,26 @@ def event_page(tpl, e, upcoming, lang):
     where = ', '.join(x for x in [e.get('v'), e.get('a')] if x)
     maps = 'https://www.google.com/maps/search/?api=1&query=' + quote(where + ', ' + cc) if where else ''
     wtext = when_text(e, lang)
-    desc_meta = short(f'{wtext} · {e.get("v", "")}. {e.get("d", "")}', 190)
+    tr = english(e) if lang == 'en' else {'t': '', 'st': '', 'd': ''}
+    desc_meta = short(f'{wtext} · {e.get("v", "")}. {tr["d"] or e.get("d", "")}', 190)
     share_text = f'{e["t"]} — {wtext}, {e.get("v", "")}'
-    paras = ''.join(f'<p>{esc(p)}</p>' for p in re.split(r'(?<=[.!?»])\s+(?=[A-ZÁÉÍÓÚÂÊÔÀÇ«])', e.get('d') or '') if p.strip())
     up = '../../' if lang == 'pt' else '../../../'
-    translate = ''
-    if lang == 'en' and e.get('d'):
+    body = f'<div class="body"{PT[lang]}>{paragraphs(e.get("d"))}</div>'
+    if tr['d']:
+        body = (f'<div class="body">{paragraphs(tr["d"])}</div><p class="tr">Automatic translation: it can have mistakes.</p>'
+                f'<details class="orig"><summary>Original text, in Portuguese</summary>{body}</details>')
+    elif lang == 'en' and e.get('d'):
         text = quote(short(e['t'] + '\n\n' + e['d'], 1400))
-        translate = ('<p class="tr">The description is in Portuguese. <a href="https://translate.google.com/?sl=pt&amp;tl=en&amp;op=translate&amp;text='
-                     + text + '" target="_blank" rel="noopener">Translate it with Google</a></p>')
+        body = ('<p class="tr">The description is in Portuguese. <a href="https://translate.google.com/?sl=pt&amp;tl=en&amp;op=translate&amp;text='
+                + text + '" target="_blank" rel="noopener">Translate it with Google</a></p>' + body)
     rep = {
-        'A': up, 'HOME': '../../' + AREAS[area(e)]['path'], 'PT': PT[lang], 'TRANSLATE': translate,
+        'A': up, 'HOME': '../../', 'PT': PT[lang],
+        'TT': esc(' · '.join(x for x in (tr['t'], tr['st']) if x)),
         'OTHERLANG': f'../../en/{path}' if lang == 'pt' else f'../../../{path}',
         'ALTPT': esc(f'{SITE}/{path}'), 'ALTEN': esc(f'{SITE}/en/{path}'), 'ICS': f'{up}{path}evento.ics',
         'TITLE': esc(e['t']), 'SUB': esc(e.get('st')), 'DESC_META': esc(desc_meta), 'URL': esc(url),
         'IMG': esc(e.get('i')), 'WHEN': esc(wtext), 'VENUE': esc(e.get('v')), 'ADDRESS': esc(e.get('a')),
-        'MAPS': esc(maps), 'TAGS': tags(e, lang), 'BODY': paras, 'SRC': esc(e['u']), 'MORE': esc(e.get('m')),
+        'MAPS': esc(maps), 'TAGS': tags(e, lang), 'BODY': body, 'SRC': esc(e['u']), 'MORE': esc(e.get('m')),
         'END': esc((day(e.get('e')) or day(e['s'])).isoformat()), 'DAYS': esc(','.join(e.get('o') or [])),
         'WA': esc('https://wa.me/?text=' + quote(share_text + '\n' + url)),
         'SHARE_TEXT': esc(share_text),
@@ -296,68 +325,74 @@ def event_page(tpl, e, upcoming, lang):
     }
     out = tpl
     # Drop optional blocks whose value is empty.
-    for k in ['IMG', 'SUB', 'ADDRESS', 'MAPS', 'MORE']:
+    for k in ['IMG', 'TT', 'SUB', 'ADDRESS', 'MAPS', 'MORE']:
         out = re.sub(r'<!--if %s-->(.*?)<!--/if-->' % k, '' if not rep[k] else r'\1', out, flags=re.S)
     return fill(out, rep)
 
 
-def tagline(lst, key, lang):
-    """E.g. '82 programas para miúdos no Porto, na Maia, em Gaia e em Vila do Conde. Atualizado à segunda e à quinta.'"""
-    city = AREAS[key]['city']
-    n = collections.Counter(e.get('cc') or 'Porto' for e in lst)
-    ccs = sorted(n, key=lambda c: (c != city, -n[c], c)) or [city]
+def tagline(lst, lang):
+    """E.g. '252 programas para miúdos no Porto, em Lisboa e arredores. Atualizado à segunda e à quinta.'"""
     if lang == 'en':
-        names = [L(c, lang) for c in ccs]
-        where = 'in ' + (', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0])
-        if len(ccs) > 5:
-            where = f'in and around {L(city, lang)}'
-        return f'{len(lst)} things to do with kids {where}. Updated on Mondays and Thursdays.'
-    pre = [{'Porto': 'no Porto', 'Maia': 'na Maia', 'Amadora': 'na Amadora', 'Barreiro': 'no Barreiro', 'Seixal': 'no Seixal', 'Montijo': 'no Montijo'}.get(c, 'em ' + c) for c in ccs]
-    where = pre[0] if len(pre) == 1 else ', '.join(pre[:-1]) + ' e ' + pre[-1]
-    if len(ccs) > 5:
-        where = pre[0] + ' e arredores'
-    return f'{len(lst)} programas para miúdos {where}. Atualizado à segunda e à quinta.'
+        return f'{len(lst)} things to do with kids in and around Porto and Lisbon. Updated on Mondays and Thursdays.'
+    return f'{len(lst)} programas para miúdos no Porto, em Lisboa e arredores. Atualizado à segunda e à quinta.'
 
 
-# Start page only: opens in the area and language chosen last time. Links with something after the
-# address (saved events, old site) and clicks from inside the site stay where they are.
+# Start page only: opens in the language chosen last time. Links with something after the address
+# (saved events, a region) and clicks from inside the site stay where they are.
 JUMP = """<script>
 try {
-  if (!location.hash && !location.search && !document.referrer.startsWith(location.origin)) {
-    const to = (localStorage.getItem('lingua') === 'en' ? 'en/' : '') + (localStorage.getItem('cidade') === 'lisboa' ? 'lisboa/' : '');
-    if (to) location.replace(to);
-  }
+  if (!location.hash && !location.search && !document.referrer.startsWith(location.origin) && localStorage.getItem('lingua') === 'en') location.replace('en/');
 } catch (e) {}
 </script>
 """
 
+# docs/lisboa/ and the like: a page with its own title and preview, for sharing, that opens the agenda
+# with that region chosen (and keeps old links working).
+DOOR = """<!DOCTYPE html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content="{desc}">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
+<meta property="og:image" content="{site}/shapes/icone-180.png"><meta property="og:url" content="{url}"><link rel="canonical" href="{url}">
+<script>location.replace('../?onde={key}' + location.search.replace('?', '&') + location.hash)</script></head>
+<body><p><a href="../?onde={key}">{title}</a></p></body></html>
+"""
 
-def agenda_page(tpl, lists, key, lang, stamp):
-    a, lst = AREAS[key], lists[key]
-    other = next(k for k in AREAS if k != key)
-    path = LANGS[lang] + a['path']
-    root = '../' * path.count('/')                      # from this page to the top of the site
-    home = '../' * a['path'].count('/')                 # to the start page in this language
-    city, name = L(a['city'], lang), 'Agenda das famílias'
+
+def js(x):
+    return json.dumps(x, ensure_ascii=False).replace('</', '<\\/')
+
+
+def regions(lst, lang):
+    """The regions that have events: {key: {n, c, at}}; towns by number of events, the main one first."""
+    out = {}
+    for k, r in REGIONS.items():
+        n = collections.Counter(e.get('cc') or 'Porto' for e in lst if region(e) == k)
+        if n:
+            main_town = r['towns'][0] if r['towns'] else ''
+            out[k] = dict(n=L(r['name'], lang), c=sorted(n, key=lambda c: (c != main_town, -n[c], c)), at=r['at'])
+    return out
+
+
+def agenda_page(tpl, lst, lang, stamp):
+    root = '../' * LANGS[lang].count('/')               # from this page to the top of the site
+    name = 'Agenda das famílias'
     if lang == 'en':
-        title = f'{name} · Things to do with kids in {city}'
-        desc = f'Family events in {city} by day, with filters for age, price, rainy days and type of activity.'
+        title = f'{name} · Things to do with kids in Portugal'
+        desc = 'Family events in and around Porto and Lisbon by day, with filters for place, age, price, rainy days and type of activity.'
+        for e in lst:
+            tr = english(e)
+            e.update(d=short(tr['d'] or e.get('d'), 1500), **({'tt': tr['t']} if tr['t'] else {}))
     else:
-        title = f'{name} · {city}'
-        desc = f'O que fazer com os miúdos {"no Porto" if key == "porto" else "em Lisboa"}: eventos por dia, com filtros de idade, preço, dia de chuva e tipo de atividade.'
-    nav = ''.join(f'<a href="{(home + AREAS[k]["path"]) or "./"}" data-area="{k}"{" aria-current=page" if k == key else ""}>{L(AREAS[k]["city"], lang)}</a>' for k in AREAS)
+        title = f'{name} · O que fazer com os miúdos'
+        desc = 'Eventos para famílias no Porto, em Lisboa e arredores, por dia, com filtros de zona, idade, preço, dia de chuva e tipo de atividade.'
     show = {t for e in lst for t in [e.get('cc') or 'Porto', e.get('agl'), e.get('sp'), *e.get('k', [])] if t} | {'Outro', 'Férias escolares'}
     tr = {t: L(t, lang) for t in sorted(show) if L(t, lang) != t}
-    js = lambda x: json.dumps(x, ensure_ascii=False).replace('</', '<\\/')
     t = fill(tpl, {
-        'A': root, 'P': home, 'PT': PT[lang], 'AREA': key, 'CITY': a['city'], 'COORDS': a['coords'], 'OTHERKEY': other,
-        'IN_OTHER': f"in {L(AREAS[other]['city'], lang)}" if lang == 'en' else {'porto': 'no Porto', 'lisboa': 'em Lisboa'}[other],
-        'OTHERAREA': home + AREAS[other]['path'] or './', 'OTHERLANG': root + LANGS['en' if lang == 'pt' else 'pt'] + a['path'] or './',
-        'ALTPT': f'{SITE}/{a["path"]}', 'ALTEN': f'{SITE}/en/{a["path"]}', 'PAGEURL': f'{SITE}/{path}',
-        'PAGETITLE': esc(title), 'PAGEDESC': esc(desc), 'CITYNAV': nav, 'TAGLINE': esc(tagline(lst, key, lang)),
-        'JUMP': JUMP if not path else '',
+        'A': root, 'P': '', 'PT': PT[lang], 'OTHERLANG': root + LANGS['en' if lang == 'pt' else 'pt'] or './',
+        'ALTPT': f'{SITE}/', 'ALTEN': f'{SITE}/en/', 'PAGEURL': f'{SITE}/{LANGS[lang]}',
+        'PAGETITLE': esc(title), 'PAGEDESC': esc(desc), 'TAGLINE': esc(tagline(lst, lang)), 'JUMP': JUMP if lang == 'pt' else '',
     })
-    return (t.replace('/*TR*/{}', js(tr)).replace('/*OTHER*/[]', js([e['id'] for e in lists[other]]))
+    return (t.replace('/*TR*/{}', js(tr)).replace('/*REG*/{}', js(regions(lst, lang)))
             .replace('/*UPDATED*/', stamp).replace('/*DATA*/[]', js(lst)))
 
 
@@ -380,16 +415,20 @@ def main():
             shutil.copytree(src, os.path.join(DOCS, sub), dirs_exist_ok=True)
 
     # Agenda pages: upcoming only, short descriptions.
-    lists = {k: [dict(e, d=short(e.get('d'), 1500)) for e in upcoming if area(e) == k] for k in AREAS}
     ids = {e['id'] for e in events}
     for lang, pre in LANGS.items():
         out = os.path.join(DOCS, pre)
         tpl = words(read('template.html').replace('{{WORDMARK}}', read('wordmark.html').strip()), lang)
-        for key, a in AREAS.items():
-            write(os.path.join(out, a['path'], 'index.html'), agenda_page(tpl, lists, key, lang, stamp))
+        write(os.path.join(out, 'index.html'), agenda_page(tpl, [dict(e, d=short(e.get('d'), 1500)) for e in upcoming], lang, stamp))
+        for key in ('porto', 'lisboa'):
+            name = L(REGIONS[key]['name'], lang)
+            write(os.path.join(out, key, 'index.html'), DOOR.format(
+                lang=lang, key=key, site=SITE, url=f'{SITE}/{pre}{key}/', title=esc(f'Agenda das famílias · {name}'),
+                desc=esc(f'Things to do with kids: {name}, by day, with filters for age, price and rainy days.' if lang == 'en' else
+                         f'O que fazer com os miúdos {REGIONS[key]["inside"]}: eventos por dia, com filtros de idade, preço e dia de chuva.')))
 
         # The suggestion form and the about page.
-        about = '<p>The site is in English, but the titles and descriptions of the events stay in Portuguese, as the organisers wrote them. Each event page has a link to translate them with Google.</p>\n'
+        about = '<p>The site is in English, but the organisers write their events in Portuguese. The English titles and descriptions are automatic translations and can have mistakes; each event page also has the original text.</p>\n'
         for page in ('sugerir', 'sobre'):
             write(os.path.join(out, page, 'index.html'), fill(words(read(page + '.html'), lang), {
                 'A': '../' * (1 + pre.count('/')), 'OTHERLANG': f'../en/{page}/' if lang == 'pt' else f'../../{page}/',
@@ -405,7 +444,9 @@ def main():
         for name in os.listdir(edir):
             if name not in ids and ID_RE.match(name):
                 shutil.rmtree(os.path.join(edir, name))
-    print('built ' + ', '.join(f'{AREAS[k]["city"]} ({len(v)} upcoming)' for k, v in lists.items()) + f' and {len(ids)} event pages, in Portuguese and English')
+    n = collections.Counter(region(e) for e in upcoming)
+    print('built ' + ', '.join(f'{REGIONS[k]["name"]} ({v} upcoming)' for k, v in n.items()) + f' and {len(ids)} event pages, in Portuguese and English; '
+          f'{sum(bool(TRANSLATED.get(e["id"])) for e in upcoming)} of {len(upcoming)} translated')
 
 
 if __name__ == '__main__':

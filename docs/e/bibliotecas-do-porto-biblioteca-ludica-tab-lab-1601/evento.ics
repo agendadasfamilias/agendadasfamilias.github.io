@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bibliotecas-do-porto-biblioteca-ludica-tab-lab-1601@agenda-familias-po
  rto
-DTSTAMP:20261223T174340Z
+DTSTAMP:20261223T185011Z
 DTSTART;TZID=Europe/Lisbon:20270116T150000
 DTEND;TZID=Europe/Lisbon:20270116T163000
 SUMMARY:Tab-Lab

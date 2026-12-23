@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-o-som-dos-planetas-a2020f@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+SUMMARY:O Som dos Planetas
+LOCATION:Fundação Calouste Gulbenkian\, Sala Michel Corboz
+DESCRIPTION:Nesta exploração espacial e musical interplanetária vamos d
+ escobrir a suite “Os Planetas” de Gustav Holst.\n\nhttps://agendadasf
+ amilias.github.io/e/gul-o-som-dos-planetas-a2020f/
+URL:https://agendadasfamilias.github.io/e/gul-o-som-dos-planetas-a2020f/
+END:VEVENT
+END:VCALENDAR

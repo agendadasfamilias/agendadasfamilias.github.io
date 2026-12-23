@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-natal-nos-olivais-5744a8@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270111
+SUMMARY:Natal nos Olivais
+LOCATION:
+DESCRIPTION:De 27 de novembro a 10 de janeiro\, o Jardim de Santo Eugénio
+  (na Alameda da Encarnação)\, vai transformar-se num espaço repleto de
+  magia natalícia\, com muita diversão\, animação e experiências... H
+ orário: vários horários.\n\nhttps://agendadasfamilias.github.io/e/lx-n
+ atal-nos-olivais-5744a8/
+URL:https://agendadasfamilias.github.io/e/lx-natal-nos-olivais-5744a8/
+END:VEVENT
+END:VCALENDAR

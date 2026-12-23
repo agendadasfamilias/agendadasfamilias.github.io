@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-uma-fada-descontrolada-0a26ee@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Uma fada descontrolada!
+LOCATION:CAM – Centro de Arte Moderna Gulbenkian\, Espaço Educativo
+DESCRIPTION:Contos que entram e saem dos livros e da vida. Meninas ousadas
+ \, raparigas espertas e destemidas\, caprichosas e também temíveis.\n\n
+ https://agendadasfamilias.github.io/e/gul-uma-fada-descontrolada-0a26ee/
+URL:https://agendadasfamilias.github.io/e/gul-uma-fada-descontrolada-0a26e
+ e/
+END:VEVENT
+END:VCALENDAR

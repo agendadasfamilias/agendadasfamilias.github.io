@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mar-bingo-quem-sera-o-vencedor-manha-criativa-d63eec@agenda-familias-p
+ orto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270131T103000
+DTEND;TZID=Europe/Lisbon:20270131T120000
+SUMMARY:Bingo! Quem será o vencedor? | Manhã Criativa
+LOCATION:Museu da Marioneta\, Convento das Bernardas\, Rua da Esperança\,
+  146
+DESCRIPTION:Idade: Mais de 6 anos. As marionetas estão à tua espera para
+  uma partida de bingo no Museu! A cada jogada\, vais descobrir uma nova p
+ ersonagem\, a sua história e as suas origens. Prepara a tua cartela\, p
+ õe à prova a tua atenção e descobre quem será o primeiro a gritar «
+ Bingo!». Mas a história não termina aqui! Depois de conheceres as mari
+ onetas do jogo\, chega a tua vez de dar vida a uma personagem. Inspira-te
+  e constrói o teu próprio fantoche! Duração: 2 horas.\n\nhttps://agen
+ dadasfamilias.github.io/e/mar-bingo-quem-sera-o-vencedor-manha-criativa-d
+ 63eec/
+URL:https://agendadasfamilias.github.io/e/mar-bingo-quem-sera-o-vencedor-m
+ anha-criativa-d63eec/
+END:VEVENT
+END:VCALENDAR

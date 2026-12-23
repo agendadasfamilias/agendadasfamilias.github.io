@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:luca-novos-desafios-grandes-descobertas-0435c2@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Novos desafios\, grandes descobertas
+LOCATION:LU.CA – Teatro Luís de Camões\, Calçada da Ajuda\, 76
+DESCRIPTION:A partir dos 3 anos. Numa estrada\, mais cedo ou mais tarde\, 
+ aparece sempre uma curva ou um obstáculo. Na vida também há desafios\,
+  que temos de enfrentar para descobrirmos novas coisas sobre nós.\n\nhtt
+ ps://agendadasfamilias.github.io/e/luca-novos-desafios-grandes-descoberta
+ s-0435c2/
+URL:https://agendadasfamilias.github.io/e/luca-novos-desafios-grandes-desc
+ obertas-0435c2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-arte-por-receita-8442df@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270207T110000
+DTEND;TZID=Europe/Lisbon:20270207T123000
+SUMMARY:Arte por receita
+LOCATION:Fundação Calouste Gulbenkian\, Galeria Principal
+DESCRIPTION:Nesta exposição as obras de arte fazem-nos pensar sobre os p
+ rocessos usados pelos artistas para criarem as suas obras.\n\nhttps://age
+ ndadasfamilias.github.io/e/gul-arte-por-receita-8442df/
+URL:https://agendadasfamilias.github.io/e/gul-arte-por-receita-8442df/
+END:VEVENT
+END:VCALENDAR

@@ -10,7 +10,7 @@ Para eventos que nenhuma fonte publica (festivais com site próprio, por exemplo
 2. Copia um bloco `{ … }` que já lá esteja, cola-o a seguir, com uma vírgula entre os dois, e muda os valores.
 3. Carrega em **Commit changes**. O site atualiza-se sozinho em poucos minutos.
 
-Campos obrigatórios: `titulo`, `data` (AAAA-MM-DD), `local`, `link`. Opcionais: `data_fim`, `hora` (HH:MM), `morada`, `concelho` (por omissão Porto; com um concelho da zona de Lisboa, o evento aparece na página de Lisboa), `preco` (ex. "Gratuito", "5 €"), `idade` (ex. "a partir dos 3 anos"), `tipo` (Palco, Oficina, Histórias, Cinema, Exposição, Feira, Festa…), `descricao`, `fonte` (nome da página do link), `imagem`.
+Campos obrigatórios: `titulo`, `data` (AAAA-MM-DD), `local`, `link`. Opcionais: `data_fim`, `hora` (HH:MM), `morada`, `concelho` (por omissão Porto; o concelho decide a região do evento), `preco` (ex. "Gratuito", "5 €"), `idade` (ex. "a partir dos 3 anos"), `tipo` (Palco, Oficina, Histórias, Cinema, Exposição, Feira, Festa…), `descricao`, `fonte` (nome da página do link), `imagem`.
 
 Se um evento tiver um erro, só esse fica de fora; os outros entram. A mensagem aparece em Actions → Atualizar agenda. Eventos que já passaram podem ficar no ficheiro: saem da agenda sozinhos. O botão «Sugerir evento» abre um formulário no site (`site/sugerir.html`). As sugestões chegam por email (serviço Web3Forms, com a chave em `WEB3_KEY`; o endereço de email não aparece no site). Se a chave ficar vazia, o formulário usa o FormSubmit (`SEND_TO`), e sem nenhum dos dois abre um Issue no GitHub.
 
@@ -18,9 +18,17 @@ Se um evento tiver um erro, só esse fica de fora; os outros entram. A mensagem 
 
 Os textos do site escrevem-se em português, nos ficheiros de `site/`, entre `{~` e `~}`. O inglês de cada frase está em `site/en.json`. Se mudares uma frase portuguesa, muda-a também nesse ficheiro: se faltar, a construção do site pára e diz qual é. Os títulos e as descrições dos eventos ficam sempre em português.
 
-## Porto e Lisboa
+## Regiões («Onde?»)
 
-O Porto está na página inicial e Lisboa em `/lisboa/` (em inglês, `/en/` e `/en/lisboa/`). O concelho do evento decide a página: a lista de concelhos da zona de Lisboa está no início de `scraper/build.py` (`LISBON`).
+Há uma só agenda, na página inicial, e o botão «Onde?» filtra por região e concelho. As regiões e os seus concelhos estão no início de `scraper/build.py` (`REGIONS`); para abrir uma região nova basta acrescentar uma linha. Um concelho que não esteja em nenhuma aparece em «Outras zonas». Só aparecem regiões e concelhos que têm eventos. Para partilhar só uma região: `/porto/` e `/lisboa/`.
+
+## Eventos escolhidos à mão
+
+Alguns eventos servem para famílias, mas a agenda de origem não o diz. Para os incluir, acrescenta o link a `data/escolhidos.json` (funciona com a Agenda Cultural de Lisboa e com a Agenda de Odivelas). No site aparecem com a etiqueta «≈ Para famílias». Ao gravar, o GitHub faz uma atualização completa.
+
+## Tradução dos eventos
+
+O inglês dos títulos e das descrições é automático e grátis: o GitHub corre o tradutor do Firefox (`traducao/traduzir.mjs`) e guarda o resultado em `data/traducoes.json`. Só traduz o que é novo. Se falhar, esses eventos aparecem em português. Nomes mal traduzidos corrigem-se nas listas `NAMES` e `PHRASES` desse ficheiro (e sobe-se `VERSION` para traduzir tudo de novo).
 
 ## Se alguma coisa falhar
 
@@ -32,7 +40,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos 
 |---|---|
 | `scraper/fetch.py` | Descarrega as páginas de eventos: a secção Famílias e os eventos de outras secções com a etiqueta «Famílias» (exceto os de 13+ anos) |
 | `scraper/parse.py` | Extrai título, datas, local, preço, tipo |
-| `scraper/others.py` | Recolhe Gaia, Maia, Vila do Conde, Matosinhos, Lisboa (dados abertos da Agenda Cultural de Lisboa), Cascais (Cascais 360º) e as sugestões da revista Estrelas & Ouriços (só factos e link). Se um destes sites falhar, é ignorado nessa vez e o resto publica-se na mesma |
+| `scraper/others.py` | Recolhe Gaia, Maia, Vila do Conde, Matosinhos, Lisboa (dados abertos da Agenda Cultural de Lisboa), CCB, LU.CA, Museu da Marioneta, Gulbenkian, Cascais (Cascais 360º), Almada, Odivelas, Sintra e as sugestões da revista Estrelas & Ouriços (só factos e link). Se um destes sites falhar, é ignorado nessa vez e o resto publica-se na mesma |
 | `scraper/classify.py` | Classifica idade, preço, interior/exterior, tipo |
 | `site/sobre.html` | Página «Sobre a agenda». Se juntares uma fonte nova, acrescenta-a à lista desta página |
 | `scraper/build.py` | Junta os dados ao modelo da página |

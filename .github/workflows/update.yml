@@ -5,10 +5,10 @@ on:
     # Mondays and Thursdays, 05:17 UTC (early morning in Porto)
     - cron: '17 5 * * 1,4'
   workflow_dispatch: {}
-  # Publish at once when someone edits the hand-added events.
+  # Publish when someone edits the hand-added events (at once) or the hand-picked ones (full update).
   push:
     branches: [main]
-    paths: ['data/manuais.json']
+    paths: ['data/manuais.json', 'data/escolhidos.json']
 
 permissions:
   contents: write
@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - uses: actions/setup-python@v5
         with:
@@ -35,17 +37,31 @@ jobs:
         env:
           TZ: Europe/Lisbon
         # A push that only edits data/manuais.json just adds those events (quick); the rest reads every source.
-        run: python scraper/run.py ${{ github.event_name == 'push' && '--manual-only' || '' }}
+        run: |
+          if [ "${{ github.event_name }}" = push ] && ! git diff --name-only HEAD~1 | grep -q escolhidos; then python scraper/run.py --manual-only; else python scraper/run.py; fi
+
+      # English version of the events (free, no key). If it fails, those events show in Portuguese.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/cache@v4
+        with:
+          path: traducao/modelo
+          key: modelo-${{ hashFiles('traducao/traduzir.mjs') }}
+      - name: Translate new events
+        continue-on-error: true
+        timeout-minutes: 8
+        run: npm ci --prefix traducao --no-audit --no-fund && node traducao/traduzir.mjs
 
       - name: Commit if changed
         run: |
           git config user.name "agenda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # If main changed while this ran, start from the new main and rebuild on top of it.
-          cp data/events.json "$RUNNER_TEMP/events.json"
+          cp data/events.json data/traducoes.json "$RUNNER_TEMP/"
           git fetch -q origin main
           git reset -q --hard origin/main
-          cp "$RUNNER_TEMP/events.json" data/events.json
+          cp "$RUNNER_TEMP/events.json" "$RUNNER_TEMP/traducoes.json" data/
           python scraper/build.py
           git add data docs
           if git diff --cached --quiet; then

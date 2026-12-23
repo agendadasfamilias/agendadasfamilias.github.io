@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-oficina-de-registos-experimentais-paisagens-urbanas-e-rurais-13053
+ 5@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270123T150000
+DTEND;TZID=Europe/Lisbon:20270123T163000
+SUMMARY:Oficina de registos experimentais: Paisagens urbanas e rurais
+LOCATION:Museu de Almada - Casa da Cidade
+DESCRIPTION:23 de janeiro de 2027 | 15h00 | Museu de Almada - Casa da Cida
+ de| Famílias com crianças maiores de 5 anos Nesta oficina\, através de
+  sons e ruídos vamos descobrir diferentes lugares. Buzinas\, trânsito\,
+  passos apressados\, conversas fragmentadas... Ventos nas árvores\, riso
+ s\, uma água que corre... Que espaço é este? Onde estamos agora? De ou
+ vido bem apurado\, vamos fazer registos desta viagem. O pincel será o no
+ sso guia\, e a folhas o nosso mapa. Mediação: Catarina C. Marques Dura
+ ção: 90 minutos aprox. Destinatários: Famílias com crianças maiores 
+ de 5 anos. Atividade gratuita com inscrição prévia…\n\nhttps://agend
+ adasfamilias.github.io/e/alm-oficina-de-registos-experimentais-paisagens-
+ urbanas-e-rurais-130535/
+URL:https://agendadasfamilias.github.io/e/alm-oficina-de-registos-experime
+ ntais-paisagens-urbanas-e-rurais-130535/
+END:VEVENT
+END:VCALENDAR

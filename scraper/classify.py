@@ -170,6 +170,7 @@ def main(src, dst):
             'src': e.get('src') or 'Agenda Porto',
             'cc': e.get('cc') or 'Porto',
             **({'o': e['days']} if e.get('days') else {}),   # the exact days, when it is not on every day
+            **({'q': 1} if e.get('pick') else {}),           # chosen by hand: the source does not say «families»
         })
     out.sort(key=lambda x: x['s'])
     json.dump(out, open(dst, 'w', encoding='utf-8'), ensure_ascii=False)

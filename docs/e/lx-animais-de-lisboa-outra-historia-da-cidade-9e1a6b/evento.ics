@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-animais-de-lisboa-outra-historia-da-cidade-9e1a6b@agenda-familias-p
+ orto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20270605
+SUMMARY:Animais de Lisboa – Outra história da Cidade
+LOCATION:Museu de Lisboa - Palácio Pimenta
+DESCRIPTION:Lisboa\, tal como outras cidades\, foi sempre marcada pela par
+ tilha do espaço entre humanos e outros animais\, domésticos ou não. C
+ ães\, porcos\, vacas ou cavalos foram indissociáveis do quotidiano\, i.
+ ..\n\nhttps://agendadasfamilias.github.io/e/lx-animais-de-lisboa-outra-hi
+ storia-da-cidade-9e1a6b/
+URL:https://agendadasfamilias.github.io/e/lx-animais-de-lisboa-outra-histo
+ ria-da-cidade-9e1a6b/
+END:VEVENT
+END:VCALENDAR

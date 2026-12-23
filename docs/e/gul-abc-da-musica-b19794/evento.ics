@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-abc-da-musica-b19794@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:ABC da Música
+LOCATION:Fundação Calouste Gulbenkian\, Sala 2
+DESCRIPTION:De A a Z\, a música dá voz às letras. Uma aventura criativa
+  onde o alfabeto se transforma numa história feita de notas musicais e i
+ maginação.\n\nhttps://agendadasfamilias.github.io/e/gul-abc-da-musica-b
+ 19794/
+URL:https://agendadasfamilias.github.io/e/gul-abc-da-musica-b19794/
+END:VEVENT
+END:VCALENDAR

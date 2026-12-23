@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-carrinho-das-artes-2aac12@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270313T150000
+DTEND;TZID=Europe/Lisbon:20270313T163000
+SUMMARY:Carrinho das Artes
+LOCATION:Fundação Calouste Gulbenkian\, Galeria Principal
+DESCRIPTION:O Carrinho das Artes é uma oficina que convida famílias com 
+ crianças a partir dos seis anos a fazer atividades criativas em conjunto
+ \n\nhttps://agendadasfamilias.github.io/e/gul-carrinho-das-artes-2aac12/
+URL:https://agendadasfamilias.github.io/e/gul-carrinho-das-artes-2aac12/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ccb-oficina-os-clandestinos-04cd1a@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270313T153000
+DTEND;TZID=Europe/Lisbon:20270313T170000
+SUMMARY:Oficina Os Clandestinos
+LOCATION:Centro Cultural de Belém\, Praça do Império
+DESCRIPTION:Nesta oficina\, vamos fazer parte da resistência: numa grande
+  redação na clandestinidade\, cheia de material de arquivo clandestino 
+ (textos\, imagens\, jornais\, músicas – materiais censurados durante o
+  Estado Novo)\, vamos poder reconstruir notícias e imagens\, ler poemas 
+ e textos proibidos\, imprimir jornais\, panfletos e manifestos\, reconstr
+ uir cartazes incompletos. Nesta redação\, também há um pequeno estúd
+ io/rádio pirata onde podemos dar vida a alguns dos textos criados e faze
+ r um programa de rádio com notícias\, textos e música… que não esca
+ paria à censura.\n\nhttps://agendadasfamilias.github.io/e/ccb-oficina-os
+ -clandestinos-04cd1a/
+URL:https://agendadasfamilias.github.io/e/ccb-oficina-os-clandestinos-04cd
+ 1a/
+END:VEVENT
+END:VCALENDAR

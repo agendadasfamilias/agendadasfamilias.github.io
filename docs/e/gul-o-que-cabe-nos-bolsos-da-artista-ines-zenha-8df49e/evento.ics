@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-o-que-cabe-nos-bolsos-da-artista-ines-zenha-8df49e@agenda-familias
+ -porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+SUMMARY:O que cabe nos bolsos da artista Inês Zenha?
+LOCATION:CAM – Centro de Arte Moderna Gulbenkian\, Espaço Projeto
+DESCRIPTION:Nesta visita\, exploramos a biografia\, os percursos\, as insp
+ irações\, as ideias\, as técnicas e as obras da artista Inês Zenha a 
+ partir dos seus objetos esquecidos.\n\nhttps://agendadasfamilias.github.i
+ o/e/gul-o-que-cabe-nos-bolsos-da-artista-ines-zenha-8df49e/
+URL:https://agendadasfamilias.github.io/e/gul-o-que-cabe-nos-bolsos-da-art
+ ista-ines-zenha-8df49e/
+END:VEVENT
+END:VCALENDAR

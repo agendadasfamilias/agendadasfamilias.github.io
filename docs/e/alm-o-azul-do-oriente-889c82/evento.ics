@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-o-azul-do-oriente-889c82@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270130T150000
+DTEND;TZID=Europe/Lisbon:20270130T163000
+SUMMARY:O azul do Oriente
+LOCATION:Museu de Almada - Covas de Pão
+DESCRIPTION:30 de janeiro de 2027 | 15h00 | Museu de Almada - Covas de Pã
+ o | Famílias com crianças > 5 anos À Almada renascentista chegam loiç
+ as do oriente que cativam os olhos de quem por elas passam. Finas\, suave
+ s\, brilhantes\, com intensas pinturas azuis\, elas são um sucesso insta
+ ntâneo. Inspirados nestas porcelanas chinesas\, exploramos\, numa oficin
+ a artística\, texturas\, cores e motivos decorativos para criar pratos d
+ e papel decorados personalizados. Público-alvo : Famílias com crianças
+  > 5 anos Mediação: Elsa Luís Duração: 90 minutos aprox. Atividade g
+ ratuita\, com marcação prévia obrigatória através…\n\nhttps://agen
+ dadasfamilias.github.io/e/alm-o-azul-do-oriente-889c82/
+URL:https://agendadasfamilias.github.io/e/alm-o-azul-do-oriente-889c82/
+END:VEVENT
+END:VCALENDAR

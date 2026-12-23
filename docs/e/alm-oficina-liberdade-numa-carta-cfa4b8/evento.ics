@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-oficina-liberdade-numa-carta-cfa4b8@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
+SUMMARY:Oficina Liberdade numa carta
+LOCATION:Museu de Almada - Casa da Cidade
+DESCRIPTION:9 de janeiro de 2027 | 15h00 | Museu de Almada - Casa da Cidad
+ e| Famílias com crianças maiores de 5 anos Na Casa da Cidade\, há cart
+ as que nos falam da saudade. Cartas de quem lá está\, cartas escritas 
+ à mão\, livres no coração. Na Casa da Cidade dá-se forma e cor à Li
+ berdade! Nesta visita animada à exposição «Enquanto eu não sair em l
+ iberdade. Cartas de amor e resistência»\, partimos à descoberta de his
+ tórias de saudade e metemos mãos à obra para criar um marco de correio
+  muito especial\, onde poderemos guardar as nossas próprias cartas. Medi
+ ação: Eurídice Santos Duração: 90 minutos aprox.…\n\nhttps://agend
+ adasfamilias.github.io/e/alm-oficina-liberdade-numa-carta-cfa4b8/
+URL:https://agendadasfamilias.github.io/e/alm-oficina-liberdade-numa-carta
+ -cfa4b8/
+END:VEVENT
+END:VCALENDAR

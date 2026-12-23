@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:odi-atividades-de-ocupacao-de-tempos-livres-janeiro-2027-inscric-e0885
+ 6@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270109
+SUMMARY:Atividades de ocupação de tempos livres - janeiro 2027
+LOCATION:
+DESCRIPTION:Interrupção letiva: jovens dos 6 aos 17 anos\, residentes ou
+  estudantes no concelho de Odivelas ou filhos/as de funcionários/as da C
+ .M.O. Programa semanal: o programa decorre entre os dias 25 e 29 de janei
+ ro de 2027\; horário: de 2.a a 6.a feira\, das 09h00 às 17h30. Locais a
+  visitar: Cinema Zon Lusomundo Estúdios da Rádio Comercial\, M80 e Cida
+ de FM Gaming Experience Hippotrip Kidzania Museu da Carris Museu e Estád
+ io do Sporting Parque Aventura Cova da Baleia Inscrições e Informaçõe
+ s: Atividades de Ocupação de Tempos Livres - JANEIRO 2027 | crianças e
+ ntre os 6 e os 11 anos (4 a 5 de janeiro)…\n\nhttps://agendadasfamilias
+ .github.io/e/odi-atividades-de-ocupacao-de-tempos-livres-janeiro-2027-ins
+ cric-e08856/
+URL:https://agendadasfamilias.github.io/e/odi-atividades-de-ocupacao-de-te
+ mpos-livres-janeiro-2027-inscric-e08856/
+END:VEVENT
+END:VCALENDAR

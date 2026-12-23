@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-compostagem-9c34ec@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270213T150000
+DTEND;TZID=Europe/Lisbon:20270213T163000
+SUMMARY:Compostagem
+LOCATION:Solar dos Zagallos
+DESCRIPTION:13 fevereiro| Solar dos Zagallos | 15H00 | Público geral M/3 
+ anos* Transforme restos de cozinha em vida nova! Neste workshop prático\
+ , as famílias vão descobrir como fazer compostagem em casa\, valorizand
+ o os resíduos alimentares e de jardim\, passando a obter um ótimo ferti
+ lizante e ajudar o planeta a respirar melhor — passo a passo\, de forma
+  divertida. *A participação do menor na atividade está sujeita ao acom
+ panhamento por\, pelo menos\, um adulto. Mediação: ANIME Paf. Lotação
+  máxima: 12 participantes Iniciativa gratuita com inscrição obrigatór
+ ia\, a partir do dia 03/02 até 48h antes\, através do…\n\nhttps://age
+ ndadasfamilias.github.io/e/alm-compostagem-9c34ec/
+URL:https://agendadasfamilias.github.io/e/alm-compostagem-9c34ec/
+END:VEVENT
+END:VCALENDAR

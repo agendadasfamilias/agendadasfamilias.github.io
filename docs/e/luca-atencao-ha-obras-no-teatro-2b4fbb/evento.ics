@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:luca-atencao-ha-obras-no-teatro-2b4fbb@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270124
+SUMMARY:Atenção\, há obras no teatro!
+LOCATION:LU.CA – Teatro Luís de Camões\, Calçada da Ajuda\, 76
+DESCRIPTION:A partir dos 4 anos. Há palavras que brincam às escondidas e
+  letras que se disfarçam de objetos\, animais ou caminhos. Ana Ribeiro c
+ onvida-nos para umas visitas muito particulares às exposições do LU.CA
+ \, onde\, desta vez\, o universo de Alexandre O’Neill serve de ponto de
+  partida para explorar o que vemos e também aquilo que ainda está por i
+ nventar. Entre poemas\, desenhos e jogos de linguagem\, convocam-se os se
+ ntidos\, desperta-se a curiosidade e abre-se espaço para experimentar. N
+ estas visitas vamos observar\, imaginar\, construir\, escutar e conversar
+ .\n\nhttps://agendadasfamilias.github.io/e/luca-atencao-ha-obras-no-teatr
+ o-2b4fbb/
+URL:https://agendadasfamilias.github.io/e/luca-atencao-ha-obras-no-teatro-
+ 2b4fbb/
+END:VEVENT
+END:VCALENDAR

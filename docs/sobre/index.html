@@ -98,12 +98,19 @@ html.dark .btn{background:var(--yellow);color:#141414;border-color:var(--yellow)
 <li><a href="https://www.culturamatosinhos.pt/eventos-9"><span>Cultura Matosinhos</span><small>Matosinhos</small></a></li>
 <li><a href="https://www.cm-matosinhos.pt/eventos"><span>Câmara de Matosinhos</span><small>Matosinhos</small></a></li>
 <li><a href="https://www.agendalx.pt/"><span>Agenda Cultural de Lisboa</span><small>Lisboa (dados abertos, CC BY)</small></a></li>
+<li><a href="https://www.ccb.pt/"><span>Centro Cultural de Belém</span><small>Lisboa</small></a></li>
+<li><a href="https://lucateatroluisdecamoes.pt/"><span>LU.CA – Teatro Luís de Camões</span><small>Lisboa</small></a></li>
+<li><a href="https://www.museudamarioneta.pt/agenda/"><span>Museu da Marioneta</span><small>Lisboa</small></a></li>
+<li><a href="https://gulbenkian.pt/agenda/"><span>Gulbenkian</span><small>Lisboa</small></a></li>
 <li><a href="https://360.cascais.pt/pt/agenda"><span>Cascais 360º</span><small>Cascais</small></a></li>
+<li><a href="https://www.cm-almada.pt/eventos"><span>Câmara de Almada</span><small>Almada</small></a></li>
+<li><a href="https://www.cm-odivelas.pt/descubra-odivelas/agenda-e-eventos/agenda-municipal"><span>Agenda de Odivelas</span><small>Odivelas</small></a></li>
+<li><a href="https://agendaculturaldesintra.pt/"><span>Agenda Cultural de Sintra</span><small>Sintra</small></a></li>
 <li><a href="https://estrelaseouricos.sapo.pt/"><span>Estrelas &amp; Ouriços</span><small>Revista</small></a></li>
 </ul>
 
 <h2>Antes de saíres de casa</h2>
-<p>A recolha é automática, à segunda e à quinta. Em algumas agendas, os eventos para famílias são escolhidos pelo texto, por isso pode escapar um ou haver um dado errado. Confirma sempre data, hora e preço na página original.</p>
+<p>A recolha é automática, à segunda e à quinta. Em algumas agendas, os eventos para famílias são escolhidos pelo texto, por isso pode escapar um ou haver um dado errado. Alguns, com a etiqueta «≈ Para famílias», foram escolhidos à mão. Confirma sempre data, hora e preço na página original.</p>
 <p>As etiquetas com «≈» e contorno tracejado são deduzidas (por exemplo, interior ou exterior a partir do nome do local) e podem estar erradas.</p>
 
 <h2>Sem publicidade</h2>
@@ -115,10 +122,6 @@ html.dark .btn{background:var(--yellow);color:#141414;border-color:var(--yellow)
 <a class="btn" href="../sugerir/">Sugerir evento</a>
 </main></div>
 <footer><div class="strip"></div><div class="wrap"><p>Agenda das famílias</p></div></footer>
-<script>
-// Back to the area this person chose (Porto is the start page).
-try { if (localStorage.getItem('cidade') === 'lisboa') for (const a of document.querySelectorAll('a[href="../"]')) a.setAttribute('href', '../lisboa/'); } catch (e) {}
-</script>
 <script>
 const ts = document.querySelector('.topstrip');
 new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), {rootMargin: '-72px 0px 0px 0px'}).observe(document.querySelector('.top'));

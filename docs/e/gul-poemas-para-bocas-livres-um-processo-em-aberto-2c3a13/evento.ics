@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-poemas-para-bocas-livres-um-processo-em-aberto-2c3a13@agenda-famil
+ ias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270213T153000
+DTEND;TZID=Europe/Lisbon:20270213T170000
+SUMMARY:Poemas para Bocas Livres – um processo em aberto!
+LOCATION:CAM – Centro de Arte Moderna Gulbenkian\, Espaço Educativo
+DESCRIPTION:Nesta oficina\, convidamos crianças e familiares a participar
+  no processo de imaginação do futuro espectáculo Poemas para Bocas liv
+ res.\n\nhttps://agendadasfamilias.github.io/e/gul-poemas-para-bocas-livre
+ s-um-processo-em-aberto-2c3a13/
+URL:https://agendadasfamilias.github.io/e/gul-poemas-para-bocas-livres-um-
+ processo-em-aberto-2c3a13/
+END:VEVENT
+END:VCALENDAR

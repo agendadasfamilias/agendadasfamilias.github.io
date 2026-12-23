@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-a-arvore-dos-sons-213d63@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:A árvore dos sons
+LOCATION:Fundação Calouste Gulbenkian\, Sala 2
+DESCRIPTION:A partir de paisagens sonoras\, da escuta\, da contemplação 
+ e da imaginação\, vamos conhecer seis árvores da nossa cidade e os son
+ s que as rodeiam.\n\nhttps://agendadasfamilias.github.io/e/gul-a-arvore-d
+ os-sons-213d63/
+URL:https://agendadasfamilias.github.io/e/gul-a-arvore-dos-sons-213d63/
+END:VEVENT
+END:VCALENDAR

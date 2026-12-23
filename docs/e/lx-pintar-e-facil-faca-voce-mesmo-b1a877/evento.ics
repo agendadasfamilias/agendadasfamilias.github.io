@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-pintar-e-facil-faca-voce-mesmo-b1a877@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20270209
+SUMMARY:Pintar é Fácil. Faça Você Mesmo!
+LOCATION:Fundação Calouste Gulbenkian
+DESCRIPTION:A exposição tem como ponto de partida uma fotografia de Anto
+ ni Muntadas\, de 1989\, que mostra o anúncio de uma loja de materiais de
+  construção pintado na fachada do mesmo. Nela\, vemos um balde de...\n\
+ nhttps://agendadasfamilias.github.io/e/lx-pintar-e-facil-faca-voce-mesmo-
+ b1a877/
+URL:https://agendadasfamilias.github.io/e/lx-pintar-e-facil-faca-voce-mesm
+ o-b1a877/
+END:VEVENT
+END:VCALENDAR

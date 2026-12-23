@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ccb-oficina-marionetas-e-democracia-4f6937@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270508T110000
+DTEND;TZID=Europe/Lisbon:20270508T123000
+SUMMARY:Oficina Marionetas e Democracia
+LOCATION:Centro Cultural de Belém\, Praça do Império
+DESCRIPTION:Vista de cima\, a cidade é um poema! A oficina Marionetas e D
+ emocracia convida os participantes a experimentar os universos do espetá
+ culo e das Marionetas do Porto. Na base desta exploração\, estão os co
+ nceitos\, lei\, liberdade\, amor e poema. Num ambiente de partilha\, vamo
+ s criar novas cidades através da criatividade.\n\nhttps://agendadasfamil
+ ias.github.io/e/ccb-oficina-marionetas-e-democracia-4f6937/
+URL:https://agendadasfamilias.github.io/e/ccb-oficina-marionetas-e-democra
+ cia-4f6937/
+END:VEVENT
+END:VCALENDAR

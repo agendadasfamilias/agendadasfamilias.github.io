@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:odi-charlie-e-a-fabrica-de-chocolate-teatro-5ba8e3@agenda-familias-por
+ to
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270301
+SUMMARY:Charlie e a fábrica de chocolate
+LOCATION:Sala Ruy de Carvalho - Centro Cultural Malaposta - Rua de Angola\
+ , Olival Basto
+DESCRIPTION:Sinopse Numa pequena cidade vive Charlie Bucket\, um rapaz hum
+ ilde\, sonhador e de bom coração\, que partilha uma casa modesta com os
+  seus pais e quatro avós. Apesar das dificuldades\, Charlie mantém a es
+ perança e encontra alegria nas coisas simples\, como a rara tablete de c
+ hocolate que recebe no seu aniversário. Quando Willy Wonka\, o misterios
+ o dono de uma famosa fábrica de chocolate\, anuncia que escondeu cinco b
+ ilhetes dourados em tabletes\, Charlie sonha com a possibilidade de entra
+ r nesse mundo mágico. Contra todas as probabilidades\, Charlie encontra 
+ um bilhete dourado e ganha uma visita à…\n\nhttps://agendadasfamilias.
+ github.io/e/odi-charlie-e-a-fabrica-de-chocolate-teatro-5ba8e3/
+URL:https://agendadasfamilias.github.io/e/odi-charlie-e-a-fabrica-de-choco
+ late-teatro-5ba8e3/
+END:VEVENT
+END:VCALENDAR

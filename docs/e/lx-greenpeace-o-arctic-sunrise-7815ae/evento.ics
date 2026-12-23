@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-greenpeace-o-arctic-sunrise-7815ae@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+RDATE;VALUE=DATE:20270123,20270124,20270129,20270130,20270131
+SUMMARY:Greenpeace: o Arctic Sunrise
+LOCATION:Porto de Lisboa
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/lx-greenpeace-o-arct
+ ic-sunrise-7815ae/
+URL:https://agendadasfamilias.github.io/e/lx-greenpeace-o-arctic-sunrise-7
+ 815ae/
+END:VEVENT
+END:VCALENDAR

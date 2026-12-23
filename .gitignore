@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+traducao/node_modules/
+traducao/modelo/

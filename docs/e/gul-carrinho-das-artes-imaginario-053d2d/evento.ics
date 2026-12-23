@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-carrinho-das-artes-imaginario-053d2d@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+SUMMARY:Carrinho das Artes imaginário
+LOCATION:Fundação Calouste Gulbenkian\, Galeria Principal
+DESCRIPTION:Nesta temporada\, o Carrinho das Artes marca presença durante
+  o Dia da Terra – e todos têm lugar garantidoNesta sessão do Carrinho
+  das Artes\, convidamos as famílias a descobrir a exposição A Coleçã
+ o Imaginária através de várias propostas criativas.\n\nhttps://agendad
+ asfamilias.github.io/e/gul-carrinho-das-artes-imaginario-053d2d/
+URL:https://agendadasfamilias.github.io/e/gul-carrinho-das-artes-imaginari
+ o-053d2d/
+END:VEVENT
+END:VCALENDAR

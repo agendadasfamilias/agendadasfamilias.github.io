@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ccb-artes-nas-ferias-de-verao-4560d0@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270705T100000
+DTEND;TZID=Europe/Lisbon:20270705T113000
+SUMMARY:Artes nas Férias de Verão
+LOCATION:Centro Cultural de Belém\, Praça do Império
+DESCRIPTION:A partir do espetáculo Quero Passar. Então Passa \, artistas
+  da Baileia e da Oficina Fritta convidam a encontrar passagens secretas p
+ or dentro da criação artística. Durante uma semana\, vamos desmontar c
+ oletivamente o espetáculo e a instalação\, atravessando dança\, músi
+ ca e cenografia. Entre instalações brincáveis e experiências performa
+ tivas\, como quem está dentro e fora do espetáculo ao mesmo tempo\, enc
+ ontraremos brechas e lugares de encontro. O atrevimento é o ponto de par
+ tida. Mas atravessar não é invadir e passar não é impor. Como fazer p
+ assar os desejos por entre as frestas? É no cuidado…\n\nhttps://agenda
+ dasfamilias.github.io/e/ccb-artes-nas-ferias-de-verao-4560d0/
+URL:https://agendadasfamilias.github.io/e/ccb-artes-nas-ferias-de-verao-45
+ 60d0/
+END:VEVENT
+END:VCALENDAR

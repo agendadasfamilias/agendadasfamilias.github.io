@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-oficina-super-cidades-3b855a@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+SUMMARY:Oficina Super Cidades
+LOCATION:Museu de Almada - Casa da Cidade
+DESCRIPTION:16 de janeiro de 2027 | 15h00 | Museu de Almada - Casa da Cida
+ de| Famílias com crianças maiores de 5 anos Uma cidade é um lugar de g
+ randes dimensões onde existem casas de várias formas e funções\, unid
+ as por uma extraordinária rede de estradas\, ruas e caminhos\, praças\,
+  largos e jardins que ligam todas as coisas e fazem-na trabalhar como se 
+ estivessem vivas. Conforme as formas e os lugares onde crescem\, assim se
+  distinguem umas das outras\, tornando-se em diferentes cidades. Esta ofi
+ cina observa diferentes lugares e propõe que através das suas caracter
+ ísticas os pequenos arquitetos proponham…\n\nhttps://agendadasfamilias
+ .github.io/e/alm-oficina-super-cidades-3b855a/
+URL:https://agendadasfamilias.github.io/e/alm-oficina-super-cidades-3b855a
+ /
+END:VEVENT
+END:VCALENDAR

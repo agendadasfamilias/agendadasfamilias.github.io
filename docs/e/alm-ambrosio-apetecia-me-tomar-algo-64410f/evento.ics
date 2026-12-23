@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-ambrosio-apetecia-me-tomar-algo-64410f@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270123T150000
+DTEND;TZID=Europe/Lisbon:20270123T163000
+SUMMARY:Ambrósio\, apetecia-me tomar algo!
+LOCATION:Solar dos Zagallos
+DESCRIPTION:23 janeiro | Solar dos Zagallos | 15H00 | Público geral ≥ 5
+  anos* Desta vez\, os bombons são sem açúcares processados. Nesta ofic
+ ina\, vestimos o avental e vamos recriar os famosos “bombons do Ambrós
+ io”\, mas numa versão saudável para miúdos e graúdos saborearem sem
+  culpa. Mediação: ANIME PAF. Lotação máxima: 12 participantes Inicia
+ tiva gratuita com inscrição obrigatória\, a partir do dia 13/01 até 4
+ 8h antes\, através do email: solar@cm-almada.pt *A participação do men
+ or na atividade está sujeita ao acompanhamento por\, pelo menos\, um adu
+ lto. INFORMAÇÕES Solar dos Zagallos 212 947 000 |…\n\nhttps://agendad
+ asfamilias.github.io/e/alm-ambrosio-apetecia-me-tomar-algo-64410f/
+URL:https://agendadasfamilias.github.io/e/alm-ambrosio-apetecia-me-tomar-a
+ lgo-64410f/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-visitas-a-fabrica-da-eletricidade-e3c625@agenda-familias-porto
+DTSTAMP:20261223T185010Z
+DTSTART;VALUE=DATE:20250421
+DTEND;VALUE=DATE:20280101
+SUMMARY:Visitas à Fábrica da Eletricidade
+LOCATION:MAAT - Museu de Arte\, Arquitetura e Tecnologia
+DESCRIPTION:Visita que percorre vários espaços da antiga Central Tejo\, 
+ central termoelétrica construída em 1908 e que abasteceu toda a região
+  de Lisboa de eletricidade. Entre maquinaria original\, em perfeito...\n\
+ nhttps://agendadasfamilias.github.io/e/lx-visitas-a-fabrica-da-eletricida
+ de-e3c625/
+URL:https://agendadasfamilias.github.io/e/lx-visitas-a-fabrica-da-eletrici
+ dade-e3c625/
+END:VEVENT
+END:VCALENDAR

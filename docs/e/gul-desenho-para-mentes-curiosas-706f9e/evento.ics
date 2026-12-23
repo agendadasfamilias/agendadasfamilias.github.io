@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-desenho-para-mentes-curiosas-706f9e@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270109T103000
+DTEND;TZID=Europe/Lisbon:20270109T120000
+RDATE;TZID=Europe/Lisbon:20270123T103000,20270213T103000,20270227T103000,2
+ 0270306T103000,20270320T103000
+SUMMARY:Desenho para mentes curiosas
+LOCATION:Fundação Calouste Gulbenkian\, Museu Calouste Gulbenkian Ponto 
+ de encontro: Átrio Bibliotec
+DESCRIPTION:Nesta oficina de desenho\, vamos conhecer e ver com outro olha
+ r algumas obras do Museu Gulbenkian\, na companhia de Catarina Dias.\n\nh
+ ttps://agendadasfamilias.github.io/e/gul-desenho-para-mentes-curiosas-706
+ f9e/
+URL:https://agendadasfamilias.github.io/e/gul-desenho-para-mentes-curiosas
+ -706f9e/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-ceramica-no-solar-309034@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270109T100000
+DTEND;TZID=Europe/Lisbon:20270109T113000
+SUMMARY:Cerâmica no Solar
+LOCATION:Solar dos Zagallos
+DESCRIPTION:9 janeiro |10h00 | Solar dos Zagallos | M/8 anos* Esta oficina
+ \, tem lugar no Solar dos Zagallos\, um espaço privilegiado para o desen
+ volvimento da cerâmica\, não só pela sua história\, como também pelo
+  jardim e pela arquitetura. Os temas propostos em cada sessão vão ter p
+ or base\, a observação do espaço envolvente: as suas texturas\, formas
+  e cores\, serão o ponto de partida para a criação cerâmica. Nesta of
+ icina de cerâmica os participantes são convidados a mergulhar nas técn
+ icas básicas da cerâmica: lastra\, rolo e bola e dar asas à sua criati
+ vidade. Mediação: Teresa Carepo Lotação máxima: 12…\n\nhttps://age
+ ndadasfamilias.github.io/e/alm-ceramica-no-solar-309034/
+URL:https://agendadasfamilias.github.io/e/alm-ceramica-no-solar-309034/
+END:VEVENT
+END:VCALENDAR

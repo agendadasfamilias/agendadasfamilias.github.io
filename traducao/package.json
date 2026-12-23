@@ -1,0 +1,7 @@
+{
+  "name": "traducao",
+  "private": true,
+  "type": "module",
+  "description": "Automatic English translation of the events, with the free translator that Firefox uses. No account, no key.",
+  "dependencies": { "@browsermt/bergamot-translator": "0.4.9" }
+}

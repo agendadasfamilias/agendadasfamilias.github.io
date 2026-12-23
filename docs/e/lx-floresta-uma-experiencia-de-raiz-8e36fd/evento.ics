@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:lx-floresta-uma-experiencia-de-raiz-8e36fd@agenda-familias-porto
-DTSTAMP:20261223T174340Z
+DTSTAMP:20261223T185011Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20271001
 SUMMARY:Floresta: Uma Experiência de Raiz

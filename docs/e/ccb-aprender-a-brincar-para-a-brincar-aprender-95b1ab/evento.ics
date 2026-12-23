@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ccb-aprender-a-brincar-para-a-brincar-aprender-95b1ab@agenda-familias-
+ porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20261226T100000
+DTEND;TZID=Europe/Lisbon:20261226T113000
+RDATE;TZID=Europe/Lisbon:20261227T100000,20270102T100000,20270103T100000,2
+ 0270109T100000,20270110T100000,20270116T100000,20270117T100000,20270123T1
+ 00000,20270124T100000,20270130T100000,20270131T100000,20270206T100000,202
+ 70207T100000,20270213T100000,20270214T100000,20270220T100000,20270221T100
+ 000,20270227T100000,20270228T100000,20270306T100000,20270307T100000,20270
+ 313T100000,20270314T100000
+SUMMARY:Aprender a Brincar para a Brincar Aprender
+LOCATION:MAC/CCB – Museu de Arte Contemporânea\, Praça do Império
+DESCRIPTION:Acreditamos que o museu também é um lugar para brincar\, des
+ cobrir e aprender de forma livre. A Sala Lúdica\, instalada no piso -1 d
+ o museu\, nasce deste desejo: oferecer outras formas de estar e de pensar
+  o museu. Trata-se de um espaço onde o jogo\, a criação\, a experiment
+ ação e a curiosidade se encontram\, e onde se desenvolvem ateliers como
+  «Aprender a brincar para a brincar aprender». De participação livre\
+ , a Sala conta com a presença de um membro da equipa de Educação e Med
+ iação\, disponível para apoiar\, sugerir caminhos e acompanhar descobe
+ rtas. Aberto a famílias — prova de que a brincar…\n\nhttps://agendad
+ asfamilias.github.io/e/ccb-aprender-a-brincar-para-a-brincar-aprender-95b
+ 1ab/
+URL:https://agendadasfamilias.github.io/e/ccb-aprender-a-brincar-para-a-br
+ incar-aprender-95b1ab/
+END:VEVENT
+END:VCALENDAR

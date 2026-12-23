@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ccb-guerra-paz-838e8b@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:Guerra & Paz
+LOCATION:Centro Cultural de Belém\, Praça do Império
+DESCRIPTION:Guerra & Paz \, título gentilmente apropriado do romance de L
+ ev Tolstói\, é uma criação de Cátia Pinheiro e José Nunes\, com tex
+ to desenvolvido em colaboração com a artista e rapper Capicua\, pensada
+  para as infâncias — mas aberta a todas as idades. Numa altura em que 
+ as imagens de guerra nos irrompem diariamente pelas televisões e pelos s
+ martphones\, torna-se urgente criar espaços de reflexão partilhada entr
+ e crianças e adultos. Partindo das ideias de guerra e de paz\, o espetá
+ culo propõe um olhar atento sobre a forma como nos relacionamos\, organi
+ zamos e habitamos o mundo. Entre conflitos íntimos…\n\nhttps://agendad
+ asfamilias.github.io/e/ccb-guerra-paz-838e8b/
+URL:https://agendadasfamilias.github.io/e/ccb-guerra-paz-838e8b/
+END:VEVENT
+END:VCALENDAR

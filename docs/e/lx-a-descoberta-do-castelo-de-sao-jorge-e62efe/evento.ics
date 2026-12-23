@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-a-descoberta-do-castelo-de-sao-jorge-e62efe@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20280101
+SUMMARY:À descoberta do Castelo de São Jorge
+LOCATION:Castelo de São Jorge
+DESCRIPTION:O Castelo de São Jorge\, que sobressai na malha urbana de Lis
+ boa\, é onde reunimos as histórias de um distante passado que documenta
+ m a evolução da cidade até aos nossos dias. Visitas todos os...\n\nhtt
+ ps://agendadasfamilias.github.io/e/lx-a-descoberta-do-castelo-de-sao-jorg
+ e-e62efe/
+URL:https://agendadasfamilias.github.io/e/lx-a-descoberta-do-castelo-de-sa
+ o-jorge-e62efe/
+END:VEVENT
+END:VCALENDAR

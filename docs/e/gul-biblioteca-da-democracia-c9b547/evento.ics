@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-biblioteca-da-democracia-c9b547@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Biblioteca da Democracia
+LOCATION:Fundação Calouste Gulbenkian\, Engawa
+DESCRIPTION:Relembrando as Bibliotecas Itinerantes Gulbenkian\, o CAM e o 
+ Museu Gulbenkian lançam um novo ciclo centrado na prática da democracia
+  e da cidadania ativa.\n\nhttps://agendadasfamilias.github.io/e/gul-bibli
+ oteca-da-democracia-c9b547/
+URL:https://agendadasfamilias.github.io/e/gul-biblioteca-da-democracia-c9b
+ 547/
+END:VEVENT
+END:VCALENDAR

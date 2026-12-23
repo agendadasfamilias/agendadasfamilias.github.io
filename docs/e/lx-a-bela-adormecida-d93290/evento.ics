@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-a-bela-adormecida-d93290@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261228
+SUMMARY:A Bela Adormecida
+LOCATION:Teatro Camões
+DESCRIPTION:Passada mais de uma década desde a sua última apresentação
+ \, o bailado A Bela Adormecida regressa ao palco na aclamada versão core
+ ográfica de Ted Brandsen\, reafirmando a intemporalidade... Horário: qu
+ a: 20h\; qui: 20h\; sex: 20\; sáb: 18h30\; dom: 16h.\n\nhttps://agendada
+ sfamilias.github.io/e/lx-a-bela-adormecida-d93290/
+URL:https://agendadasfamilias.github.io/e/lx-a-bela-adormecida-d93290/
+END:VEVENT
+END:VCALENDAR

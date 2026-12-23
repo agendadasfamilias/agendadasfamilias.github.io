@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-olaria-para-todos-539c03@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270213T100000
+DTEND;TZID=Europe/Lisbon:20270213T113000
+SUMMARY:Olaria para Todos!
+LOCATION:Solar dos Zagallos
+DESCRIPTION:13 fevereiro | 10h00 | Solar dos Zagallos | M/6 anos* Venha\, 
+ com a família\, pôr as mãos no barro e crie peças únicas! Mediação
+ : Fernando Sarmento Lotação máxima: 10 participantes Iniciativa gratui
+ ta\, com inscrição obrigatória\, a partir do dia 03/02 através de sol
+ ar@cm-almada.pt *A participação do menor na atividade está sujeita ao 
+ acompanhamento por\, pelo menos\, um adulto. INFORMAÇÕES Solar dos Zaga
+ llos 212 947 000 | solar@cm-almada.pt Terça-feira a Sábado: 10H00 - 13H
+ 00 | 14H00 - 18H00 Encerra aos domingos\, segundas-feiras e feriados\n\nh
+ ttps://agendadasfamilias.github.io/e/alm-olaria-para-todos-539c03/
+URL:https://agendadasfamilias.github.io/e/alm-olaria-para-todos-539c03/
+END:VEVENT
+END:VCALENDAR

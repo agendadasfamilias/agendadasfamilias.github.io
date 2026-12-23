@@ -122,10 +122,6 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 </main></div>
 <footer><div class="strip"></div><div class="wrap"><p>{~Projeto pessoal de um pai, sem publicidade.~} <a href="../sobre/">{~Sobre a agenda~}</a></p></div></footer>
 <script>
-// Back to the area this person chose (Porto is the start page).
-try { if (localStorage.getItem('cidade') === 'lisboa') for (const a of document.querySelectorAll('a[href="../"]')) a.setAttribute('href', '../lisboa/'); } catch (e) {}
-</script>
-<script>
 // Where suggestions go: Web3Forms emails them to the agenda's owner; nobody needs an account.
 // FormSubmit (formsubmit.co) is the spare, used only if WEB3_KEY is empty.
 // SEND_TO is the anonymous address FormSubmit gives after activation, so no email address appears in this public code.

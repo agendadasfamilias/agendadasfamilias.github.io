@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-sabados-em-familia-jan-e-fev-2027-56d672@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+RDATE;VALUE=DATE:20270109,20270116,20270123,20270130,20270206,20270213,202
+ 70220,20270227
+SUMMARY:Sábados em Família - jan e fev 2027
+LOCATION:Solar dos Zagallos
+DESCRIPTION:Todos os sáb. jan e fev | Solar dos Zagallos | Marcação pr
+ évia | Gratuito Neste início de 2027\, venha passar o sábado connosco!
+  Temos uma programação variada\, direcionada para famílias\, com ofici
+ nas de olaria\, artes plásticas\, culinária\, dança e relaxamento\, pa
+ ra além das exposições. Que tal mergulhar na história\, espicaçar a 
+ criatividade e desfrutar de tempo em família\, num espaço onde o passad
+ o ganha vida? Iniciativas gratuitas\, com inscrição prévia obrigatóri
+ a. Consulte o Programa Completo Informações: Solar dos Zagallos 212 947
+  000 | solar@cm-almada.pt Terça-feira a Sábado:…\n\nhttps://agendadas
+ familias.github.io/e/alm-sabados-em-familia-jan-e-fev-2027-56d672/
+URL:https://agendadasfamilias.github.io/e/alm-sabados-em-familia-jan-e-fev
+ -2027-56d672/
+END:VEVENT
+END:VCALENDAR

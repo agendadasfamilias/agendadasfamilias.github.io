@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-exposicao-de-presepios-6327bd@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+RDATE;VALUE=DATE:20261224,20261225,20261226,20261230,20261231,20270101,202
+ 70102,20270106
+SUMMARY:Exposição de Presépios
+LOCATION:Luiza Andaluz Centro de Conhecimento
+DESCRIPTION:Nesta exposição vai encontrar mais de uma centena de presép
+ ios das Servas de Nossa Senhora de Fátima\, de diversos tipos e origens.
+  Horário: vários horários.\n\nhttps://agendadasfamilias.github.io/e/lx
+ -exposicao-de-presepios-6327bd/
+URL:https://agendadasfamilias.github.io/e/lx-exposicao-de-presepios-6327bd
+ /
+END:VEVENT
+END:VCALENDAR

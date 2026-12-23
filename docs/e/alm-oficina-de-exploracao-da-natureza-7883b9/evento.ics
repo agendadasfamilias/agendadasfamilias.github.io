@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-oficina-de-exploracao-da-natureza-7883b9@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270123T100000
+DTEND;TZID=Europe/Lisbon:20270123T113000
+SUMMARY:Oficina de exploração da natureza
+LOCATION:Solar dos Zagallos
+DESCRIPTION:23 janeiro | Solar dos Zagallos | 10h00 | Gratuito | Crianças
+  a partir dos 3 até 5 anos* Vamos sentir o mundo ao nosso redor\, experi
+ enciar diferentes sensações\, sentir texturas\, explorar materiais. Est
+ ão todos convidados para esta viagem sensorial em família! Mediação: 
+ Projeto Em Flor – Crescer Livre Lotação máxima: 12 participantes Mar
+ cação prévia: Sim. Inscrição obrigatória\, a partir do dia 13/01\, 
+ através de solar@cm-almada.pt * A participação do menor na atividade e
+ stá sujeita ao acompanhamento por\, pelo menos\, um adulto. INFORMAÇÕE
+ S Solar dos Zagallos 212 947 000 | solar@cm-almada.pt…\n\nhttps://agend
+ adasfamilias.github.io/e/alm-oficina-de-exploracao-da-natureza-7883b9/
+URL:https://agendadasfamilias.github.io/e/alm-oficina-de-exploracao-da-nat
+ ureza-7883b9/
+END:VEVENT
+END:VCALENDAR

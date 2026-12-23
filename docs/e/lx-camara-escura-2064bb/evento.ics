@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-camara-escura-2064bb@agenda-familias-porto
+DTSTAMP:20261223T185010Z
+DTSTART;VALUE=DATE:20250101
+DTEND;VALUE=DATE:20271231
+SUMMARY:Câmara Escura
+LOCATION:Castelo de São Jorge
+DESCRIPTION:Visita de descoberta da cidade de Lisboa através de um perisc
+ ópio que permite examinar a cidade em tempo real\, num olhar que percorr
+ e 360º. Todos os dias\, horários\n\nhttps://agendadasfamilias.github.io
+ /e/lx-camara-escura-2064bb/
+URL:https://agendadasfamilias.github.io/e/lx-camara-escura-2064bb/
+END:VEVENT
+END:VCALENDAR

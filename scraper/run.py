@@ -49,6 +49,9 @@ def drop_magazine_repeats(events):
                     (words(m['v']) & words(o['v']) and words(m['t']) & words(o['d'][:400])))
                for o in rest):
             continue
+        if any(words(m['t']) and words(m['t']) == words(o['t']) and o.get('cc') == m.get('cc')
+               and o['s'][:10] <= me and end_day(o) >= ms for o in keep):      # the same show in two of its articles
+            continue
         keep.append(m)
     print(f'Magazine suggestions: {len(mag)}, {len(mag) - len(keep)} already in other sources')
     return rest + keep
@@ -58,6 +61,25 @@ def drop_manual_repeats(events):
     """An event added by hand wins over the same page read from a source."""
     hand = {e['u'].rstrip('/') for e in events if e['id'].startswith('m-') and e.get('u')}
     return [e for e in events if e['id'].startswith('m-') or (e.get('u') or '').rstrip('/') not in hand]
+
+
+VENUES = ('ccb-', 'luca-', 'mar-', 'gul-')
+
+
+def drop_agenda_repeats(events):
+    """The Lisbon agenda also lists what some venues publish themselves. The venue's own entry stays:
+    it has every date, the age and the whole description."""
+    import difflib, re, unicodedata
+    norm = lambda t: re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFKD', t or '').encode('ascii', 'ignore').decode().lower()).strip()
+    own = [(norm(e['t']), e) for e in events if e['id'].startswith(VENUES)]
+
+    def repeated(e):
+        t = norm(e['t'])
+        return any((t == o or min(len(t), len(o)) >= 8 and (t.startswith(o) or o.startswith(t)) or difflib.SequenceMatcher(None, t, o).ratio() > .87)
+                   and v['s'][:10] <= end_day(e) and end_day(v) >= e['s'][:10] for o, v in own)
+    keep = [e for e in events if not (e['id'].startswith('lx-') and repeated(e))]
+    print(f'Lisbon agenda: {len(events) - len(keep)} already published by the venues')
+    return keep
 
 
 def keep_magazine_ids(events, old):
@@ -141,7 +163,7 @@ def main():
         # 'f' = first day this event was seen, for «Novidades».
         e['f'] = (merged.get(e['id']) or {}).get('f') or today.isoformat()
         merged[e['id']] = e
-    keep = sorted((e for e in drop_manual_repeats(list(merged.values())) if end_day(e) >= cutoff), key=lambda e: e['s'])
+    keep = sorted((e for e in drop_magazine_repeats(drop_agenda_repeats(drop_manual_repeats(list(merged.values())))) if end_day(e) >= cutoff), key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     py('build.py', ROOT)
 

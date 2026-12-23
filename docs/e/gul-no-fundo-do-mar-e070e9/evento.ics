@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-no-fundo-do-mar-e070e9@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270116T103000
+DTEND;TZID=Europe/Lisbon:20270116T120000
+RDATE;TZID=Europe/Lisbon:20270220T103000,20270306T103000
+SUMMARY:No fundo do mar
+LOCATION:Fundação Calouste Gulbenkian\, Sala 2
+DESCRIPTION:Dos 1 aos 2 anos. Oficina musical para famílias\, onde mergul
+ hamos num universo musical "subaquático".\n\nhttps://agendadasfamilias.g
+ ithub.io/e/gul-no-fundo-do-mar-e070e9/
+URL:https://agendadasfamilias.github.io/e/gul-no-fundo-do-mar-e070e9/
+END:VEVENT
+END:VCALENDAR

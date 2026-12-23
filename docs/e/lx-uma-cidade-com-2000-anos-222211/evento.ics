@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-uma-cidade-com-2000-anos-222211@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270117T110000
+DTEND;TZID=Europe/Lisbon:20270117T123000
+SUMMARY:Uma cidade com 2000 anos
+LOCATION:Museu de Lisboa - Teatro Romano
+DESCRIPTION:Lisboa tem mais de 2000 anos de história e muitos dos seus se
+ gredos continuam à vista\, mesmo que nem sempre os vejamos. Numa viagem 
+ entre ruínas\, objetos arqueológicos e histórias fascinantes\,... Hor
+ ário: dom: 11h.\n\nhttps://agendadasfamilias.github.io/e/lx-uma-cidade-c
+ om-2000-anos-222211/
+URL:https://agendadasfamilias.github.io/e/lx-uma-cidade-com-2000-anos-2222
+ 11/
+END:VEVENT
+END:VCALENDAR

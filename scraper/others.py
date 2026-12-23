@@ -1,5 +1,5 @@
 """Family events from the municipalities around Porto (Gaia, Maia, Vila do Conde, Matosinhos), from the
-Lisbon area (Lisboa, Cascais) and from the Estrelas & Ouriços magazine (facts only, see estrelas_ouricos).
+Lisbon area (Lisboa, some of its museums and theatres, Cascais, Almada, Odivelas, Sintra) and from the Estrelas & Ouriços magazine (facts only, see estrelas_ouricos).
 
 Each source returns raw events in the same shape as parse.py, plus:
   cc      municipality shown on the page
@@ -7,6 +7,7 @@ Each source returns raw events in the same shape as parse.py, plus:
   id      unique id (prefixed per source)
   family  True when the event is for children or families
   aud     optional, who the source says it is for (list of slugs)
+  pick    optional, True when it was chosen by hand (data/escolhidos.json): the source does not say it is for families
   days    optional, the exact days, when it does not happen every day between start and end
 
 A source that fails is skipped with a message, so one broken site never stops
@@ -15,12 +16,13 @@ they end.
 
 Usage: others.py OUT.json
 """
-import concurrent.futures, datetime, gzip, hashlib, html as htmllib, json, re, sys, threading, time, unicodedata
+import concurrent.futures, datetime, gzip, hashlib, html as htmllib, json, os, re, sys, threading, time, unicodedata
 import urllib.error, urllib.parse, urllib.request
 from bs4 import BeautifulSoup
 
 UA = 'Mozilla/5.0 (agenda-familias-porto; uso pessoal, sem fins comerciais)'
 DELAY = 0.5
+PICKS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'escolhidos.json')
 MON = {'jan': 1, 'fev': 2, 'mar': 3, 'abr': 4, 'mai': 5, 'jun': 6, 'jul': 7, 'ago': 8, 'set': 9, 'out': 10, 'nov': 11, 'dez': 12}
 
 # Words that mark an event as being for children or families, and words that rule it out.
@@ -102,6 +104,15 @@ def iso(y, m, d):
 def hhmm(t):
     m = re.search(r'(\d{1,2})\s*[:h]\s*(\d{2})?', t or '')
     return f'{int(m.group(1)):02d}:{m.group(2) or "00"}' if m else ''
+
+
+def picks():
+    """Addresses in data/escolhidos.json: events that suit families although their source does not say so."""
+    try:
+        return {x['link'].rstrip('/') for x in json.load(open(PICKS, encoding='utf-8'))}
+    except (OSError, ValueError, KeyError) as err:
+        print(f'data/escolhidos.json ignored ({err})')
+        return set()
 
 
 def raw(**kw):
@@ -300,7 +311,7 @@ MAT_FAMILY = r'em familia\b|convida\w* (?:as criancas|os mais novos)|crianca tra
 MAT_NOT = r'festas? de aniversario|grupos organizados|grupos escolares|\bconcurso\b|evento esgotado'
 
 
-def matosinhos_event(url, src, today):
+def matosinhos_event(url, src, today, cc='Matosinhos', prefix='mat'):
     """→ (raw event, has it ended?) or (None, None) when the page has no event."""
     s = soup(get(url))
     box = s.find(class_='event_detail')
@@ -327,8 +338,8 @@ def matosinhos_event(url, src, today):
         url=url, title=title, start=start + 'T12:00:00Z', end=end + 'T12:00:00Z',
         venue='' if venue == 'Evento' else venue,  # «Evento» is the CMS's filler for "no place given"
         time='' if varies else hhmm(hours),
-        price=price, desc=desc[:3000], img=meta(s, 'og:image'), cc='Matosinhos', src=src,
-        id=slug_id('mat', url, title),
+        price=price, desc=desc[:3000], img=meta(s, 'og:image'), cc=cc, src=src,
+        id=slug_id(prefix, url, title),
         family=bool((is_family(title, summary, body) or re.search(MAT_FAMILY, info)) and not re.search(MAT_NOT + '|' + ADULT, info))), end < today
 
 
@@ -391,24 +402,30 @@ def weekly_hours(t):
 
 
 def lisboa():
-    today, seen, out = datetime.date.today().isoformat(), set(), []
-    for tag in ('familias', 'criancas', 'bebes'):
-        for page in range(1, 9):
-            got = json.loads(get(f'{LX}?per_page=50&tags={tag}&page={page}') or '[]')
+    today, seen, out, chosen = datetime.date.today().isoformat(), set(), [], picks()
+    for tag in ('tags=familias&', 'tags=criancas&', 'tags=bebes&') + (('',) if chosen else ()):   # last, everything: for the ones chosen by hand
+        for page in range(1, 16):
+            got = json.loads(get(f'{LX}?{tag}per_page=50&page={page}') or '[]')
             for e in got:
                 if e['id'] in seen:
                     continue
                 seen.add(e['id'])
                 aud = list(e.get('target_audience') or {})
                 tags = list(e.get('tags_name_list') or {})
-                if not {'familias', 'criancas', 'bebes'} & set(aud + tags) or {'14', '16', '18'} & set(aud):
+                pick = not {'familias', 'criancas', 'bebes'} & set(aud + tags)
+                if pick and e['link'].rstrip('/') not in chosen or {'14', '16', '18'} & set(aud):
                     continue
                 days = sorted(d for d in e.get('occurences') or [] if d >= today)
                 if not days:
                     continue
                 every = (datetime.date.fromisoformat(days[-1]) - datetime.date.fromisoformat(days[0])).days + 1
+                if pick and len(days) < 3:       # year-round visits come with one made-up day per year
+                    span = pt_range(e.get('string_dates') or '')
+                    if span and (span[1] - span[0]).days > 200:
+                        days, every, e['occurences'] = [today, span[1].isoformat()], 0, [span[0].isoformat()]
                 hours = e.get('string_times') or ''
                 body = text(soup(' '.join(e.get('description') or [])))
+                body = body if len(body) > 20 else ''       # some come cut after the first letter
                 venues = [htmllib.unescape(v['name']) for v in (e.get('venue') or {}).values()]
                 kinds = [LX_KIND[k] for k in e.get('categories_name_list') or {} if k in LX_KIND]
                 sparse = len(days) < every * .8
@@ -420,7 +437,7 @@ def lisboa():
                     desc=' '.join(x for x in (body, f'Horário: {hours}.' if hours else '') if x),
                     tags=kinds + (['ar livre'] if 'ar-livre' in tags else []), aud=aud,
                     img=e.get('featured_media_large') or '', cc='Lisboa', src='Agenda Cultural de Lisboa',
-                    id=slug_id('lx', str(e['id']), text(soup(e['title']['rendered']))), family=True))
+                    id=slug_id('lx', str(e['id']), text(soup(e['title']['rendered']))), family=True, pick=pick))
             if len(got) < 50:
                 break
     if not out:
@@ -675,8 +692,275 @@ def estrelas_ouricos():
     return uniq
 
 
+# ---------------------------------------------------------------- Venues and councils in the Lisbon area
+# None of these sites reserves its contents from automatic reading (robots.txt checked on 23 Dec 2026).
+MONTHS = r'(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z]*'
+MAX_DAYS = 183
+
+
+def pt_range(t):
+    """«9 a 24 janeiro 2027», «9 e 10 janeiro 2027», «28 janeiro a 3 fevereiro 2027» → (first, last) or None."""
+    t = norm(t).replace(' de ', ' ')
+    m = re.search(r'(\d{1,2})(?: ' + MONTHS + r')?(?: (\d{4}))? (?:a|e|ate|-) (\d{1,2}) ' + MONTHS + r' (\d{4})', t)
+    one = m or re.search(r'(\d{1,2}) ' + MONTHS + r' (\d{4})', t)
+    try:
+        if m:
+            end = datetime.date(int(m.group(6)), MON[m.group(5)], int(m.group(4)))
+            return datetime.date(int(m.group(3) or m.group(6)), MON[m.group(2) or m.group(5)], int(m.group(1))), end
+        d = datetime.date(int(one.group(3)), MON[one.group(2)], int(one.group(1)))
+        return d, d
+    except (AttributeError, ValueError):
+        return None
+
+
+def on_days(slots, today):
+    """{date: {times}} → start, end, days and time for raw(), from today on; None when it is over."""
+    ds = sorted(d for d in slots if d >= today)
+    if not ds:
+        return None
+    times = set().union(*(slots[d] for d in ds)) - {''}
+    every = (ds[-1] - ds[0]).days + 1
+    return dict(start=f'{ds[0]}T12:00:00Z', end=f'{ds[-1]}T12:00:00Z', time=times.pop() if len(times) == 1 else '',
+                days=[d.isoformat() for d in ds[:80]] if len(ds) < every else [])
+
+
+# Centro Cultural de Belém: its public events API, one entry per day.
+CCB_NOT = r'festas? de aniversario|para quem educa|^atividades para familias|^visitas orientadas|^programa ludico$|territorio comum'
+
+
+def ccb():
+    today, groups = datetime.date.today(), {}
+    url = f'https://www.ccb.pt/wp-json/tribe/events/v1/events?per_page=50&categories=familias,fabrica-das-artes&start_date={today}'
+    for _ in range(8):
+        got = json.loads(get(url) or '{}')
+        for e in got.get('events', []):
+            title = htmllib.unescape(e['title']).strip()
+            cats = {c['slug'] for c in e.get('categories') or []}
+            start = datetime.datetime.fromisoformat(e['start_date'])
+            body = text(soup(e.get('description') or ''))
+            if 'familias' not in cats and not is_family(title, body) or re.search(CCB_NOT, norm(title)):
+                continue
+            # On school-day mornings and afternoons these are sessions for classes.
+            if 'escolas' in cats and start.weekday() < 5 and start.hour < 17:
+                continue
+            g = groups.setdefault(title, dict(e=e, cats=cats, body=body, slots={}))
+            g['slots'].setdefault(start.date(), set()).add('' if e.get('all_day') else start.strftime('%H:%M'))
+        url = got.get('next_rest_url')
+        if not url:
+            break
+    out = []
+    for title, g in groups.items():
+        when = on_days(g['slots'], today)
+        if not when:
+            continue
+        e = g['e']
+        mac = 'mac-ccb' in g['cats']
+        out.append(raw(url=e['url'], title=title, venue='MAC/CCB – Museu de Arte Contemporânea' if mac else 'Centro Cultural de Belém',
+                       address='Praça do Império', price=htmllib.unescape(e.get('cost') or ''), desc=g['body'][:3000],
+                       tags=['oficina'] if 'atividades' in g['cats'] else ['espetáculo'] if 'espetaculos' in g['cats'] else [],
+                       img=(e.get('image') or {}).get('url', '') if isinstance(e.get('image'), dict) else '',
+                       cc='Lisboa', src='Centro Cultural de Belém', id=slug_id('ccb', title, title), family=True, **when))
+    return out
+
+
+# LU.CA – Teatro Luís de Camões, the city's theatre for children.
+def luca():
+    today, out = datetime.date.today(), []
+    for e in json.loads(get('https://lucateatroluisdecamoes.pt/wp-json/wp/v2/event?per_page=40') or '[]'):
+        if 'audience-familias' not in e.get('class_list', []):
+            continue
+        s = soup(get(e['link']))
+        main = s.find('main')
+        h1 = main and main.find('h1')
+        when = h1 and pt_range(text(h1.find_next('p', class_='font-bold')))
+        if not when or when[1] < today or (when[1] - when[0]).days > MAX_DAYS:
+            continue
+        rows, order = {}, []
+        for li in main.select('section li'):
+            sp = li.find_all('span', recursive=False)
+            if len(sp) == 2:
+                rows[text(sp[0]).rstrip(': ').lower()] = text(sp[1])
+        ages = [int(a) for a in re.findall(r'\+\s?(\d{1,2})\b', ' '.join(text(x) for x in main.select('.atom-tag')))]
+        if ages and min(ages) >= 13:
+            continue
+        syn = main.find(string=re.compile(r'^\s*Sinopse\s*$'))
+        body = syn.find_parent().parent if syn else None
+        while body and len(text(body)) < 60 and body.parent is not main:
+            body = body.parent
+        body = re.sub(r'^.{0,160}?Sinopse\s*', '', text(body))
+        hours = rows.get('horários') or rows.get('horário') or rows.get('sessões') or ''
+        kind = main.select_one('.atom-tag')
+        img = main.find('img')
+        free = 'Entrada livre' if re.search(r'entrada (?:livre|gratuita)', norm(text(main))) else ''
+        price = next((v for k, v in rows.items() if re.search('pre[cç]o|bilhete', k)), '') or free
+        out.append(raw(url=e['link'], title=text(h1), start=f'{when[0]}T12:00:00Z', end=f'{when[1]}T12:00:00Z',
+                       venue='LU.CA – Teatro Luís de Camões', address='Calçada da Ajuda, 76', price=re.sub(r'\s*/[^/]*(?:escolas|acompanhantes)[^/]*', '', price, flags=re.I)[:120],
+                       time=weekly_hours(hours) if not re.search(r'\d\s*h?\d*\s*(?:-|e)\s*\d', hours) else '',
+                       desc=' '.join(x for x in (f'A partir dos {min(ages)} anos.' if ages else '', body[:2600], f'Horário: {hours}' if hours else '') if x),
+                       tags=[text(kind)] if kind else [], img=img.get('src', '') if img else '', cc='Lisboa', src='LU.CA',
+                       id=slug_id('luca', e['link'], text(h1)), family=True))
+    return out
+
+
+# Museu da Marioneta: every date is on the event's page, «09/01/2027 - 10:30».
+def marioneta():
+    today, out = datetime.date.today(), []
+    for e in json.loads(get('https://www.museudamarioneta.pt/wp-json/wp/v2/programacao?per_page=40') or '[]'):
+        s = soup(get(e['link']))
+        slots = {}
+        for x in s.select('.repeater-field'):
+            m = re.match(r'(\d\d)/(\d\d)/(\d{4})(?: - (\d\d:\d\d))?', text(x))
+            if m:
+                slots.setdefault(datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1))), set()).add(m.group(4) or '')
+        when = on_days(slots, today)
+        info = {}
+        for lab in s.select('.prog-label'):
+            nxt = lab.find_next_sibling(class_='prog-description')
+            if nxt:
+                info[text(lab).rstrip(':').lower()] = text(nxt)
+        body = text(soup(re.sub(r'\[[^\]]+\]', ' ', e['content']['rendered'])))
+        lo = re.search(r'\+\s*(\d+)', info.get('idade', ''))
+        if not when or lo and int(lo.group(1)) >= 13 or re.search(ADULT, norm(body)):
+            continue
+        title = text(soup(e['title']['rendered']))
+        title = title.capitalize() if title.islower() else title
+        price = re.search(r'\d+(?:[.,]\d+)?\s*€[^.€|]{0,40}', body)
+        kind = [c.split('tipo-programacao-')[1].replace('-', ' ') for c in e.get('class_list', []) if c.startswith('tipo-programacao-')]
+        out.append(raw(url=e['link'], title=title, venue='Museu da Marioneta', address='Convento das Bernardas, Rua da Esperança, 146',
+                       price=price.group(0).strip() if price else '', tags=kind + ['marionetas'] * (not kind),
+                       desc=' '.join(x for x in (f'A partir dos {lo.group(1)} anos.' if lo else f'Idade: {info["idade"]}.' if info.get('idade') else '', body[:2800],
+                                                 f'Duração: {info["duração"]}.' if info.get('duração') else '') if x),
+                       img=meta(s, 'og:image'), cc='Lisboa', src='Museu da Marioneta', id=slug_id('mar', e['link'], title), family=True, **when))
+    return out
+
+
+# Gulbenkian: only the cards marked «Famílias» or «Crianças».
+def gulbenkian():
+    today, urls, out = datetime.date.today(), {}, []
+    for aud in (30876, 30875):
+        s = soup(get(f'https://gulbenkian.pt/agenda/?filter%5Bafter%5D={today}&filter%5Btax%5D%5Baudience%5D%5B%5D={aud}&page=1'))
+        for a in s.select('a[href]'):
+            metas = [text(x).rstrip(' /') for x in a.select('.fcg-card__meta-item')]
+            if {'Famílias', 'Crianças'} & set(metas):
+                urls.setdefault(a['href'], (text(a.select_one('.fcg-card__title')), metas))
+    for url, (title, metas) in urls.items():
+        s = soup(get(url))
+        slots = {}
+        for it in s.select('.fcg-event-session__item'):
+            d = pt_range(text(it.find('time')))
+            if d:
+                slots.setdefault(d[0], set()).update(re.findall(r'(\d\d:\d\d) –', text(it)) or {''})
+        when = on_days(slots, today)
+        if not when or not title:
+            continue
+        box = s.select_one('.fcg-grid-event') or s
+        full = text(box)
+        price = re.search(r'Preço (Entrada (?:livre|gratuita)|Gratuito|[\d,]+ € – [\d,]+ €|[\d,]+ €)', full)
+        place = re.search(r'Local (.+?) (?:Fundação Calouste|Centro de Arte|Museu Calouste|Jardim Gulbenkian|Preço)', full)
+        body = ' '.join(dict.fromkeys(t for t in (text(p) for p in box.find_all('p')) if len(t) > 60 and 'cookies' not in t.lower()))
+        ag = re.search(r'-(\d+)-(\d+)-anos', url)
+        cam = 'Centro de Arte Moderna' in full
+        out.append(raw(url=url, title=title, subtitle=f'{ag.group(1)}–{ag.group(2)} anos' if ag else '',
+                       venue='CAM – Centro de Arte Moderna Gulbenkian' if cam else 'Fundação Calouste Gulbenkian',
+                       address=place.group(1)[:60] if place else '', price=price.group(1) if price else '',
+                       desc=(f'Dos {ag.group(1)} aos {ag.group(2)} anos. ' if ag else '') + (body or meta(s, name='description'))[:2800],
+                       tags=[m for m in metas if m not in ('Famílias', 'Crianças')], img=meta(s, 'og:image'),
+                       cc='Lisboa', src='Gulbenkian', id=slug_id('gul', url, title), family=True, **when))
+    return out
+
+
+# Almada: the council's calendar, filtered by «Famílias». Dates are in English on the pages.
+def almada():
+    base, today, out, paths = 'https://www.cm-almada.pt', datetime.date.today(), [], {}
+    for page in range(3):
+        s = soup(get(f'{base}/eventos?public_target=10389&page={page}'))
+        for a in s.select('article.node-teaser-search'):
+            link = a.select_one('h3 a[href], a[href]')
+            if link:
+                paths.setdefault(link['href'], None)
+    for path in paths:
+        s = soup(get(base + path))
+        ds = [(datetime.datetime.strptime(d, '%d %B %Y').date(), h)
+              for d, h in re.findall(r'(\d{1,2} [A-Z][a-z]+ 20\d\d)(?: (\d\d:\d\d))?', text(s.select_one('.infos')))]
+        title = text(s.select_one('.field--name-title')) or meta(s, 'og:title')
+        if not ds or not title:
+            continue
+        start, end = ds[0][0], max(ds[-1][0], ds[0][0])
+        cats = [text(x) for x in s.select('.field--name-field-category .field__item')]
+        body = text(max(s.select('.text-formatted'), key=lambda x: len(text(x)), default=None))
+        lo = re.search(r'\b[mM]/(\d{1,2})\s*anos', body)
+        if end < today or (end - start).days > MAX_DAYS or lo and int(lo.group(1)) >= 13 or 'senior' in norm(title):
+            continue
+        when = dict(start=f'{start}T12:00:00Z', end=f'{end}T12:00:00Z', time=ds[0][1] if start == end and ds[0][1] != '00:00' else '')
+        if re.search(r'todos os sab', norm(title + ' ' + body)):
+            when = on_days({start + datetime.timedelta(n): {''} for n in range((end - start).days + 1) if (start + datetime.timedelta(n)).weekday() == 5}, today)
+            if not when:
+                continue
+        # The hour in the text is more reliable than the calendar's.
+        hours = re.search(r'\b(\d{1,2}[hH]\d{2})\b', body[:160])
+        if hours and start == end:
+            when['time'] = hhmm(hours.group(1).lower())
+        out.append(raw(url=base + path, title=title, venue=text(s.select_one('.field--name-field-location')) or 'Almada',
+                       price='Gratuito' if 'Gratuito' in cats else '', tags=[c for c in cats if c not in ('Almada', 'Gratuito', 'Inscrição prévia', 'Exposições permanentes')],
+                       desc=(body[:2800] + (' Com inscrição prévia.' if 'Inscrição prévia' in cats else '')).strip(),
+                       img=meta(s, 'og:image'), cc='Almada', src='Câmara Municipal de Almada', id=slug_id('alm', path, title), family=True, **when))
+    return out
+
+
+# Odivelas: the same CMS as Matosinhos.
+def odivelas():
+    base, today, out = 'https://www.cm-odivelas.pt', datetime.date.today().isoformat(), []
+    path, chosen, seen = '/descubra-odivelas/agenda-e-eventos/agenda-municipal/', picks(), {}
+    for page in range(1, 4):
+        h = get(base + path + 'todos-os-eventos' + (f'?events_list_58_page={page}' if page > 1 else ''))
+        for li in soup(h).select('li.cell'):
+            a = li.select_one('a.linl_overlay[href]')
+            d = re.findall(r'(?:19|20)\d\d', text(li.select_one('.dates')))
+            if a and (not d or int(d[-1]) >= int(today[:4])):
+                seen[a['href']] = None
+    for p in seen:
+        e, ended = matosinhos_event(base + p, 'Câmara Municipal de Odivelas', today, 'Odivelas', 'odi')
+        if not e or ended or (datetime.date.fromisoformat(e['end'][:10]) - datetime.date.fromisoformat(e['start'][:10])).days > MAX_DAYS:
+            continue
+        if re.search(r'\btem 1[4-9] anos', norm(e['desc'])):       # plays about teenagers
+            continue
+        if not e['family'] and base + p in chosen:
+            e['family'] = e['pick'] = True
+        name, _, sort = (x.strip(' "“”') for x in e['title'].partition('|'))
+        e['title'] = name[:1] + name[1:].lower() if sum(map(str.isupper, name)) > .6 * sum(map(str.isalpha, name)) else name      # titles come all in capitals
+        # The price field also explains discounts: only its first sentence, from the amount on.
+        cost = re.split(r'\||\. | Descontos?:', e['price'])[0]
+        e['price'] = re.sub(r'^Valor máximo da inscrição.*? de ', 'Até ', cost).strip()[:120]
+        e['tags'] = [sort] if sort and sort != 'Inscrições' else []
+        out.append(e)
+    return out
+
+
+# Sintra: the «Infantojuvenil» part of the cultural agenda.
+def sintra():
+    base, today, out = 'https://agendaculturaldesintra.pt', datetime.date.today(), []
+    s = soup(get(base + '/'))
+    tab = next((a for a in s.select('a[href^="#"]') if norm(text(a)) == 'infantojuvenil'), None)
+    box = tab and s.find(id=tab['href'][1:])
+    for a in dict.fromkeys(x['href'] for x in (box.select('a[href*="icagenda/"]') if box else [])):
+        p = soup(get(base + a))
+        for x in p(['script', 'style', 'nav', 'header', 'footer']):
+            x.decompose()
+        t = text(p.find('body'))
+        ds = re.findall(r'20\d\d-\d\d-\d\d', t)
+        title = text(p.find('h1') or p.find('h2'))
+        m = re.search(r'Local (.+?) (Neste |No |Na |Um |Uma |A |O |Em |Os |As |Há )(.+?)(?: Todas as datas|$)', t)
+        if not ds or not title or max(ds) < today.isoformat():
+            continue
+        out.append(raw(url=base + a, title=title, start=f'{min(ds)}T12:00:00Z', end=f'{max(ds)}T12:00:00Z',
+                       venue=m.group(1) if m and len(m.group(1)) < 90 else 'Sintra', desc=(m.group(2) + m.group(3))[:2800] if m else '',
+                       img=meta(p, 'og:image'), cc='Sintra', src='Agenda Cultural de Sintra', id=slug_id('sin', a, title), family=True))
+    return out
+
+
 SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Matosinhos', matosinhos),
-           ('Lisboa', lisboa), ('Cascais', cascais), ('Estrelas & Ouriços', estrelas_ouricos)]
+           ('Lisboa', lisboa), ('Cascais', cascais), ('CCB', ccb), ('LU.CA', luca), ('Museu da Marioneta', marioneta),
+           ('Gulbenkian', gulbenkian), ('Almada', almada), ('Odivelas', odivelas), ('Sintra', sintra), ('Estrelas & Ouriços', estrelas_ouricos)]
 
 
 def read(source):

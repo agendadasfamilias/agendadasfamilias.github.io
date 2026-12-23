@@ -3,12 +3,11 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2312-iron-mojo@agenda-familias-porto
-DTSTAMP:20261223T174340Z
+DTSTAMP:20261223T185011Z
 DTSTART;TZID=Europe/Lisbon:20261223T150000
 DTEND;TZID=Europe/Lisbon:20261223T163000
-SUMMARY:Iron Mojo - Música Para Todas as idades
-LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
- 17
+SUMMARY:Iron Mojo - Música Para Todas as Idades
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
 DESCRIPTION:Iron Mojo nasceu na Academia de Música do Porto\, unindo mús
  icos entre os 20 e os 68 anos num projeto que prova que o rock não tem i
  dade. Com uma formação composta por bateria\, baixo\, duas guitarras\, 

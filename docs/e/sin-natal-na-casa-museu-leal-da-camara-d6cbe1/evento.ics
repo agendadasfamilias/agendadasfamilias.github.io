@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sin-natal-na-casa-museu-leal-da-camara-d6cbe1@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Natal na Casa-Museu Leal da Câmara
+LOCATION:CMLC – Casa-Museu Leal da Câmara
+DESCRIPTION:Neste Natal\, os Museus Municipais de Sintra convidam criança
+ s\, famílias e visitantes a celebrar a época festiva com um programa es
+ pecial dedicado à cultura\, à arte e ao património\, que decorre entre
+  5 de dezembro e 3 de janeiro. CMLC – Casa-Museu Leal da Câmara “Nat
+ al com arte” Uma experiência mágica e divertida onde os mais pequenos
+  dão asas à imaginação para construir a sua própria árvore de Natal
+  e a figura do Pai Natal. Com recurso a materiais simples e táteis (como
+  feltro\, cartolina\, rolhas\, algodão e tintas)\, as crianças vão rec
+ ortar\, colar e decorar as suas próprias peças artesanais.…\n\nhttps:
+ //agendadasfamilias.github.io/e/sin-natal-na-casa-museu-leal-da-camara-d6
+ cbe1/
+URL:https://agendadasfamilias.github.io/e/sin-natal-na-casa-museu-leal-da-
+ camara-d6cbe1/
+END:VEVENT
+END:VCALENDAR

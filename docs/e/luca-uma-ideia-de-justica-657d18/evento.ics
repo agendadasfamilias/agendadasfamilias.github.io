@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:luca-uma-ideia-de-justica-657d18@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270204
+SUMMARY:Uma Ideia de Justiça
+LOCATION:LU.CA – Teatro Luís de Camões\, Calçada da Ajuda\, 76
+DESCRIPTION:A partir dos 6 anos. Em cima de uma mesa podemos comer e tamb
+ ém tomar decisões importantes. Mas o que acontece quando a mesa não te
+ m lugar para todas as pessoas? Em Uma Ideia de Justiça\, em vez de louç
+ a e talheres\, a mesa está posta com perguntas que desafiam as noções 
+ de justo e injusto. A cada movimento\, a cada gesto\, a Justiça vai ganh
+ ando corpo em cena\, levantando questões sobre diversidade\, igualdade o
+ u liberdade.\n\nhttps://agendadasfamilias.github.io/e/luca-uma-ideia-de-j
+ ustica-657d18/
+URL:https://agendadasfamilias.github.io/e/luca-uma-ideia-de-justica-657d18
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ccb-dia-mundial-da-poesia-8ac5f2@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Dia Mundial da Poesia
+LOCATION:Centro Cultural de Belém\, Praça do Império
+DESCRIPTION:A poesia esteve sempre ligada à música. Na origem da poesia 
+ esteve o canto. Os primeiros poemas eram cantados. Com o tempo\, a músic
+ a e a poesia foram seguindo caminhos separados. As canções passaram a f
+ azer parte da música. Os poemas passaram a fazer parte da literatura. No
+  entanto\, quando hoje pensamos qual é a primeira vez que ouvimos poesia
+  ou despertamos para o encantamento de um verso\, percebemos que acontece
+  quase sempre\, não num poema lido nos primeiros livros da escola\, mas 
+ numa canção cantada por alguém. A canção tornou-se a forma mais comu
+ m\, popular e universal de expressão cultural…\n\nhttps://agendadasfam
+ ilias.github.io/e/ccb-dia-mundial-da-poesia-8ac5f2/
+URL:https://agendadasfamilias.github.io/e/ccb-dia-mundial-da-poesia-8ac5f2
+ /
+END:VEVENT
+END:VCALENDAR

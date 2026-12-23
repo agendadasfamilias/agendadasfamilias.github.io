@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:luca-a-loja-a-fingir-do-museu-imaginario-d0e866@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270125
+SUMMARY:A Loja a Fingir do Museu Imaginário
+LOCATION:LU.CA – Teatro Luís de Camões\, Calçada da Ajuda\, 76
+DESCRIPTION:A partir dos 4 anos. No Entrepiso do LU.CA\, volta a abrir uma
+  loja cheia de objetos\, ideias e lembranças de Alexandre O’Neill que 
+ ninguém pode realmente comprar. Entre souvenirs poéticos\, memorabilia 
+ e recuerdos relacionados com a vida e obra do poeta\, esta exposição br
+ inca com o universo das lojas de museu e do merchandising cultural\, aqui
+  substituídas por humor\, imaginação e\, claro\, poesia! Nesta Loja\, 
+ o único artigo verdadeiramente indispensável é a curiosidade. Horário
+ : 2.ª a 6.ª: 10h-13h e 14h-17h Sábado e domingo: 10h30-13h e 14h-17h30
+  (excepto nas manhãs de 12\, 16\, 19 e 23 janeiro)\n\nhttps://agendadasf
+ amilias.github.io/e/luca-a-loja-a-fingir-do-museu-imaginario-d0e866/
+URL:https://agendadasfamilias.github.io/e/luca-a-loja-a-fingir-do-museu-im
+ aginario-d0e866/
+END:VEVENT
+END:VCALENDAR

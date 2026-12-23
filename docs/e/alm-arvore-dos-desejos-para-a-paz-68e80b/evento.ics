@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-arvore-dos-desejos-para-a-paz-68e80b@agenda-familias-porto
+DTSTAMP:20261223T185011Z
+DTSTART;TZID=Europe/Lisbon:20270109T103000
+DTEND;TZID=Europe/Lisbon:20270109T120000
+SUMMARY:Árvore dos Desejos para a Paz
+LOCATION:Biblioteca da Trafaria
+DESCRIPTION:09 JAN | SÁB | 10H30 | Espaço Cultural da Junta\, na Trafari
+ a Árvore dos Desejos para a Paz Convidamos crianças\, jovens e família
+ s a participar nesta atividade especial\, partilhando os seus desejos par
+ a uma comunidade e um mundo mais pacíficos. Num painel em forma de árvo
+ re\, cada participante poderá escrever ou desenhar um desejo\, uma mensa
+ gem de esperança ou um compromisso para promover a paz no dia a dia. Cad
+ a mensagem dará vida a uma folha da nossa árvore\, que crescerá ao lon
+ go da iniciativa com os sonhos e desejos de toda a comunidade. Porque a p
+ az começa em cada um de nós e floresce…\n\nhttps://agendadasfamilias.
+ github.io/e/alm-arvore-dos-desejos-para-a-paz-68e80b/
+URL:https://agendadasfamilias.github.io/e/alm-arvore-dos-desejos-para-a-pa
+ z-68e80b/
+END:VEVENT
+END:VCALENDAR
