@@ -48,7 +48,7 @@ h1{font:400 clamp(40px,11vw,64px)/.98 var(--serif);margin:0;letter-spacing:-.01e
 .f textarea{border-radius:24px;min-height:120px;resize:vertical}
 .f input::placeholder,.f textarea::placeholder{color:#8a847b}
 .f input[aria-invalid=true]{border-color:var(--red)}
-.err{color:var(--red);font-weight:700;font-size:15px;margin:8px 0 0 22px}
+.err{color:#b8281a;font-weight:700;font-size:15px;margin:8px 0 0 22px}
 .who{border:0;border-top:3px solid var(--ink);margin:30px 0 8px;padding:22px 0 0}
 .who legend{font:900 26px/1 var(--display);text-transform:uppercase;padding:0 10px 0 0}
 .who legend i{font:italic 400 20px/1 var(--serif);text-transform:none}
@@ -121,6 +121,9 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 // SEND_TO is the anonymous address FormSubmit gives after activation, so no email address appears in this public code.
 // While it is empty, the form opens a GitHub issue already filled in, without the contact fields (issues are public).
 const SEND_TO = '4849036598e5091134a411556956ec94';
+// Web3Forms access key (web3forms.com). It is meant to be public: it can only send mail to its owner.
+// When filled in, it is used instead of FormSubmit, which was failing in December 2026.
+const WEB3_KEY = '';
 const ISSUE = 'https://github.com/agendadasfamilias/agendadasfamilias.github.io/issues/new?template=sugerir-evento.yml';
 const PRIVATE = ['nome', 'contacto', '_honey'];
 const form = document.getElementById('form');
@@ -143,26 +146,41 @@ form.addEventListener('submit', async ev => {
   const d = Object.fromEntries(new FormData(form));
   if (d._honey) return;                      // filled only by spam robots
   const btn = form.querySelector('button[type=submit]');
-  if (SEND_TO) {
+  if (WEB3_KEY || SEND_TO) {
     btn.disabled = true; btn.lastChild.textContent = 'A enviar…';
+    const slow = setTimeout(() => { btn.lastChild.textContent = 'Ainda a enviar… pode demorar um minuto'; }, 8000);
     try {
-      const body = {_subject: 'Sugestão: ' + d.titulo, _template: 'table', _captcha: 'false',
+      const subject = 'Sugestão: ' + d.titulo;
+      const body = {...(WEB3_KEY ? {access_key: WEB3_KEY, subject, from_name: 'Agenda das famílias'} : {_subject: subject, _template: 'table', _captcha: 'false'}),
         'Nome do evento': d.titulo, 'Link': d.link, 'Dia e hora': d.quando, 'Onde': d.onde,
         'Idades e preço': d.idade, 'Mais alguma coisa': d.notas, 'Nome': d.nome, 'Contacto': d.contacto};
-      const r = await fetch('https://formsubmit.co/ajax/' + SEND_TO, {method: 'POST', headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+      const stop = new AbortController(), limit = setTimeout(() => stop.abort(), 75000);
+      const r = await fetch(WEB3_KEY ? 'https://api.web3forms.com/submit' : 'https://formsubmit.co/ajax/' + SEND_TO,
+        {method: 'POST', signal: stop.signal, headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}, body: JSON.stringify(body)});
       const j = await r.json().catch(() => ({}));
+      clearTimeout(limit);
       if (!r.ok || String(j.success) !== 'true') throw 0;
       finish('Recebi a tua sugestão. Se for para famílias, entra na agenda depois de eu confirmar os dados.');
-    } catch (e) { alert('Não foi possível enviar. Tenta de novo daqui a pouco.'); }
+    } catch (e) {
+      const p = document.createElement('p'); p.className = 'err'; p.setAttribute('role', 'alert');
+      p.append('A sugestão não seguiu: o serviço de envio não está a responder. O que escreveste continua aqui, por isso podes tentar mais tarde. Se tiveres conta no GitHub, também podes ');
+      const l = document.createElement('a'); l.href = issueUrl(d); l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'enviar por lá';
+      p.append(l, '.'); btn.after(p);
+    }
+    clearTimeout(slow);
     btn.disabled = false; btn.lastChild.textContent = 'Enviar sugestão';
     return;
   }
+  window.open(issueUrl(d), '_blank', 'noopener');
+  finish('Abrimos o GitHub noutra janela com a sugestão já preenchida. Só falta carregar em «Create».');
+});
+// A GitHub issue with everything filled in except the contact fields (issues are public).
+function issueUrl(d) {
   const u = new URL(ISSUE);
   u.searchParams.set('title', 'Sugestão: ' + d.titulo);
   for (const [k, v] of Object.entries(d)) if (v.trim() && !PRIVATE.includes(k)) u.searchParams.set(k, v.trim());
-  window.open(u, '_blank', 'noopener');
-  finish('Abrimos o GitHub noutra janela com a sugestão já preenchida. Só falta carregar em «Create».');
-});
+  return u.href;
+}
 function finish(msg) {
   document.getElementById('done-text').textContent = msg;
   form.hidden = true;

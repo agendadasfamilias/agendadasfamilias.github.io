@@ -16,8 +16,9 @@ MIN_UPCOMING = int(os.environ.get('MIN_UPCOMING', '5'))
 KEEP_DAYS = int(os.environ.get('KEEP_DAYS', '60'))
 
 
-def py(script, *args):
-    subprocess.run([sys.executable, '-I', os.path.join(HERE, script), *args], check=True)
+def py(script, *args, timeout=None):
+    # -u: print at once, so the log shows how far a stopped run got.
+    subprocess.run([sys.executable, '-I', '-u', os.path.join(HERE, script), *args], check=True, timeout=timeout)
 
 
 def end_day(e):
@@ -101,7 +102,7 @@ def main():
         # Neighbouring municipalities: a failure there is reported but never blocks publishing.
         nearby = os.path.join(tmp, 'nearby.json')
         try:
-            py('others.py', nearby)
+            py('others.py', nearby, timeout=720)
             both = json.load(open(raw, encoding='utf-8')) + json.load(open(nearby, encoding='utf-8'))
             json.dump(both, open(raw, 'w', encoding='utf-8'), ensure_ascii=False)
         except Exception as err:

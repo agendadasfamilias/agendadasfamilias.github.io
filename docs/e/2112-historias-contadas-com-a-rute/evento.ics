@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2112-historias-contadas-com-a-rute@agenda-familias-porto
-DTSTAMP:20261223T121030Z
+DTSTAMP:20261223T123101Z
 DTSTART;TZID=Europe/Lisbon:20261221T150000
 DTEND;TZID=Europe/Lisbon:20261221T163000
 SUMMARY:Histórias Cantadas com a Rute

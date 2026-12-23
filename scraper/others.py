@@ -13,7 +13,8 @@ they end.
 
 Usage: others.py OUT.json
 """
-import datetime, hashlib, html as htmllib, json, re, sys, time, unicodedata, urllib.request, urllib.error
+import concurrent.futures, datetime, hashlib, html as htmllib, json, re, sys, threading, time, unicodedata
+import urllib.error, urllib.parse, urllib.request
 from bs4 import BeautifulSoup
 
 UA = 'Mozilla/5.0 (agenda-familias-porto; uso pessoal, sem fins comerciais)'
@@ -43,19 +44,37 @@ def is_family(*texts):
     return bool(re.search(FAMILY, t)) and not re.search(ADULT, t)
 
 
+# A site that stops answering must not hold up the whole update (on 21 Dec 2026 one did, for 20 minutes,
+# and GitHub cancelled the run). After MAX_FAILS pages in a row without an answer the rest of that site is
+# skipped, and no source may take more than BUDGET seconds; get() then returns '' at once.
+MAX_FAILS = 3
+BUDGET = 480
+fails = {}                       # host -> pages in a row that failed
+clock = threading.local()        # .end = when this source's time is up
+
+
 def get(url):
-    req = urllib.request.Request(url, headers={'User-Agent': UA})
-    for attempt in range(3):
+    host = urllib.parse.urlsplit(url).netloc
+    if fails.get(host, 0) >= MAX_FAILS or time.monotonic() > getattr(clock, 'end', float('inf')):
+        return ''
+    # Some addresses carry letters like «º», which must be escaped.
+    req = urllib.request.Request(urllib.parse.quote(url, safe="%/:?=&#+,;@!$()*~'[]"), headers={'User-Agent': UA})
+    why = ''
+    for attempt in range(3 if not fails.get(host) else 1):
         try:
-            h = urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'replace')
+            h = urllib.request.urlopen(req, timeout=20).read().decode('utf-8', 'replace')
+            fails[host] = 0
             time.sleep(DELAY)
             return h
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return ''
-        except Exception:
-            pass
+            why = f'HTTP {e.code}'
+        except Exception as e:
+            why = f'{type(e).__name__}: {e}'
         time.sleep(2 * (attempt + 1))
+    fails[host] = fails.get(host, 0) + 1
+    print(f'no answer: {url} ({why})' + ('; site skipped this time' if fails[host] >= MAX_FAILS else ''), flush=True)
     return ''
 
 
@@ -521,16 +540,25 @@ def estrelas_ouricos():
 SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Matosinhos', matosinhos), ('Estrelas & Ouriços', estrelas_ouricos)]
 
 
+def read(source):
+    name, fn = source
+    t = time.monotonic()
+    clock.end = t + BUDGET
+    try:
+        evs = fn()
+        fam = [e for e in evs if e['family']]
+        late = '; ran out of time, the rest was skipped' if time.monotonic() > clock.end else ''
+        print(f'{name}: {len(evs)} events read, {len(fam)} for families, {time.monotonic() - t:.0f} s{late}', flush=True)
+        return fam
+    except Exception as e:      # one broken site must not stop the others
+        print(f'{name}: FAILED ({type(e).__name__}: {e}); skipped this time', flush=True)
+        return []
+
+
 def main(dst):
-    out = []
-    for name, fn in SOURCES:
-        try:
-            evs = fn()
-            fam = [e for e in evs if e['family']]
-            print(f'{name}: {len(evs)} events read, {len(fam)} for families')
-            out += fam
-        except Exception as e:      # one broken site must not stop the others
-            print(f'{name}: FAILED ({type(e).__name__}: {e}); skipped this time')
+    # All sources at once: each is a different site, still read one page at a time.
+    with concurrent.futures.ThreadPoolExecutor(len(SOURCES)) as pool:
+        out = [e for fam in pool.map(read, SOURCES) for e in fam]
     json.dump(out, open(dst, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 
