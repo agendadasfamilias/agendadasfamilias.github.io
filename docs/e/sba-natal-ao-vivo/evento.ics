@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:sba-natal-ao-vivo@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261220T113000
 DTEND;TZID=Europe/Lisbon:20261220T130000
 SUMMARY:Natal ao Vivo
@@ -18,8 +18,7 @@ DESCRIPTION:O espetáculo “Natal Ao Vivo” regressa nesta época natal
   traz apenas um misterioso pedido: “Pai Natal\, este Natal gostava de r
  eceber um presente que não cabe numa caixa.”. O Pai Natal e os seus in
  separáveis duendes entram\, assim\, numa nova missão com a…\n\nhttps:
- //danieltsantos.github.io/agenda-familias-porto/e/sba-natal-ao-vivo/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/sba-natal-ao-v
- ivo/
+ //agendadasfamilias.github.io/e/sba-natal-ao-vivo/
+URL:https://agendadasfamilias.github.io/e/sba-natal-ao-vivo/
 END:VEVENT
 END:VCALENDAR

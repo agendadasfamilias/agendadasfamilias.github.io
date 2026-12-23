@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:teca-oficina-verao-no-teatro@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270717
 SUMMARY:Oficina Verão no Teatro — Laboratório de Criaturas
@@ -16,10 +16,8 @@ DESCRIPTION:Neste espaço de experimentação\, a criação de máscaras e
  ia\, a sua forma de habitar o espaço e a sua linguagem corporal. Ao long
  o da oficina\, a máscara deixa de ser um objeto para se tornar um dispos
  itivo de transformação\, capaz de revelar outras identidades e expandir
-  as possibilidades do corpo. Entre a prática plástica…\n\nhttps://dan
- ieltsantos.github.io/agenda-familias-porto/e/teca-oficina-verao-no-teatro
- /
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/teca-oficina-v
- erao-no-teatro/
+  as possibilidades do corpo. Entre a prática plástica…\n\nhttps://age
+ ndadasfamilias.github.io/e/teca-oficina-verao-no-teatro/
+URL:https://agendadasfamilias.github.io/e/teca-oficina-verao-no-teatro/
 END:VEVENT
 END:VCALENDAR

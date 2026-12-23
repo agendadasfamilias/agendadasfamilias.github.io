@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:citywalkgems-jogo-de-passeio-pela-cidade-do-porto@agenda-familias-port
  o
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270301
 SUMMARY:CityWalkGems: Jogo de Passeio pela Cidade do Porto
@@ -17,10 +17,9 @@ DESCRIPTION:Descubra o Porto ao seu ritmo com o jogo de passeio da CityWal
  a marcada. Jogue quando quiser. Sozinho\, com amigos ou em família. Disp
  onível em oito línguas\, no browser sem conta ou na app. As primeiras p
  aragens são sempre grátis. Percurso completo desde 6\,49 €. Um códig
- o serve uma equipa até 3 telemóveis.\n\nhttps://danieltsantos.github.io
- /agenda-familias-porto/e/citywalkgems-jogo-de-passeio-pela-cidade-do-port
- o/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/citywalkgems-j
- ogo-de-passeio-pela-cidade-do-porto/
+ o serve uma equipa até 3 telemóveis.\n\nhttps://agendadasfamilias.githu
+ b.io/e/citywalkgems-jogo-de-passeio-pela-cidade-do-porto/
+URL:https://agendadasfamilias.github.io/e/citywalkgems-jogo-de-passeio-pel
+ a-cidade-do-porto/
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ import collections, datetime, html, json, os, re, shutil, sys
 from urllib.parse import quote
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = os.environ.get('SITE_URL', 'https://danieltsantos.github.io/agenda-familias-porto').rstrip('/')
+SITE = os.environ.get('SITE_URL', 'https://agendadasfamilias.github.io').rstrip('/')
 DATA = os.path.join(ROOT, 'data', 'events.json')
 DOCS = os.path.join(ROOT, 'docs')
 TPL = os.path.join(ROOT, 'site')

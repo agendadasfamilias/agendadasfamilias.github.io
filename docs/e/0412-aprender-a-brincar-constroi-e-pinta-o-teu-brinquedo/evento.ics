@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0412-aprender-a-brincar-constroi-e-pinta-o-teu-brinquedo@agenda-famili
  as-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261206
 SUMMARY:Aprender a Brincar: Constrói e Pinta o teu Brinquedo
@@ -17,9 +17,9 @@ DESCRIPTION:Nas oficinas da NOC Studio\, vamos pôr as mãos na madeira! C
  ndada: a partir dos 3 anos (deve estar acompanhado de um adulto) Lotaçã
  o: 15 crianças por sessão (por ordem de chegada). A oficina realiza-se 
  nos fins de semana de 4 e 5 de dezembro\; 18 e 19 de dezembro\, entre as 
- 11h00 e as 13h00.\n\nhttps://danieltsantos.github.io/agenda-familias-port
- o/e/0412-aprender-a-brincar-constroi-e-pinta-o-teu-brinquedo/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/0412-aprender-
+ 11h00 e as 13h00.\n\nhttps://agendadasfamilias.github.io/e/0412-aprender-
  a-brincar-constroi-e-pinta-o-teu-brinquedo/
+URL:https://agendadasfamilias.github.io/e/0412-aprender-a-brincar-constroi
+ -e-pinta-o-teu-brinquedo/
 END:VEVENT
 END:VCALENDAR

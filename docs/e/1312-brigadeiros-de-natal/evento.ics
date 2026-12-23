@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:1312-brigadeiros-de-natal@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Brigadeiros de Natal
@@ -17,9 +17,8 @@ DESCRIPTION:Nesta oficina vamos elaborar brigadeiros de Natal\, tendo como
  apel simples\, que poderá personalizar com marcadores. Faixa Etária: + 
  5 anos (menores desta idade necessitam apoio dos pais\, mas também podem
   e devem participar em família) Lotação: 10 a 12 pessoas a cada 30 min
- utos A programação de Natal do Porto conta…\n\nhttps://danieltsantos.
- github.io/agenda-familias-porto/e/1312-brigadeiros-de-natal/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/1312-brigadeir
- os-de-natal/
+ utos A programação de Natal do Porto conta…\n\nhttps://agendadasfamil
+ ias.github.io/e/1312-brigadeiros-de-natal/
+URL:https://agendadasfamilias.github.io/e/1312-brigadeiros-de-natal/
 END:VEVENT
 END:VCALENDAR

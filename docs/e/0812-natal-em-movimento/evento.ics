@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0812-natal-em-movimento@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Natal em Movimento
@@ -17,9 +17,8 @@ DESCRIPTION:A magia do Natal vai percorrer as ruas da Baixa do Porto\, do
  sfile cheio de surpresas. Com centenas de luzes a iluminar os instrumento
  s e animação em constante movimento\, o percurso transforma-se num cen
  ário de encanto e fantasia. Um convite a miúdos e graúdos para acompan
- har a parada e partilhar a alegria e o espírito…\n\nhttps://danieltsan
- tos.github.io/agenda-familias-porto/e/0812-natal-em-movimento/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/0812-natal-em-
- movimento/
+ har a parada e partilhar a alegria e o espírito…\n\nhttps://agendadasf
+ amilias.github.io/e/0812-natal-em-movimento/
+URL:https://agendadasfamilias.github.io/e/0812-natal-em-movimento/
 END:VEVENT
 END:VCALENDAR

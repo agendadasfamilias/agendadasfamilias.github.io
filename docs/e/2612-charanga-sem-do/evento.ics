@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2612-charanga-sem-do@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Charanga Sem Dó
@@ -15,9 +15,8 @@ DESCRIPTION:Com origem na Zona Oeste\, no final de 2022\, a Charanga sem D
   da Charanga dos Soldadinhos! Com muita energia\, melodias natalícias e 
  uma boa dose de irreverência\, estes soldadinhos prometem marchar ao rit
  mo da diversão\, conquistar sorrisos e espalhar o verdadeiro espírito d
- e Natal por onde passam.\n\nhttps://danieltsantos.github.io/agenda-famili
- as-porto/e/2612-charanga-sem-do/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/2612-charanga-
- sem-do/
+ e Natal por onde passam.\n\nhttps://agendadasfamilias.github.io/e/2612-ch
+ aranga-sem-do/
+URL:https://agendadasfamilias.github.io/e/2612-charanga-sem-do/
 END:VEVENT
 END:VCALENDAR

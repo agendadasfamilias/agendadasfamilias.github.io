@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:praca-da-fantasia@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270111
 SUMMARY:Praça da Fantasia
@@ -16,9 +16,8 @@ DESCRIPTION:Este icónico espaço no coração da cidade ganha nova vida c
  omboio de Natal e cadeirinhas voadoras entre muitos outros. Aqui também 
  estão disponíveis vários espaços de comércio e gastronomia: dezenas 
  de bancas e quiosques com artesanato\, moda\, produtos regionais\, doçar
- ia de Natal\, licores\, farturas e churros. A admissão…\n\nhttps://dan
- ieltsantos.github.io/agenda-familias-porto/e/praca-da-fantasia/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/praca-da-fanta
- sia/
+ ia de Natal\, licores\, farturas e churros. A admissão…\n\nhttps://age
+ ndadasfamilias.github.io/e/praca-da-fantasia/
+URL:https://agendadasfamilias.github.io/e/praca-da-fantasia/
 END:VEVENT
 END:VCALENDAR

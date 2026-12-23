@@ -2,7 +2,7 @@
 
 Agenda de eventos para crianças e famílias no Porto, com filtros por idade, preço, interior/exterior e tipo de atividade.
 
-**Abrir a agenda:** https://danieltsantos.github.io/agenda-familias-porto/
+**Abrir a agenda:** https://agendadasfamilias.github.io/
 
 Projeto pessoal, sem fins comerciais e sem ligação à Câmara Municipal do Porto. Os eventos, descrições e imagens pertencem à [Agenda Porto](https://www.agenda-porto.pt/seccao/familias/) e aos organizadores; cada evento tem ligação para a página original.
 

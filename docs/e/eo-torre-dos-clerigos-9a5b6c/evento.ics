@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:eo-torre-dos-clerigos-9a5b6c@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Torre dos Clérigos
 LOCATION:Torre dos Clérigos
 DESCRIPTION:Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: dat
- as\, horários e preços na página do artigo.\n\nhttps://danieltsantos.g
- ithub.io/agenda-familias-porto/e/eo-torre-dos-clerigos-9a5b6c/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/eo-torre-dos-c
- lerigos-9a5b6c/
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-torre-dos-clerigos-9a5b6c/
+URL:https://agendadasfamilias.github.io/e/eo-torre-dos-clerigos-9a5b6c/
 END:VEVENT
 END:VCALENDAR

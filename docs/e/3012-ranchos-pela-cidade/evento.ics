@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:3012-ranchos-pela-cidade@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261230T183000
 DTEND;TZID=Europe/Lisbon:20261230T200000
 SUMMARY:Ranchos pela Cidade
 LOCATION:Praça de Mouzinho de Albuquerque
 DESCRIPTION:No dia 30 de dezembro\, o Rancho Orfeão do Porto junta-se à 
- programação de Natal da cidade do Porto.\n\nhttps://danieltsantos.githu
- b.io/agenda-familias-porto/e/3012-ranchos-pela-cidade/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/3012-ranchos-p
- ela-cidade/
+ programação de Natal da cidade do Porto.\n\nhttps://agendadasfamilias.g
+ ithub.io/e/3012-ranchos-pela-cidade/
+URL:https://agendadasfamilias.github.io/e/3012-ranchos-pela-cidade/
 END:VEVENT
 END:VCALENDAR

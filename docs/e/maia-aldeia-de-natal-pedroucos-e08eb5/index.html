@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aldeia de Natal - Pedrouços · Agenda das famílias</title>
 <meta name="description" content="De 5 de dezembro a 10 de janeiro · Junta de Freguesia de Pedrouços. A Junta de Freguesia de Pedrouços convida toda a população, famílias e amigos a visitar a Aldeia de Natal, um lugar…">
-<link rel="canonical" href="https://danieltsantos.github.io/agenda-familias-porto/e/maia-aldeia-de-natal-pedroucos-e08eb5/">
+<link rel="canonical" href="https://agendadasfamilias.github.io/e/maia-aldeia-de-natal-pedroucos-e08eb5/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agenda das famílias">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:title" content="Aldeia de Natal - Pedrouços">
 <meta property="og:description" content="De 5 de dezembro a 10 de janeiro · Junta de Freguesia de Pedrouços. A Junta de Freguesia de Pedrouços convida toda a população, famílias e amigos a visitar a Aldeia de Natal, um lugar…">
-<meta property="og:url" content="https://danieltsantos.github.io/agenda-familias-porto/e/maia-aldeia-de-natal-pedroucos-e08eb5/">
+<meta property="og:url" content="https://agendadasfamilias.github.io/e/maia-aldeia-de-natal-pedroucos-e08eb5/">
 <!--if IMG--><meta property="og:image" content="https://www.visitmaia.pt/assets/images/events/1796825319678_image1.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630"><!--/if-->
@@ -138,8 +138,8 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
 </dl>
 
 <div class="actions">
-<button class="btn primary" type="button" id="share" data-text="Aldeia de Natal - Pedrouços — De 5 de dezembro a 10 de janeiro, Junta de Freguesia de Pedrouços" data-url="https://danieltsantos.github.io/agenda-familias-porto/e/maia-aldeia-de-natal-pedroucos-e08eb5/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg>Partilhar</button>
-<a class="btn wa" href="https://wa.me/?text=Aldeia%20de%20Natal%20-%20Pedrou%C3%A7os%20%E2%80%94%20De%205%20de%20dezembro%20a%2010%20de%20janeiro%2C%20Junta%20de%20Freguesia%20de%20Pedrou%C3%A7os%0Ahttps%3A//danieltsantos.github.io/agenda-familias-porto/e/maia-aldeia-de-natal-pedroucos-e08eb5/" target="_blank" rel="noopener">WhatsApp</a>
+<button class="btn primary" type="button" id="share" data-text="Aldeia de Natal - Pedrouços — De 5 de dezembro a 10 de janeiro, Junta de Freguesia de Pedrouços" data-url="https://agendadasfamilias.github.io/e/maia-aldeia-de-natal-pedroucos-e08eb5/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg>Partilhar</button>
+<a class="btn wa" href="https://wa.me/?text=Aldeia%20de%20Natal%20-%20Pedrou%C3%A7os%20%E2%80%94%20De%205%20de%20dezembro%20a%2010%20de%20janeiro%2C%20Junta%20de%20Freguesia%20de%20Pedrou%C3%A7os%0Ahttps%3A//agendadasfamilias.github.io/e/maia-aldeia-de-natal-pedroucos-e08eb5/" target="_blank" rel="noopener">WhatsApp</a>
 <a class="btn" href="evento.ics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendário</a>
 <button class="btn" type="button" id="save" data-id="maia-aldeia-de-natal-pedroucos-e08eb5" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Guardar</span></button>
 <a class="btn wide src" href="https://www.visitmaia.pt/eventos/aldeia-de-natal-pedroucos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Ver na Visit Maia</a>
@@ -160,6 +160,17 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
 <p><a href="../../sobre/">Sobre a agenda</a></p>
 </div></footer>
 <script>
+// The old address forwards here with the events saved there (?g=id,id): add them to the ones saved on this address.
+{
+  const g = new URL(location).searchParams.get('g');
+  if (g !== null) {
+    try {
+      const ids = g.split(',').filter(x => /^[\w.-]{1,160}$/.test(x)).slice(0, 300);
+      localStorage.setItem('afp-saved', JSON.stringify([...new Set([...JSON.parse(localStorage.getItem('afp-saved') || '[]'), ...ids])]));
+    } catch (e) {}
+    history.replaceState(null, '', location.pathname + location.hash);
+  }
+}
 {
   const pad = n => String(n).padStart(2, '0');
   const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;

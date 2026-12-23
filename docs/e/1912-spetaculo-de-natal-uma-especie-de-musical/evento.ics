@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:1912-spetaculo-de-natal-uma-especie-de-musical@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261219T110000
 DTEND;TZID=Europe/Lisbon:20261219T123000
 SUMMARY:Spetáculo de Natal — Uma espécie de musical
@@ -17,9 +17,9 @@ DESCRIPTION:O natal está à porta\, e os duendes estão em grande alvoro
  !?!?!? O Flash\, a Flish e o Flosh\, têm de descobrir quem o raptou. E o
   Flesh? Bem\, não vamos falar sobre o Flesh! O natal está em perigo. Se
  rá que o raptor é descoberto? E o Pai Natal\, onde está?…\n\nhttps:/
- /danieltsantos.github.io/agenda-familias-porto/e/1912-spetaculo-de-natal-
- uma-especie-de-musical/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/1912-spetaculo
- -de-natal-uma-especie-de-musical/
+ /agendadasfamilias.github.io/e/1912-spetaculo-de-natal-uma-especie-de-mus
+ ical/
+URL:https://agendadasfamilias.github.io/e/1912-spetaculo-de-natal-uma-espe
+ cie-de-musical/
 END:VEVENT
 END:VCALENDAR

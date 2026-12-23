@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:indiejunior-porto-curtas-da-letonia@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Curtas da Letónia
@@ -16,10 +16,9 @@ DESCRIPTION:A edição do IndieJúnior Porto 2027\, convidamos o público
  a\; O Quiosque e O Coro em Tournée). Uma viagem por diferentes universos
   visuais\, técnicas e narrativas\, que revela a criatividade e a riqueza
   da produção cinematográfica letã. O programa estende-se ainda a uma 
- masterclass com a realizadora e animadora Kristīne…\n\nhttps://danielt
- santos.github.io/agenda-familias-porto/e/indiejunior-porto-curtas-da-leto
+ masterclass com a realizadora e animadora Kristīne…\n\nhttps://agendad
+ asfamilias.github.io/e/indiejunior-porto-curtas-da-letonia/
+URL:https://agendadasfamilias.github.io/e/indiejunior-porto-curtas-da-leto
  nia/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/indiejunior-po
- rto-curtas-da-letonia/
 END:VEVENT
 END:VCALENDAR

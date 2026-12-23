@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0812-arvore-menina@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261208T110000
 DTEND;TZID=Europe/Lisbon:20261208T123000
 SUMMARY:Árvore Menina
@@ -17,9 +17,8 @@ DESCRIPTION:A "Árvore Menina"\, com quem vivem tantas flores\, frutos e b
  ções\, a Árvore Menina e o Arbusto Buxo vão ensinar os mais pequenos 
  a cuidar do que mais precioso temos: a vida! A programação de Natal do 
  Porto conta com uma Sala de Regulação Sensorial\, destinada a pessoas n
- eurodivergentes ou mais sensíveis ao ruído. No…\n\nhttps://danieltsan
- tos.github.io/agenda-familias-porto/e/0812-arvore-menina/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/0812-arvore-me
- nina/
+ eurodivergentes ou mais sensíveis ao ruído. No…\n\nhttps://agendadasf
+ amilias.github.io/e/0812-arvore-menina/
+URL:https://agendadasfamilias.github.io/e/0812-arvore-menina/
 END:VEVENT
 END:VCALENDAR

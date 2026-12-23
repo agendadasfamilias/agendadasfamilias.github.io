@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2712-cantar-o-natal-do-barroco-a-broadway@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261227T180000
 DTEND;TZID=Europe/Lisbon:20261227T193000
 SUMMARY:Cantar o Natal do Barroco à Broadway
@@ -16,10 +16,9 @@ DESCRIPTION:Num ambiente marcado pelo espírito natalício\, este programa
  ões do panorama musical mundial. Temas intemporais como I'm Giving Love 
  for Christmas\, I Saw Mommy Kissing Santa Claus e You Raise Me Up\, entre
   outros\, dão vida a um momento de partilha\, emoção e encanto. Um pro
- grama onde a força da voz\, a magia da música e o…\n\nhttps://danielt
- santos.github.io/agenda-familias-porto/e/2712-cantar-o-natal-do-barroco-a
+ grama onde a força da voz\, a magia da música e o…\n\nhttps://agendad
+ asfamilias.github.io/e/2712-cantar-o-natal-do-barroco-a-broadway/
+URL:https://agendadasfamilias.github.io/e/2712-cantar-o-natal-do-barroco-a
  -broadway/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/2712-cantar-o-
- natal-do-barroco-a-broadway/
 END:VEVENT
 END:VCALENDAR

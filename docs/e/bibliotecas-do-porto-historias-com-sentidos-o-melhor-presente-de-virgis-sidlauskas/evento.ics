@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bibliotecas-do-porto-historias-com-sentidos-o-melhor-presente-de-virgi
  s-sidlauskas@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20270116T103000
 DTEND;TZID=Europe/Lisbon:20270116T120000
 SUMMARY:O Melhor Presente\, de Virgis Sidlauskas
@@ -18,10 +18,10 @@ DESCRIPTION:Aos sábados\, há histórias para ouvir com os ouvidos\, desc
  sorial\, através de diferentes estímulos\, objetos\, sons\, texturas\, 
  movimentos e momentos de interação\, criando oportunidades para cada cr
  iança participar e descobrir a história ao seu próprio ritmo. Pensado 
- para todas as crianças\, incluindo crianças…\n\nhttps://danieltsantos
- .github.io/agenda-familias-porto/e/bibliotecas-do-porto-historias-com-sen
- tidos-o-melhor-presente-de-virgis-sidlauskas/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/bibliotecas-do
- -porto-historias-com-sentidos-o-melhor-presente-de-virgis-sidlauskas/
+ para todas as crianças\, incluindo crianças…\n\nhttps://agendadasfami
+ lias.github.io/e/bibliotecas-do-porto-historias-com-sentidos-o-melhor-pre
+ sente-de-virgis-sidlauskas/
+URL:https://agendadasfamilias.github.io/e/bibliotecas-do-porto-historias-c
+ om-sentidos-o-melhor-presente-de-virgis-sidlauskas/
 END:VEVENT
 END:VCALENDAR

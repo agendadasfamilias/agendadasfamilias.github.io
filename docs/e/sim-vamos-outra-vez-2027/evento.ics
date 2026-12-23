@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:sim-vamos-outra-vez-2027@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270711
 SUMMARY:Sim\, Vamos outra vez!
@@ -17,9 +17,7 @@ DESCRIPTION:“Vamos todos imitar um urso a coçar as costas numa árvore?
  lvendo a expressão\, a criatividade\, a escuta e a relação com o grupo
  . A oficina dá continuidade ao trabalho desenvolvido anteriormente\, mas
   está também aberta a novos participantes\, não sendo necessária…\n
- \nhttps://danieltsantos.github.io/agenda-familias-porto/e/sim-vamos-outra
- -vez-2027/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/sim-vamos-outr
- a-vez-2027/
+ \nhttps://agendadasfamilias.github.io/e/sim-vamos-outra-vez-2027/
+URL:https://agendadasfamilias.github.io/e/sim-vamos-outra-vez-2027/
 END:VEVENT
 END:VCALENDAR

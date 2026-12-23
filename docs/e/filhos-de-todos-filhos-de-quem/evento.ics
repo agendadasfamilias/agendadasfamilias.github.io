@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:filhos-de-todos-filhos-de-quem@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270501
 SUMMARY:Filhos de todos… Filhos de quem
@@ -17,9 +17,8 @@ DESCRIPTION:Numa parceria com a Santa Casa da Misericórdia de Lisboa\, o
  ónio documental cuja candidatura ao Registo da Memória do Mundo da UNES
  CO está a ser promovida pela SCML. Patente na Sala 5 do MMIPO\, na Rua d
  as Flores\, a exposição convida à reflexão sobre a proteção da inf
- ância. Há objetos que falam por quem ainda não…\n\nhttps://danieltsa
- ntos.github.io/agenda-familias-porto/e/filhos-de-todos-filhos-de-quem/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/filhos-de-todo
- s-filhos-de-quem/
+ ância. Há objetos que falam por quem ainda não…\n\nhttps://agendadas
+ familias.github.io/e/filhos-de-todos-filhos-de-quem/
+URL:https://agendadasfamilias.github.io/e/filhos-de-todos-filhos-de-quem/
 END:VEVENT
 END:VCALENDAR

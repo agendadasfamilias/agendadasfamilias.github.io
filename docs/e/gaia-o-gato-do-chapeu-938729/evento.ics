@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:gaia-o-gato-do-chapeu-938729@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261223T153000
 DTEND;TZID=Europe/Lisbon:20261223T170000
 SUMMARY:O Gato do Chapéu
@@ -16,10 +16,8 @@ DESCRIPTION:O Gato enfrenta a sua missão mais difícil ao serviço do I.I
   o seu valor… ou perder o seu chapéu mágico! Título original: The Ca
  t in the Hat Realização: Erica Rivinoja\, Alessandro Carloni Com as voz
  es de: Bill Hader\, Xochitl Gomez\, Quinta Brunson EUA Animação\, Comé
- dia\, Fantasia 2026 91 min. M/6 anos Desconto de 50% com…\n\nhttps://da
- nieltsantos.github.io/agenda-familias-porto/e/gaia-o-gato-do-chapeu-93872
- 9/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/gaia-o-gato-do
- -chapeu-938729/
+ dia\, Fantasia 2026 91 min. M/6 anos Desconto de 50% com…\n\nhttps://ag
+ endadasfamilias.github.io/e/gaia-o-gato-do-chapeu-938729/
+URL:https://agendadasfamilias.github.io/e/gaia-o-gato-do-chapeu-938729/
 END:VEVENT
 END:VCALENDAR

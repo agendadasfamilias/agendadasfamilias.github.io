@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos@agenda-famili
  as-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20270123T110000
 DTEND;TZID=Europe/Lisbon:20270123T123000
 SUMMARY:Tecelagem: dos fios fazemos tecidos
@@ -18,10 +18,10 @@ DESCRIPTION:Em família\, os participantes terão a oportunidade de aprend
   tecelagem\, convidando as famílias a explorar o tear e as suas possibil
  idades criativas. Durante a sessão e com recursos a verdadeiros teares d
  e quadros\, aprenderemos os princípios básicos da tecelagem e iremos cr
- iar as nossas próprias composições têxteis com fios…\n\nhttps://dan
- ieltsantos.github.io/agenda-familias-porto/e/oficina-para-familias-tecela
- gem-dos-fios-fazemos-tecidos/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/oficina-para-f
- amilias-tecelagem-dos-fios-fazemos-tecidos/
+ iar as nossas próprias composições têxteis com fios…\n\nhttps://age
+ ndadasfamilias.github.io/e/oficina-para-familias-tecelagem-dos-fios-fazem
+ os-tecidos/
+URL:https://agendadasfamilias.github.io/e/oficina-para-familias-tecelagem-
+ dos-fios-fazemos-tecidos/
 END:VEVENT
 END:VCALENDAR

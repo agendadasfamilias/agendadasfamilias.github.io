@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:db-acrilico-livre-1797164744717@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Acrílico Livre
@@ -16,9 +16,8 @@ DESCRIPTION:Nesta oficina vais experimentar a pintura acrílica de forma l
  ura de cores ao seu ritmo\, sem pressão por resultado. O foco está na e
  xperimentação e na construção de uma imagem pessoal. A sessão decorr
  e ao longo de cerca de três horas e é aberta a pessoas de todos os nív
- eis de experiência.\n\nhttps://danieltsantos.github.io/agenda-familias-p
- orto/e/db-acrilico-livre-1797164744717/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/db-acrilico-li
- vre-1797164744717/
+ eis de experiência.\n\nhttps://agendadasfamilias.github.io/e/db-acrilico
+ -livre-1797164744717/
+URL:https://agendadasfamilias.github.io/e/db-acrilico-livre-1797164744717/
 END:VEVENT
 END:VCALENDAR

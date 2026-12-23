@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2012-oficina-de-familias-or-chocolate-quente@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261220T110000
 DTEND;TZID=Europe/Lisbon:20261220T123000
 SUMMARY:Chocolate Quente
@@ -11,10 +11,9 @@ LOCATION:Parque de Serralves\, Rua Bartolomeu Velho\, 14
 DESCRIPTION:No Parque\, plantas\, histórias e tradições despertam aroma
  s e sabores\, criando memórias intemporais.Esta oficina de Natal convida
   à descoberta de ingredientes naturais\, à exploração de aromas e à 
- partilha de experiências inspiradas na magia da época.\n\nhttps://danie
- ltsantos.github.io/agenda-familias-porto/e/2012-oficina-de-familias-or-ch
- ocolate-quente/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/2012-oficina-d
- e-familias-or-chocolate-quente/
+ partilha de experiências inspiradas na magia da época.\n\nhttps://agend
+ adasfamilias.github.io/e/2012-oficina-de-familias-or-chocolate-quente/
+URL:https://agendadasfamilias.github.io/e/2012-oficina-de-familias-or-choc
+ olate-quente/
 END:VEVENT
 END:VCALENDAR

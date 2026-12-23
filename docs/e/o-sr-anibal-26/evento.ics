@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:o-sr-anibal-26@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261221
 SUMMARY:O Sr. Aníbal
@@ -16,9 +16,8 @@ DESCRIPTION:O senhor Aníbal é um senhor idoso que vive sozinho numa casa
  rá que os objetos de uma casa podem ganhar vida apenas para fazer compan
  hia a este velhinho? As Marionetas do Porto propõem um espetáculo que r
  eflete sobre a velhice e associada a ela alguma solidão. Ao acompanhar e
- ste personagem fazemos uma viagem sobre…\n\nhttps://danieltsantos.githu
- b.io/agenda-familias-porto/e/o-sr-anibal-26/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/o-sr-anibal-26
- /
+ ste personagem fazemos uma viagem sobre…\n\nhttps://agendadasfamilias.g
+ ithub.io/e/o-sr-anibal-26/
+URL:https://agendadasfamilias.github.io/e/o-sr-anibal-26/
 END:VEVENT
 END:VCALENDAR

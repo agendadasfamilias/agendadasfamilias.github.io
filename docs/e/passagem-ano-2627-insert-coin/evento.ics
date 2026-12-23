@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:passagem-ano-2627-insert-coin@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Insert Coin
@@ -16,9 +16,8 @@ DESCRIPTION:A Avenida dos Aliados volta a ser o ponto de encontro de milha
   20 horas e as 4 horas da manhã. O cartaz reúne diferentes sonoridades 
  e tem como ponto alto a passagem para o novo ano\, assinalada com um espe
  táculo de fogo de artifício e multimédia. Às 02h30\, a música fica a
-  cargo dos Insert Coin \, projeto formado por…\n\nhttps://danieltsantos
- .github.io/agenda-familias-porto/e/passagem-ano-2627-insert-coin/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/passagem-ano-2
- 627-insert-coin/
+  cargo dos Insert Coin \, projeto formado por…\n\nhttps://agendadasfami
+ lias.github.io/e/passagem-ano-2627-insert-coin/
+URL:https://agendadasfamilias.github.io/e/passagem-ano-2627-insert-coin/
 END:VEVENT
 END:VCALENDAR

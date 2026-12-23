@@ -133,5 +133,18 @@ for (const a of [document.getElementById('back'), ts.querySelector('.go')]) a.ad
   show();
 })();
 </script>
+<script>
+// The old address forwards here with the events saved there (?g=id,id): add them to the ones saved on this address.
+{
+  const g = new URL(location).searchParams.get('g');
+  if (g !== null) {
+    try {
+      const ids = g.split(',').filter(x => /^[\w.-]{1,160}$/.test(x)).slice(0, 300);
+      localStorage.setItem('afp-saved', JSON.stringify([...new Set([...JSON.parse(localStorage.getItem('afp-saved') || '[]'), ...ids])]));
+    } catch (e) {}
+    history.replaceState(null, '', location.pathname + location.hash);
+  }
+}
+</script>
 </body>
 </html>

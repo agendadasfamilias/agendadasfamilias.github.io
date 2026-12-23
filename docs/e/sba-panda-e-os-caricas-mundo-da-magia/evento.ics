@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:sba-panda-e-os-caricas-mundo-da-magia@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
 SUMMARY:Panda e os Caricas – Mundo da Magia
@@ -17,9 +17,9 @@ DESCRIPTION:O Panda e os Caricas chegam à Escola de Magia para se tornare
  nação! E imaginação é o que não vai faltar\, com truques mirabolant
  es e efeitos especiais. Da Biblioteca Mágica\, à Sala dos Espelhos ou a
  o Labirinto Mágico\, espera por ti a maior aventura deste ano com o Pand
- a e os Caricas na Escola de Magia!\n\nhttps://danieltsantos.github.io/age
- nda-familias-porto/e/sba-panda-e-os-caricas-mundo-da-magia/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/sba-panda-e-os
- -caricas-mundo-da-magia/
+ a e os Caricas na Escola de Magia!\n\nhttps://agendadasfamilias.github.io
+ /e/sba-panda-e-os-caricas-mundo-da-magia/
+URL:https://agendadasfamilias.github.io/e/sba-panda-e-os-caricas-mundo-da-
+ magia/
 END:VEVENT
 END:VCALENDAR

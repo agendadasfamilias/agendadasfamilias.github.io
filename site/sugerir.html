@@ -121,7 +121,7 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 // SEND_TO is the anonymous address FormSubmit gives after activation, so no email address appears in this public code.
 // While it is empty, the form opens a GitHub issue already filled in, without the contact fields (issues are public).
 const SEND_TO = '4849036598e5091134a411556956ec94';
-const ISSUE = 'https://github.com/danieltsantos/agenda-familias-porto/issues/new?template=sugerir-evento.yml';
+const ISSUE = 'https://github.com/agendadasfamilias/agendadasfamilias.github.io/issues/new?template=sugerir-evento.yml';
 const PRIVATE = ['nome', 'contacto', '_honey'];
 const form = document.getElementById('form');
 form.addEventListener('submit', async ev => {
@@ -191,6 +191,19 @@ for (const a of [document.getElementById('back'), ts.querySelector('.go')]) a.ad
   });
   show();
 })();
+</script>
+<script>
+// The old address forwards here with the events saved there (?g=id,id): add them to the ones saved on this address.
+{
+  const g = new URL(location).searchParams.get('g');
+  if (g !== null) {
+    try {
+      const ids = g.split(',').filter(x => /^[\w.-]{1,160}$/.test(x)).slice(0, 300);
+      localStorage.setItem('afp-saved', JSON.stringify([...new Set([...JSON.parse(localStorage.getItem('afp-saved') || '[]'), ...ids])]));
+    } catch (e) {}
+    history.replaceState(null, '', location.pathname + location.hash);
+  }
+}
 </script>
 </body>
 </html>

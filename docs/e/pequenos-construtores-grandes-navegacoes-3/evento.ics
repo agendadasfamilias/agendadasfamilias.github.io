@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:pequenos-construtores-grandes-navegacoes-3@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20270123T110000
 DTEND;TZID=Europe/Lisbon:20270123T123000
 SUMMARY:Pequenos Construtores\, Grandes Navegações #3
@@ -16,10 +16,9 @@ DESCRIPTION:Nesta oficina\, pais e crianças são convidados a pôr mãos
  egações\, os participantes irão imaginar\, experimentar e construir ba
  rcos capazes de partir à descoberta de novos horizontes. Uma atividade d
  e criação e descoberta que aproxima as famílias através do brincar\, 
- da experimentação e da construção. Gonçalo Fonseca…\n\nhttps://dan
- ieltsantos.github.io/agenda-familias-porto/e/pequenos-construtores-grande
- s-navegacoes-3/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/pequenos-const
- rutores-grandes-navegacoes-3/
+ da experimentação e da construção. Gonçalo Fonseca…\n\nhttps://age
+ ndadasfamilias.github.io/e/pequenos-construtores-grandes-navegacoes-3/
+URL:https://agendadasfamilias.github.io/e/pequenos-construtores-grandes-na
+ vegacoes-3/
 END:VEVENT
 END:VCALENDAR

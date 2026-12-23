@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0612-enfeites-de-natal-em-barro@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Enfeites de Natal em Barro
@@ -16,10 +16,8 @@ DESCRIPTION:Crianças e pais desenham juntos o enfeite que querem criar
  ão de Natal do Porto conta com uma Sala de Regulação Sensorial\, desti
  nada a pessoas neurodivergentes ou mais sensíveis ao ruído. No mesmo lo
  cal haverá um espaço de brincadeira para crianças de diferentes idades
- . O Playground SIRCULOS terá um circuito preparado por…\n\nhttps://dan
- ieltsantos.github.io/agenda-familias-porto/e/0612-enfeites-de-natal-em-ba
- rro/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/0612-enfeites-
- de-natal-em-barro/
+ . O Playground SIRCULOS terá um circuito preparado por…\n\nhttps://age
+ ndadasfamilias.github.io/e/0612-enfeites-de-natal-em-barro/
+URL:https://agendadasfamilias.github.io/e/0612-enfeites-de-natal-em-barro/
 END:VEVENT
 END:VCALENDAR

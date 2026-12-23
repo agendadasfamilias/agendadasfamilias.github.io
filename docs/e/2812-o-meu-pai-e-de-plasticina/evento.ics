@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2812-o-meu-pai-e-de-plasticina@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261228T150000
 DTEND;TZID=Europe/Lisbon:20261228T163000
 SUMMARY:O meu Pai é de Plasticina
@@ -16,9 +16,8 @@ DESCRIPTION:Inspirado pelo livro My father is made of rubber \, este espet
  , terminando com o convite para cantar e dançar um baile muito especial.
   Um espetáculo participativo de música | dança | palavra para nos mant
  er a todos em forma\, experimentando com o corpo tantas formas como as qu
- e podemos fazer\, também\, com um pouco de…\n\nhttps://danieltsantos.g
- ithub.io/agenda-familias-porto/e/2812-o-meu-pai-e-de-plasticina/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/2812-o-meu-pai
- -e-de-plasticina/
+ e podemos fazer\, também\, com um pouco de…\n\nhttps://agendadasfamili
+ as.github.io/e/2812-o-meu-pai-e-de-plasticina/
+URL:https://agendadasfamilias.github.io/e/2812-o-meu-pai-e-de-plasticina/
 END:VEVENT
 END:VCALENDAR

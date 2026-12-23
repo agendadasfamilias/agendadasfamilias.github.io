@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2212-feliz-natal-lobo-mau@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261222T150000
 DTEND;TZID=Europe/Lisbon:20261222T163000
 SUMMARY:Feliz Natal\, Lobo Mau
@@ -17,9 +17,8 @@ DESCRIPTION:A história do Lobo Mau que foi procurar o Capuchinho Vermelho
  sensíveis ao ruído. No mesmo local haverá um espaço de brincadeira pa
  ra crianças de diferentes idades. O Playground SIRCULOS terá um circuit
  o preparado por uma equipa de terapeutas que trabalham o desenvolvimento 
- motor e sensorial. Todas as crianças poderão…\n\nhttps://danieltsanto
- s.github.io/agenda-familias-porto/e/2212-feliz-natal-lobo-mau/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/2212-feliz-nat
- al-lobo-mau/
+ motor e sensorial. Todas as crianças poderão…\n\nhttps://agendadasfam
+ ilias.github.io/e/2212-feliz-natal-lobo-mau/
+URL:https://agendadasfamilias.github.io/e/2212-feliz-natal-lobo-mau/
 END:VEVENT
 END:VCALENDAR

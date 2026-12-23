@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27@agenda-familias-p
  orto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270129
 SUMMARY:Biblioteca Lúdica — Tab-Lab
@@ -15,9 +15,9 @@ DESCRIPTION:Gostas de descobrir novos jogos e de viver aventuras à volta
  safia ao pensamento critico e estratégico e aumenta o espírito de coope
  ração. Em cada sessão\, damos destaque a um jogo novo da coleção da 
  Biblioteca\, sem deixar de explorar a diversidade de jogos que temos à d
- isposição.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/b
- ibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/bibliotecas-do
- -porto-biblioteca-ludica-tab-lab-jan27/
+ isposição.\n\nhttps://agendadasfamilias.github.io/e/bibliotecas-do-port
+ o-biblioteca-ludica-tab-lab-jan27/
+URL:https://agendadasfamilias.github.io/e/bibliotecas-do-porto-biblioteca-
+ ludica-tab-lab-jan27/
 END:VEVENT
 END:VCALENDAR

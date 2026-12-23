@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:lendas-das-ruas-do-porto@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270104
 SUMMARY:Lendas das Ruas do Porto\, de Nadine de Trevile
@@ -16,9 +16,8 @@ DESCRIPTION:Lendas das Ruas do Porto é uma exposição individual da arti
  onvite a olhar para o Porto com mais atenção e a descobrir os segredos 
  que se escondem nas suas ruas. Formada em Design pela Academia Stroganov\
  , em Moscovo\, Nadine de Trevile dedica-se há mais de dez anos ao desenh
- o de arquitetura. Vive em Portugal desde 2023…\n\nhttps://danieltsantos
- .github.io/agenda-familias-porto/e/lendas-das-ruas-do-porto/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/lendas-das-rua
- s-do-porto/
+ o de arquitetura. Vive em Portugal desde 2023…\n\nhttps://agendadasfami
+ lias.github.io/e/lendas-das-ruas-do-porto/
+URL:https://agendadasfamilias.github.io/e/lendas-das-ruas-do-porto/
 END:VEVENT
 END:VCALENDAR

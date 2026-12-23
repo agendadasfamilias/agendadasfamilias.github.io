@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2812-o-natal-das-criancas-cancoes-para-toda-a-familia@agenda-familias-
  porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261228T183000
 DTEND;TZID=Europe/Lisbon:20261228T200000
 SUMMARY:O Natal das Crianças: Canções Para Toda a Família
@@ -17,10 +17,9 @@ DESCRIPTION:Um concerto de Natal é sempre motivo para sentir as mais bela
   embelezada pela harmonia dopiano e pelas vozes das crianças que são na
  turalmente a expressão do sublime\, ostimbres dos coralistas\, desde os 
  4 aos 77 anos de idade\, criam um colorido no espaçoque evoca a grande h
- armonia que transcende o tempo. Ao longo do…\n\nhttps://danieltsantos.g
- ithub.io/agenda-familias-porto/e/2812-o-natal-das-criancas-cancoes-para-t
- oda-a-familia/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/2812-o-natal-d
- as-criancas-cancoes-para-toda-a-familia/
+ armonia que transcende o tempo. Ao longo do…\n\nhttps://agendadasfamili
+ as.github.io/e/2812-o-natal-das-criancas-cancoes-para-toda-a-familia/
+URL:https://agendadasfamilias.github.io/e/2812-o-natal-das-criancas-cancoe
+ s-para-toda-a-familia/
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:gaia-minimos-e-os-monstros-vp-259dee@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261222T153000
 DTEND;TZID=Europe/Lisbon:20261222T170000
 SUMMARY:Mínimos e os Monstros (VP)
@@ -16,9 +16,9 @@ DESCRIPTION:Esta é a história turbulenta\, ridícula e totalmente verdad
   Coffin Vozes: Pierre Coffin\, Trey Parker\, Allison Janney Estados Unido
  s da América\, Japão Fantasia\, Comédia\, Animação\, Aventura 2026 9
  0 min. M/6 anos Desconto de 50% com Cartão Municipal ViverGaia e Cartão
-  GaiaAmiga. Gratuito para maiores de 65 anos e…\n\nhttps://danieltsanto
- s.github.io/agenda-familias-porto/e/gaia-minimos-e-os-monstros-vp-259dee/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/gaia-minimos-e
- -os-monstros-vp-259dee/
+  GaiaAmiga. Gratuito para maiores de 65 anos e…\n\nhttps://agendadasfam
+ ilias.github.io/e/gaia-minimos-e-os-monstros-vp-259dee/
+URL:https://agendadasfamilias.github.io/e/gaia-minimos-e-os-monstros-vp-25
+ 9dee/
 END:VEVENT
 END:VCALENDAR

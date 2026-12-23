@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0901-visita-guiada-ao-treetop-walk@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20270109T150000
 DTEND;TZID=Europe/Lisbon:20270109T163000
 SUMMARY:Treetop Walk
@@ -12,9 +12,9 @@ DESCRIPTION:Percurso elevado ao nível da copa das árvores que proporcion
  a uma experiência única de proximidade com o património natural\, arqu
  itetónico e paisagístico do Parque. Este projeto foi concebido pelo Arq
  uiteto Carlos Castanheira\, em colaboração com o Arquiteto Álvaro Siza
-  Vieira.\n\nhttps://danieltsantos.github.io/agenda-familias-porto/e/0901-
- visita-guiada-ao-treetop-walk/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/0901-visita-gu
- iada-ao-treetop-walk/
+  Vieira.\n\nhttps://agendadasfamilias.github.io/e/0901-visita-guiada-ao-t
+ reetop-walk/
+URL:https://agendadasfamilias.github.io/e/0901-visita-guiada-ao-treetop-wa
+ lk/
 END:VEVENT
 END:VCALENDAR

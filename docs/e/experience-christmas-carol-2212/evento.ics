@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:experience-christmas-carol-2212@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;TZID=Europe/Lisbon:20261222T210000
 DTEND;TZID=Europe/Lisbon:20261222T223000
 SUMMARY:Experience Christmas Carol: A Magia do Natal na Trindade
@@ -16,9 +16,8 @@ DESCRIPTION:Celebre a magia do Natal nesta experiência única que\, por m
  ão do Porto. Para tornar o momento ainda mais especial\, desfrute de apo
  ntamentos musicais ao vivo\, com alguns dos cânticos natalícios mais ic
  ónicos\, interpretados pela soprano Daniela Rego e pelo organista Samuel
-  Dias\, num ambiente que celebra o verdadeiro…\n\nhttps://danieltsantos
- .github.io/agenda-familias-porto/e/experience-christmas-carol-2212/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/experience-chr
- istmas-carol-2212/
+  Dias\, num ambiente que celebra o verdadeiro…\n\nhttps://agendadasfami
+ lias.github.io/e/experience-christmas-carol-2212/
+URL:https://agendadasfamilias.github.io/e/experience-christmas-carol-2212/
 END:VEVENT
 END:VCALENDAR

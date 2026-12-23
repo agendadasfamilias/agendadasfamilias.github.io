@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:teca-pascoa-no-teatro@agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270403
 SUMMARY:Páscoa no Teatro
@@ -17,8 +17,7 @@ DESCRIPTION:Se a vinda do rei Carlos Alberto deu nome a uma praça e a um
  ctadores. Na praça\, que é o mundo de fora\, cada criança buscará a i
  nspiração. No teatro\, que é o mundo de dentro\, ela encontrará a sua
   graça\, guiada pela imaginação. Destinatários: dos 10…\n\nhttps://
- danieltsantos.github.io/agenda-familias-porto/e/teca-pascoa-no-teatro/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/teca-pascoa-no
- -teatro/
+ agendadasfamilias.github.io/e/teca-pascoa-no-teatro/
+URL:https://agendadasfamilias.github.io/e/teca-pascoa-no-teatro/
 END:VEVENT
 END:VCALENDAR

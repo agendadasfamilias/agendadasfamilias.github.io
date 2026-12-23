@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:m-tessituras-dobras-desvios-ana-hatherly-entre-a-tradicao-e-a--f1f640@
  agenda-familias-porto
-DTSTAMP:20261223T115155Z
+DTSTAMP:20261223T121030Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270208
 SUMMARY:Tessituras\, dobras\, desvios: Ana Hatherly entre a tradição e a
@@ -15,9 +15,9 @@ DESCRIPTION:É uma exposição para o público em geral\, não é específ
  ra central da poesia experimental portuguesa\, que cruzam escrita\, desen
  ho\, performance e cinema. Curadoria de Óscar Faria. Horário: terça a 
  sexta\, 10h–13h e 15h–18h\; fim de semana e feriados\, 15h–18h.\n\n
- https://danieltsantos.github.io/agenda-familias-porto/e/m-tessituras-dobr
- as-desvios-ana-hatherly-entre-a-tradicao-e-a--f1f640/
-URL:https://danieltsantos.github.io/agenda-familias-porto/e/m-tessituras-d
- obras-desvios-ana-hatherly-entre-a-tradicao-e-a--f1f640/
+ https://agendadasfamilias.github.io/e/m-tessituras-dobras-desvios-ana-hat
+ herly-entre-a-tradicao-e-a--f1f640/
+URL:https://agendadasfamilias.github.io/e/m-tessituras-dobras-desvios-ana-
+ hatherly-entre-a-tradicao-e-a--f1f640/
 END:VEVENT
 END:VCALENDAR
