@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-o-impossivel-ao-vivo-a0175f@agenda-familias-porto
+DTSTAMP:20261223T174133Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270118
+SUMMARY:O impossível ao vivo
+LOCATION:Coliseu do Porto AGEAS
+DESCRIPTION:Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-o-impossivel-ao-vivo-a0175f/
+URL:https://agendadasfamilias.github.io/e/eo-o-impossivel-ao-vivo-a0175f/
+END:VEVENT
+END:VCALENDAR

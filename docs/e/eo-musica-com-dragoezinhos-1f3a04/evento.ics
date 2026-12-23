@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-musica-com-dragoezinhos-1f3a04@agenda-familias-porto
+DTSTAMP:20261223T174133Z
+DTSTART;TZID=Europe/Lisbon:20270207T110000
+DTEND;TZID=Europe/Lisbon:20270207T123000
+SUMMARY:Música com Dragõezinhos
+LOCATION:Museu Futebol Clube do Porto
+DESCRIPTION:Idade: dos 0 aos 4 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://agenda
+ dasfamilias.github.io/e/eo-musica-com-dragoezinhos-1f3a04/
+URL:https://agendadasfamilias.github.io/e/eo-musica-com-dragoezinhos-1f3a0
+ 4/
+END:VEVENT
+END:VCALENDAR

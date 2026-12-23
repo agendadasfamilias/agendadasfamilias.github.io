@@ -1446,7 +1446,7 @@
 "p": null,
 "pl": "Preço não indicado",
 "ps": "estimado",
-"sp": "Exterior",
+"sp": "Interior",
 "sps": "estimado",
 "k": [
 "Outro"
@@ -4259,6 +4259,41 @@
 "f": "2026-12-23"
 },
 {
+"t": "Rapunzel - o Musical no Gelo",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
+"m": "",
+"s": "2026-12-23T12:00:00Z",
+"e": "2027-01-10T12:00:00Z",
+"h": "",
+"v": "MAR Shopping Matosinhos",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 16.05,
+"pl": "16,05€ a 63,13€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-rapunzel-o-musical-no-gelo-c29566",
+"src": "revista Estrelas & Ouriços",
+"cc": "Matosinhos",
+"f": "2026-12-23"
+},
+{
 "t": "Iron Mojo - Música Para Todas as idades",
 "st": "Academia de Guitarra do Porto",
 "u": "https://www.agenda-porto.pt/evento/2312-iron-mojo/",
@@ -5348,7 +5383,7 @@
 ],
 "ags": "indicado",
 "agl": "3+ anos",
-"p": 0.0,
+"p": 0,
 "pl": "0€",
 "ps": "indicado",
 "sp": "Interior",
@@ -7632,6 +7667,41 @@
 "f": "2026-12-21"
 },
 {
+"t": "O impossível ao vivo",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
+"m": "",
+"s": "2027-01-13T12:00:00Z",
+"e": "2027-01-17T12:00:00Z",
+"h": "",
+"v": "Coliseu do Porto AGEAS",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 23.0,
+"pl": "23€ a 138€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-o-impossivel-ao-vivo-a0175f",
+"src": "revista Estrelas & Ouriços",
+"cc": "Porto",
+"f": "2026-12-23"
+},
+{
 "t": "Desenhar Depois de Crescer",
 "st": "Voltar a desenhar sem pressão",
 "u": "https://www.agenda-porto.pt/evento/db-desenhar-depois-de-crescer-1797164890488/",
@@ -8218,6 +8288,41 @@
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"
+},
+{
+"t": "As Aventuras do Lobo Faminto",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
+"m": "",
+"s": "2027-01-17T12:00:00Z",
+"e": "2027-01-17T12:00:00Z",
+"h": "",
+"v": "Teatro Sá da Bandeira",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 9.0,
+"pl": "9€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-as-aventuras-do-lobo-faminto-f8a1c5",
+"src": "revista Estrelas & Ouriços",
+"cc": "Porto",
+"f": "2026-12-23"
 },
 {
 "t": "Quero um Piano",
@@ -9514,6 +9619,40 @@
 "id": "eo-arte-por-receita-efc375",
 "src": "revista Estrelas & Ouriços",
 "cc": "Lisboa",
+"f": "2026-12-23"
+},
+{
+"t": "Música com Dragõezinhos",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
+"m": "",
+"s": "2027-02-07T12:00:00Z",
+"e": "2027-02-07T12:00:00Z",
+"h": "11:00",
+"v": "Museu Futebol Clube do Porto",
+"a": "",
+"ag": [
+"0-3",
+"3-6"
+],
+"ags": "indicado",
+"agl": "0–4 anos",
+"p": 13.0,
+"pl": "13€ a 15€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: dos 0 aos 4 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-musica-com-dragoezinhos-1f3a04",
+"src": "revista Estrelas & Ouriços",
+"cc": "Porto",
 "f": "2026-12-23"
 },
 {

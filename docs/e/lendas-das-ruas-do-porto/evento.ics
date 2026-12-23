@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:lendas-das-ruas-do-porto@agenda-familias-porto
-DTSTAMP:20261223T172556Z
+DTSTAMP:20261223T174133Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270104
 SUMMARY:Lendas das Ruas do Porto\, de Nadine de Trevile

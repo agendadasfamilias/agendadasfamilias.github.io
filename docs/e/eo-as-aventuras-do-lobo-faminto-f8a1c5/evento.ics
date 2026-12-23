@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-as-aventuras-do-lobo-faminto-f8a1c5@agenda-familias-porto
+DTSTAMP:20261223T174133Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:As Aventuras do Lobo Faminto
+LOCATION:Teatro Sá da Bandeira
+DESCRIPTION:Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-as-aventuras-do-lobo-faminto-f8a1c5/
+URL:https://agendadasfamilias.github.io/e/eo-as-aventuras-do-lobo-faminto-
+ f8a1c5/
+END:VEVENT
+END:VCALENDAR
