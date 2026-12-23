@@ -117,13 +117,14 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 </main></div>
 <footer><div class="strip"></div><div class="wrap"><p>Projeto pessoal de um pai, sem publicidade. <a href="../sobre/">Sobre a agenda</a></p></div></footer>
 <script>
-// Where suggestions go: FormSubmit (formsubmit.co) emails them to the agenda's owner; nobody needs an account.
+// Where suggestions go: Web3Forms emails them to the agenda's owner; nobody needs an account.
+// FormSubmit (formsubmit.co) is the spare, used only if WEB3_KEY is empty.
 // SEND_TO is the anonymous address FormSubmit gives after activation, so no email address appears in this public code.
-// While it is empty, the form opens a GitHub issue already filled in, without the contact fields (issues are public).
+// While both are empty, the form opens a GitHub issue already filled in, without the contact fields (issues are public).
 const SEND_TO = '4849036598e5091134a411556956ec94';
 // Web3Forms access key (web3forms.com). It is meant to be public: it can only send mail to its owner.
-// When filled in, it is used instead of FormSubmit, which was failing in December 2026.
-const WEB3_KEY = '';
+// It replaced FormSubmit, which was failing in December 2026.
+const WEB3_KEY = '22df636f-1524-4170-bf38-a2c65aa367d9';
 const ISSUE = 'https://github.com/agendadasfamilias/agendadasfamilias.github.io/issues/new?template=sugerir-evento.yml';
 const PRIVATE = ['nome', 'contacto', '_honey'];
 const form = document.getElementById('form');

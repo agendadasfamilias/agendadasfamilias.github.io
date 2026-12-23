@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2212-academia-de-musica-do-porto@agenda-familias-porto
-DTSTAMP:20261223T124813Z
+DTSTAMP:20261223T124833Z
 DTSTART;TZID=Europe/Lisbon:20261222T183000
 DTEND;TZID=Europe/Lisbon:20261222T200000
 SUMMARY:Academia de Música do Porto
