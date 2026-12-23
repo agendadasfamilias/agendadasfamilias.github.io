@@ -905,22 +905,24 @@ document.getElementById('sheet-form').addEventListener('submit', ev => { ev.prev
 // ---------- where: regions, with their towns inside ----------
 const whereDlg = document.getElementById('where');
 let here = new Set();                       // the towns ticked
+let inSheet = false;                        // opened from the filters: it stays on top of them and goes back to them
 function drawWhere(first){
-  const text = textMatch(intent.rest), box = document.getElementById('regions');
+  const base = inSheet ? draft : st, text = textMatch(intent.rest), box = document.getElementById('regions');
   if (first) box.innerHTML = Object.entries(REG).map(([k, r]) => `<fieldset class="reg"><legend>${esc(r.n)}</legend>
-    <label class="all"><input type="checkbox" data-r="${k}"><b>${esc(r.n)}</b><small>${total(run({...st, cc: ['r:' + k]}, text))}</small></label>
-    ${r.c.length > 1 ? `<div class="towns">${r.c.map(c => `<label><input type="checkbox" data-c="${esc(c)}"><span>${esc(L(c))}</span><small>${total(run({...st, cc: [c]}, text))}</small></label>`).join('')}</div>` : ''}</fieldset>`).join('');
+    <label class="all"><input type="checkbox" data-r="${k}"><b>${esc(r.n)}</b><small>${total(run({...base, cc: ['r:' + k]}, text))}</small></label>
+    ${r.c.length > 1 ? `<div class="towns">${r.c.map(c => `<label><input type="checkbox" data-c="${esc(c)}"><span>${esc(L(c))}</span><small>${total(run({...base, cc: [c]}, text))}</small></label>`).join('')}</div>` : ''}</fieldset>`).join('');
   for (const i of box.querySelectorAll('[data-c]')) i.checked = here.has(i.dataset.c);
   for (const i of box.querySelectorAll('[data-r]')) { const c = REG[i.dataset.r].c, n = c.filter(x => here.has(x)).length; i.checked = n === c.length; i.indeterminate = n > 0 && n < c.length; }
-  const n = total(run({...st, cc: [...here]}, text));
-  document.getElementById('where-go').textContent = `{~Ver~} ${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}`;
+  const n = total(run({...base, cc: [...here]}, text));
+  document.getElementById('where-go').textContent = inSheet ? '{~Voltar aos filtros~}' : `{~Ver~} ${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}`;
 }
-function openWhere(){
-  here = new Set(st.cc.flatMap(c => c.startsWith('r:') ? REG[c.slice(2)].c : [c]));
+function openWhere(fromSheet){
+  inSheet = fromSheet === true;
+  here = new Set((inSheet ? draft : st).cc.flatMap(c => c.startsWith('r:') ? REG[c.slice(2)].c : [c]));
   drawWhere(true); openDialog(whereDlg);
 }
 document.getElementById('open-where').addEventListener('click', openWhere);
-document.getElementById('sheet-where').addEventListener('click', () => { remember(st, draft); st = draft; sheet.close(); render(); openWhere(); });
+document.getElementById('sheet-where').addEventListener('click', () => openWhere(true));
 whereDlg.addEventListener('change', ev => {
   const i = ev.target;
   for (const c of i.dataset.r ? REG[i.dataset.r].c : [i.dataset.c]) i.checked ? here.add(c) : here.delete(c);
@@ -932,8 +934,10 @@ document.getElementById('where-form').addEventListener('submit', ev => {
   ev.preventDefault();
   // A whole region is kept as a region, so towns that get events later are included; every region = no choice.
   const cc = Object.entries(REG).flatMap(([k, r]) => r.c.every(c => here.has(c)) ? ['r:' + k] : r.c.filter(c => here.has(c)));
-  st = {...st, cc: cc.length === Object.keys(REG).length && cc.every(c => c.startsWith('r:')) ? [] : cc};
-  whereDlg.close(); render(); scrollTo({top: 0});
+  const chosen = cc.length === Object.keys(REG).length && cc.every(c => c.startsWith('r:')) ? [] : cc;
+  whereDlg.close();
+  if (inSheet) { draft.cc = chosen; drawSheet(); return; }
+  st = {...st, cc: chosen}; render(); scrollTo({top: 0});
 });
 
 // ---------- calendar ----------

@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:cs-sementes-de-leitura-hora-do-conto-para-bebes-cb0574@agenda-familias
  -porto
-DTSTAMP:20261223T190642Z
+DTSTAMP:20261223T201008Z
 DTSTART;TZID=Europe/Lisbon:20270109T103000
 DTEND;TZID=Europe/Lisbon:20270109T120000
 SUMMARY:Sementes de Leitura - Hora do Conto para bebés

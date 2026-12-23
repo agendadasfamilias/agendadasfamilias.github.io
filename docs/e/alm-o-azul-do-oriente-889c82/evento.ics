@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:alm-o-azul-do-oriente-889c82@agenda-familias-porto
-DTSTAMP:20261223T190642Z
+DTSTAMP:20261223T201009Z
 DTSTART;TZID=Europe/Lisbon:20270130T150000
 DTEND;TZID=Europe/Lisbon:20270130T163000
 SUMMARY:O azul do Oriente

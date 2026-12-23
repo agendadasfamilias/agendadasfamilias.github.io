@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:lx-pintar-e-facil-faca-voce-mesmo-b1a877@agenda-familias-porto
-DTSTAMP:20261223T190641Z
+DTSTAMP:20261223T201008Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20270209
 SUMMARY:Pintar é Fácil. Faça Você Mesmo!
