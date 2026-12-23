@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tci-umi-e9981b@agenda-familias-porto
-DTSTAMP:20261223T203222Z
+DTSTAMP:20261223T204851Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:UMI – Música para uma plateia de palmo e meio

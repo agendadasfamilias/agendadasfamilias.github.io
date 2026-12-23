@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:mon-clube-de-leitura-em-familia-acao-pedagogica-5bffd0@agenda-familias
  -porto
-DTSTAMP:20261223T203222Z
+DTSTAMP:20261223T204851Z
 DTSTART;TZID=Europe/Lisbon:20270124T103000
 DTEND;TZID=Europe/Lisbon:20270124T120000
 SUMMARY:Clube de Leitura em Família [ação pedagógica]

@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:alm-oficina-de-registos-experimentais-paisagens-urbanas-e-rurais-13053
  5@agenda-familias-porto
-DTSTAMP:20261223T203222Z
+DTSTAMP:20261223T204851Z
 DTSTART;TZID=Europe/Lisbon:20270123T150000
 DTEND;TZID=Europe/Lisbon:20270123T163000
 SUMMARY:Oficina de registos experimentais: Paisagens urbanas e rurais

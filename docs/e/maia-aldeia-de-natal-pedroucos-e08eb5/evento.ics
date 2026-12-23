@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:maia-aldeia-de-natal-pedroucos-e08eb5@agenda-familias-porto
-DTSTAMP:20261223T203221Z
+DTSTAMP:20261223T204850Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270111
 SUMMARY:Aldeia de Natal - Pedrouços
