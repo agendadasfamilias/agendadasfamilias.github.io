@@ -71,7 +71,8 @@ if (todo.length) {
     async loadModelRegistery(){ return [{from: 'pt', to: 'en', files: {}}]; }
     async loadTranslationModel(){ return {model, shortlist, vocabs: [vocab], qualityModel: null, config: {}}; }
   }
-  const opt = {workers: 2, batchSize: 8, pivotLanguage: null}, tr = new BatchTranslator(opt, new Local(opt));
+  // Two workers only for long lists: in a short one, the second is ready when the queue is already empty and the package breaks.
+  const opt = {workers: todo.length > 16 ? 2 : 1, batchSize: 8, pivotLanguage: null}, tr = new BatchTranslator(opt, new Local(opt));
   const one = async s => {
     s = calm((s || '').trim());
     return s ? fix(s, (await tr.translate({from: 'pt', to: 'en', text: s, html: false})).target.text) : '';
