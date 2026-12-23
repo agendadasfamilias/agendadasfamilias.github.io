@@ -3547,42 +3547,6 @@
 "f": "2026-12-01"
 },
 {
-"t": "Workshop Mini Chefs – Auchan Live Maia - Mini Chefs",
-"st": "",
-"u": "https://www.visitmaia.pt/eventos/workshop-mini-chefs-auchan-live-maia",
-"m": "",
-"s": "2026-12-22T12:00:00Z",
-"e": "2026-12-22T12:00:00Z",
-"h": "09:00",
-"v": "Auchan Live",
-"a": "",
-"ag": [
-"0-3",
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": null,
-"pl": "0 - Sob consulta €",
-"ps": "estimado",
-"sp": "Não indicado",
-"sps": "estimado",
-"k": [
-"Oficina"
-],
-"d": "Uma semana repleta de aprendizagem, criatividade e diversão, onde as crianças exploram o mundo da alimentação de forma prática e interativa, num ambiente seguro.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://www.visitmaia.pt/assets/images/events/1795097113521_image1_cropped.webp",
-"id": "maia-workshop-mini-chefs-auchan-live-maia-mini-chefs-3008ff",
-"src": "Visit Maia",
-"cc": "Maia",
-"f": "2026-12-21"
-},
-{
 "t": "Mínimos e os Monstros (VP)",
 "st": "Um filme de Pierre Coffin",
 "u": "https://www.gaiacultura.pt/minimos-e-os-monstros-vp/",
@@ -3618,13 +3582,13 @@
 },
 {
 "t": "Feliz Natal, Lobo Mau",
-"st": "Arco Íris dos Sonhos",
+"st": "Arco Íris dos Contos",
 "u": "https://www.agenda-porto.pt/evento/2212-feliz-natal-lobo-mau/",
 "m": "",
 "s": "2026-12-22T15:00:00Z",
 "e": "2026-12-22T15:53:30Z",
 "h": "15:00",
-"v": "Largo do Amor de Perdição",
+"v": "Largo Amor de Perdição",
 "a": "Campo dos Mártires da Pátria, 2117",
 "ag": [
 "0-3",
@@ -3758,6 +3722,42 @@
 "id": "experience-christmas-carol-2212",
 "src": "Agenda Porto",
 "cc": "Porto",
+"f": "2026-12-21"
+},
+{
+"t": "Workshop Mini Chefs – Auchan Live Maia - Mini Chefs",
+"st": "",
+"u": "https://www.visitmaia.pt/eventos/workshop-mini-chefs-auchan-live-maia",
+"m": "",
+"s": "2026-12-23T12:00:00Z",
+"e": "2026-12-23T12:00:00Z",
+"h": "09:00",
+"v": "Auchan Live",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "0 - Sob consulta €",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Uma semana repleta de aprendizagem, criatividade e diversão, onde as crianças exploram o mundo da alimentação de forma prática e interativa, num ambiente seguro.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.visitmaia.pt/assets/images/events/1795097113521_image1_cropped.webp",
+"id": "maia-workshop-mini-chefs-auchan-live-maia-mini-chefs-3008ff",
+"src": "Visit Maia",
+"cc": "Maia",
 "f": "2026-12-21"
 },
 {
@@ -3936,6 +3936,42 @@
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"
+},
+{
+"t": "Torre dos Clérigos em modo natalício",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
+"m": "",
+"s": "2026-12-24T12:00:00Z",
+"e": "2026-12-31T12:00:00Z",
+"h": "",
+"v": "Torre dos Clérigos",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "Todas as idades",
+"p": 0.0,
+"pl": "0€ a 10€",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Idade: Todos os públicos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-torre-dos-clerigos-em-modo-natalicio-087f82",
+"src": "revista Estrelas & Ouriços",
+"cc": "Porto",
+"f": "2026-12-23"
 },
 {
 "t": "Torre dos Clérigos",
@@ -4148,42 +4184,6 @@
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"
-},
-{
-"t": "Passagem de Ano 2026/2027 | Vila do Conde",
-"st": "",
-"u": "https://agenda.cm-viladoconde.pt/evento/passagem-de-ano-20262027-or-vila-do-conde/",
-"m": "",
-"s": "2026-12-26T12:00:00Z",
-"e": "2026-12-26T12:00:00Z",
-"h": "22:30",
-"v": "Cais da Alfândega",
-"a": "Cais da Alfândega",
-"ag": [
-"0-3",
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Exterior",
-"sps": "estimado",
-"k": [
-"Feira e festa"
-],
-"d": "Venha dar as boas-vindas a 2027Vila do Conde prepara uma noite especial para celebrar a chegada do novo ano, com música, animação e fogo de artifício!📍 Cais da Alfândega🗓️ 31 de dezembro🕥 A partir das 22h30🎧 DJ’s e live act🎆 Fogo de artifício🎄 Tenda aquecidaA entrada é livre. Traga a família e os amigos...",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/sflunz0ml8bmfk2l/_assets/web_anonovo_agenda.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
-"id": "vc-passagem-de-ano-2026-2027-vila-do-conde-190ef5",
-"src": "Agenda Vila do Conde",
-"cc": "Vila do Conde",
-"f": "2026-12-22"
 },
 {
 "t": "Roda de Oleiro",
@@ -4465,6 +4465,41 @@
 "src": "Gaia Cultura",
 "cc": "Gaia",
 "f": "2026-12-21"
+},
+{
+"t": "O Pai Natal está nesta hora do conto",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
+"m": "",
+"s": "2026-12-27T12:00:00Z",
+"e": "2026-12-27T12:00:00Z",
+"h": "11:00",
+"v": "MAR Shopping Matosinhos",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 0.0,
+"pl": "0€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
+"src": "revista Estrelas & Ouriços",
+"cc": "Matosinhos",
+"f": "2026-12-23"
 },
 {
 "t": "Entre o Sol e a Lua",
@@ -4924,6 +4959,42 @@
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"
+},
+{
+"t": "Passagem de Ano 2026/2027 | Vila do Conde",
+"st": "",
+"u": "https://agenda.cm-viladoconde.pt/evento/passagem-de-ano-20262027-or-vila-do-conde/",
+"m": "",
+"s": "2026-12-31T12:00:00Z",
+"e": "2026-12-31T12:00:00Z",
+"h": "22:30",
+"v": "Cais da Alfândega",
+"a": "Cais da Alfândega",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Exterior",
+"sps": "estimado",
+"k": [
+"Feira e festa"
+],
+"d": "Venha dar as boas-vindas a 2027Vila do Conde prepara uma noite especial para celebrar a chegada do novo ano, com música, animação e fogo de artifício!📍 Cais da Alfândega🗓️ 31 de dezembro🕥 A partir das 22h30🎧 DJ’s e live act🎆 Fogo de artifício🎄 Tenda aquecidaA entrada é livre. Traga a família e os amigos...",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sflunz0ml8bmfk2l/_assets/web_anonovo_agenda.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
+"id": "vc-passagem-de-ano-2026-2027-vila-do-conde-190ef5",
+"src": "Agenda Vila do Conde",
+"cc": "Vila do Conde",
+"f": "2026-12-22"
 },
 {
 "t": "David Fonseca com Cláudia Pascoal",

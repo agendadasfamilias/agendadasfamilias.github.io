@@ -3,12 +3,11 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2212-feliz-natal-lobo-mau@agenda-familias-porto
-DTSTAMP:20261223T123101Z
+DTSTAMP:20261223T124813Z
 DTSTART;TZID=Europe/Lisbon:20261222T150000
 DTEND;TZID=Europe/Lisbon:20261222T163000
 SUMMARY:Feliz Natal\, Lobo Mau
-LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
- 17
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
 DESCRIPTION:A história do Lobo Mau que foi procurar o Capuchinho Vermelho
  \, mas encontrou o Pai Natal. Será que merece um presente? Conceção dr
  amática e interpretação de Inácia Cruz. Sob autorização da Editora 
