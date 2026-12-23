@@ -96,6 +96,17 @@ def wordmark():
     return ''.join(tiles)
 
 
+
+# Tab icon: the first tile of the name. The A is an outline because icons cannot load the site's font.
+ICON_A = 'M13.5 45 19.1 5H30.9L36.5 45H28.8L27.9 36.6H22.1L21.2 45ZM22.8 30H27.2L26.3 21.2L25.7 11.6H24.3L23.7 21.2Z'
+
+
+def icon(rounded=True):
+    rx = ' rx="9"' if rounded else ''
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50"><clipPath id="k"><rect width="50" height="50"{rx}/></clipPath>'
+            f'<g clip-path="url(#k)">{cell("quarter", 0, 0, "yellow", "red")}</g><path d="{ICON_A}" fill="{C["ink"]}"/></svg>\n')
+
+
 if __name__ == '__main__':
     d = os.path.join(os.path.dirname(__file__), '..', 'site', 'shapes')
     os.makedirs(d, exist_ok=True)
@@ -104,3 +115,5 @@ if __name__ == '__main__':
     open(os.path.join(d, 'faixa.svg'), 'w').write(svg(STRIP, 12, 1))
     open(os.path.join(d, '..', 'wordmark.html'), 'w').write(wordmark() + '\n')
     open(os.path.join(d, 'vazio.svg'), 'w').write(svg([('arch', 'cream', 'ink'), ('circle', 'yellow', 'red'), ('quarter', 'pink', 'blue'), ('eye', 'mint', 'ink')], 2, 2))
+    # favicon-32.png and icone-180.png are pictures of these two (square corners for phones, which round them).
+    open(os.path.join(d, 'favicon.svg'), 'w').write(icon())
