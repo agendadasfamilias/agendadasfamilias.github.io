@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-sozinho-em-casa-8f48d2@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20261230T100000
+DTEND;TZID=Europe/Lisbon:20261230T113000
+SUMMARY:Sozinho em casa
+LOCATION:Cinemateca Portuguesa - Museu do Cinema
+DESCRIPTION:Kevin McAllister\, de oito anos\, é inadvertidamente esquecid
+ o em casa quando a família vai de férias para França na passagem de an
+ o. Ao perceber que ficou sozinho\, Kevin aprende a desenrascar-se e... Ho
+ rário: 10h00.\n\nhttps://agendadasfamilias.github.io/e/lx-sozinho-em-cas
+ a-8f48d2/
+URL:https://agendadasfamilias.github.io/e/lx-sozinho-em-casa-8f48d2/
+END:VEVENT
+END:VCALENDAR

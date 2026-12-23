@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-campo-de-ferias-jardim-zoologico-e4e50e@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270101
+SUMMARY:Campo de férias: Jardim Zoológico
+LOCATION:Jardim Zoológico
+DESCRIPTION:Idade: dos 3 aos 16 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://agenda
+ dasfamilias.github.io/e/eo-campo-de-ferias-jardim-zoologico-e4e50e/
+URL:https://agendadasfamilias.github.io/e/eo-campo-de-ferias-jardim-zoolog
+ ico-e4e50e/
+END:VEVENT
+END:VCALENDAR

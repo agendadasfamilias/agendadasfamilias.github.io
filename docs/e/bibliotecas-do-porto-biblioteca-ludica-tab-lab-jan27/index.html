@@ -6,6 +6,8 @@
 <title>Biblioteca Lúdica — Tab-Lab · Agenda das famílias</title>
 <meta name="description" content="De 7 de janeiro a 28 de janeiro · Biblioteca Popular de Pedro Ivo. Gostas de descobrir novos jogos e de viver aventuras à volta de uma mesa? O TAB-LAB é o novo laboratório de descobertas…">
 <link rel="canonical" href="https://agendadasfamilias.github.io/e/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/">
+<link rel="alternate" hreflang="pt" href="https://agendadasfamilias.github.io/e/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/">
+<link rel="alternate" hreflang="en" href="https://agendadasfamilias.github.io/en/e/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agenda das famílias">
 <meta property="og:locale" content="pt_PT">
@@ -107,6 +109,9 @@ h2{font:900 34px/.95 var(--display);text-transform:uppercase;margin:36px 0 12px}
 html.dark .topstrip .theme .bite{display:none}
 @media(min-width:900px){:root{--strip:56px}}
 /* Dark theme */
+/* Language button: the strip's third tile. */
+.topstrip .lang{position:absolute;top:0;left:calc(var(--strip)*2);width:var(--strip);height:var(--strip);display:grid;place-items:center;background:#2f63d8;color:#fffbf4;text-decoration:none;font:900 calc(var(--strip)*.62)/1 var(--display);letter-spacing:.01em}
+.topstrip .lang:focus-visible,.topstrip .theme:focus-visible,.topstrip .go:focus-visible{outline:3px solid #fffbf4;outline-offset:-5px;box-shadow:inset 0 0 0 5px #141414}
 html{color-scheme:light}
 html.dark{color-scheme:dark;--paper:#16130f;--white:#25211b;--ink:#f3ece0;--soft:#b8afa2;--ring:#8fb0ff}
 html.dark .topstrip{background:#0b0a08}
@@ -117,20 +122,20 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
 </style>
 </head>
 <body style="--c:var(--sand)">
-<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" href="../../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
+<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="lang" id="lang" href="../../en/e/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/" hreflang="en" lang="en" aria-label="EN: English version">EN</a><a class="go" href="../../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
 <div class="top"><div class="wrap"><a href="../../" id="back">← Agenda</a></div></div>
 <div class="wrap">
 
 <main>
 <p class="ended" id="ended">Este evento já terminou.</p>
-<div class="head"><img class="ktile" src="../../shapes/outro.svg" alt=""><div><p class="kind">Outro</p><p class="rel" id="rel" data-start="2027-01-07" data-end="2027-01-28"></p></div></div>
+<div class="head"><img class="ktile" src="../../shapes/outro.svg" alt=""><div><p class="kind">Outro</p><p class="rel" id="rel" data-start="2027-01-07" data-end="2027-01-28" data-days=""></p></div></div>
 <h1>Biblioteca Lúdica — Tab-Lab</h1>
-<!--if SUB--><p class="sub">com Jean Soares</p><!--/if-->
+<p class="sub">com Jean Soares</p>
 <div class="badges"><span class="badge free">Grátis</span><span class="badge ">6+ anos</span><span class="badge est">≈ Interior</span></div>
 
 <dl class="facts">
 <div><dt>Quando</dt><dd>De 7 de janeiro a 28 de janeiro</dd></div>
-<div><dt>Onde</dt><dd>Biblioteca Popular de Pedro Ivo · Porto<!--if ADDRESS--><span>Praça do Marquês de Pombal</span><!--/if--><!--if MAPS--><a href="https://www.google.com/maps/search/?api=1&amp;query=Biblioteca%20Popular%20de%20Pedro%20Ivo%2C%20Pra%C3%A7a%20do%20Marqu%C3%AAs%20de%20Pombal%2C%20Porto" target="_blank" rel="noopener">Ver no mapa</a><!--/if--></dd></div>
+<div><dt>Onde</dt><dd><b class="pl">Biblioteca Popular de Pedro Ivo</b> · Porto<span>Praça do Marquês de Pombal</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Biblioteca%20Popular%20de%20Pedro%20Ivo%2C%20Pra%C3%A7a%20do%20Marqu%C3%AAs%20de%20Pombal%2C%20Porto" target="_blank" rel="noopener">Ver no mapa</a></dd></div>
 <div><dt>Preço</dt><dd>Gratuito</dd></div>
 <div><dt>Idade</dt><dd>6+ anos</dd></div>
 </dl>
@@ -138,22 +143,22 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
 <div class="actions">
 <button class="btn primary" type="button" id="share" data-text="Biblioteca Lúdica — Tab-Lab — De 7 de janeiro a 28 de janeiro, Biblioteca Popular de Pedro Ivo" data-url="https://agendadasfamilias.github.io/e/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg>Partilhar</button>
 <a class="btn wa" href="https://wa.me/?text=Biblioteca%20L%C3%BAdica%20%E2%80%94%20Tab-Lab%20%E2%80%94%20De%207%20de%20janeiro%20a%2028%20de%20janeiro%2C%20Biblioteca%20Popular%20de%20Pedro%20Ivo%0Ahttps%3A//agendadasfamilias.github.io/e/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/" target="_blank" rel="noopener">WhatsApp</a>
-<a class="btn" href="evento.ics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendário</a>
+<a class="btn" href="../../e/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/evento.ics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendário</a>
 <button class="btn" type="button" id="save" data-id="bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Guardar</span></button>
 <a class="btn wide src" href="https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Ver na Agenda Porto</a>
-<!--if MORE--><a class="btn wide" href="https://www.bibliotecasdoporto.pt/evento/biblioteca-ludica-tab-lab/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Site do organizador e bilhetes</a><!--/if-->
+<a class="btn wide" href="https://www.bibliotecasdoporto.pt/evento/biblioteca-ludica-tab-lab/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Site do organizador e bilhetes</a>
 </div>
 <p id="msg" aria-live="polite"></p>
 
 <div class="body"><p>Gostas de descobrir novos jogos e de viver aventuras à volta de uma mesa?</p><p>O TAB-LAB é o novo laboratório de descobertas das Bibliotecas do Porto.</p><p>Com encontros regulares abertos a todos, esta atividade desafia ao pensamento critico e estratégico e aumenta o espírito de cooperação.</p><p>Em cada sessão, damos destaque a um jogo novo da coleção da Biblioteca, sem deixar de explorar a diversidade de jogos que temos à disposição.</p></div>
 
-<h2>No mesmo dia</h2><ul class="mini"><li><a href="../um-sonho-de-natal/"><span class="th" aria-hidden="true">U<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nbQRYl544K.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>Um Sonho de Natal</b><small>até 10 jan · Edifício da Alfândega</small></span></a></li><li><a href="../soneca-e-os-amigos-do-beco-53/"><span class="th" aria-hidden="true">S<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/n6Op4d8NW8.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>Soneca e os amigos do Beco 53, de David Humberto Antunes</b><small>até 15 nov · UFLOM – União das Freguesias de Lordelo do Ouro e Massarelos</small></span></a></li><li><a href="../citywalkgems-jogo-de-passeio-pela-cidade-do-porto/"><span class="th" aria-hidden="true">C<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nlTQM8vjdT.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>CityWalkGems: Jogo de Passeio pela Cidade do Porto</b><small>até 28 fev · Vários locais</small></span></a></li><li><a href="../presepio-arautos-do-evangelho/"><span class="th" aria-hidden="true">P<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/neN4rKfO7K.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>Presépio Arautos do Evangelho</b><small>até 9 jan · Arautos do Evangelho Porto</small></span></a></li></ul><h2>Mais em Biblioteca Popular de Pedro Ivo</h2><ul class="mini"><li><a href="../passeios-literarios-em-familia-a-missao-do-marques/"><span class="th" aria-hidden="true">A</span><span><b>A Missão do Marquês</b><small>30 jan, 15:30 · Biblioteca Popular de Pedro Ivo</small></span></a></li></ul>
+<h2>No mesmo dia</h2><ul class="mini"><li><a href="../um-sonho-de-natal/"><span class="th" aria-hidden="true">U<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nbQRYl544K.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>Um Sonho de Natal</b><small>até 10 jan · Edifício da Alfândega</small></span></a></li><li><a href="../soneca-e-os-amigos-do-beco-53/"><span class="th" aria-hidden="true">S<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/n6Op4d8NW8.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>Soneca e os amigos do Beco 53, de David Humberto Antunes</b><small>até 15 nov · UFLOM – União das Freguesias de Lordelo do Ouro e Massarelos</small></span></a></li><li><a href="../citywalkgems-jogo-de-passeio-pela-cidade-do-porto/"><span class="th" aria-hidden="true">C<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/nlTQM8vjdT.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>CityWalkGems: Jogo de Passeio pela Cidade do Porto</b><small>até 28 fev · Vários locais</small></span></a></li><li><a href="../presepio-arautos-do-evangelho/"><span class="th" aria-hidden="true">P<img src="https://img.bndlyr.com/snmlouf5g8jmtqva/_assets/neN4rKfO7K.jpg?fit=fill&amp;w=1024?fit=pad&amp;w=1200&amp;h=630&amp;bg=ffffff" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><span><b>Presépio Arautos do Evangelho</b><small>até 9 jan · Arautos do Evangelho Porto</small></span></a></li></ul><h2>Mais em <span>Biblioteca Popular de Pedro Ivo</span></h2><ul class="mini"><li><a href="../passeios-literarios-em-familia-a-missao-do-marques/"><span class="th" aria-hidden="true">A</span><span><b>A Missão do Marquês</b><small>30 jan, 15:30 · Biblioteca Popular de Pedro Ivo</small></span></a></li></ul>
 
 
 </main>
 </div>
 <footer class="src-note"><div class="strip"></div><div class="wrap">
-<p>Informação da <a href="https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/" target="_blank" rel="noopener">Agenda Porto</a><!--if MORE--> e do <a href="https://www.bibliotecasdoporto.pt/evento/biblioteca-ludica-tab-lab/" target="_blank" rel="noopener">site do organizador</a><!--/if-->. Confirma data, hora e preço antes de sair de casa.</p>
+<p>Informação da <a href="https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/" target="_blank" rel="noopener">Agenda Porto</a> e do <a href="https://www.bibliotecasdoporto.pt/evento/biblioteca-ludica-tab-lab/" target="_blank" rel="noopener">site do organizador</a>. Confirma data, hora e preço antes de sair de casa.</p>
 <p>Etiquetas com «≈» são deduzidas automaticamente e podem estar erradas.</p>
 <p><a href="../../sobre/">Sobre a agenda</a></p>
 </div></footer>
@@ -175,9 +180,11 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
   const parse = s => new Date(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
   const now = new Date(), today = ymd(now);
   const t2 = new Date(now); t2.setDate(now.getDate() + 1); const tomorrow = ymd(t2);
-  const rel = document.getElementById('rel'), s = rel.dataset.start, e = rel.dataset.end;
+  const rel = document.getElementById('rel'), last = rel.dataset.end;
+  // On some days only: count from the next one.
+  const next = rel.dataset.days.split(',').find(d => d >= today), s = next || rel.dataset.start, e = next || last;
   const DOW = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'];
-  if (e < today) document.getElementById('ended').classList.add('on');
+  if (last < today) document.getElementById('ended').classList.add('on');
   else if (s <= today) rel.textContent = s === e ? 'Hoje' : 'A decorrer · até ' + parse(e).getDate() + '/' + (parse(e).getMonth() + 1);
   else if (s === tomorrow) rel.textContent = 'Amanhã';
   else {
@@ -235,6 +242,13 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
   });
   show();
 })();
+</script>
+<script>
+// Language button: remembers the choice, and stays on the same view.
+document.getElementById('lang').addEventListener('click', ev => {
+  try { localStorage.setItem('lingua', 'en'); } catch (e) {}
+  if (location.hash) ev.currentTarget.href = ev.currentTarget.getAttribute('href').split('#')[0] + location.hash;
+});
 </script>
 </body>
 </html>

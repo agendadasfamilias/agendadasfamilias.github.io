@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-pica-pica-picasso-60fcce@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270109T100000
+DTEND;TZID=Europe/Lisbon:20270109T113000
+RDATE;TZID=Europe/Lisbon:20270116T100000,20270123T100000,20270130T100000
+SUMMARY:Pica Pica Picasso
+LOCATION:Boutique da Cultura - Um Teatro em Cada Bairro
+DESCRIPTION:PICA PICA PICASSO é uma experiência sensorial para bebés qu
+ e explora as fases artísticas de Pablo Picasso\, transformando um atelie
+ r de pintura num espaço de descoberta e exploração.... Horário: sáb:
+  10h.\n\nhttps://agendadasfamilias.github.io/e/lx-pica-pica-picasso-60fcc
+ e/
+URL:https://agendadasfamilias.github.io/e/lx-pica-pica-picasso-60fcce/
+END:VEVENT
+END:VCALENDAR

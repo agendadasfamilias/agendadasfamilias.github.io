@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-os-macaquinhos-do-meu-sotao-f24472@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270110T110000
+DTEND;TZID=Europe/Lisbon:20270110T123000
+RDATE;TZID=Europe/Lisbon:20270117T110000
+SUMMARY:Os macaquinhos do meu sótão
+LOCATION:Casa do Coreto
+DESCRIPTION:Os macaquinhos do meu sótão é um espectáculo que parte das
+  emoções que se vivem ao longo do dia-a-dia dentro da nossa casa. Nas t
+ arefas mais simples\, sentimos alegria\, tristeza\, raiva... Horário: do
+ m: 11h.\n\nhttps://agendadasfamilias.github.io/e/lx-os-macaquinhos-do-meu
+ -sotao-f24472/
+URL:https://agendadasfamilias.github.io/e/lx-os-macaquinhos-do-meu-sotao-f
+ 24472/
+END:VEVENT
+END:VCALENDAR

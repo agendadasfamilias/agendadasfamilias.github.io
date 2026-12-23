@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-o-avo-tem-uma-borracha-na-cabeca-9e86c8@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270228T110000
+DTEND;TZID=Europe/Lisbon:20270228T123000
+SUMMARY:O avô tem uma borracha na cabeça
+LOCATION:Teatroesfera
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-o-avo-tem-uma-borracha-na-cabeca-9e86c8/
+URL:https://agendadasfamilias.github.io/e/eo-o-avo-tem-uma-borracha-na-cab
+ eca-9e86c8/
+END:VEVENT
+END:VCALENDAR

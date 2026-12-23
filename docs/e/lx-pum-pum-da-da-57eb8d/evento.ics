@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-pum-pum-da-da-57eb8d@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270110T150000
+DTEND;TZID=Europe/Lisbon:20270110T163000
+RDATE;TZID=Europe/Lisbon:20270117T150000,20270124T150000
+SUMMARY:Pum Pum Dá! Dá!
+LOCATION:Boutique da Cultura - Um Teatro em Cada Bairro
+DESCRIPTION:As emoções ganham forma\, cor e som num universo sensorial e
+ ncantador. Através dos sons\, ritmos e melodias\, as paisagens sonoras l
+ evam os bebés numa jornada de descoberta e afeto. A alegria vibra\,... H
+ orário: dom: 15h.\n\nhttps://agendadasfamilias.github.io/e/lx-pum-pum-da
+ -da-57eb8d/
+URL:https://agendadasfamilias.github.io/e/lx-pum-pum-da-da-57eb8d/
+END:VEVENT
+END:VCALENDAR

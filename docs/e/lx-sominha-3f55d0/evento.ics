@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-sominha-3f55d0@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270124T140000
+DTEND;TZID=Europe/Lisbon:20270124T153000
+SUMMARY:SOMinhA
+LOCATION:A Voz do Operário
+DESCRIPTION:Esta é a primeira edição do SOMinhA\, o irmão mais novo do
+  SOMA\, projeto de Diana Castro que põe desconhecidos a cantarem uma mú
+ sica juntos. No dia 24 de janeiro\, antes da edição dos adultos (... H
+ orário: 14h00.\n\nhttps://agendadasfamilias.github.io/e/lx-sominha-3f55d
+ 0/
+URL:https://agendadasfamilias.github.io/e/lx-sominha-3f55d0/
+END:VEVENT
+END:VCALENDAR

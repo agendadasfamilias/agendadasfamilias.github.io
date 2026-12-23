@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-os-tres-porquinhos-4e5411@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270124T103000
+DTEND;TZID=Europe/Lisbon:20270124T120000
+SUMMARY:Os Três Porquinhos
+LOCATION:Auditório do IPDJ – Parque das Nações
+DESCRIPTION:O porquinho Quico está muito feliz. A mãe dele está gravida
+  e vai ter dois manos gémeos. Ele vai ser o mano mais velho e isso é mu
+ ito importante! Entre brincadeiras\, danças e toalhas novas de D... Hor
+ ário: 10h30.\n\nhttps://agendadasfamilias.github.io/e/lx-os-tres-porquin
+ hos-4e5411/
+URL:https://agendadasfamilias.github.io/e/lx-os-tres-porquinhos-4e5411/
+END:VEVENT
+END:VCALENDAR

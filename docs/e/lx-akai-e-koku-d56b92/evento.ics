@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-akai-e-koku-d56b92@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270124T110000
+DTEND;TZID=Europe/Lisbon:20270124T123000
+RDATE;TZID=Europe/Lisbon:20270131T110000
+SUMMARY:Akai e Koku
+LOCATION:Casa do Coreto
+DESCRIPTION:Akai\, o vermelho equilibrista\, gosta de linhas que o deixam 
+ baloiçar\, de linhas que se transformam e o deixam viajar. Linhas que fo
+ rmam círculos e adoram rol... Horário: dom: 11h.\n\nhttps://agendadasfa
+ milias.github.io/e/lx-akai-e-koku-d56b92/
+URL:https://agendadasfamilias.github.io/e/lx-akai-e-koku-d56b92/
+END:VEVENT
+END:VCALENDAR

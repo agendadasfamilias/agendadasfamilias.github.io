@@ -19,7 +19,19 @@ def buckets_for(lo, hi):
     return [b for b, a, z in BUCKETS if lo < z and hi > a] or ['10+']
 
 
+def audience(aud):
+    """Agenda Cultural de Lisboa says who each event is for: 'bebes', 'criancas', or an age such as '6'."""
+    lo = [int(a) for a in aud if a.isdigit()]
+    if lo:
+        return buckets_for(min(lo), 99), 'indicado', f'{min(lo)}+ anos'
+    if 'bebes' in aud:
+        return ['0-3', '3-6', '6-10'] if 'criancas' in aud else ['0-3'], 'indicado', 'Bebés e crianças' if 'criancas' in aud else '0–3 anos'
+    return None
+
+
 def age(ev):
+    if audience(ev.get('aud') or []):
+        return audience(ev['aud'])
     r = re.search(r'(\d{1,2})\s*\+', ev['price'])
     if r:
         lo = int(r.group(1))
@@ -58,7 +70,8 @@ def price(ev):
     rng = re.findall(r'(\d+(?:[.,]\d+)?)\s*[–-]\s*\d', t)
     nums += [float(x.replace(',', '.')) for x in rng]
     if nums:
-        return min(nums), ev['price'], 'indicado'
+        # «0€ (até aos 10 anos), 8€ (geral)» is not free: someone pays.
+        return min([n for n in nums if n] or [0]), ev['price'], 'indicado'
     return None, ev['price'], 'estimado'
 
 
@@ -67,11 +80,13 @@ IN_VENUE = r'\b(teatro|museu|biblioteca|casa da musica|auditorio|cinema|shopping
 
 
 def space(ev):
-    v = norm(ev['venue'] + ' ' + ev['address'])
+    v = norm(ev['venue'] + ' ' + ev['address']).replace('parque das nacoes', '')     # a district of Lisbon, not a park
     d = norm(ev['title'] + ' ' + ev['subtitle'] + ' ' + ev['desc'])
-    if re.search(r'ao ar livre|ar livre|ao fresco|caminhada|passeio pedestre|piquenique|percurso pelo parque', d):
+    if 'ar livre' in ev.get('tags', []) or re.search(r'ao ar livre|ar livre|ao fresco|caminhada|passeio pedestre|piquenique|percurso pelo parque', d):
         return 'Exterior', 'indicado'
-    if re.search(r'\b(parque|jardim) de serralves\b', v) or re.search(OUT_VENUE, norm(ev['venue'])):
+    if re.match(r'biblioteca', norm(ev['venue'])):
+        return 'Interior', 'estimado'
+    if re.search(r'\b(parque|jardim) de serralves\b', v) or (re.search(OUT_VENUE, norm(ev['venue']).replace('parque das nacoes', '')) and 'um teatro em cada bairro' not in v):
         return 'Exterior', 'estimado'
     if re.search(IN_VENUE, v):
         return 'Interior', 'estimado'
@@ -154,6 +169,7 @@ def main(src, dst):
             'id': e.get('id') or e['url'].rstrip('/').rsplit('/', 1)[-1],
             'src': e.get('src') or 'Agenda Porto',
             'cc': e.get('cc') or 'Porto',
+            **({'o': e['days']} if e.get('days') else {}),   # the exact days, when it is not on every day
         })
     out.sort(key=lambda x: x['s'])
     json.dump(out, open(dst, 'w', encoding='utf-8'), ensure_ascii=False)

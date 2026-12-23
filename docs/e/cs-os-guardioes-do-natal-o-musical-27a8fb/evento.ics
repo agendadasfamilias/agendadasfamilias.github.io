@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-os-guardioes-do-natal-o-musical-27a8fb@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Os Guardiões do Natal - O Musical
+LOCATION:Auditório Sra. da Boa Nova\, R. Campo Santo\, n.º 441 2765-307 
+ Estoril
+DESCRIPTION:Espetáculo de teatro musical para o público familiar. Durant
+ e a época de Natal\, algo inesperado acontece: o Pai Natal desaparece. A
+ s luzes perdem o brilho\, o sino deixa de tocar e o mundo começa\, lenta
+ mente\, a esquecer o verdadeiro significado desta época. Perante o perig
+ o\, ressurge uma antiga lenda: quando o Natal corre risco\, despertam os 
+ Guardiões do Natal. Dois deles regressam e\, acompanhados por dois fiéi
+ s ajudantes do Pai Natal\, partem numa jornada para salvar o Natal antes 
+ que seja tarde demais. Entre momentos de humor\, emoção e música\, Os 
+ Guardiões do Natal - O Musical lembra-nos que…\n\nhttps://agendadasfam
+ ilias.github.io/e/cs-os-guardioes-do-natal-o-musical-27a8fb/
+URL:https://agendadasfamilias.github.io/e/cs-os-guardioes-do-natal-o-music
+ al-27a8fb/
+END:VEVENT
+END:VCALENDAR

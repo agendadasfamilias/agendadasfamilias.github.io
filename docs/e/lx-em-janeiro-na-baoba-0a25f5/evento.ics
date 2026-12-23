@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-em-janeiro-na-baoba-0a25f5@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+RDATE;VALUE=DATE:20270116,20270123,20270130
+SUMMARY:Em janeiro\, na Baobá
+LOCATION:Baobá Livraria
+DESCRIPTION:Em janeiro\, na Baobá: Hora do Conto c/ Teresa Archer Histór
+ ias de Coroa na Cabeça! Reis vaidosos\, princesas fora do comum e prínc
+ ipes muito peculiares. Nesta sessão de leitu... Horário: vários horár
+ ios.\n\nhttps://agendadasfamilias.github.io/e/lx-em-janeiro-na-baoba-0a25
+ f5/
+URL:https://agendadasfamilias.github.io/e/lx-em-janeiro-na-baoba-0a25f5/
+END:VEVENT
+END:VCALENDAR

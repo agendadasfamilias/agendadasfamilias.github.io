@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-bichole-a7ceff@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+RDATE;VALUE=DATE:20270123,20270130
+SUMMARY:Bicholé
+LOCATION:Boutique da Cultura - Um Teatro em Cada Bairro
+DESCRIPTION:Inspirado no “Carnaval dos Animais de Camille Saint-Saëns
+ ”\, todos os bichos foram convidados para uma festa muito especial. Os 
+ sons nascem ao ritmo do corpo: há passos gravíssimos de Bicholás\,... 
+ Horário: dom: 10h\; sáb: 15h.\n\nhttps://agendadasfamilias.github.io/e/
+ lx-bichole-a7ceff/
+URL:https://agendadasfamilias.github.io/e/lx-bichole-a7ceff/
+END:VEVENT
+END:VCALENDAR

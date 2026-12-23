@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-a-bela-adormecida-097eb4@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261224
+SUMMARY:A Bela Adormecida
+LOCATION:Teatro Camões
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-a-bela-adormecida-097eb4/
+URL:https://agendadasfamilias.github.io/e/eo-a-bela-adormecida-097eb4/
+END:VEVENT
+END:VCALENDAR

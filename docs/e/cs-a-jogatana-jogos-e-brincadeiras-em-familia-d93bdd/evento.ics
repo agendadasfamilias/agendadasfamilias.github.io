@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-a-jogatana-jogos-e-brincadeiras-em-familia-d93bdd@agenda-familias-p
+ orto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:A Jogatana: jogos e brincadeiras em família
+LOCATION:Biblioteca Municipal de Cascais - Casa da Horta da Quinta de Sant
+ a Clara\, Av. Costa Pinto\, n.º 27 2750-329 Cascais
+DESCRIPTION:Queremos convidar as famílias com crianças a visitarem a bib
+ lioteca de uma forma diferente e divertida. Afinal\, ir à biblioteca pod
+ e ser muito mais do que apenas requisitar livros. É uma oportunidade de 
+ aprender sem nos darmos conta! Será uma experiência divertida e cheia d
+ e descobertas para todos. Vamos disponibilizar diferentes tipos de jogos 
+ para crianças e famílias a partir dos 3 anos. Um dos meses será dedica
+ do exclusivamente aos bebés\, com idades entre 12 e 36 meses. Venham bri
+ ncar e jogar connosco! Informações: 214 815 417 (chamada para a rede fi
+ xa nacional) | em dias úteis das 10h00…\n\nhttps://agendadasfamilias.g
+ ithub.io/e/cs-a-jogatana-jogos-e-brincadeiras-em-familia-d93bdd/
+URL:https://agendadasfamilias.github.io/e/cs-a-jogatana-jogos-e-brincadeir
+ as-em-familia-d93bdd/
+END:VEVENT
+END:VCALENDAR

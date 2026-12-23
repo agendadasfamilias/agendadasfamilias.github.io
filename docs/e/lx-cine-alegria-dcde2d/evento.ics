@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-cine-alegria-dcde2d@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270111T141500
+DTEND;TZID=Europe/Lisbon:20270111T154500
+SUMMARY:Cine Alegria
+LOCATION:Quinta Alegre - Um Teatro em Cada Bairro
+DESCRIPTION:Uma vez por mês\, a Cinemateca Júnior sai de casa e muda-se 
+ para a Quinta Alegre\, com filmes e histórias divertidas\, emocionantes\
+ , maravilhosas\, que quando vistas no cinema também servem para lembr...
+  Horário: seg: 14h15.\n\nhttps://agendadasfamilias.github.io/e/lx-cine-a
+ legria-dcde2d/
+URL:https://agendadasfamilias.github.io/e/lx-cine-alegria-dcde2d/
+END:VEVENT
+END:VCALENDAR

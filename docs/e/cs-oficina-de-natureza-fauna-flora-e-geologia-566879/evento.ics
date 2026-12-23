@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-oficina-de-natureza-fauna-flora-e-geologia-566879@agenda-familias-p
+ orto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261231
+SUMMARY:Oficina de Natureza: Fauna\, Flora e Geologia
+LOCATION:Quinta do Pisão - Parque de Natureza\, Estrada Nacional 9-1 - no
+  entroncamento de acesso à barragem do Rio da Mula Alcabideche
+DESCRIPTION:As Oficinas de Natureza visam promover a proximidade com o mei
+ o ambiente através da exploração pelos sentidos\, sensibilizar para a 
+ defesa e valorização do património natural e dar a conhecer os ecossis
+ temas da Quinta do Pisão. Mínimo de 15 participantes Duração: 1h30 P
+ úblico-alvo: 6 aos 12 anos Mais informações: atividadesnatureza@cascai
+ sambiente.pt e 215 811 750 Inscrições: AQUI Organização: Cascais Ambi
+ ente Horário: outubro a dezembro (2ª a 6ª feira) 10h00 às 17h00\n\nht
+ tps://agendadasfamilias.github.io/e/cs-oficina-de-natureza-fauna-flora-e-
+ geologia-566879/
+URL:https://agendadasfamilias.github.io/e/cs-oficina-de-natureza-fauna-flo
+ ra-e-geologia-566879/
+END:VEVENT
+END:VCALENDAR

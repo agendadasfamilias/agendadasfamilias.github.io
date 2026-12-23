@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-artelab-3679c3@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:ArteLab
+LOCATION:Sala Polivalente\, Museu Calouste Gulbenkian
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-artelab-3679c3/
+URL:https://agendadasfamilias.github.io/e/eo-artelab-3679c3/
+END:VEVENT
+END:VCALENDAR

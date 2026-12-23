@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-pe-i-o-auuuuuuu-ff1b3d@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270109T093000
+DTEND;TZID=Europe/Lisbon:20270109T110000
+RDATE;TZID=Europe/Lisbon:20270117T093000,20270131T093000
+SUMMARY:Pê i o Aúuuuuuu
+LOCATION:Boutique da Cultura - Um Teatro em Cada Bairro
+DESCRIPTION:Pê i o Aúuuuuuu é uma viagem rítmica\, sensorial e musical
+  pela obra O Pedro e o Lobo \, de Sergei Prokofiev\, pensada para a prime
+ ira infância. Através da voz\, do corpo\, do moviment... Horário: dom:
+  9h30.\n\nhttps://agendadasfamilias.github.io/e/lx-pe-i-o-auuuuuuu-ff1b3d
+ /
+URL:https://agendadasfamilias.github.io/e/lx-pe-i-o-auuuuuuu-ff1b3d/
+END:VEVENT
+END:VCALENDAR

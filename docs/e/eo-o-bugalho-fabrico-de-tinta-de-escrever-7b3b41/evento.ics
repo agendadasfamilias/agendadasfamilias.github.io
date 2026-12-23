@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-o-bugalho-fabrico-de-tinta-de-escrever-7b3b41@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:O bugalho: fabrico de tinta de escrever
+LOCATION:Jardim Gulbenkian
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-o-bugalho-fabrico-de-tinta-de-escrever-7b3b41/
+URL:https://agendadasfamilias.github.io/e/eo-o-bugalho-fabrico-de-tinta-de
+ -escrever-7b3b41/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-ser-diferente-e-normal-74bfea@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270123T110000
+DTEND;TZID=Europe/Lisbon:20270123T123000
+SUMMARY:Ser diferente é normal
+LOCATION:Teatro Tivoli BBVA
+DESCRIPTION:Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-ser-diferente-e-normal-74bfea/
+URL:https://agendadasfamilias.github.io/e/eo-ser-diferente-e-normal-74bfea
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-pocahontas-f2cea5@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RDATE;VALUE=DATE:20261227,20270102,20270103,20270109,20270110,20270116,202
+ 70117,20270123,20270124,20270130,20270131
+SUMMARY:Pocahontas
+LOCATION:Teatro Politeama
+DESCRIPTION:Filipe La Féria leva ao palco do Teatro Politeama uma nova pr
+ o... Horário: vários horários.\n\nhttps://agendadasfamilias.github.io/
+ e/lx-pocahontas-f2cea5/
+URL:https://agendadasfamilias.github.io/e/lx-pocahontas-f2cea5/
+END:VEVENT
+END:VCALENDAR

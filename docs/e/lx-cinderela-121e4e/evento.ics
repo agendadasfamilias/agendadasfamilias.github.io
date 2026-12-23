@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-cinderela-121e4e@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RDATE;VALUE=DATE:20261227,20270102,20270103,20270109,20270110,20270116,202
+ 70117,20270123,20270124,20270130,20270131,20270206,20270207,20270213,2027
+ 0214,20270220,20270221,20270227,20270228,20270306,20270307,20270313,20270
+ 314,20270320,20270321,20270327,20270328
+SUMMARY:Cinderela
+LOCATION:Academia de Santo Amaro
+DESCRIPTION:Depois do enorme sucesso de Rapunzel – O Musical e A Princes
+ a da Neve – O Musical \, chega uma nova superprodução para toda a fam
+ ília que dá vida a um dos con... Horário: sáb: 15h\; dom: 11h.\n\nhtt
+ ps://agendadasfamilias.github.io/e/lx-cinderela-121e4e/
+URL:https://agendadasfamilias.github.io/e/lx-cinderela-121e4e/
+END:VEVENT
+END:VCALENDAR

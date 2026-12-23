@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-a-volta-ao-mundo-em-80-dias-cbda81@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270110T150000
+DTEND;TZID=Europe/Lisbon:20270110T163000
+RDATE;TZID=Europe/Lisbon:20270117T150000,20270124T150000,20270131T150000
+SUMMARY:A volta ao mundo em 80 dias
+LOCATION:Boutique da Cultura - Um Teatro em Cada Bairro
+DESCRIPTION:"Volta ao Mundo em 80 Dias" é uma empolgante adaptação teat
+ ral do clássico romance de Júlio Verne. A história segue o destemido e
+  excêntrico Phileas Fogg\, um cavalheiro inglês que faz uma apos... Hor
+ ário: dom: 15h.\n\nhttps://agendadasfamilias.github.io/e/lx-a-volta-ao-m
+ undo-em-80-dias-cbda81/
+URL:https://agendadasfamilias.github.io/e/lx-a-volta-ao-mundo-em-80-dias-c
+ bda81/
+END:VEVENT
+END:VCALENDAR

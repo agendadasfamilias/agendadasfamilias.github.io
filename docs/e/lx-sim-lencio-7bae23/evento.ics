@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-sim-lencio-7bae23@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270110T100000
+DTEND;TZID=Europe/Lisbon:20270110T113000
+RDATE;TZID=Europe/Lisbon:20270117T100000,20270124T100000,20270131T100000
+SUMMARY:Sim... lêncio…
+LOCATION:Boutique da Cultura - Um Teatro em Cada Bairro
+DESCRIPTION:E se o silêncio tivesse cócegas? E se uma bolha de sabão es
+ condesse uma gargalhada? Num lugar onde tudo parece estar em silêncio\, 
+ vive uma personagem muito especial com uma missão: descobrir o... Horár
+ io: dom: 10h.\n\nhttps://agendadasfamilias.github.io/e/lx-sim-lencio-7bae
+ 23/
+URL:https://agendadasfamilias.github.io/e/lx-sim-lencio-7bae23/
+END:VEVENT
+END:VCALENDAR

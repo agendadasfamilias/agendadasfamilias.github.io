@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-bobi-o-cao-salsicha-f3a69d@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270131T103000
+DTEND;TZID=Europe/Lisbon:20270131T120000
+SUMMARY:Bobi\, o cão salsicha
+LOCATION:Auditório do IPDJ – Parque das Nações
+DESCRIPTION:Todos os cães gozam com o... Horário: 10h30.\n\nhttps://agen
+ dadasfamilias.github.io/e/lx-bobi-o-cao-salsicha-f3a69d/
+URL:https://agendadasfamilias.github.io/e/lx-bobi-o-cao-salsicha-f3a69d/
+END:VEVENT
+END:VCALENDAR

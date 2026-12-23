@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-concerto-de-ano-novo-no-ccb-5099ed@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270101T110000
+DTEND;TZID=Europe/Lisbon:20270101T123000
+SUMMARY:Concerto de Ano Novo no CCB
+LOCATION:Centro Cultural de Belém
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-concerto-de-ano-novo-no-ccb-5099ed/
+URL:https://agendadasfamilias.github.io/e/eo-concerto-de-ano-novo-no-ccb-5
+ 099ed/
+END:VEVENT
+END:VCALENDAR

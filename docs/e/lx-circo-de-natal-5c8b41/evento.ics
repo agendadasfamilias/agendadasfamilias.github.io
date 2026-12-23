@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-circo-de-natal-5c8b41@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+SUMMARY:Circo de Natal
+LOCATION:Coliseu dos Recreios
+DESCRIPTION:136 anos depois\, a magia do Natal continua a acontecer no mes
+ mo palco. O Circo de Natal regressa ao Coliseu dos Recreios para cumprir 
+ a mais antiga tradição da quadra em Lisboa: reunir famílias... Horári
+ o: vários horários.\n\nhttps://agendadasfamilias.github.io/e/lx-circo-d
+ e-natal-5c8b41/
+URL:https://agendadasfamilias.github.io/e/lx-circo-de-natal-5c8b41/
+END:VEVENT
+END:VCALENDAR

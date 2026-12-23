@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-antropo-cenico-no-tempo-dos-humanos-1291ee@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20310101
+SUMMARY:Antropo(cénico): No tempo dos Humanos
+LOCATION:Museu Nacional de História Natural e da Ciência
+DESCRIPTION:Uma exposição que\, entre espécies\, tempos e vestígios\, 
+ interroga o lugar da humanidade no planeta. Do registo fóssil ao present
+ e\, cruzam-se evidências de transformação e perda: no centro da sa...\
+ n\nhttps://agendadasfamilias.github.io/e/lx-antropo-cenico-no-tempo-dos-h
+ umanos-1291ee/
+URL:https://agendadasfamilias.github.io/e/lx-antropo-cenico-no-tempo-dos-h
+ umanos-1291ee/
+END:VEVENT
+END:VCALENDAR

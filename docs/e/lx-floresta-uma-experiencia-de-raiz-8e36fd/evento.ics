@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-floresta-uma-experiencia-de-raiz-8e36fd@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20271001
+SUMMARY:Floresta: Uma Experiência de Raiz
+LOCATION:Pavilhão do Conhecimento – Ciência Viva
+DESCRIPTION:E se fosse possível entrar na floresta sem sair da cidade e e
+ xplorá-la com todos os sentidos? A nova exposição do Pavilhão do Conh
+ ecimento\, Floresta: Uma Experiência de Raiz \, convida... Horário: vá
+ rios horários.\n\nhttps://agendadasfamilias.github.io/e/lx-floresta-uma-
+ experiencia-de-raiz-8e36fd/
+URL:https://agendadasfamilias.github.io/e/lx-floresta-uma-experiencia-de-r
+ aiz-8e36fd/
+END:VEVENT
+END:VCALENDAR

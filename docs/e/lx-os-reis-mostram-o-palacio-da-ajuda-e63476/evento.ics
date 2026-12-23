@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-os-reis-mostram-o-palacio-da-ajuda-e63476@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261230
+SUMMARY:Os Reis mostram o Palácio da Ajuda
+LOCATION:Palácio Nacional da Ajuda
+DESCRIPTION:É Natal no Palácio da Ajuda! Este ano\, viva o espírito nat
+ alício de uma forma única. El Rei D. Luís e a Rainha D. Maria Pia abre
+ m as portas do seu palácio para receber as famílias e visitan... Horár
+ io: vários horários.\n\nhttps://agendadasfamilias.github.io/e/lx-os-rei
+ s-mostram-o-palacio-da-ajuda-e63476/
+URL:https://agendadasfamilias.github.io/e/lx-os-reis-mostram-o-palacio-da-
+ ajuda-e63476/
+END:VEVENT
+END:VCALENDAR

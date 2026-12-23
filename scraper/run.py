@@ -26,7 +26,7 @@ def end_day(e):
 
 
 STOP = set('natal ferias familia familias criancas crianca oficina oficinas teatro musical concerto visita '
-           'espetaculo cinema sessao porto para com sobre entre todos todas mais pequenos'.split())
+           'espetaculo cinema sessao porto lisboa para com sobre entre todos todas mais pequenos'.split())
 
 
 def words(t):

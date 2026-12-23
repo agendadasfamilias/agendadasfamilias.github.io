@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-conto-contigo-hora-do-conto-863a81@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Conto Contigo! | Hora do Conto
+LOCATION:Biblioteca Infantil e Juvenil\, Av. Rei Humberto II de Itália Pa
+ rque Marechal Carmona 2750-327 Cascais
+DESCRIPTION:Renovamos o convite para a festa da palavra\, ora lida ora con
+ tada. Com a imaginação à solta e os livros a marcar o ritmo\, a anima
+ ção está garantida nestas Horas do Conto. Uma proposta para os mais pe
+ quenos\, mas que vai certamente maravilhar toda a família. A vossa prese
+ nça é muito importante\, pois estamos a contar com as vossas emoções 
+ e afetos. 23 janeiro com Ana Sousa Martins 20 fevereiro com Ana Sousa Mar
+ tins 20 março com Edite Gil 17 abril com Lucília Guerreiro 22 maio – 
+ a designar oportunamente 19 junho com Edite Gil 17 julho – a designar o
+ portunamente Público alvo: famílias com crianças…\n\nhttps://agendad
+ asfamilias.github.io/e/cs-conto-contigo-hora-do-conto-863a81/
+URL:https://agendadasfamilias.github.io/e/cs-conto-contigo-hora-do-conto-8
+ 63a81/
+END:VEVENT
+END:VCALENDAR

@@ -1,30 +1,33 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="{~pt~}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agenda das famílias</title>
-<meta name="description" content="Eventos para crianças e famílias no Porto, por dia, com filtros de idade, preço, interior ou exterior e tipo de atividade.">
-<meta property="og:title" content="Agenda das famílias">
-<meta property="og:description" content="O que fazer com os miúdos no Porto: eventos por dia, com filtros de idade, preço e dia de chuva.">
+<title>{{PAGETITLE}}</title>
+<meta name="description" content="{{PAGEDESC}}">
+<meta property="og:title" content="{{PAGETITLE}}">
+<meta property="og:description" content="{{PAGEDESC}}">
 <meta property="og:type" content="website">
-<meta property="og:url" content="{{SITE}}/">
-<link rel="preload" href="fonts/bigshoulders.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:url" content="{{PAGEURL}}">
+<link rel="canonical" href="{{PAGEURL}}">
+<link rel="alternate" hreflang="pt" href="{{ALTPT}}">
+<link rel="alternate" hreflang="en" href="{{ALTEN}}">
+<link rel="preload" href="{{A}}fonts/bigshoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{A}}fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{A}}fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#141414">
-<link rel="icon" href="shapes/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="shapes/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="shapes/icone-180.png">
+<link rel="icon" href="{{A}}shapes/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="{{A}}shapes/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{A}}shapes/icone-180.png">
 <!-- Own light and dark themes: browsers with automatic dark mode (Chrome, Samsung Internet) should not invert the page. -->
 <meta name="color-scheme" content="light dark">
 <!-- Theme before first paint: the choice saved with the strip button, otherwise the phone's setting. -->
 <script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}var d=t?t==='escuro':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d)})()</script>
-<style>
-@font-face{font-family:Bricolage;src:url(fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
-@font-face{font-family:Shoulders;src:url(fonts/bigshoulders.woff2) format('woff2');font-weight:700 900;font-display:swap}
-@font-face{font-family:Instrument;src:url(fonts/instrument.woff2) format('woff2');font-display:swap}
-@font-face{font-family:Instrument;src:url(fonts/instrument-italic.woff2) format('woff2');font-style:italic;font-display:swap}
+{{JUMP}}<style>
+@font-face{font-family:Bricolage;src:url({{A}}fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Shoulders;src:url({{A}}fonts/bigshoulders.woff2) format('woff2');font-weight:700 900;font-display:swap}
+@font-face{font-family:Instrument;src:url({{A}}fonts/instrument.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Instrument;src:url({{A}}fonts/instrument-italic.woff2) format('woff2');font-style:italic;font-display:swap}
 :root{--strip:clamp(44px,8.3vw,72px);--mini:46px;--top:calc(var(--strip) + var(--mini));
 --paper:#f3ece0;--white:#fffbf4;--ink:#141414;--soft:#55504a;
 --red:#e8402f;--orange:#f47a2c;--yellow:#fcd431;--pink:#f3a6c8;--green:#11865c;--blue:#2f63d8;--lilac:#c5b3f4;--mint:#a9dcc6;--sky:#a8c8f0;--peach:#f7b58f;--sand:#e4d9c6;--lime:#d6e872;--aqua:#9ad8e0;
@@ -40,7 +43,7 @@ button,input{font:inherit;color:inherit}
 /* Same strip everywhere: square tiles, cropped on the right. It stays at the top while scrolling,
    and once the page has scrolled its first tile turns into a button
    (agenda: back to the top; event page: back to the agenda). Everything else scrolls under it. */
-.strip{height:var(--strip);background:url(shapes/faixa.svg) 0 0/auto 100% repeat-x}
+.strip{height:var(--strip);background:url({{A}}shapes/faixa.svg) 0 0/auto 100% repeat-x}
 .topstrip{position:sticky;top:0;z-index:40;background:var(--ink)}
 .topstrip .go{position:absolute;left:0;top:0;width:var(--strip);height:var(--strip);display:grid;place-items:center;background:var(--paper);color:var(--ink);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
 .topstrip.on .go{visibility:visible;opacity:1}
@@ -73,6 +76,12 @@ button,input{font:inherit;color:inherit}
 .wm i b{position:relative;font:900 normal 14cqw/.8 var(--display);padding-top:1cqw}
 .wm i svg.acc{z-index:1}
 .wm i b.sm{font:italic 400 6.4cqw/1 var(--serif);text-transform:none;padding:0 0 1.6cqw}
+/* Area switch: Porto | Lisbon */
+.city{display:grid;grid-template-columns:1fr 1fr;max-width:560px;margin-top:14px;border:2px solid var(--paper)}
+.city a{display:grid;place-items:center;min-height:44px;text-decoration:none;font:900 26px/1 var(--display);text-transform:uppercase}
+.city a[aria-current]{background:var(--yellow);color:#141414}
+.city a:focus-visible{outline-offset:-5px}
+.there{text-align:center;margin:24px 0 0}
 .brand .sub{display:flex;flex-direction:row-reverse;align-items:flex-start;gap:14px;margin-top:14px;max-width:560px}
 .brand a.saved{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;background:var(--paper);color:var(--ink);text-decoration:none;font:700 15px/1 var(--body)}
 .brand a.saved svg{width:18px;height:18px}
@@ -223,9 +232,10 @@ dialog.sheet::backdrop{background:rgb(20 20 20/.6)}
 /* Computer: wider column, two cards per row, name and introduction side by side, dialogs in the middle */
 @media(min-width:900px){
 .wrap{--pad:32px;max-width:1144px}
-.brand .wrap{grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:40px;padding-block:28px 32px}
-.wm{grid-column:auto;align-self:start}
-.brand .sub{flex-direction:column-reverse;align-items:flex-start;justify-content:space-between;margin:0;max-width:none}
+.brand .wrap{grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:18px 40px;grid-template-rows:auto 1fr;padding-block:28px 32px}
+.wm{grid-column:auto;grid-row:1/3;align-self:start}
+.city{margin:0;max-width:none;width:340px;align-self:start}
+.brand .sub{flex-direction:column-reverse;align-items:flex-start;justify-content:space-between;gap:16px;margin:0;max-width:none}
 .brand .tag{flex:none;font-size:24px;max-width:24em}
 .brand .acts{flex-direction:row;gap:10px}
 .brand a.saved{font-size:15px}
@@ -251,6 +261,9 @@ dialog.sheet{inset:0;margin:auto;height:fit-content;max-width:680px;max-height:m
 .topstrip .theme svg{display:block;width:100%;height:100%}
 html.dark .topstrip .theme .bite{display:none}
 @media(min-width:900px){:root{--strip:56px}}
+/* Language button: the strip's third tile. */
+.topstrip .lang{position:absolute;top:0;left:calc(var(--strip)*2);width:var(--strip);height:var(--strip);display:grid;place-items:center;background:#2f63d8;color:#fffbf4;text-decoration:none;font:900 calc(var(--strip)*.62)/1 var(--display);letter-spacing:.01em}
+.topstrip .lang:focus-visible,.topstrip .theme:focus-visible,.topstrip .go:focus-visible{outline:3px solid #fffbf4;outline-offset:-5px;box-shadow:inset 0 0 0 5px #141414}
 /* Dark theme */
 html{color-scheme:light}
 html.dark{color-scheme:dark;--paper:#16130f;--white:#25211b;--ink:#f3ece0;--soft:#b8afa2;--ring:#8fb0ff}
@@ -268,14 +281,15 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 </style>
 </head>
 <body>
-<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" id="topstrip" href="./" aria-label="Voltar ao início"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a><button type="button" class="mini" id="mini" aria-haspopup="dialog"><span class="wrap"><span class="sum" id="mini-sum"></span><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros<span class="n" id="mini-n" hidden></span></span></span></button></div>
+<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="{~Modo escuro~}" title="{~Modo escuro~}"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="lang" id="lang" href="{{OTHERLANG}}" hreflang="{~en~}" lang="{~en~}" aria-label="{~EN: English version~}">{~EN~}</a><a class="go" id="topstrip" href="./" aria-label="{~Voltar ao início~}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 11l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a><button type="button" class="mini" id="mini" aria-haspopup="dialog"><span class="wrap"><span class="sum" id="mini-sum"></span><span class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>{~Filtros~}<span class="n" id="mini-n" hidden></span></span></span></button></div>
 <header class="brand">
 <div class="wrap">
 <div class="wm">
 <h1><a href="./"><span class="vh">Agenda das famílias</span><span class="tiles" aria-hidden="true">{{WORDMARK}}</span></a></h1>
 </div>
+<nav class="city" aria-label="{~Zona~}">{{CITYNAV}}</nav>
 <div class="sub">
-<div class="acts"><a class="saved" id="saved-link" href="#guardados"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>Guardados <span id="saved-n"></span></a><a class="saved suggest" href="sugerir/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>Sugerir evento</a></div>
+<div class="acts"><a class="saved" id="saved-link" href="#guardados"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>{~Guardados~} <span id="saved-n"></span></a><a class="saved suggest" href="{{P}}sugerir/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"/></svg>{~Sugerir evento~}</a></div>
 <p class="tag">{{TAGLINE}}</p>
 </div>
 </div>
@@ -284,18 +298,18 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 <div class="wrap search">
 <div class="field">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-<input id="q" type="search" placeholder="Ex.: teatro sábado, chuva 3 anos, grátis" aria-label="Pesquisar eventos" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
-<button type="button" id="q-clear" aria-label="Limpar pesquisa" hidden>×</button>
-<ul class="sugg" id="sugg" role="listbox" aria-label="Sugestões" hidden></ul>
+<input id="q" type="search" placeholder="{~Ex.: teatro sábado, chuva 3 anos, grátis~}" aria-label="{~Pesquisar eventos~}" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
+<button type="button" id="q-clear" aria-label="{~Limpar pesquisa~}" hidden>×</button>
+<ul class="sugg" id="sugg" role="listbox" aria-label="{~Sugestões~}" hidden></ul>
 </div>
 <div class="understood" id="understood" hidden></div>
 </div>
 
 <div class="bar" id="bar">
 <div class="wrap">
-<div class="row" id="dates" role="group" aria-label="Datas"></div>
+<div class="row" id="dates" role="group" aria-label="{~Datas~}"></div>
 <div class="row" id="tools">
-<button class="btn" type="button" id="open-filters" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros <span class="n" id="fn" hidden></span></button>
+<button class="btn" type="button" id="open-filters" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>{~Filtros~} <span class="n" id="fn" hidden></span></button>
 <span id="pills" style="display:contents"></span>
 <span id="suggs" style="display:contents"></span>
 </div>
@@ -308,40 +322,40 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 </div></main>
 
 <footer class="site"><div class="strip"></div><div class="wrap">
-<p>Projeto pessoal de um pai, sem publicidade e sem ligação às câmaras. O mérito é de quem organiza os eventos e de quem faz as agendas de onde eles vêm.</p>
-<p>Confirma sempre data, hora e preço na página original. Etiquetas com «≈» são deduzidas e podem estar erradas.</p>
-<p class="links"><a href="sobre/">Sobre a agenda</a><a href="sugerir/">Sugerir evento</a></p>
+<p>{~Projeto pessoal de um pai, sem publicidade e sem ligação às câmaras. O mérito é de quem organiza os eventos e de quem faz as agendas de onde eles vêm.~}</p>
+<p>{~Confirma sempre data, hora e preço na página original. Etiquetas com «≈» são deduzidas e podem estar erradas.~}</p>
+<p class="links"><a href="{{P}}sobre/">{~Sobre a agenda~}</a><a href="{{P}}sugerir/">{~Sugerir evento~}</a></p>
 </div></footer>
 
 <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
 <form method="dialog" id="sheet-form">
-<header><h2 id="sheet-title">Filtros</h2><button type="button" class="x" aria-label="Fechar">×</button></header>
+<header><h2 id="sheet-title">{~Filtros~}</h2><button type="button" class="x" aria-label="{~Fechar~}">×</button></header>
 <div class="body">
-<div class="grp" role="group" aria-label="Concelho"><h3>Concelho</h3><div class="opts" data-k="cc"></div></div>
-<div class="grp" role="group" aria-label="Destaques"><h3>Destaques</h3><p class="hint">Novidades: entraram na agenda nos últimos 7 dias. Últimos dias: exposições e programas que acabam nos próximos 3 dias.</p><div class="opts" data-k="hl"></div></div>
-<div class="grp" role="group" aria-label="Idade das crianças"><h3>Idade das crianças</h3><p class="hint">Eventos sem idade indicada aparecem à parte, no fim da lista.</p><div class="opts" data-k="age"></div></div>
-<div class="grp" role="group" aria-label="Preço"><h3>Preço</h3><div class="opts" data-k="price"></div></div>
-<div class="grp" role="group" aria-label="Espaço"><h3>Espaço</h3><p class="hint">Deduzido do nome do local; pode falhar.</p><div class="opts" data-k="space"></div></div>
-<div class="grp" role="group" aria-label="Hora"><h3>Hora</h3><div class="opts" data-k="part"></div></div>
-<div class="grp" role="group" aria-label="Tipo de atividade"><h3>Tipo de atividade</h3><p class="hint">Cada tipo tem o seu azulejo e a sua cor, os mesmos dos cartões.</p><div class="opts kinds" data-k="kind"></div></div>
-<div class="grp" role="group" aria-label="Inscrição"><h3>Inscrição</h3><div class="opts" data-k="book"></div></div>
+<div class="grp" role="group" aria-label="{~Concelho~}"><h3>{~Concelho~}</h3><div class="opts" data-k="cc"></div></div>
+<div class="grp" role="group" aria-label="{~Destaques~}"><h3>{~Destaques~}</h3><p class="hint">{~Novidades: entraram na agenda nos últimos 7 dias. Últimos dias: exposições e programas que acabam nos próximos 3 dias.~}</p><div class="opts" data-k="hl"></div></div>
+<div class="grp" role="group" aria-label="{~Idade das crianças~}"><h3>{~Idade das crianças~}</h3><p class="hint">{~Eventos sem idade indicada aparecem à parte, no fim da lista.~}</p><div class="opts" data-k="age"></div></div>
+<div class="grp" role="group" aria-label="{~Preço~}"><h3>{~Preço~}</h3><div class="opts" data-k="price"></div></div>
+<div class="grp" role="group" aria-label="{~Espaço~}"><h3>{~Espaço~}</h3><p class="hint">{~Deduzido do nome do local; pode falhar.~}</p><div class="opts" data-k="space"></div></div>
+<div class="grp" role="group" aria-label="{~Hora~}"><h3>{~Hora~}</h3><div class="opts" data-k="part"></div></div>
+<div class="grp" role="group" aria-label="{~Tipo de atividade~}"><h3>{~Tipo de atividade~}</h3><p class="hint">{~Cada tipo tem o seu azulejo e a sua cor, os mesmos dos cartões.~}</p><div class="opts kinds" data-k="kind"></div></div>
+<div class="grp" role="group" aria-label="{~Inscrição~}"><h3>{~Inscrição~}</h3><div class="opts" data-k="book"></div></div>
 </div>
-<footer><button class="btn" type="button" id="sheet-clear">Limpar</button><button class="btn primary" type="submit" id="sheet-go">Ver eventos</button></footer>
+<footer><button class="btn" type="button" id="sheet-clear">{~Limpar~}</button><button class="btn primary" type="submit" id="sheet-go">{~Ver eventos~}</button></footer>
 </form>
 </dialog>
 
 <dialog class="sheet" id="cal" aria-labelledby="cal-title">
 <form method="dialog" id="cal-form">
-<header><h2 id="cal-title">Escolher datas</h2><button type="button" class="x" aria-label="Fechar">×</button></header>
+<header><h2 id="cal-title">{~Escolher datas~}</h2><button type="button" class="x" aria-label="{~Fechar~}">×</button></header>
 <div class="body">
-<p class="calsum" id="cal-sum">Toca num dia, ou no primeiro e no último dia de um período.</p>
+<p class="calsum" id="cal-sum">{~Toca num dia, ou no primeiro e no último dia de um período.~}</p>
 <div id="months"></div>
 </div>
-<footer><button class="btn" type="button" id="cal-clear">Limpar</button><button class="btn primary" type="submit" id="cal-go">Ver eventos</button></footer>
+<footer><button class="btn" type="button" id="cal-clear">{~Limpar~}</button><button class="btn primary" type="submit" id="cal-go">{~Ver eventos~}</button></footer>
 </form>
 </dialog>
 
-<script src="vendor/minisearch.js"></script>
+<script src="{{A}}vendor/minisearch.js"></script>
 <script>
 // The old address forwards here with the events saved there (?g=id,id): add them to the ones saved on this address.
 {
@@ -357,6 +371,11 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 {
 const DATA = /*DATA*/[];
 const UPDATED = "/*UPDATED*/";
+// Each page is one area (Porto or Lisbon) in one language. The data is always in Portuguese; TR has the
+// words to show in this language, and OTHER the ids of the other area's events (for «Guardados»).
+const AREA = '{{AREA}}', CITY = '{{CITY}}', LANG = '{~pt~}', TR = /*TR*/{}, OTHER = new Set(/*OTHER*/[]);
+const L = s => TR[s] || s;
+const KEY = AREA === 'porto' ? '' : '-' + AREA;
 
 // ---------- helpers ----------
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -365,24 +384,28 @@ const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`
 const parseDay = s => new Date(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8,10));
 const addDays = (s, n) => { const d = parseDay(s); d.setDate(d.getDate()+n); return ymd(d); };
 const dayOf = iso => { const d = new Date(iso); return isNaN(d) ? '' : ymd(d); };
-const DOW = ['dom','seg','ter','qua','qui','sex','sáb'];
-const DOWL = ['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
-const MON = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-const MONL = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const DOW = {~['dom','seg','ter','qua','qui','sex','sáb']~};
+const DOWL = {~['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado']~};
+const MON = {~['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez']~};
+const MONL = {~['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']~};
 const norm = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const fmtDay = d => { const x = parseDay(d); return `${x.getDate()} ${MON[x.getMonth()]}`; };
+const fmtDay = d => { const x = parseDay(d); return `${x.getDate()} ${MON[x.getMonth()]}${x - Date.now() > 300 * 864e5 ? ' ' + x.getFullYear() : ''}`; };
 
 const today = ymd(new Date());
 const tomorrow = addDays(today, 1);
 
 // ---------- data ----------
+// e.o = the exact days, for events that are not on every day between the first and the last.
 const evs = DATA.map(e => {
-  const sd = dayOf(e.s);
-  let ed = dayOf(e.e) || sd; if (ed < sd) ed = sd;
+  const o = e.o ? e.o.filter(d => d >= today) : null;
+  const sd = o ? o[0] || '' : dayOf(e.s);
+  let ed = o ? o[o.length - 1] || '' : dayOf(e.e) || sd; if (ed < sd) ed = sd;
   const hh = parseInt((e.h || '').slice(0,2), 10);
   const part = isNaN(hh) ? '' : hh < 13 ? 'm' : hh < 19 ? 't' : 'n';
-  return {...e, cc: e.cc || 'Porto', sd, ed, part, multi: sd !== ed, plain: norm([e.t, e.st, e.v, e.a, e.cc, e.k.join(' '), e.agl, e.d].join(' '))};
+  return {...e, o, cc: e.cc || CITY, sd, ed, part, multi: sd !== ed, plain: norm([e.t, e.st, e.v, e.a, e.cc, e.k.join(' '), e.k.map(L).join(' '), e.agl, e.d].join(' '))};
 }).filter(e => e.sd && e.ed >= today);
+// Is it on, some day from a to b?
+const during = (e, a, b) => e.o ? e.o.some(d => d >= a && d <= b) : e.sd <= b && e.ed >= a;
 const byId = new Map(evs.map(e => [e.id, e]));
 const lastDay = evs.reduce((m, e) => e.ed > m ? e.ed : m, today);
 
@@ -396,17 +419,20 @@ function presetRange(p){
   if (p === 'nextweek'){ const mon = addDays(today, w === 0 ? 1 : 8 - w); return [mon, addDays(mon, 6)]; }
   return null;
 }
-const PRESETS = [['all','Tudo'],['today','Hoje'],['tomorrow','Amanhã'],['weekend','Fim de semana'],['thisweek','Esta semana'],['nextweek','Próxima semana']];
+const PRESETS = [['all','{~Tudo~}'],['today','{~Hoje~}'],['tomorrow','{~Amanhã~}'],['weekend','{~Fim de semana~}'],['thisweek','{~Esta semana~}'],['nextweek','{~Próxima semana~}']];
 function rangeOf(s){ return s.from ? [s.from, s.to || s.from] : presetRange(s.preset); }
 function rangeLabel(a, b){
-  if (a === b) return a === today ? 'Hoje' : a === tomorrow ? 'Amanhã' : `${DOW[parseDay(a).getDay()]}, ${fmtDay(a)}`;
+  if (a === b) return a === today ? '{~Hoje~}' : a === tomorrow ? '{~Amanhã~}' : `${DOW[parseDay(a).getDay()]}, ${fmtDay(a)}`;
   const A = parseDay(a), B = parseDay(b);
   return A.getMonth() === B.getMonth() ? `${A.getDate()}–${B.getDate()} ${MON[B.getMonth()]}` : `${fmtDay(a)} – ${fmtDay(b)}`;
 }
 
 // ---------- search ----------
-const STOP = new Set('a o as os um uma uns umas de do da dos das e em no na nos nas para pra por com que se ao aos ou mais muito algo coisa coisas fazer ver ir levar quero queria gostava tenho temos meu minha meus minhas nosso nossa filho filha filhos filhas miudo miudos miuda miudas crianca criancas familia familias evento eventos atividade atividades porto sitio sitios onde quando'.split(' '));
+const STOP = new Set('a o as os um uma uns umas de do da dos das e em no na nos nas para pra por com que se ao aos ou mais muito algo coisa coisas fazer ver ir levar quero queria gostava tenho temos meu minha meus minhas nosso nossa filho filha filhos filhas miudo miudos miuda miudas crianca criancas familia familias evento eventos atividade atividades sitio sitios onde quando the and for with kid kids child children things something'.split(' '));
 const stem = w => w.length > 4 ? w.replace(/(oes|aes|ais|eis|es|s)$/, m => ({oes:'ao',aes:'ao',ais:'al',eis:'el'}[m] || '')) : w;
+// English words people search for, and the Portuguese ones the events use (only on the English pages).
+const EN_PT = {theatre:'teatro', theater:'teatro', play:'teatro', puppet:'marionetas', puppets:'marionetas', music:'musica', concert:'concerto', concerts:'concerto', museum:'museu', museums:'museu', christmas:'natal', story:'historia', stories:'historias', storytelling:'contos', book:'livro', books:'livro', dance:'danca', circus:'circo', magic:'magia', movie:'cinema', movies:'cinema', film:'cinema', films:'cinema', library:'biblioteca', exhibition:'exposicao', exhibitions:'exposicao', workshop:'oficina', workshops:'oficina', craft:'oficina', crafts:'oficina', market:'mercado', markets:'mercado', fair:'feira', park:'parque', garden:'jardim', gardens:'jardim', science:'ciencia', ice:'gelo', skating:'gelo', camp:'ferias', camps:'ferias', holidays:'ferias', walk:'passeio', tour:'visita', tours:'visita', animals:'animais', zoo:'zoo', castle:'castelo', palace:'palacio', party:'festa'};
+const toPt = s => LANG === 'en' ? s.replace(/[a-z]+/gi, w => EN_PT[norm(w)] || w) : s;
 const terms = s => norm(s).split(/[^a-z0-9]+/).filter(w => w && !STOP.has(w)).map(stem);
 let mini = null;
 try {
@@ -421,41 +447,44 @@ try {
 } catch (err) { mini = null; }
 
 // Words that mean a filter, so «sábado chuva 3 anos grátis» works like a web search would.
-const WEEKDAYS = {domingo:0, segunda:1, terca:2, quarta:3, quinta:4, sexta:5, sabado:6};
+const WEEKDAYS = {domingo:0, segunda:1, terca:2, quarta:3, quinta:4, sexta:5, sabado:6, sunday:0, monday:1, tuesday:2, wednesday:3, thursday:4, friday:5, saturday:6};
 function nextWeekday(n){ const w = parseDay(today).getDay(); return addDays(today, (n - w + 7) % 7); }
 function ageBucket(n){ return n < 3 ? '0-3' : n < 6 ? '3-6' : n < 10 ? '6-10' : '10+'; }
 function understand(raw){
   let t = ' ' + norm(raw).replace(/[^a-z0-9+]+/g, ' ') + ' ';
+  if (LANG === 'en') t = t.replace(/ (?:ages?|aged) (\d{1,2})(?: (?:to|and) (\d{1,2}))? /, (m, a, b) => ` ${a}${b ? ' e ' + b : ''} anos `);
   const patch = {}, labels = [];
   const take = (re, fn) => { let m; while ((m = re.exec(t))){ fn(m); t = t.slice(0, m.index) + ' ' + t.slice(m.index + m[0].length); re.lastIndex = 0; } };
   const date = (a, b, label) => { patch.from = a; patch.to = b; patch.preset = 'all'; labels.push(label); };
-  take(/ (fim de semana|fim-de-semana|fds) /g, () => { const r = presetRange('weekend'); date(r[0], r[1], 'Fim de semana'); });
-  take(/ (proxima semana|semana que vem) /g, () => { const r = presetRange('nextweek'); date(r[0], r[1], 'Próxima semana'); });
-  take(/ (esta semana) /g, () => { const r = presetRange('thisweek'); date(r[0], r[1], 'Esta semana'); });
-  take(/ (hoje) /g, () => date(today, today, 'Hoje'));
-  take(/ (amanha) /g, () => date(tomorrow, tomorrow, 'Amanhã'));
-  take(/ (domingo|segunda|terca|quarta|quinta|sexta|sabado)( feira)? /g, m => { const d = nextWeekday(WEEKDAYS[m[1]]); date(d, d, DOWL[WEEKDAYS[m[1]]]); });
-  take(/ (chuva|chove|chover|chuvoso|interior|dentro|coberto|abrigado) /g, () => { patch.space = ['Interior']; labels.push('Interior'); });
-  take(/ (ar livre|exterior|ao fresco|la fora) /g, () => { patch.space = ['Exterior']; labels.push('Exterior'); });
-  take(/ (gratis|gratuito|gratuita|gratuitos|gratuitas|borla|de graca|sem pagar|free|entrada livre) /g, () => { patch.price = 'free'; labels.push('Grátis'); });
-  take(/ (barato|barata|baratos) /g, () => { patch.price = '10'; labels.push('Até 10 €'); });
-  take(/ (bebe|bebes|recem nascido|meses) /g, () => { patch.age = [...new Set([...(patch.age||[]), '0-3'])]; });
-  take(/ (\d{1,2})(?: (?:e|,) (\d{1,2}))? (anos|ano) /g, m => { const a = [m[1], m[2]].filter(Boolean).map(n => ageBucket(+n)); patch.age = [...new Set([...(patch.age||[]), ...a])]; });
+  take(/ (fim de semana|fim-de-semana|fds|weekend|this weekend) /g, () => { const r = presetRange('weekend'); date(r[0], r[1], '{~Fim de semana~}'); });
+  take(/ (proxima semana|semana que vem|next week) /g, () => { const r = presetRange('nextweek'); date(r[0], r[1], '{~Próxima semana~}'); });
+  take(/ (esta semana|this week) /g, () => { const r = presetRange('thisweek'); date(r[0], r[1], '{~Esta semana~}'); });
+  take(/ (hoje|today) /g, () => date(today, today, '{~Hoje~}'));
+  take(/ (amanha|tomorrow) /g, () => date(tomorrow, tomorrow, '{~Amanhã~}'));
+  take(/ (domingo|segunda|terca|quarta|quinta|sexta|sabado|sunday|monday|tuesday|wednesday|thursday|friday|saturday)( feira)? /g, m => { const d = nextWeekday(WEEKDAYS[m[1]]); date(d, d, DOWL[WEEKDAYS[m[1]]]); });
+  take(/ (chuva|chove|chover|chuvoso|interior|dentro|coberto|abrigado|rainy days?|rain|rainy|raining|indoor|indoors|inside) /g, () => { patch.space = ['Interior']; labels.push('{~Interior~}'); });
+  take(/ (ar livre|exterior|ao fresco|la fora|outdoor|outdoors|outside|sunny days?|sunny) /g, () => { patch.space = ['Exterior']; labels.push('{~Exterior~}'); });
+  take(/ (gratis|gratuito|gratuita|gratuitos|gratuitas|borla|de graca|sem pagar|free|for free|entrada livre) /g, () => { patch.price = 'free'; labels.push('{~Grátis~}'); });
+  take(/ (barato|barata|baratos|cheap) /g, () => { patch.price = '10'; labels.push('{~Até 10 €~}'); });
+  take(/ (bebe|bebes|recem nascido|meses|baby|babies|toddler|toddlers) /g, () => { patch.age = [...new Set([...(patch.age||[]), '0-3'])]; });
+  take(/ (\d{1,2})(?: (?:e|and|,) (\d{1,2}))? (anos|ano|years old|year old|years|year) /g, m => { const a = [m[1], m[2]].filter(Boolean).map(n => ageBucket(+n)); patch.age = [...new Set([...(patch.age||[]), ...a])]; });
   take(/ (\d{1,2}) ?\+ /g, m => { patch.age = [...new Set([...(patch.age||[]), ageBucket(+m[1])])]; });
   if (patch.age) labels.push(patch.age.map(a => LABEL.age[a]).join(', '));
-  take(/ (de manha|manha) /g, () => { patch.part = ['m']; labels.push('Manhã'); });
-  take(/ (a tarde|tarde) /g, () => { patch.part = [...(patch.part||[]), 't']; labels.push('Tarde'); });
-  take(/ (a noite|noite) /g, () => { patch.part = [...(patch.part||[]), 'n']; labels.push('Noite'); });
-  take(/ (vila nova de gaia|gaia|maia|vila do conde|matosinhos|gondomar|valongo|porto) /g, m => {
-    const c = Object.keys(LABEL.cc).find(x => norm(x) === m[1].replace('vila nova de ', ''));
-    if (c){ patch.cc = [...new Set([...(patch.cc||[]), c])]; labels.push(c); }
+  take(/ (de manha|manha|in the morning|morning) /g, () => { patch.part = ['m']; labels.push('{~Manhã~}'); });
+  take(/ (a tarde|tarde|in the afternoon|afternoon) /g, () => { patch.part = [...(patch.part||[]), 't']; labels.push('{~Tarde~}'); });
+  take(/ (a noite|noite|at night|evening|night|tonight) /g, () => { patch.part = [...(patch.part||[]), 'n']; labels.push('{~Noite~}'); });
+  const towns = Object.keys(LABEL.cc).flatMap(c => [[norm(c), c], [norm(L(c)), c]]).concat([['vila nova de gaia', 'Gaia']]).sort((a, b) => b[0].length - a[0].length);
+  take(new RegExp(` (${towns.map(x => x[0]).join('|')}) `, 'g'), m => {
+    const c = towns.find(x => x[0] === m[1])[1];
+    if (LABEL.cc[c]){ patch.cc = [...new Set([...(patch.cc||[]), c])]; labels.push(L(c)); }
   });
-  take(/ (sem inscricao|sem reserva) /g, () => { patch.book = 'no'; labels.push('Sem inscrição'); });
+  take(/ (sem inscricao|sem reserva|no booking) /g, () => { patch.book = 'no'; labels.push('{~Sem inscrição~}'); });
   const rest = t.replace(/\s+/g, ' ').trim();
   return {patch, labels, rest};
 }
 
 function textMatch(rest){
+  rest = toPt(rest);
   const ws = terms(rest);
   if (!ws.length) return null;
   if (mini){
@@ -471,18 +500,18 @@ function textMatch(rest){
 
 // ---------- filters ----------
 const LABEL = {
-  age: {'0-3':'0–3 anos','3-6':'3–6 anos','6-10':'6–10 anos','10+':'10+ anos'},
-  space: {Interior:'Interior', Exterior:'Exterior'},
-  part: {m:'Manhã', t:'Tarde', n:'Noite'},
-  book: {no:'Sem inscrição', yes:'Com inscrição'},
-  hl: {new:'Novidades', last:'Últimos dias'},
-  price: {free:'Grátis', '5':'Até 5 €', '10':'Até 10 €', '20':'Até 20 €', '50':'Até 50 €'},
+  age: {'0-3':'{~0–3 anos~}','3-6':'{~3–6 anos~}','6-10':'{~6–10 anos~}','10+':'{~10+ anos~}'},
+  space: {Interior:'{~Interior~}', Exterior:'{~Exterior~}'},
+  part: {m:'{~Manhã~}', t:'{~Tarde~}', n:'{~Noite~}'},
+  book: {no:'{~Sem inscrição~}', yes:'{~Com inscrição~}'},
+  hl: {new:'{~Novidades~}', last:'{~Últimos dias~}'},
+  price: {free:'{~Grátis~}', '5':'{~Até 5 €~}', '10':'{~Até 10 €~}', '20':'{~Até 20 €~}', '50':'{~Até 50 €~}'},
   kind: {},
   cc: {},
 };
-// Municipalities: Porto first, then the rest by name.
-for (const c of [...new Set(evs.map(e => e.cc))].sort((a, b) => (a !== 'Porto') - (b !== 'Porto') || a.localeCompare(b))) LABEL.cc[c] = c;
-for (const k of new Set(evs.flatMap(e => e.k))) if (k !== 'Outro') LABEL.kind[k] = k;
+// Municipalities: the main city first, then the rest by name.
+for (const c of [...new Set(evs.map(e => e.cc))].sort((a, b) => (a !== CITY) - (b !== CITY) || a.localeCompare(b))) LABEL.cc[c] = L(c);
+for (const k of new Set(evs.flatMap(e => e.k))) if (k !== 'Outro') LABEL.kind[k] = L(k);
 const SINGLE = new Set(['price','book']);
 const MULTI = ['cc','hl','age','space','part','kind'];
 const defaults = () => ({preset:'all', from:'', to:'', cc:[], hl:[], age:[], price:'', space:[], part:[], kind:[], book:''});
@@ -494,7 +523,7 @@ function tests(s, text){
   const r = rangeOf(s);
   const spaces = s.space;
   return [
-    e => !r || (e.sd <= r[1] && e.ed >= r[0]),
+    e => !r || during(e, r[0], r[1]),
     e => passPrice(e, s.price),
     e => !spaces.length || spaces.includes(e.sp),
     e => !s.part.length || (e.part ? s.part.includes(e.part) : e.multi),
@@ -542,7 +571,7 @@ function remember(before, after){
   try { localStorage.setItem('afp-recent', JSON.stringify(recent)); } catch (e) {}
 }
 
-// Weather for Porto from Open-Meteo (free, no key). Only the city's coordinates are sent.
+// Weather for the area's main city from Open-Meteo (free, no key). Only the city's coordinates are sent.
 let wx = null;
 function rainy(i){ return wx.prob[i] >= 60 || wx.sum[i] >= 2; }
 function dry(i){ return wx.prob[i] <= 20 && wx.sum[i] < 0.5; }
@@ -552,23 +581,23 @@ function weatherFor(s){
   const idx = wx.days.map((d, i) => d >= r[0] && d <= r[1] ? i : -1).filter(i => i >= 0);
   if (!idx.length) return null;
   const wet = idx.find(rainy);
-  const when = d => d === today ? 'hoje' : d === tomorrow ? 'amanhã' : DOW[parseDay(d).getDay()];
-  if (wet !== undefined) return {kind: 'rain', day: wx.days[wet], reason: 'chuva prevista ' + when(wx.days[wet])};
-  if (idx.every(dry)) return {kind: 'dry', reason: 'sem chuva prevista ' + (idx.length === 1 ? when(wx.days[idx[0]]) : '')};
+  const when = d => d === today ? '{~hoje~}' : d === tomorrow ? '{~amanhã~}' : DOW[parseDay(d).getDay()];
+  if (wet !== undefined) return {kind: 'rain', day: wx.days[wet], reason: '{~chuva prevista~} ' + when(wx.days[wet])};
+  if (idx.every(dry)) return {kind: 'dry', reason: '{~sem chuva prevista~} ' + (idx.length === 1 ? when(wx.days[idx[0]]) : '')};
   return null;
 }
 async function loadWeather(){
   try {
-    const c = JSON.parse(localStorage.getItem('afp-wx') || 'null');
+    const c = JSON.parse(localStorage.getItem('afp-wx' + KEY) || 'null');
     if (c && Date.now() - c.at < 3 * 3600e3 && c.days[0] <= today) { wx = c; return; }
   } catch (e) {}
   try {
     const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 4000);
-    const r = await fetch('https://api.open-meteo.com/v1/forecast?latitude=41.15&longitude=-8.61&daily=precipitation_probability_max,precipitation_sum&timezone=Europe%2FLisbon&forecast_days=16', {signal: ctl.signal});
+    const r = await fetch('https://api.open-meteo.com/v1/forecast?{{COORDS}}&daily=precipitation_probability_max,precipitation_sum&timezone=Europe%2FLisbon&forecast_days=16', {signal: ctl.signal});
     clearTimeout(tm);
     const j = await r.json();
     wx = {at: Date.now(), days: j.daily.time, prob: j.daily.precipitation_probability_max.map(x => x ?? 0), sum: j.daily.precipitation_sum.map(x => x ?? 0)};
-    try { localStorage.setItem('afp-wx', JSON.stringify(wx)); } catch (e) {}
+    try { localStorage.setItem('afp-wx' + KEY, JSON.stringify(wx)); } catch (e) {}
   } catch (e) { wx = null; }
 }
 
@@ -586,12 +615,12 @@ function withSug(s, x){
 }
 function countWith(s, text, k, v){ const r = run(withSug(s, {k, v}), text); return k === 'age' ? r.main.length : total(r); }
 
-// Portuguese public holidays (plus Porto's São João), computed for any year.
+// Portuguese public holidays (plus the city's own: São João in Porto, Santo António in Lisbon), computed for any year.
 function easter(y){ const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1; return ymd(new Date(y, mo-1, da)); }
 function holidays(y){
   const e = easter(y), at = n => addDays(e, n);
-  const fixed = [['01-01','Ano Novo'],['04-25','25 de Abril'],['05-01','Dia do Trabalhador'],['06-10','Dia de Portugal'],['06-24','São João'],['08-15','Assunção'],['10-05','Implantação da República'],['11-01','Todos os Santos'],['12-01','Restauração da Independência'],['12-08','Imaculada Conceição'],['12-25','Natal']];
-  return [...fixed.map(([md, n]) => [`${y}-${md}`, n]), [at(-47),'Carnaval'], [at(-2),'Sexta-feira Santa'], [e,'Páscoa'], [at(60),'Corpo de Deus']];
+  const fixed = [['01-01','{~Ano Novo~}'],['04-25','{~25 de Abril~}'],['05-01','{~Dia do Trabalhador~}'],['06-10','{~Dia de Portugal~}'],AREA === 'lisboa' ? ['06-13','{~Santo António~}'] : ['06-24','{~São João~}'],['08-15','{~Assunção~}'],['10-05','{~Implantação da República~}'],['11-01','{~Todos os Santos~}'],['12-01','{~Restauração da Independência~}'],['12-08','{~Imaculada Conceição~}'],['12-25','{~Natal~}']];
+  return [...fixed.map(([md, n]) => [`${y}-${md}`, n]), [at(-47),'{~Carnaval~}'], [at(-2),'{~Sexta-feira Santa~}'], [e,'{~Páscoa~}'], [at(60),'{~Corpo de Deus~}']];
 }
 
 // Every signal proposes filters with a score and a reason; the best 3 are shown, at most one per signal.
@@ -603,27 +632,27 @@ function suggestions(s, text){
 
   // context: weather
   const wxs = weatherFor(s);
-  if (wxs && wxs.kind === 'rain' && !s.space.length) add(95, 'wx', 'space', 'Interior', 'Interior', wxs.reason);
-  if (wxs && wxs.kind === 'dry' && !s.space.length) add(55, 'wx', 'space', 'Exterior', 'Exterior', wxs.reason.trim());
+  if (wxs && wxs.kind === 'rain' && !s.space.length) add(95, 'wx', 'space', 'Interior', '{~Interior~}', wxs.reason);
+  if (wxs && wxs.kind === 'dry' && !s.space.length) add(55, 'wx', 'space', 'Exterior', '{~Exterior~}', wxs.reason.trim());
   // context: calendar
   if (!anyDate){
     const y = parseDay(today).getFullYear();
     const hol = [...holidays(y), ...holidays(y + 1)].filter(([d]) => d > today && d <= addDays(today, 6)).sort()[0];
-    if (hol){ const n = Math.round((parseDay(hol[0]) - parseDay(today)) / 864e5); add(85, 'cal', 'date', {from: hol[0], to: hol[0]}, hol[1], `feriado · ${n === 1 ? 'amanhã' : rangeLabel(hol[0], hol[0])}`); }
-    if (w >= 4 && w <= 5) add(80, 'cal', 'date', {preset: 'weekend'}, 'Fim de semana', w === 5 ? 'é já amanhã' : 'faltam 2 dias');
-    if (new Date().getHours() >= 17) add(60, 'cal', 'date', {preset: 'tomorrow'}, 'Amanhã', 'já é fim de tarde');
+    if (hol){ const n = Math.round((parseDay(hol[0]) - parseDay(today)) / 864e5); add(85, 'cal', 'date', {from: hol[0], to: hol[0]}, hol[1], `{~feriado~} · ${n === 1 ? '{~amanhã~}' : rangeLabel(hol[0], hol[0])}`); }
+    if (w >= 4 && w <= 5) add(80, 'cal', 'date', {preset: 'weekend'}, '{~Fim de semana~}', w === 5 ? '{~é já amanhã~}' : '{~faltam 2 dias~}');
+    if (new Date().getHours() >= 17) add(60, 'cal', 'date', {preset: 'tomorrow'}, '{~Amanhã~}', '{~já é fim de tarde~}');
   }
   // supply: what the agenda has right now
   const pool = run({...s, hl: []}, text); const list = [...pool.main, ...pool.unk];
   const soon = list.filter(endsSoon).length, fresh = list.filter(isNew).length;
-  if (soon >= 1) add(70, 'last', 'hl', 'last', 'Últimos dias', `${soon} ${soon === 1 ? 'acaba' : 'acabam'} até ${fmtDay(addDays(today, 3))}`);
-  if (fresh >= 1 && fresh <= list.length / 2) add(65, 'new', 'hl', 'new', 'Novidades', `${fresh} ${fresh === 1 ? 'entrou' : 'entraram'} esta semana`);
+  if (soon >= 1) add(70, 'last', 'hl', 'last', '{~Últimos dias~}', `${soon} ${soon === 1 ? '{~acaba até~}' : '{~acabam até~}'} ${fmtDay(addDays(today, 3))}`);
+  if (fresh >= 1 && fresh <= list.length / 2) add(65, 'new', 'hl', 'new', '{~Novidades~}', `${fresh} ${fresh === 1 ? '{~entrou~}' : '{~entraram~}'} {~esta semana~}`);
   const hol = list.filter(e => e.k.includes('Férias escolares')).length;
-  if (hol) add(75, 'hol', 'kind', 'Férias escolares', 'Férias escolares', `${hol} ${hol === 1 ? 'atividade' : 'atividades'} de férias`);
+  if (hol) add(75, 'hol', 'kind', 'Férias escolares', L('Férias escolares'), `${hol} ${hol === 1 ? '{~atividade~}' : '{~atividades~}'} {~de férias~}`);
   // this person
-  recent.forEach(([k, v], i) => { if (LABEL[k] && LABEL[k][v]) add(50 - i, 'me', k, v, LABEL[k][v], 'usaste antes'); });
+  recent.forEach(([k, v], i) => { if (LABEL[k] && LABEL[k][v]) add(50 - i, 'me', k, v, LABEL[k][v], '{~usaste antes~}'); });
   // fallback
-  add(10, 'free', 'price', 'free', 'Grátis', 'só eventos gratuitos');
+  add(10, 'free', 'price', 'free', '{~Grátis~}', '{~só eventos gratuitos~}');
 
   const out = [], usedSig = new Set();
   for (const x of cands.sort((a, b) => b.score - a.score)){
@@ -643,14 +672,14 @@ function reasonFor(k, v){ const x = currentSugs.find(x => x.k === k && x.v === v
 
 // ---------- state ----------
 let st = defaults();
-try { Object.assign(st, JSON.parse(localStorage.getItem('afp3') || '{}')); } catch (e) {}
+try { Object.assign(st, JSON.parse(localStorage.getItem('afp3' + KEY) || '{}')); } catch (e) {}
 if (st.to && st.to < today) { st.from = ''; st.to = ''; }
 if (st.rain) st.space = [...new Set([...(st.space || []), 'Interior'])];
 delete st.rain;
 for (const k of MULTI) if (!Array.isArray(st[k])) st[k] = [];
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem('afp-saved') || '[]')); } catch (e) {}
-const persist = () => { try { localStorage.setItem('afp3', JSON.stringify(st)); localStorage.setItem('afp-saved', JSON.stringify([...saved])); } catch (e) {} };
+const persist = () => { try { localStorage.setItem('afp3' + KEY, JSON.stringify(st)); localStorage.setItem('afp-saved', JSON.stringify([...saved])); } catch (e) {} };
 let query = '';
 let intent = {patch: {}, labels: [], rest: ''};
 
@@ -663,17 +692,17 @@ function effective(){
 
 // ---------- rendering ----------
 function whenLine(e){
-  if (e.multi) return (e.h ? esc(e.h) + ' · ' : '') + 'até ' + fmtDay(e.ed);
-  return esc(e.h || 'Hora por confirmar');
+  if (e.multi) return (e.h ? esc(e.h) + ' · ' : '') + '{~até~} ' + fmtDay(e.ed);
+  return esc(e.h || '{~Hora por confirmar~}');
 }
 function badges(e){
   const b = [];
-  if (e.p === 0) b.push(`<span class="badge free">${e.ps === 'estimado' ? '≈ ' : ''}Grátis</span>`);
-  else if (e.p === null) b.push('<span class="badge est">Preço por confirmar</span>');
+  if (e.p === 0) b.push(`<span class="badge free">${e.ps === 'estimado' ? '≈ ' : ''}{~Grátis~}</span>`);
+  else if (e.p === null) b.push('<span class="badge est">{~Preço por confirmar~}</span>');
   else b.push(`<span class="badge" title="${esc(e.pl)}">${esc((e.pl || '').length > 22 ? `${String(e.p).replace('.', ',')} €` : e.pl)}</span>`);
-  b.push(e.ags === 'indicado' ? `<span class="badge">${esc(e.agl)}</span>` : '<span class="badge est">Idade não indicada</span>');
-  if (e.sp !== 'Não indicado') b.push(`<span class="badge est" title="Deduzido do nome do local">≈ ${esc(e.sp)}</span>`);
-  if (e.ins) b.push('<span class="badge warn">Inscrição</span>');
+  b.push(e.ags === 'indicado' ? `<span class="badge">${esc(L(e.agl))}</span>` : '<span class="badge est">{~Idade não indicada~}</span>');
+  if (e.sp !== 'Não indicado') b.push(`<span class="badge est" title="{~Deduzido do nome do local~}">≈ ${esc(L(e.sp))}</span>`);
+  if (e.ins) b.push('<span class="badge warn">{~Inscrição~}</span>');
   return b.join('');
 }
 const BM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
@@ -682,16 +711,16 @@ const LOOK = {'Palco':['pink','palco'], 'Oficina':['yellow','oficina'], 'Histór
   'Exposição e visita':['peach','expo'], 'Ar livre e desporto':['mint','arlivre'], 'Feira e festa':['lime','festa'], 'Férias escolares':['aqua','ferias']};
 const kindOf = e => e.k.find(k => LOOK[k]);
 const lookOf = e => LOOK[kindOf(e)] || ['sand','outro'];
-function thumb(e){ return `<div class="thumb" aria-hidden="true"><img src="shapes/${lookOf(e)[1]}.svg" alt="">${e.i ? `<img src="${esc(e.i)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</div>`; }
+function thumb(e){ return `<div class="thumb" aria-hidden="true"><img src="{{A}}shapes/${lookOf(e)[1]}.svg" alt="">${e.i ? `<img src="${esc(e.i)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</div>`; }
 function card(e){
   const on = saved.has(e.id);
   return `<li class="card" style="--c:var(--${lookOf(e)[0]})">${thumb(e)}<div>
-    <div class="when"><span class="kind">${esc(kindOf(e) || 'Outro')}</span>${whenLine(e)}</div>
-    <h3>${esc(e.t)}</h3>
-    <div class="where">${esc(e.v || '')}${e.cc !== 'Porto' ? ` · <b>${esc(e.cc)}</b>` : ''}</div>
+    <div class="when"><span class="kind">${esc(L(kindOf(e) || 'Outro'))}</span>${whenLine(e)}</div>
+    <h3{{PT}}>${esc(e.t)}</h3>
+    <div class="where"{{PT}}>${esc(e.v || '')}${e.cc !== CITY ? ` · <b>${esc(L(e.cc))}</b>` : ''}</div>
     <div class="badges">${badges(e)}</div></div>
-    <a class="hit" href="e/${encodeURIComponent(e.id)}/" aria-label="${esc(e.t)}, ${esc(e.v || '')}"></a>
-    <button class="save" type="button" data-id="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? 'Tirar dos guardados' : 'Guardar'}: ${esc(e.t)}">${BM}</button>
+    <a class="hit" href="{{P}}e/${encodeURIComponent(e.id)}/" aria-label="${esc(e.t)}, ${esc(e.v || '')}"></a>
+    <button class="save" type="button" data-id="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? '{~Tirar dos guardados~}' : '{~Guardar~}'}: ${esc(e.t)}">${BM}</button>
   </li>`;
 }
 function groups(list, s){
@@ -700,14 +729,15 @@ function groups(list, s){
   for (const e of list){
     let d = e.sd < today ? today : e.sd;
     if (r && d < r[0]) d = r[0];
+    if (e.o) d = e.o.find(x => x >= d) || d;
     if (!days.has(d)) days.set(d, []);
     days.get(d).push(e);
   }
   return [...days.keys()].sort().map(d => {
     const x = parseDay(d);
-    const name = d === today ? 'Hoje' : d === tomorrow ? 'Amanhã' : DOWL[x.getDay()];
+    const name = d === today ? '{~Hoje~}' : d === tomorrow ? '{~Amanhã~}' : DOWL[x.getDay()];
     const items = days.get(d).sort((a,b) => (a.multi - b.multi) || (a.h||'99').localeCompare(b.h||'99'));
-    return `<section><h2 class="dayhead">${name} <small>${x.getDate()} ${MON[x.getMonth()]} · ${items.length} ${items.length === 1 ? 'evento' : 'eventos'}</small></h2><ul class="cards">${items.map(card).join('')}</ul></section>`;
+    return `<section><h2 class="dayhead">${name} <small>${x.getDate()} ${MON[x.getMonth()]} · ${items.length} ${items.length === 1 ? '{~evento~}' : '{~eventos~}'}</small></h2><ul class="cards">${items.map(card).join('')}</ul></section>`;
   }).join('');
 }
 
@@ -722,42 +752,44 @@ function pillsFor(s){
 function emptyHelp(s, text){
   const tries = [];
   const add = (label, patch, dropText) => { const n = total(run({...s, ...patch}, dropText ? null : text)); if (n) tries.push([n, label, patch, dropText]); };
-  if (query) add('Limpar pesquisa', {}, true);
-  if (s.from || s.preset !== 'all') add('Ver todas as datas', {preset:'all', from:'', to:''});
-  if (s.price) add('Tirar «' + LABEL.price[s.price] + '»', {price:''});
-  for (const k of MULTI) if (s[k].length) add('Tirar filtro de ' + {cc:'concelho',hl:'destaques',age:'idade',space:'espaço',part:'hora',kind:'tipo'}[k], {[k]: []});
-  if (s.book) add('Tirar filtro de inscrição', {book:''});
+  if (query) add('{~Limpar pesquisa~}', {}, true);
+  if (s.from || s.preset !== 'all') add('{~Ver todas as datas~}', {preset:'all', from:'', to:''});
+  if (s.price) add('{~Tirar~} «' + LABEL.price[s.price] + '»', {price:''});
+  for (const k of MULTI) if (s[k].length) add('{~Tirar filtro de~} ' + {cc:'{~concelho~}',hl:'{~destaques~}',age:'{~idade~}',space:'{~espaço~}',part:'{~hora~}',kind:'{~tipo~}'}[k], {[k]: []});
+  if (s.book) add('{~Tirar filtro de~} {~inscrição~}', {book:''});
   tries.sort((a,b) => b[0]-a[0]);
   return tries.slice(0,3);
 }
 
 let lastTries = [], shown = [];
+const savedThere = () => [...saved].filter(id => OTHER.has(id)).length;
+function savedCount(){ const n = [...saved].filter(id => byId.has(id)).length + savedThere(); document.getElementById('saved-n').textContent = n ? `(${n})` : ''; }
 function render(){
   const isSaved = location.hash === '#guardados';
   const sl = document.getElementById('saved-link');
   sl.setAttribute('aria-current', isSaved ? 'page' : 'false');
   sl.setAttribute('href', isSaved ? '#' : '#guardados');
-  document.getElementById('saved-n').textContent = saved.size ? `(${saved.size})` : '';
+  savedCount();
 
   const s = effective();
   const text = textMatch(intent.rest);
 
   const custom = st.from ? rangeLabel(st.from, st.to || st.from) : '';
   document.getElementById('dates').innerHTML =
-    `<button type="button" class="btn" id="open-cal" aria-haspopup="dialog" aria-pressed="${!!st.from}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>${custom ? esc(custom) : 'Escolher datas'}</button><span class="sep" aria-hidden="true"></span>` +
+    `<button type="button" class="btn" id="open-cal" aria-haspopup="dialog" aria-pressed="${!!st.from}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>${custom ? esc(custom) : '{~Escolher datas~}'}</button><span class="sep" aria-hidden="true"></span>` +
     PRESETS.map(([v,l]) => `<button type="button" class="btn" data-preset="${v}" aria-pressed="${!st.from && st.preset === v}">${l}</button>`).join('');
 
   const pills = pillsFor(st);
   const fn = document.getElementById('fn'); fn.hidden = !pills.length; fn.textContent = pills.length;
   document.getElementById('pills').innerHTML = pills.map(([k,v,l]) =>
-    `<button type="button" class="pill" data-k="${k}" data-v="${esc(v)}" aria-label="Remover filtro ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join('');
+    `<button type="button" class="pill" data-k="${k}" data-v="${esc(v)}" aria-label="{~Remover filtro~} ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join('');
   currentSugs = suggestions(st, textMatch(intent.rest));
   document.getElementById('suggs').innerHTML = currentSugs.map((x, i) =>
-    `<button type="button" class="sugchip" data-sug="${i}"><span class="vh">${x.k === 'date' ? 'Ver datas:' : 'Adicionar filtro:'} </span><b>${esc(x.label)}</b><small><span class="vh">, </span>${esc(x.reason)}</small></button>`).join('');
+    `<button type="button" class="sugchip" data-sug="${i}"><span class="vh">${x.k === 'date' ? '{~Ver datas:~}' : '{~Adicionar filtro:~}'} </span><b>${esc(x.label)}</b><small><span class="vh">, </span>${esc(x.reason)}</small></button>`).join('');
 
   const u = document.getElementById('understood');
   u.hidden = !intent.labels.length;
-  u.innerHTML = intent.labels.length ? `Percebi: <b>${intent.labels.map(esc).join(' · ')}</b>${intent.rest ? ` e «${esc(intent.rest)}»` : ''} <button type="button" class="btn" id="apply-intent">Fixar como filtros</button>` : '';
+  u.innerHTML = intent.labels.length ? `{~Percebi:~} <b>${intent.labels.map(esc).join(' · ')}</b>${intent.rest ? ` {~e~} «${esc(intent.rest)}»` : ''} <button type="button" class="btn" id="apply-intent">{~Fixar como filtros~}</button>` : '';
 
   const r = run(s, text);
   let {main, unk} = r;
@@ -765,19 +797,20 @@ function render(){
   const list = document.getElementById('list');
   if (!main.length && !unk.length){
     lastTries = emptyHelp(s, text);
-    list.innerHTML = `<div class="empty"><img src="shapes/vazio.svg" alt=""><h2>${isSaved ? 'Ainda não guardaste eventos' : 'Nenhum evento encontrado'}</h2>
-      <p>${isSaved ? 'Toca no marcador de um evento para o guardar aqui.' : lastTries.length ? 'Experimenta:' : 'Não há eventos para mostrar.'}</p>
-      <div class="sug">${isSaved ? '<a class="btn primary" href="#">Ver todos os eventos</a>' : lastTries.map(([n,l],i) => `<button class="btn" type="button" data-try="${i}">${esc(l)} (${n})</button>`).join('')}</div></div>`;
+    list.innerHTML = `<div class="empty"><img src="{{A}}shapes/vazio.svg" alt=""><h2>${isSaved ? '{~Ainda não guardaste eventos~}' : '{~Nenhum evento encontrado~}'}</h2>
+      <p>${isSaved ? '{~Toca no marcador de um evento para o guardar aqui.~}' : lastTries.length ? '{~Experimenta:~}' : '{~Não há eventos para mostrar.~}'}</p>
+      <div class="sug">${isSaved ? '<a class="btn primary" href="#">{~Ver todos os eventos~}</a>' : lastTries.map(([n,l],i) => `<button class="btn" type="button" data-try="${i}">${esc(l)} (${n})</button>`).join('')}</div></div>`;
   } else {
-    list.innerHTML = (text && text.fuzzy ? '<p class="status" style="padding:12px 0 0">Sem resultados exatos; a mostrar resultados aproximados.</p>' : '') +
-      groups(main, s) + (unk.length ? `<details class="unk"${main.length ? '' : ' open'}><summary>Idade não indicada (${unk.length})</summary><p>Estes eventos não dizem para que idades são. Podem servir — confirma na página do evento.</p>${groups(unk, s)}</details>` : '');
+    list.innerHTML = (text && text.fuzzy ? '<p class="status" style="padding:12px 0 0">{~Sem resultados exatos; a mostrar resultados aproximados.~}</p>' : '') +
+      groups(main, s) + (unk.length ? `<details class="unk"${main.length ? '' : ' open'}><summary>{~Idade não indicada~} (${unk.length})</summary><p>{~Estes eventos não dizem para que idades são. Podem servir — confirma na página do evento.~}</p>${groups(unk, s)}</details>` : '');
   }
-  document.getElementById('count').textContent = isSaved ? `${total(r)} guardados`
-    : `${main.length} ${main.length === 1 ? 'evento' : 'eventos'}${unk.length ? ` (+${unk.length} sem idade indicada)` : ''}${s.from || s.preset !== 'all' ? ' · ' + rangeLabel(...rangeOf(s)) : ''}`;
+  if (isSaved && savedThere()) list.insertAdjacentHTML('beforeend', `<p class="there"><a class="btn" data-area="{{OTHERKEY}}" href="{{OTHERAREA}}#guardados">{~Mais ${savedThere()} {{IN_OTHER}}~}</a></p>`);
+  document.getElementById('count').textContent = isSaved ? `${total(r)} {~guardados~}`
+    : `${main.length} ${main.length === 1 ? '{~evento~}' : '{~eventos~}'}${unk.length ? ` (+${unk.length} {~sem idade indicada~})` : ''}${s.from || s.preset !== 'all' ? ' · ' + rangeLabel(...rangeOf(s)) : ''}`;
   const nm = document.getElementById('mini-n'); nm.hidden = !pills.length; nm.textContent = pills.length;
   const q = document.getElementById('q').value.trim();
   document.getElementById('mini-sum').innerHTML = esc([custom || (PRESETS.find(p => p[0] === st.preset) || PRESETS[0])[1], ...pills.map(p => p[2]), ...(q ? [`«${q}»`] : [])].join(' · '))
-    + `<small>${isSaved ? total(r) + ' guardados' : main.length + (main.length === 1 ? ' evento' : ' eventos')}</small>`;
+    + `<small>${isSaved ? total(r) + ' {~guardados~}' : main.length + (main.length === 1 ? ' {~evento~}' : ' {~eventos~}')}</small>`;
   persist();
 }
 
@@ -801,13 +834,13 @@ function drawSheet(){
     box.innerHTML = o.map(([v,l,n]) => {
       const on = Array.isArray(draft[k]) ? draft[k].includes(v) : draft[k] === v;
       if (k === 'kind' && LOOK[v]) return !n && !on ? '' :
-        `<button type="button" class="opt kt" style="--c:var(--${LOOK[v][0]})" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}"><img src="shapes/${LOOK[v][1]}.svg" alt=""><span><b>${esc(l)}</b><small>${n} ${n === 1 ? 'evento' : 'eventos'}</small></span></button>`;
+        `<button type="button" class="opt kt" style="--c:var(--${LOOK[v][0]})" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}"><img src="{{A}}shapes/${LOOK[v][1]}.svg" alt=""><span><b>${esc(l)}</b><small>${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}</small></span></button>`;
       const why = reasonFor(k, v);
       return `<button type="button" class="opt" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}" ${!n && !on ? 'disabled' : ''}>${esc(l)} <small>${n}</small>${why ? `<em>· ${esc(why)}</em>` : ''}</button>`;
     }).join('');
   });
   const n = total(run(draft, text));
-  document.getElementById('sheet-go').textContent = `Ver ${n} ${n === 1 ? 'evento' : 'eventos'}`;
+  document.getElementById('sheet-go').textContent = `{~Ver~} ${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}`;
 }
 function openDialog(d){ if (d.showModal) d.showModal(); else d.setAttribute('open',''); }
 function openSheet(){ draft = JSON.parse(JSON.stringify(st)); drawSheet(); openDialog(sheet); }
@@ -832,7 +865,7 @@ function drawCal(){
   const base = {...effective(), preset:'all', from:'', to:''};
   const t = tests(base, text);
   const pool = evs.filter(e => t.every(f => f(e)) && (!base.age.length || ageOk(e, base) || e.ags !== 'indicado'));
-  const per = d => pool.filter(e => e.sd <= d && e.ed >= d).length;
+  const per = d => pool.filter(e => during(e, d, d)).length;
   const first = parseDay(today); first.setDate(1);
   const end = parseDay(lastDay < addDays(today, 30) ? addDays(today, 30) : lastDay);
   let html = '';
@@ -840,14 +873,14 @@ function drawCal(){
     const y = m.getFullYear(), mo = m.getMonth();
     const lead = (new Date(y, mo, 1).getDay() + 6) % 7;
     const len = new Date(y, mo + 1, 0).getDate();
-    let cells = ['S','T','Q','Q','S','S','D'].map(w => `<div class="wd" aria-hidden="true">${w}</div>`).join('') + '<div></div>'.repeat(lead);
+    let cells = {~['S','T','Q','Q','S','S','D']~}.map(w => `<div class="wd" aria-hidden="true">${w}</div>`).join('') + '<div></div>'.repeat(lead);
     for (let d = 1; d <= len; d++){
       const id = `${y}-${pad(mo+1)}-${pad(d)}`;
       const n = id >= today ? per(id) : 0;
       const a = pick?.a, b = pick?.b || pick?.a;
       const sel = a && (id === a || id === b);
       const inr = a && id > a && id < b;
-      cells += `<button type="button" class="dd${n ? '' : ' none'}${sel ? ' sel' : ''}${inr ? ' in' : ''}${sel && a !== b ? (id === a ? ' a' : ' b') : ''}${id === today ? ' today' : ''}" data-d="${id}" ${id < today ? 'disabled' : ''} aria-pressed="${!!sel}" aria-label="${d} de ${MONL[mo]}, ${n} ${n === 1 ? 'evento' : 'eventos'}">${d}${n ? '<i></i>' : ''}</button>`;
+      cells += `<button type="button" class="dd${n ? '' : ' none'}${sel ? ' sel' : ''}${inr ? ' in' : ''}${sel && a !== b ? (id === a ? ' a' : ' b') : ''}${id === today ? ' today' : ''}" data-d="${id}" ${id < today ? 'disabled' : ''} aria-pressed="${!!sel}" aria-label="{~${d} de ${MONL[mo]}~}, ${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}">${d}${n ? '<i></i>' : ''}</button>`;
     }
     html += `<div class="month"><h3>${MONL[mo]} ${y}</h3><div class="grid">${cells}</div></div>`;
   }
@@ -855,10 +888,10 @@ function drawCal(){
   const sum = document.getElementById('cal-sum'), go = document.getElementById('cal-go');
   if (pick?.a){
     const b = pick.b || pick.a;
-    const n = pool.filter(e => e.sd <= b && e.ed >= pick.a).length;
-    sum.textContent = `${rangeLabel(pick.a, b)}${pick.b ? '' : ' · toca noutro dia para escolher um período'}`;
-    go.textContent = `Ver ${n} ${n === 1 ? 'evento' : 'eventos'}`; go.disabled = false;
-  } else { sum.textContent = 'Toca num dia, ou no primeiro e no último dia de um período. Os pontos marcam dias com eventos.'; go.textContent = 'Ver eventos'; go.disabled = true; }
+    const n = pool.filter(e => during(e, pick.a, b)).length;
+    sum.textContent = `${rangeLabel(pick.a, b)}${pick.b ? '' : ' · {~toca noutro dia para escolher um período~}'}`;
+    go.textContent = `{~Ver~} ${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}`; go.disabled = false;
+  } else { sum.textContent = '{~Toca num dia, ou no primeiro e no último dia de um período. Os pontos marcam dias com eventos.~}'; go.textContent = '{~Ver eventos~}'; go.disabled = true; }
 }
 function openCal(){
   const r = rangeOf(st);
@@ -893,12 +926,12 @@ const ICON = {
 };
 const VENUES = [...new Set(evs.map(e => e.v).filter(Boolean))];
 const THEMES = (() => {
-  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto']);
+  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa']);
   const n = new Map();
   for (const e of evs) for (const w of new Set(norm(e.t + ' ' + e.st).split(/[^a-z]+/))) if (w.length > 3 && !GENERIC.has(w) && !STOP.has(w)) n.set(w, (n.get(w) || 0) + 1);
   return [...n].filter(([, c]) => c >= 3).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w]) => w);
 })();
-const IDEAS = [...THEMES, 'dia de chuva', 'fim de semana', 'teatro', 'oficina', 'grátis', 'bebés', 'sábado de manhã'].slice(0, 9);
+const IDEAS = [...(LANG === 'en' ? [] : THEMES), '{~dia de chuva~}', '{~fim de semana~}', '{~teatro~}', '{~oficina~}', '{~grátis~}', '{~bebés~}', '{~sábado de manhã~}'].slice(0, 9);
 function mark(text, words){
   const n = norm(text);
   for (const w of words.filter(w => w.length > 1)){
@@ -914,22 +947,22 @@ function suggest(){
     opts = IDEAS.map(t => ({type:'term', label: t, value: t}));
   } else {
     const it = understand(raw);
-    if (it.labels.length) opts.push({type:'filter', label: 'Filtrar: ' + it.labels.join(' · '), sub: it.rest ? `e procurar «${it.rest}»` : 'aplicar como filtros'});
-    const words = terms(it.rest || '');
+    if (it.labels.length) opts.push({type:'filter', label: '{~Filtrar:~} ' + it.labels.join(' · '), sub: it.rest ? `{~e procurar~} «${it.rest}»` : '{~aplicar como filtros~}'});
+    const words = terms(toPt(it.rest || ''));
     const text = textMatch(it.rest);
     const s = effective();
     const rr = run(s, text);
     let hits = [...rr.main, ...rr.unk];
     if (text && mini) hits.sort((a, b) => (text.ids.get(a.id) ?? 1e9) - (text.ids.get(b.id) ?? 1e9));
-    for (const e of hits.slice(0, 5)) opts.push({type:'event', label: e.t, sub: `${e.multi ? 'até ' + fmtDay(e.ed) : rangeLabel(e.sd, e.sd) + (e.h ? ', ' + e.h : '')} · ${e.v || ''}`, id: e.id, words});
-    const nq = norm(it.rest);
+    for (const e of hits.slice(0, 5)) opts.push({type:'event', label: e.t, sub: `${e.multi ? '{~até~} ' + fmtDay(e.ed) : rangeLabel(e.sd, e.sd) + (e.h ? ', ' + e.h : '')} · ${e.v || ''}`, id: e.id, words});
+    const nq = norm(toPt(it.rest));
     if (nq.length > 1){
       for (const v of VENUES.filter(v => norm(v).includes(nq)).slice(0, 3)) opts.push({type:'place', label: v, value: v});
-      if (mini) for (const sg of mini.autoSuggest(it.rest, {fuzzy: 0.2}).slice(0, 3)) if (sg.suggestion !== nq) opts.push({type:'term', label: sg.suggestion, value: sg.suggestion});
+      if (mini) for (const sg of mini.autoSuggest(toPt(it.rest), {fuzzy: 0.2}).slice(0, 3)) if (sg.suggestion !== nq) opts.push({type:'term', label: sg.suggestion, value: sg.suggestion});
     }
   }
   let lastType = '';
-  const HD = {filter: '', event: 'Eventos', place: 'Locais', term: raw ? 'Pesquisar' : 'Ideias'};
+  const HD = {filter: '', event: '{~Eventos~}', place: '{~Locais~}', term: raw ? '{~Pesquisar~}' : '{~Ideias~}'};
   sugg.innerHTML = opts.map((o, i) => {
     const hd = o.type !== lastType && HD[o.type] ? `<li class="hd" role="presentation">${HD[o.type]}</li>` : '';
     lastType = o.type;
@@ -949,7 +982,7 @@ function applyIntent(){
 }
 function choose(i){
   const o = opts[i]; if (!o) return;
-  if (o.type === 'event'){ keepY(); location.href = 'e/' + encodeURIComponent(o.id) + '/'; return; }
+  if (o.type === 'event'){ keepY(); location.href = '{{P}}e/' + encodeURIComponent(o.id) + '/'; return; }
   if (o.type === 'filter'){ applyIntent(); closeSugg(); return; }
   setQuery(o.value); suggest(); q.focus();
 }
@@ -989,8 +1022,8 @@ document.addEventListener('click', ev => {
     saved.has(id) ? saved.delete(id) : saved.add(id);
     const on = saved.has(id);
     t.setAttribute('aria-pressed', on);
-    t.setAttribute('aria-label', (on ? 'Tirar dos guardados' : 'Guardar') + ': ' + (byId.get(id)?.t || ''));
-    document.getElementById('saved-n').textContent = saved.size ? `(${saved.size})` : '';
+    t.setAttribute('aria-label', (on ? '{~Tirar dos guardados~}' : '{~Guardar~}') + ': ' + (byId.get(id)?.t || ''));
+    savedCount();
     persist();
     if (location.hash === '#guardados') render();
     return;
@@ -1036,7 +1069,7 @@ addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(x => 
 }))));
 
 const ud = new Date(UPDATED);
-if (!isNaN(ud)) document.getElementById('fresh').textContent = `Atualizado ${DOW[ud.getDay()]}, ${ud.getDate()} ${MON[ud.getMonth()]}`;
+if (!isNaN(ud)) document.getElementById('fresh').textContent = `{~Atualizado~} ${DOW[ud.getDay()]}, ${ud.getDate()} ${MON[ud.getMonth()]}`;
 let back = false;
 try { const nav = performance.getEntriesByType('navigation')[0]; back = !!nav && nav.type === 'back_forward'; } catch (e) {}
 try { const pq = back ? sessionStorage.getItem('afp-q') : ''; if (pq){ q.value = pq; query = pq.trim(); intent = understand(query); document.getElementById('q-clear').hidden = false; } } catch (e) {}
@@ -1062,6 +1095,17 @@ try { const y = +sessionStorage.getItem('afp-y'); if (back && y) requestAnimatio
   });
   show();
 })();
+</script>
+<script>
+// Language button: remembers the choice, and stays on the same view.
+document.getElementById('lang').addEventListener('click', ev => {
+  try { localStorage.setItem('lingua', '{~en~}'); } catch (e) {}
+  if (location.hash) ev.currentTarget.href = ev.currentTarget.getAttribute('href').split('#')[0] + location.hash;
+});
+</script>
+<script>
+// Area switch: remembers the choice, so the start page opens there next time.
+document.addEventListener('click', ev => { const a = ev.target.closest('[data-area]'); if (a) try { localStorage.setItem('cidade', a.dataset.area); } catch (e) {} });
 </script>
 </body>
 </html>

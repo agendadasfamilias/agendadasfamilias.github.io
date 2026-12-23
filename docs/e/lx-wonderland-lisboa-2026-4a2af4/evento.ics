@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-wonderland-lisboa-2026-4a2af4@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+SUMMARY:Wonderland Lisboa 2026
+LOCATION:Parque Eduardo VII
+DESCRIPTION:O Parque Eduardo VII volta a transformar-se num cenário de Na
+ tal com o regresso do Wonderland Lisboa\, entre 27 de novembro de 2026 e 
+ 3 de janeiro de 2027. Com entrada gratuita\, o evento promete diver...\n\
+ nhttps://agendadasfamilias.github.io/e/lx-wonderland-lisboa-2026-4a2af4/
+URL:https://agendadasfamilias.github.io/e/lx-wonderland-lisboa-2026-4a2af4
+ /
+END:VEVENT
+END:VCALENDAR

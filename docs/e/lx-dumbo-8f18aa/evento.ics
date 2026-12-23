@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-dumbo-8f18aa@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20261223T100000
+DTEND;TZID=Europe/Lisbon:20261223T113000
+SUMMARY:Dumbo
+LOCATION:Cinemateca Portuguesa - Museu do Cinema
+DESCRIPTION:Uma pequena maravilha saída dos estúdios de Walt Disney. Dum
+ bo é a adaptação de uma série de histórias populares da autoria de H
+ elen Aberson e... Horário: 10h00.\n\nhttps://agendadasfamilias.github.io
+ /e/lx-dumbo-8f18aa/
+URL:https://agendadasfamilias.github.io/e/lx-dumbo-8f18aa/
+END:VEVENT
+END:VCALENDAR

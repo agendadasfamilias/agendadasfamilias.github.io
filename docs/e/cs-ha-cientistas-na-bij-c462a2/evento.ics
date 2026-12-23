@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-ha-cientistas-na-bij-c462a2@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Há cientistas na BIJ
+LOCATION:Biblioteca Infantil e Juvenil\, Av. Rei Humberto II de Itália Pa
+ rque Marechal Carmona 2750-327 Cascais
+DESCRIPTION:Os cientistas voltam à BIJ para mais atividades! Para quem é
+  curioso e gosta de fazer experiências\, a BIJ convida a desvendarem alg
+ uns dos fenómenos físicos e químicos que ocorrem no nosso dia a dia. A
+ través destas atividades irão compreender melhor o mundo que os rodeia.
+  Para crianças maiores de 7 anos acompanhadas por um adulto. Inscriçõe
+ s: AQUI Informações: 214815326/7 (chamada para a rede fixa nacional) | 
+ dias úteis das 10h00 às 13h00 e das 14h00 às 18h00) Organização: Câ
+ mara Municipal de Cascais\n\nhttps://agendadasfamilias.github.io/e/cs-ha-
+ cientistas-na-bij-c462a2/
+URL:https://agendadasfamilias.github.io/e/cs-ha-cientistas-na-bij-c462a2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-filminhos-infantis-a-solta-pelo-pais-90bec6@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270201
+SUMMARY:Filminhos Infantis à Solta Pelo País
+LOCATION:Vários locais
+DESCRIPTION:Em janeiro\, dão-se as boas-vindas ao novo ano percorrendo fl
+ orestas e paisagens\, numa animação acerca da amizade entre dois passar
+ inhos. De seguida\, um guarda-florestal encontra uma pilha de lixo d... H
+ orário: vários horários.\n\nhttps://agendadasfamilias.github.io/e/lx-f
+ ilminhos-infantis-a-solta-pelo-pais-90bec6/
+URL:https://agendadasfamilias.github.io/e/lx-filminhos-infantis-a-solta-pe
+ lo-pais-90bec6/
+END:VEVENT
+END:VCALENDAR

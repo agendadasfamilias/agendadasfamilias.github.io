@@ -1,11 +1,13 @@
-"""Family events from neighbouring municipalities (Gaia, Maia, Vila do Conde, Matosinhos) and from the
-Estrelas & Ouriços magazine (facts only, see estrelas_ouricos).
+"""Family events from the municipalities around Porto (Gaia, Maia, Vila do Conde, Matosinhos), from the
+Lisbon area (Lisboa, Cascais) and from the Estrelas & Ouriços magazine (facts only, see estrelas_ouricos).
 
 Each source returns raw events in the same shape as parse.py, plus:
   cc      municipality shown on the page
   src     source name shown on the event page
   id      unique id (prefixed per source)
   family  True when the event is for children or families
+  aud     optional, who the source says it is for (list of slugs)
+  days    optional, the exact days, when it does not happen every day between start and end
 
 A source that fails is skipped with a message, so one broken site never stops
 the agenda from being published; its events stay in data/events.json until
@@ -13,7 +15,7 @@ they end.
 
 Usage: others.py OUT.json
 """
-import concurrent.futures, datetime, hashlib, html as htmllib, json, re, sys, threading, time, unicodedata
+import concurrent.futures, datetime, gzip, hashlib, html as htmllib, json, re, sys, threading, time, unicodedata
 import urllib.error, urllib.parse, urllib.request
 from bs4 import BeautifulSoup
 
@@ -58,11 +60,13 @@ def get(url):
     if fails.get(host, 0) >= MAX_FAILS or time.monotonic() > getattr(clock, 'end', float('inf')):
         return ''
     # Some addresses carry letters like «º», which must be escaped.
-    req = urllib.request.Request(urllib.parse.quote(url, safe="%/:?=&#+,;@!$()*~'[]"), headers={'User-Agent': UA})
+    req = urllib.request.Request(urllib.parse.quote(url, safe="%/:?=&#+,;@!$()*~'[]"), headers={'User-Agent': UA, 'Accept-Encoding': 'gzip'})
     why = ''
     for attempt in range(3 if not fails.get(host) else 1):
         try:
-            h = urllib.request.urlopen(req, timeout=20).read().decode('utf-8', 'replace')
+            with urllib.request.urlopen(req, timeout=20) as r:
+                b = r.read()
+                h = (gzip.decompress(b) if r.headers.get('Content-Encoding') == 'gzip' else b).decode('utf-8', 'replace')
             fails[host] = 0
             time.sleep(DELAY)
             return h
@@ -358,12 +362,132 @@ def matosinhos():
     return events
 
 
+# ---------------------------------------------------------------- Lisboa
+# Agenda Cultural de Lisboa: open data of the city council (CC BY licence, dados.cm-lisboa.pt), read
+# through its API and not from the site's pages. The description comes already shortened.
+LX = 'https://www.agendalx.pt/wp-json/agendalx/v1/events'
+LX_KIND = {'artes': 'exposição', 'teatro': 'teatro', 'musica': 'música', 'visitas-guiadas': 'visita', 'cinema': 'cinema',
+           'ciencias': 'exposição', 'literatura': 'livro', 'danca': 'dança', 'feiras': 'feira'}
+
+
+def lx_price(e):
+    """Prices come as serialised PHP: pairs of value and, sometimes, who pays it."""
+    if e.get('price_cat') == 'free':
+        return 'Gratuito'
+    out = []
+    for item in re.split(r'i:\d+;a:\d+:', e.get('price_val') or '')[1:]:
+        f = dict(re.findall(r's:\d+:"(value|description)";s:\d+:"(.*?)";', item))
+        v = f.get('value', '').strip()
+        if re.search(r'\d', v):
+            v = re.sub(r'\s+', ' ', re.sub(r'\s*€', ' €', v if v.endswith('€') else v + ' €'))
+            out.append(v + (f' {f["description"].strip()}' if f.get('description') else ''))
+    return ', '.join(out)
+
+
+def weekly_hours(t):
+    """The one time in «dom: 11h» or «sáb: 15h; dom: 15h»; '' when there are several or none."""
+    times = {hhmm(x) for x in re.findall(r'\d{1,2}\s*h\s*\d{0,2}', t or '')}
+    return times.pop() if len(times) == 1 else ''
+
+
+def lisboa():
+    today, seen, out = datetime.date.today().isoformat(), set(), []
+    for tag in ('familias', 'criancas', 'bebes'):
+        for page in range(1, 9):
+            got = json.loads(get(f'{LX}?per_page=50&tags={tag}&page={page}') or '[]')
+            for e in got:
+                if e['id'] in seen:
+                    continue
+                seen.add(e['id'])
+                aud = list(e.get('target_audience') or {})
+                tags = list(e.get('tags_name_list') or {})
+                if not {'familias', 'criancas', 'bebes'} & set(aud + tags) or {'14', '16', '18'} & set(aud):
+                    continue
+                days = sorted(d for d in e.get('occurences') or [] if d >= today)
+                if not days:
+                    continue
+                every = (datetime.date.fromisoformat(days[-1]) - datetime.date.fromisoformat(days[0])).days + 1
+                hours = e.get('string_times') or ''
+                body = text(soup(' '.join(e.get('description') or [])))
+                venues = [htmllib.unescape(v['name']) for v in (e.get('venue') or {}).values()]
+                kinds = [LX_KIND[k] for k in e.get('categories_name_list') or {} if k in LX_KIND]
+                sparse = len(days) < every * .8
+                first = days[0] if sparse or len(days) == 1 else min(e['occurences'])
+                out.append(raw(
+                    url=e['link'], title=text(soup(e['title']['rendered'])), subtitle=text(soup(e.get('subtitle') or '')),
+                    start=first + 'T12:00:00Z', end=days[-1] + 'T12:00:00Z', days=days[:80] if sparse else [],
+                    venue=' / '.join(venues) if len(venues) < 3 else 'Vários locais', time=weekly_hours(hours), price=lx_price(e),
+                    desc=' '.join(x for x in (body, f'Horário: {hours}.' if hours else '') if x),
+                    tags=kinds + (['ar livre'] if 'ar-livre' in tags else []), aud=aud,
+                    img=e.get('featured_media_large') or '', cc='Lisboa', src='Agenda Cultural de Lisboa',
+                    id=slug_id('lx', str(e['id']), text(soup(e['title']['rendered']))), family=True))
+            if len(got) < 50:
+                break
+    if not out:
+        raise RuntimeError('no events in the API')
+    return out
+
+
+# ---------------------------------------------------------------- Cascais
+# Cascais 360º, the council's agenda. The list page links every event, for children or not: the category
+# is only on each event's page. Those pages repeat a 1 MB map, so only the event itself is read.
+CS = 'https://360.cascais.pt'
+CS_MAX_DAYS = 183       # year-round clubs and courses would fill every single day
+
+
+def cascais():
+    today, out = datetime.date.today(), []
+    M = r'(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z]*'
+    paths = list(dict.fromkeys(re.findall(r'href="(/pt/agenda/[a-z0-9-]+)"', get(CS + '/pt/agenda/infantil'))))
+    if not paths:
+        raise RuntimeError('no events on the list page')
+    for path in paths:
+        h = get(CS + path)
+        if 'field--name-field-date' not in h:
+            continue
+        im = re.search(r'property="og:image" content="([^"]+)"', h[:6000])
+        title = htmllib.unescape(re.search(r'<title>(.*?)</title>', h).group(1)).split(' | Cascais 360')[0].strip()
+        s = soup(h[h.index('<article'):h.index('</article')])
+
+        def field(name, label):
+            f = s.select_one('.field--name-field-' + name)
+            return re.sub('^' + label, '', text(f)).strip()
+        cats = field('categoria-evento', '')
+        body = re.sub(r'^Descrição\s*', '', field('texto-web', ''))
+        if 'infantil' not in norm(cats):       # guessing from the text brought in adult courses
+            continue
+        # «10 Jan 2027», «22 a 30 Dez 2026», «05 Jan a 31 Dez 2027», «12 Dez 2026 a 3 Jan 2027»
+        ds = norm(field('date', 'Data'))
+        m = re.search(r'(\d{1,2})(?: ' + M + r')?(?: (\d{4}))? (?:a|ate) (\d{1,2}) ' + M + r' (\d{4})', ds)
+        one = re.search(r'(\d{1,2}) ' + M + r' (\d{4})', ds)
+        try:
+            if m:
+                end = datetime.date(int(m.group(6)), MON[m.group(5)], int(m.group(4)))
+                start = datetime.date(int(m.group(3) or m.group(6)), MON[m.group(2) or m.group(5)], int(m.group(1)))
+            else:
+                start = end = datetime.date(int(one.group(3)), MON[one.group(2)], int(one.group(1)))
+        except (AttributeError, ValueError):
+            continue
+        if end < today or (end - start).days > CS_MAX_DAYS:
+            continue
+        hours = re.sub(r'^\[ ver detalhe \]\s*', '', field('horario', 'Horário'))
+        place = field('ponto', 'Local')
+        pm = re.search(r'Nome (.+?)(?: Morada (.+?))?(?: Freguesia| Geolocaliza| \(|$)', place)
+        out.append(raw(
+            url=CS + path, title=title, start=start.isoformat() + 'T12:00:00Z', end=end.isoformat() + 'T12:00:00Z',
+            venue=(pm.group(1) if pm else '').strip(), address=(pm.group(2) or '' if pm else '').strip(),
+            time=hhmm(hours) if start == end else weekly_hours(hours), price=field('preco-descricao', 'Preço')[:120], tags=cats.split(),
+            desc=' '.join(x for x in (body[:2600], f'Horário: {hours}' if hours else '') if x),
+            img=im.group(1) if im else '', cc='Cascais', src='Cascais 360º', id=slug_id('cs', path, title), family=True))
+    return out
+
+
 # ---------------------------------------------------------------- Estrelas & Ouriços
 # A family magazine (SAPO). Only facts are taken (title, dates, place, price, age) plus a link to
 # the article: never its text or photos. Two kinds of page, both listed in the site's sitemaps:
 #   - weekly/monthly round-ups, where each suggestion ends with lines 📅 dates, 💰 price, 📍 place, 🙋 age;
 #   - single activity pages with «Datas» and «Morada» boxes.
-# Only suggestions with a real date range in the Porto area are kept; places that are only a city
+# Only suggestions with a real date range in the Porto or Lisbon areas are kept; places that are only a city
 # name, open-ended runs («a partir de…») and dates that cannot be read are left out.
 EO = 'https://estrelaseouricos.sapo.pt'
 EO_DAYS = 45            # pages changed in the last EO_DAYS days
@@ -371,16 +495,30 @@ EO_MAX = 180            # pages read per run, at most
 EO_CC = [('Vila do Conde', r'vila do conde'), ('Matosinhos', r'matosinhos|leca da palmeira|senhora da hora|quinta de santiago'),
          ('Gaia', r'\bgaia\b'), ('Maia', r'\bmaia\b'), ('Gondomar', r'gondomar'), ('Valongo', r'valongo|ermesinde'),
          ('Porto', r'\bporto\b(?! (?:de mos|santo|moniz|e norte))')]
-# Porto venues that round-ups name without the city.
+# Venues that round-ups name without the city.
 EO_VENUES = r'casa da musica|serralves|rivoli|coliseu do porto|coliseu porto|sa da bandeira|cinema batalha|alfandega do porto|sea life|planetario do porto|palacio de cristal|world of discoveries|teatro campo alegre|mosteiro de sao bento da vitoria'
+LX_VENUES = (r'oceanario|gulbenkian|centro cultural de belem|\bccb\b|pavilhao do conhecimento|jardim zoologico|\bmaat\b|politeama|tivoli bbva|coliseu dos recreios|'
+             r'museu da marioneta|lu\.?ca|culturgest|cinemateca|meo arena|sagres campo pequeno|parque eduardo vii|padrao dos descobrimentos|mosteiro dos jeronimos|castelo de s(?:ao|\.) jorge')
+# The Lisbon area. Towns come before «Lisboa», which addresses also use as the name of the district.
+EO_LX = [('Oeiras', r'oeiras|alges|carnaxide|porto salvo|linda-a-velha|paco de arcos|barcarena'), ('Cascais', r'cascais|estoril|carcavelos|parede\b'),
+         ('Sintra', r'\bsintra\b|queluz|cacem|mem martins'), ('Amadora', r'amadora'), ('Odivelas', r'odivelas|pontinha'),
+         ('Loures', r'\bloures\b|sacavem|moscavide'), ('Almada', r'almada|cacilhas|caparica'), ('Seixal', r'seixal|amora\b'),
+         ('Mafra', r'\bmafra\b|ericeira'), ('Vila Franca de Xira', r'vila franca de xira|alverca'), ('Barreiro', r'barreiro'),
+         ('Montijo', r'montijo'), ('Lisboa', r'\blisboa\b')]
+TOWNS = {norm(c) for c, _ in EO_CC + EO_LX} | {'vila nova de gaia'}
 
 
 def eo_cc(place):
     p = norm(place)
-    if re.search(r'lisboa|coimbra|braga|aveiro|algarve|cascais|oeiras|sintra|amarante', p):
+    for cc, rx in EO_LX:
+        if re.search(rx, p):
+            return cc
+    if re.search(r'coimbra|braga|aveiro|algarve|amarante|leiria|setubal|santarem|evora|faro\b|viseu|guimaraes', p):
         return ''
     if re.search(EO_VENUES, p):
         return 'Porto'
+    if re.search(LX_VENUES, p):
+        return 'Lisboa'
     for cc, rx in EO_CC:
         if re.search(rx, p):
             return cc
@@ -438,8 +576,8 @@ def eo_clean(line):
 def eo_item(url, title, dates, place, price, age, today, tags):
     d = eo_dates(dates, today)
     cc = eo_cc(place)
-    venue = re.sub(r'\s*,\s*(porto|matosinhos|vila nova de gaia|gaia|maia|gondomar|valongo|vila do conde)\s*$', '', place, flags=re.I).strip()
-    if not (d and cc and title and venue) or norm(venue) in ('porto', 'gaia', 'vila nova de gaia', 'matosinhos', 'maia', 'gondomar', 'valongo', 'vila do conde'):
+    venue = re.sub(r'\s*,\s*(' + '|'.join(sorted(TOWNS, key=len, reverse=True)) + r')\s*$', '', place, flags=re.I).strip()
+    if not (d and cc and title and venue) or norm(venue) in TOWNS:
         return None
     start, end, tm = d
     age = re.sub(r'^(\d{1,2})\s*aos', r'dos \1 aos', age.strip())      # «6 aos 13 anos» → «dos 6 aos 13 anos»
@@ -537,7 +675,8 @@ def estrelas_ouricos():
     return uniq
 
 
-SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Matosinhos', matosinhos), ('Estrelas & Ouriços', estrelas_ouricos)]
+SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Matosinhos', matosinhos),
+           ('Lisboa', lisboa), ('Cascais', cascais), ('Estrelas & Ouriços', estrelas_ouricos)]
 
 
 def read(source):

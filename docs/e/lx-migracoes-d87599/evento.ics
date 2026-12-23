@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-migracoes-d87599@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270131T103000
+DTEND;TZID=Europe/Lisbon:20270131T120000
+SUMMARY:Migrações
+LOCATION:Museu de Lisboa - Palácio Pimenta
+DESCRIPTION:Ao longo dos séculos\, Lisboa foi moldada por sucessivos movi
+ mentos de pessoas\, vindas de longe ou de perto\, que deixaram marcas na 
+ cidade\, nos seus espaços e nas suas vivências. Nesta visita ori... Hor
+ ário: dom: 10h30.\n\nhttps://agendadasfamilias.github.io/e/lx-migracoes-
+ d87599/
+URL:https://agendadasfamilias.github.io/e/lx-migracoes-d87599/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-fame-jr-ddb9c6@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RDATE;VALUE=DATE:20261227,20270102,20270103,20270109,20270110,20270116,202
+ 70117,20270123,20270124
+SUMMARY:FAME Jr.
+LOCATION:Teatro da Comuna
+DESCRIPTION:Depois do sucesso da série televisiva e do filme\, chega agor
+ a ao Teatro da Comuna FAME Jr . \, um espetáculo musical vibrante e chei
+ o de energia\, que...\n\nhttps://agendadasfamilias.github.io/e/lx-fame-jr
+ -ddb9c6/
+URL:https://agendadasfamilias.github.io/e/lx-fame-jr-ddb9c6/
+END:VEVENT
+END:VCALENDAR

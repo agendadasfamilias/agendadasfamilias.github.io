@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-jornal-arkivo-c95dcf@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Jornal Arkivo
+LOCATION:Arquivo Municipal de Lisboa
+DESCRIPTION:O Jornal Arkivo é uma publicação criada pelo Arquivo Munici
+ pal de Lisboa para mostrar\, de forma leve e divertida\, histórias\, cur
+ iosidades e acontecimentos da cidade guardados no arquivo e de distr...\n
+ \nhttps://agendadasfamilias.github.io/e/lx-jornal-arkivo-c95dcf/
+URL:https://agendadasfamilias.github.io/e/lx-jornal-arkivo-c95dcf/
+END:VEVENT
+END:VCALENDAR

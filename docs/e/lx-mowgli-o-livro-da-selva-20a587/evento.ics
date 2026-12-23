@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-mowgli-o-livro-da-selva-20a587@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RDATE;VALUE=DATE:20261227,20270102,20270103,20270109,20270110,20270116,202
+ 70117,20270123,20270124,20270130,20270131,20270206,20270207,20270213,2027
+ 0214,20270220,20270221,20270227,20270228,20270306,20270307,20270313,20270
+ 314,20270320,20270321,20270327,20270328,20270403,20270404,20270410,202704
+ 11,20270417,20270418,20270424,20270425,20270501,20270502,20270508,2027050
+ 9,20270515,20270516,20270522,20270523,20270529,20270530
+SUMMARY:Mowgli - O Livro da Selva
+LOCATION:Teatro Armando Cortez
+DESCRIPTION:A selva de Rudyard Kipling ganha uma nova vida em palco com Mo
+ wgli – O Livro da Selva \, a nova produção do TIL – Teatro Infantil
+  de Lisboa. Pensado para o público infantojuvenil\, este m... Horário: 
+ sáb: 15h\; dom: 11h.\n\nhttps://agendadasfamilias.github.io/e/lx-mowgli-
+ o-livro-da-selva-20a587/
+URL:https://agendadasfamilias.github.io/e/lx-mowgli-o-livro-da-selva-20a58
+ 7/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-contos-na-horta-hora-do-conto-8a69ca@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270130T153000
+DTEND;TZID=Europe/Lisbon:20270130T170000
+SUMMARY:Contos na Horta - Hora do Conto
+LOCATION:Biblioteca Municipal de Cascais - Casa da Horta da Quinta de Sant
+ a Clara\, Av. Costa Pinto\, n.º 27 2750-329 Cascais
+DESCRIPTION:No seu papel de criar e fortalecer o gosto pela leitura desde 
+ a infância\, fundamental para o desenvolvimento da personalidade da cria
+ nça\, as bibliotecas oferecem\, através das Horas do Conto\, a narrativ
+ a da história oral e das histórias dos livros. A criançada vai encontr
+ ar nestes “Contos na Horta” os momentos de encanto e de espanto que s
+ ó os contos podem proporcionar. 28 novembro com Pedro Tomaz 30 janeiro c
+ om Ana Sousa Martins 27 fevereiro com Ana Sousa Martins 24 abril – a de
+ signar oportunamente 29 maio com Edite Gil 26 junho – a designar oportu
+ namente 24 julho com Edite Gil Público alvo:…\n\nhttps://agendadasfami
+ lias.github.io/e/cs-contos-na-horta-hora-do-conto-8a69ca/
+URL:https://agendadasfamilias.github.io/e/cs-contos-na-horta-hora-do-conto
+ -8a69ca/
+END:VEVENT
+END:VCALENDAR

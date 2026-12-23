@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-clube-secreto-dos-cineastas-21ff25@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Clube Secreto dos Cineastas
+LOCATION:Biblioteca Infantil e Juvenil\, Av. Rei Humberto II de Itália Pa
+ rque Marechal Carmona 2750-327 Cascais
+DESCRIPTION:O Clube Secreto dos Cineastas é uma atividade da Biblioteca I
+ nfantil e Juvenil pensada especialmente para quem gosta de cinema\, séri
+ es e boas histórias. Ao longo de várias sessões\, os participantes sã
+ o convidados a descobrir o cinema para lá do ecrã\, numa oportunidade p
+ ara desenvolver a curiosidade e estimular o pensamento crítico. A cada n
+ ova sessão\, vamos descobrir pequenos detalhes que nos ajudam a compreen
+ der melhor os filmes e as histórias que contam\, explorar os bastidores 
+ do cinema e conhecer algumas das profissões e curiosidades que dão vida
+  aos filmes que vemos. Público-alvo: amantes…\n\nhttps://agendadasfami
+ lias.github.io/e/cs-clube-secreto-dos-cineastas-21ff25/
+URL:https://agendadasfamilias.github.io/e/cs-clube-secreto-dos-cineastas-2
+ 1ff25/
+END:VEVENT
+END:VCALENDAR

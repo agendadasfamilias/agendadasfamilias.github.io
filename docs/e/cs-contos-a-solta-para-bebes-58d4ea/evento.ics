@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-contos-a-solta-para-bebes-58d4ea@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270130T103000
+DTEND;TZID=Europe/Lisbon:20270130T120000
+SUMMARY:Contos à Solta para Bebés
+LOCATION:Biblioteca Municipal de S. Domingos de Rana\, R. das Travessas\, 
+ n.º 128 Bairro do Moinho - Massapés 2785-285 S. Domingos de Rana
+DESCRIPTION:Na primeira infância\, o desenvolvimento da linguagem\, da cr
+ iatividade e da imaginação é\, muitas vezes\, fruto da audição de co
+ ntos\, de rimas e de canções\, especialmente\, quando cultivado em fam
+ ília. Num ambiente afável entre pais e filhos\, os "Contos à Solta par
+ a bebés" celebram a afetividade num embalo cheio de histórias\, sons\, 
+ cores e surpresas. 28 novembro com Nota-a-Nota Público alvo: bebés dos 
+ 12 aos 36 meses acompanhados por um adulto da família Lotação limitada
+ : Prioridade para os bebés que se inscrevam pela primeira vez\, nos mese
+ s de janeiro\, abril\, julho e outubro Inscrições:…\n\nhttps://agenda
+ dasfamilias.github.io/e/cs-contos-a-solta-para-bebes-58d4ea/
+URL:https://agendadasfamilias.github.io/e/cs-contos-a-solta-para-bebes-58d
+ 4ea/
+END:VEVENT
+END:VCALENDAR

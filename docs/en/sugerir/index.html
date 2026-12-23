@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suggest event · Agenda das famílias</title>
+<meta name="description" content="Do you know of something for kids that isn’t in the agenda? Tell me.">
+<link rel="alternate" hreflang="pt" href="https://agendadasfamilias.github.io/sugerir/">
+<link rel="alternate" hreflang="en" href="https://agendadasfamilias.github.io/en/sugerir/">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="../../shapes/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../shapes/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../shapes/icone-180.png">
+<!-- Own light and dark themes: browsers with automatic dark mode (Chrome, Samsung Internet) should not invert the page. -->
+<meta name="color-scheme" content="light dark">
+<!-- Theme before first paint: the choice saved with the strip button, otherwise the phone's setting. -->
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}var d=t?t==='escuro':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d)})()</script>
+<style>
+@font-face{font-family:Bricolage;src:url(../../fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Shoulders;src:url(../../fonts/bigshoulders.woff2) format('woff2');font-weight:700 900;font-display:swap}
+@font-face{font-family:Instrument;src:url(../../fonts/instrument.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Instrument;src:url(../../fonts/instrument-italic.woff2) format('woff2');font-style:italic;font-display:swap}
+:root{--strip:clamp(44px,8.3vw,72px);
+--paper:#f3ece0;--white:#fffbf4;--ink:#141414;--soft:#55504a;--red:#e8402f;--yellow:#fcd431;--mint:#a9dcc6;--blue:#2f63d8;--ring:#2f63d8;
+--display:Shoulders,Impact,'Arial Narrow',sans-serif;--serif:Instrument,Georgia,serif;--body:Bricolage,system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.strip{height:var(--strip);background:url(../../shapes/faixa.svg) 0 0/auto 100% repeat-x}
+.topstrip{position:sticky;top:0;z-index:40;background:var(--ink)}
+.topstrip .go{position:absolute;left:0;top:0;width:var(--strip);height:var(--strip);display:grid;place-items:center;background:var(--paper);color:var(--ink);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
+.topstrip.on .go{visibility:visible;opacity:1}
+.topstrip .go svg{width:55%;height:55%}
+.wrap{max-width:760px;margin:0 auto;padding-inline:max(16px,4vw)}
+.top{background:var(--ink)}
+.top .wrap{display:flex;align-items:center;min-height:64px}
+.top a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--paper);text-decoration:none;font-weight:700;font-size:15px}
+main{padding-block:28px 44px}
+h1{font:400 clamp(40px,11vw,64px)/.98 var(--serif);margin:0;letter-spacing:-.01em}
+.lead{margin:12px 0 26px;font:italic 400 22px/1.25 var(--serif);color:var(--soft)}
+.f{display:block;margin:0 0 20px}
+.f > span{display:block;font:800 14px/1.2 var(--body);text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px}
+.f > span b{color:var(--red)}
+.f small{display:block;font-size:15px;color:var(--soft);margin:-2px 0 8px}
+.f input,.f textarea{display:block;width:100%;min-height:56px;padding:12px 22px;border:3px solid var(--ink);border-radius:999px;background:var(--white);font-size:17px}
+.f textarea{border-radius:24px;min-height:120px;resize:vertical}
+.f input::placeholder,.f textarea::placeholder{color:#8a847b}
+.f input[aria-invalid=true]{border-color:var(--red)}
+.err{color:#b8281a;font-weight:700;font-size:15px;margin:8px 0 0 22px}
+.who{border:0;border-top:3px solid var(--ink);margin:30px 0 8px;padding:22px 0 0}
+.who legend{font:900 26px/1 var(--display);text-transform:uppercase;padding:0 10px 0 0}
+.who legend i{font:italic 400 20px/1 var(--serif);text-transform:none}
+.who p{margin:0 0 18px;color:var(--soft);font-size:15px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;padding:8px 18px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--yellow);font-weight:750;font-size:17px;cursor:pointer;text-decoration:none}
+.btn svg{width:20px;height:20px}
+.note{font-size:15px;color:var(--soft);margin:14px 0 0}
+.done{background:var(--mint);border-radius:24px;padding:22px 24px;margin:0 0 20px}
+.done h2{font:900 28px/1 var(--display);text-transform:uppercase;margin:0 0 8px}
+.done p{margin:0 0 12px}
+.done .btn{background:transparent;color:var(--ink)}
+footer{background:var(--ink);color:var(--paper);font-size:14px}
+footer .wrap{padding-block:24px 44px}
+footer a{color:var(--yellow);font-weight:700;display:inline-block;padding-block:6px}
+/* Night mode button: the strip's second tile (a sun) turns into a moon. Tiles are square;
+   wide screens repeat the strip instead of enlarging it. */
+.topstrip .theme{position:absolute;top:0;left:var(--strip);width:var(--strip);height:var(--strip);padding:0;border:0;background:#141414;cursor:pointer;overflow:hidden}
+.topstrip .theme svg{display:block;width:100%;height:100%}
+html.dark .topstrip .theme .bite{display:none}
+@media(min-width:900px){:root{--strip:56px}}
+/* Dark theme */
+/* Language button: the strip's third tile. */
+.topstrip .lang{position:absolute;top:0;left:calc(var(--strip)*2);width:var(--strip);height:var(--strip);display:grid;place-items:center;background:#2f63d8;color:#fffbf4;text-decoration:none;font:900 calc(var(--strip)*.62)/1 var(--display);letter-spacing:.01em}
+.topstrip .lang:focus-visible,.topstrip .theme:focus-visible,.topstrip .go:focus-visible{outline:3px solid #fffbf4;outline-offset:-5px;box-shadow:inset 0 0 0 5px #141414}
+html{color-scheme:light}
+html.dark{color-scheme:dark;--paper:#16130f;--white:#25211b;--ink:#f3ece0;--soft:#b8afa2;--ring:#8fb0ff}
+html.dark .topstrip{background:#0b0a08}
+html.dark .top a{color:#141414}
+html.dark .top,html.dark footer{--ink:#0b0a08;--paper:#f3ece0;--soft:#55504a}
+html.dark .btn{background:var(--yellow);color:#141414;border-color:var(--yellow)}
+html.dark .done{--ink:#141414;--soft:#4a453f;color:#141414}
+html.dark .done .btn{background:transparent;color:#141414;border-color:#141414}
+html.dark .f input::placeholder,html.dark .f textarea::placeholder{color:#9a9286}
+html.dark .err,html.dark .f > span b{color:#ff7a68}
+html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
+</style>
+</head>
+<body>
+<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="lang" id="lang" href="../../sugerir/" hreflang="pt" lang="pt" aria-label="PT: versão portuguesa">PT</a><a class="go" href="../" aria-label="Back to the agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
+<div class="top"><div class="wrap"><a href="../" id="back">← Agenda</a></div></div>
+<div class="wrap"><main>
+<h1>Suggest event</h1>
+<p class="lead">Do you know of something for kids that isn’t in the agenda? Tell me.</p>
+
+<div class="done" id="done" hidden tabindex="-1">
+<h2>Thank you!</h2>
+<p id="done-text"></p>
+<a class="btn" href="../">Back to the agenda</a>
+</div>
+
+<form id="form" novalidate>
+<label class="f"><span>Event name <b aria-hidden="true">*</b></span><input name="titulo" required autocomplete="off" placeholder="e.g. Christmas story time"></label>
+<label class="f"><span>Link with the details <b aria-hidden="true">*</b></span><small>The organiser’s page, the ticket page or the post where you saw it.</small><input name="link" type="url" inputmode="url" required autocomplete="off" placeholder="https://…"></label>
+<label class="f"><span>Day and time</span><input name="quando" autocomplete="off" placeholder="e.g. Saturday 10 January, 11 am"></label>
+<label class="f"><span>Where</span><input name="onde" autocomplete="off" placeholder="e.g. Biblioteca Almeida Garrett, Porto"></label>
+<label class="f"><span>Ages and price</span><small>If you know.</small><input name="idade" autocomplete="off" placeholder="e.g. from age 4, free"></label>
+<label class="f"><span>Anything else?</span><textarea name="notas"></textarea></label>
+<fieldset class="who">
+<legend>Your contact <i>(optional)</i></legend>
+<p>Only so I can ask you about this suggestion, if I need to. It isn’t shown on the site.</p>
+<label class="f"><span>Name</span><input name="nome" autocomplete="name"></label>
+<label class="f"><span>Email or phone</span><input name="contacto" autocomplete="email"></label>
+</fieldset>
+<input name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 12l16-8-6 16-3-7z"/></svg>Send suggestion</button>
+<p class="note">I look at every suggestion before adding it to the agenda.</p>
+</form>
+</main></div>
+<footer><div class="strip"></div><div class="wrap"><p>A dad’s personal project, with no ads. <a href="../sobre/">About</a></p></div></footer>
+<script>
+// Back to the area this person chose (Porto is the start page).
+try { if (localStorage.getItem('cidade') === 'lisboa') for (const a of document.querySelectorAll('a[href="../"]')) a.setAttribute('href', '../lisboa/'); } catch (e) {}
+</script>
+<script>
+// Where suggestions go: Web3Forms emails them to the agenda's owner; nobody needs an account.
+// FormSubmit (formsubmit.co) is the spare, used only if WEB3_KEY is empty.
+// SEND_TO is the anonymous address FormSubmit gives after activation, so no email address appears in this public code.
+// While both are empty, the form opens a GitHub issue already filled in, without the contact fields (issues are public).
+const SEND_TO = '4849036598e5091134a411556956ec94';
+// Web3Forms access key (web3forms.com). It is meant to be public: it can only send mail to its owner.
+// It replaced FormSubmit, which was failing in December 2026.
+const WEB3_KEY = '22df636f-1524-4170-bf38-a2c65aa367d9';
+const ISSUE = 'https://github.com/agendadasfamilias/agendadasfamilias.github.io/issues/new?template=sugerir-evento.yml';
+const PRIVATE = ['nome', 'contacto', '_honey'];
+const form = document.getElementById('form');
+form.addEventListener('submit', async ev => {
+  ev.preventDefault();
+  form.querySelectorAll('.err').forEach(x => x.remove());
+  let bad = null;
+  for (const el of form.querySelectorAll('[required]')) {
+    let v = el.value.trim();
+    if (el.type === 'url' && v && !/^https?:\/\//i.test(v)) { v = 'https://' + v; el.value = v; }
+    const ok = v && el.checkValidity();
+    el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+    if (!ok) {
+      const p = document.createElement('p'); p.className = 'err'; p.id = 'e-' + el.name;
+      p.textContent = v ? 'This link doesn’t look valid.' : 'Please fill this in.';
+      el.setAttribute('aria-describedby', p.id); el.after(p); bad = bad || el;
+    }
+  }
+  if (bad) { bad.focus(); return; }
+  const d = Object.fromEntries(new FormData(form));
+  if (d._honey) return;                      // filled only by spam robots
+  const btn = form.querySelector('button[type=submit]');
+  if (WEB3_KEY || SEND_TO) {
+    btn.disabled = true; btn.lastChild.textContent = 'Sending…';
+    const slow = setTimeout(() => { btn.lastChild.textContent = 'Still sending… it can take a minute'; }, 8000);
+    try {
+      const subject = 'Sugestão: ' + d.titulo;
+      const body = {...(WEB3_KEY ? {access_key: WEB3_KEY, subject, from_name: 'Agenda das famílias'} : {_subject: subject, _template: 'table', _captcha: 'false'}),
+        'Nome do evento': d.titulo, 'Link': d.link, 'Dia e hora': d.quando, 'Onde': d.onde,
+        'Idades e preço': d.idade, 'Mais alguma coisa': d.notas, 'Nome': d.nome, 'Contacto': d.contacto};
+      const stop = new AbortController(), limit = setTimeout(() => stop.abort(), 75000);
+      const r = await fetch(WEB3_KEY ? 'https://api.web3forms.com/submit' : 'https://formsubmit.co/ajax/' + SEND_TO,
+        {method: 'POST', signal: stop.signal, headers: {'Accept': 'application/json', 'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+      const j = await r.json().catch(() => ({}));
+      clearTimeout(limit);
+      if (!r.ok || String(j.success) !== 'true') throw 0;
+      finish('I’ve got your suggestion. If it’s for families, I’ll add it once I’ve checked the details.');
+    } catch (e) {
+      const p = document.createElement('p'); p.className = 'err'; p.setAttribute('role', 'alert');
+      p.append('Your suggestion wasn’t sent: the sending service isn’t responding. What you wrote is still here, so you can try again later. If you have a GitHub account, you can also ');
+      const l = document.createElement('a'); l.href = issueUrl(d); l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'send it there';
+      p.append(l, '.'); btn.after(p);
+    }
+    clearTimeout(slow);
+    btn.disabled = false; btn.lastChild.textContent = 'Send suggestion';
+    return;
+  }
+  window.open(issueUrl(d), '_blank', 'noopener');
+  finish('GitHub is open in another window with your suggestion filled in. All that’s left is to press “Create”.');
+});
+// A GitHub issue with everything filled in except the contact fields (issues are public).
+function issueUrl(d) {
+  const u = new URL(ISSUE);
+  u.searchParams.set('title', 'Sugestão: ' + d.titulo);
+  for (const [k, v] of Object.entries(d)) if (v.trim() && !PRIVATE.includes(k)) u.searchParams.set(k, v.trim());
+  return u.href;
+}
+function finish(msg) {
+  document.getElementById('done-text').textContent = msg;
+  form.hidden = true;
+  const box = document.getElementById('done'); box.hidden = false; box.focus();
+}
+const ts = document.querySelector('.topstrip');
+new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), {rootMargin: '-72px 0px 0px 0px'}).observe(document.querySelector('.top'));
+for (const a of [document.getElementById('back'), ts.querySelector('.go')]) a.addEventListener('click', ev => {
+  try { if (document.referrer && new URL(document.referrer).pathname === new URL(a.href).pathname) { ev.preventDefault(); history.back(); } } catch (err) {}
+});
+</script>
+<script>
+// Night mode button in the strip: saves the choice; without one, follows the phone.
+(function () {
+  const b = document.querySelector('.topstrip .theme'), root = document.documentElement, mq = matchMedia('(prefers-color-scheme: dark)');
+  const show = () => b.setAttribute('aria-pressed', root.classList.contains('dark'));
+  b.addEventListener('click', () => {
+    const d = !root.classList.contains('dark');
+    root.classList.toggle('dark', d);
+    try { localStorage.setItem('tema', d ? 'escuro' : 'claro'); } catch (e) {}
+    show();
+  });
+  mq.addEventListener('change', () => {
+    let t; try { t = localStorage.getItem('tema'); } catch (e) {}
+    if (!t) { root.classList.toggle('dark', mq.matches); show(); }
+  });
+  show();
+})();
+</script>
+<script>
+// The old address forwards here with the events saved there (?g=id,id): add them to the ones saved on this address.
+{
+  const g = new URL(location).searchParams.get('g');
+  if (g !== null) {
+    try {
+      const ids = g.split(',').filter(x => /^[\w.-]{1,160}$/.test(x)).slice(0, 300);
+      localStorage.setItem('afp-saved', JSON.stringify([...new Set([...JSON.parse(localStorage.getItem('afp-saved') || '[]'), ...ids])]));
+    } catch (e) {}
+    history.replaceState(null, '', location.pathname + location.hash);
+  }
+}
+</script>
+<script>
+// Language button: remembers the choice, and stays on the same view.
+document.getElementById('lang').addEventListener('click', ev => {
+  try { localStorage.setItem('lingua', 'pt'); } catch (e) {}
+  if (location.hash) ev.currentTarget.href = ev.currentTarget.getAttribute('href').split('#')[0] + location.hash;
+});
+</script>
+</body>
+</html>

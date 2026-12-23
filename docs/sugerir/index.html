@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sugerir evento · Agenda das famílias</title>
 <meta name="description" content="Conheces um programa para miúdos que não está na agenda? Conta-me.">
+<link rel="alternate" hreflang="pt" href="https://agendadasfamilias.github.io/sugerir/">
+<link rel="alternate" hreflang="en" href="https://agendadasfamilias.github.io/en/sugerir/">
 <meta name="theme-color" content="#141414">
 <link rel="icon" href="../shapes/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="../shapes/favicon.svg" type="image/svg+xml">
@@ -71,6 +73,9 @@ footer a{color:var(--yellow);font-weight:700;display:inline-block;padding-block:
 html.dark .topstrip .theme .bite{display:none}
 @media(min-width:900px){:root{--strip:56px}}
 /* Dark theme */
+/* Language button: the strip's third tile. */
+.topstrip .lang{position:absolute;top:0;left:calc(var(--strip)*2);width:var(--strip);height:var(--strip);display:grid;place-items:center;background:#2f63d8;color:#fffbf4;text-decoration:none;font:900 calc(var(--strip)*.62)/1 var(--display);letter-spacing:.01em}
+.topstrip .lang:focus-visible,.topstrip .theme:focus-visible,.topstrip .go:focus-visible{outline:3px solid #fffbf4;outline-offset:-5px;box-shadow:inset 0 0 0 5px #141414}
 html{color-scheme:light}
 html.dark{color-scheme:dark;--paper:#16130f;--white:#25211b;--ink:#f3ece0;--soft:#b8afa2;--ring:#8fb0ff}
 html.dark .topstrip{background:#0b0a08}
@@ -85,7 +90,7 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 </style>
 </head>
 <body>
-<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="go" href="../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
+<div class="topstrip"><div class="strip"></div><button class="theme" type="button" aria-pressed="false" aria-label="Modo escuro" title="Modo escuro"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="25" r="25" fill="#fcd431"/><circle class="bite" cx="37" cy="15" r="21" fill="#141414"/></svg></button><a class="lang" id="lang" href="../en/sugerir/" hreflang="en" lang="en" aria-label="EN: English version">EN</a><a class="go" href="../" aria-label="Voltar à agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></svg></a></div>
 <div class="top"><div class="wrap"><a href="../" id="back">← Agenda</a></div></div>
 <div class="wrap"><main>
 <h1>Sugerir evento</h1>
@@ -116,6 +121,10 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 </form>
 </main></div>
 <footer><div class="strip"></div><div class="wrap"><p>Projeto pessoal de um pai, sem publicidade. <a href="../sobre/">Sobre a agenda</a></p></div></footer>
+<script>
+// Back to the area this person chose (Porto is the start page).
+try { if (localStorage.getItem('cidade') === 'lisboa') for (const a of document.querySelectorAll('a[href="../"]')) a.setAttribute('href', '../lisboa/'); } catch (e) {}
+</script>
 <script>
 // Where suggestions go: Web3Forms emails them to the agenda's owner; nobody needs an account.
 // FormSubmit (formsubmit.co) is the spare, used only if WEB3_KEY is empty.
@@ -190,7 +199,7 @@ function finish(msg) {
 const ts = document.querySelector('.topstrip');
 new IntersectionObserver(([en]) => ts.classList.toggle('on', !en.isIntersecting && en.boundingClientRect.top < 0), {rootMargin: '-72px 0px 0px 0px'}).observe(document.querySelector('.top'));
 for (const a of [document.getElementById('back'), ts.querySelector('.go')]) a.addEventListener('click', ev => {
-  try { if (document.referrer && new URL(document.referrer).pathname === new URL('../', location).pathname) { ev.preventDefault(); history.back(); } } catch (err) {}
+  try { if (document.referrer && new URL(document.referrer).pathname === new URL(a.href).pathname) { ev.preventDefault(); history.back(); } } catch (err) {}
 });
 </script>
 <script>
@@ -223,6 +232,13 @@ for (const a of [document.getElementById('back'), ts.querySelector('.go')]) a.ad
     history.replaceState(null, '', location.pathname + location.hash);
   }
 }
+</script>
+<script>
+// Language button: remembers the choice, and stays on the same view.
+document.getElementById('lang').addEventListener('click', ev => {
+  try { localStorage.setItem('lingua', 'en'); } catch (e) {}
+  if (location.hash) ev.currentTarget.href = ev.currentTarget.getAttribute('href').split('#')[0] + location.hash;
+});
 </script>
 </body>
 </html>

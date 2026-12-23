@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-uma-aventura-a-exposicao-e19e66@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270107
+SUMMARY:Uma Aventura - A Exposição
+LOCATION:Centro Académico do Caleidoscópio
+DESCRIPTION:Uma Aventura - A Exposição é composta por 69 capas de livro
+ s\, em grandes formatos\, e respetivas sinopses\, bem como alguns painéi
+ s sobre as personagen...\n\nhttps://agendadasfamilias.github.io/e/lx-uma-
+ aventura-a-exposicao-e19e66/
+URL:https://agendadasfamilias.github.io/e/lx-uma-aventura-a-exposicao-e19e
+ 66/
+END:VEVENT
+END:VCALENDAR

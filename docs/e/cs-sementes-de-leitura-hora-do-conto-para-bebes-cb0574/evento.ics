@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-sementes-de-leitura-hora-do-conto-para-bebes-cb0574@agenda-familias
+ -porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270109T103000
+DTEND;TZID=Europe/Lisbon:20270109T120000
+SUMMARY:Sementes de Leitura - Hora do Conto para bebés
+LOCATION:Biblioteca Infantil e Juvenil\, Av. Rei Humberto II de Itália Pa
+ rque Marechal Carmona 2750-327 Cascais
+DESCRIPTION:Na primeira infância\, o desenvolvimento da linguagem\, da cr
+ iatividade e da imaginação é\, muitas vezes\, fruto da audição de hi
+ stórias\, rimas e canções\, especialmente\, quando cultivado em famíl
+ ia. Esta atividade pretende promover o encontro entre pais e filhos com o
+ s livros\, num espaço onde as palavras e os mimos estão à mão de seme
+ ar. Público alvo: bebés dos 12 aos 36 meses acompanhados por um adulto 
+ da família Lotação limitada: Prioridade para os bebés que se inscreva
+ m pela primeira vez\, nos meses de fevereiro\, maio\, setembro e dezembro
+  Inscrições: AQUI Informações: bij@cm-cascais.pt…\n\nhttps://agenda
+ dasfamilias.github.io/e/cs-sementes-de-leitura-hora-do-conto-para-bebes-c
+ b0574/
+URL:https://agendadasfamilias.github.io/e/cs-sementes-de-leitura-hora-do-c
+ onto-para-bebes-cb0574/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-campo-de-ferias-oceanario-fe6ff9@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261231
+SUMMARY:Campo de férias: Oceanário
+LOCATION:Oceanário
+DESCRIPTION:Idade: dos 4 aos 12 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://agenda
+ dasfamilias.github.io/e/eo-campo-de-ferias-oceanario-fe6ff9/
+URL:https://agendadasfamilias.github.io/e/eo-campo-de-ferias-oceanario-fe6
+ ff9/
+END:VEVENT
+END:VCALENDAR

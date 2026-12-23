@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-contar-a-floresta-c9dc25@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+RDATE;VALUE=DATE:20270228,20270327,20270523
+SUMMARY:Contar a floresta
+LOCATION:Parque Florestal de Monsanto - Centro de Interpretação de Monsa
+ nto
+DESCRIPTION:O Contar a Floresta são pequenos passeios com uma sessão de 
+ contos na floresta para familias. Entra-se flore... Horário: vários hor
+ ários.\n\nhttps://agendadasfamilias.github.io/e/lx-contar-a-floresta-c9d
+ c25/
+URL:https://agendadasfamilias.github.io/e/lx-contar-a-floresta-c9dc25/
+END:VEVENT
+END:VCALENDAR

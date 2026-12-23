@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cs-contos-a-solta-75b1f7@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270116T153000
+DTEND;TZID=Europe/Lisbon:20270116T170000
+SUMMARY:Contos à Solta
+LOCATION:Biblioteca Municipal de S. Domingos de Rana\, R. das Travessas\, 
+ n.º 128 Bairro do Moinho - Massapés 2785-285 S. Domingos de Rana
+DESCRIPTION:Os contos andam à solta na Biblioteca Municipal de S. Domingo
+ s de Rana\, para libertar mimos e envolver as crianças e as suas famíli
+ as em momentos únicos de fantasia. Fortalecem-se os hábitos de leitura 
+ desde tenra idade promovendo a abordagem oral de contos tradicionais e hi
+ stórias selecionadas pelos contadores de história que\, em cada sessão
+ \, prometem encantar\, surpreender e alegrar o público. Público Alvo: F
+ amílias com crianças maiores de 3 anos Informações: 214 815 403/4 (ch
+ amada para a rede fixa nacional) em dias úteis das 10h00 às 13h00 e das
+  14h00 às 18h00 Inscrições: Participação…\n\nhttps://agendadasfami
+ lias.github.io/e/cs-contos-a-solta-75b1f7/
+URL:https://agendadasfamilias.github.io/e/cs-contos-a-solta-75b1f7/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-o-cinema-comeca-aqui-11fc64@agenda-familias-porto
+DTSTAMP:20261223T172556Z
+DTSTART;TZID=Europe/Lisbon:20270116T103000
+DTEND;TZID=Europe/Lisbon:20270116T120000
+SUMMARY:O Cinema começa aqui
+LOCATION:Prosa - Plataforma Cultural
+DESCRIPTION:A Prosa Plataforma Cultural continua a aproximar as novas gera
+ ções da arte cinematográfica com O Cinema Começa Aqui \, um ciclo men
+ sal de cinema para crianças dos 6 aos 12 anos e respetiv... Horário: 1
+ 0h30.\n\nhttps://agendadasfamilias.github.io/e/lx-o-cinema-comeca-aqui-11
+ fc64/
+URL:https://agendadasfamilias.github.io/e/lx-o-cinema-comeca-aqui-11fc64/
+END:VEVENT
+END:VCALENDAR
