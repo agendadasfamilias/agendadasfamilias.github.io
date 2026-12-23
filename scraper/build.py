@@ -315,7 +315,7 @@ def tagline(lst, key, lang):
     pre = [{'Porto': 'no Porto', 'Maia': 'na Maia', 'Amadora': 'na Amadora', 'Barreiro': 'no Barreiro', 'Seixal': 'no Seixal', 'Montijo': 'no Montijo'}.get(c, 'em ' + c) for c in ccs]
     where = pre[0] if len(pre) == 1 else ', '.join(pre[:-1]) + ' e ' + pre[-1]
     if len(ccs) > 5:
-        where = pre[0] + ' e à volta'
+        where = pre[0] + ' e arredores'
     return f'{len(lst)} programas para miúdos {where}. Atualizado à segunda e à quinta.'
 
 
