@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:gul-biblioteca-da-democracia-c9b547@agenda-familias-porto
-DTSTAMP:20261223T204851Z
+DTSTAMP:20261223T204930Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Biblioteca da Democracia

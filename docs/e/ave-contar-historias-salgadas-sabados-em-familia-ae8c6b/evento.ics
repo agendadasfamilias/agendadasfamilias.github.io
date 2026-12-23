@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ave-contar-historias-salgadas-sabados-em-familia-ae8c6b@agenda-familia
  s-porto
-DTSTAMP:20261223T204851Z
+DTSTAMP:20261223T204930Z
 DTSTART;TZID=Europe/Lisbon:20270206T150000
 DTEND;TZID=Europe/Lisbon:20270206T163000
 SUMMARY:Contar histórias salgadas | Sábados em Família
