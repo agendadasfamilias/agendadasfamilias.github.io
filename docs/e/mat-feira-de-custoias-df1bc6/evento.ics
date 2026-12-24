@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mat-feira-de-custoias-df1bc6@agenda-familias-porto
+DTSTAMP:20261224T022703Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261227
+SUMMARY:Feira de Custóias
+LOCATION:Recinto da Feira de Custóias
+DESCRIPTION:Programação de Natal Em dezembro\, todos os caminhos vão da
+ r à Feira de Custóias! Entre bancas\, tradições e reencontros\, há a
+ inda mais motivos para nos visitar. A música\, a dança e a magia do Nat
+ al prometem tornar os sábados de dezembro ainda mais especiais. Venha vi
+ ver esta época festiva\, apoiar os nossos feirantes e criar momentos em 
+ família. Programa: https://www.facebook.com/photo?fbid=12216313153512478
+ 1&set=pcb.122163131565124781 Horário: Sábados à tarde\n\nhttps://agend
+ adasfamilias.github.io/e/mat-feira-de-custoias-df1bc6/
+URL:https://agendadasfamilias.github.io/e/mat-feira-de-custoias-df1bc6/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-grandola-e-natal-mercadinho-9d6818@agenda-familias-porto
+DTSTAMP:20261224T022703Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261225
+SUMMARY:Grândola é natal | Mercadinho
+LOCATION:
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/aco-grandola-e-natal
+ -mercadinho-9d6818/
+URL:https://agendadasfamilias.github.io/e/aco-grandola-e-natal-mercadinho-
+ 9d6818/
+END:VEVENT
+END:VCALENDAR
