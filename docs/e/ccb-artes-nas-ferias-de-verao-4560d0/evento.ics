@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ccb-artes-nas-ferias-de-verao-4560d0@agenda-familias-porto
-DTSTAMP:20261224T215219Z
+DTSTAMP:20261224T215827Z
 DTSTART;TZID=Europe/Lisbon:20270705T100000
 DTEND;TZID=Europe/Lisbon:20270705T113000
 SUMMARY:Artes nas Férias de Verão
