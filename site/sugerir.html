@@ -104,14 +104,14 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 
 <form id="form" novalidate>
 <label class="f"><span>{~Nome do evento~} <b aria-hidden="true">*</b></span><input name="titulo" required autocomplete="off" placeholder="{~ex. Hora do conto de Natal~}"></label>
-<label class="f"><span>{~Link com a informação~} <b aria-hidden="true">*</b></span><small>{~Página do organizador, do bilhete ou da publicação onde viste o evento.~}</small><input name="link" type="url" inputmode="url" required autocomplete="off" placeholder="https://…"></label>
+<label class="f"><span>{~Link com a informação~} <b aria-hidden="true">*</b></span><small>{~Por exemplo, o site do organizador ou a publicação onde viste o evento.~}</small><input name="link" type="url" inputmode="url" required autocomplete="off" placeholder="https://…"></label>
 <label class="f"><span>{~Dia e hora~}</span><input name="quando" autocomplete="off" placeholder="{~ex. sábado 10 de janeiro, 11h~}"></label>
 <label class="f"><span>{~Onde~}</span><input name="onde" autocomplete="off" placeholder="{~ex. Biblioteca Almeida Garrett, Porto~}"></label>
 <label class="f"><span>{~Idades e preço~}</span><small>{~Se souberes.~}</small><input name="idade" autocomplete="off" placeholder="{~ex. a partir dos 4 anos, gratuito~}"></label>
 <label class="f"><span>{~Mais alguma coisa?~}</span><textarea name="notas"></textarea></label>
 <fieldset class="who">
 <legend>{~O teu contacto~} <i>{~(opcional)~}</i></legend>
-<p>{~Só para te perguntar alguma coisa sobre esta sugestão, se for preciso. Não aparece no site.~}</p>
+<p>{~Só te contacto se tiver dúvidas sobre a sugestão. O teu contacto não aparece no site.~}</p>
 <label class="f"><span>{~Nome~}</span><input name="nome" autocomplete="name"></label>
 <label class="f"><span>{~Email ou telefone~}</span><input name="contacto" autocomplete="email"></label>
 </fieldset>
@@ -144,7 +144,7 @@ form.addEventListener('submit', async ev => {
     el.setAttribute('aria-invalid', ok ? 'false' : 'true');
     if (!ok) {
       const p = document.createElement('p'); p.className = 'err'; p.id = 'e-' + el.name;
-      p.textContent = v ? '{~Este link não parece válido.~}' : '{~Falta preencher.~}';
+      p.textContent = v ? '{~Escreve o link completo. Deve começar por https://~}' : '{~Preenche este campo.~}';
       el.setAttribute('aria-describedby', p.id); el.after(p); bad = bad || el;
     }
   }
@@ -166,10 +166,10 @@ form.addEventListener('submit', async ev => {
       const j = await r.json().catch(() => ({}));
       clearTimeout(limit);
       if (!r.ok || String(j.success) !== 'true') throw 0;
-      finish('{~Recebi a tua sugestão. Se for para famílias, entra na agenda depois de eu confirmar os dados.~}');
+      finish('{~Recebi a tua sugestão. Vou confirmar os dados e, se for para famílias, adiciono-a à agenda.~}');
     } catch (e) {
       const p = document.createElement('p'); p.className = 'err'; p.setAttribute('role', 'alert');
-      p.append('{~A sugestão não seguiu: o serviço de envio não está a responder. O que escreveste continua aqui, por isso podes tentar mais tarde. Se tiveres conta no GitHub, também podes~} ');
+      p.append('{~Não consegui enviar a sugestão. O texto que escreveste continua no formulário. Tenta outra vez mais tarde. Se tiveres conta no GitHub, também podes~} ');
       const l = document.createElement('a'); l.href = issueUrl(d); l.target = '_blank'; l.rel = 'noopener'; l.textContent = '{~enviar por lá~}';
       p.append(l, '.'); btn.after(p);
     }
@@ -178,7 +178,7 @@ form.addEventListener('submit', async ev => {
     return;
   }
   window.open(issueUrl(d), '_blank', 'noopener');
-  finish('{~Abrimos o GitHub noutra janela com a sugestão já preenchida. Só falta carregar em «Create».~}');
+  finish('{~Abri o GitHub noutra janela, com a sugestão preenchida. Para a enviares, carrega em «Create».~}');
 });
 // A GitHub issue with everything filled in except the contact fields (issues are public).
 function issueUrl(d) {

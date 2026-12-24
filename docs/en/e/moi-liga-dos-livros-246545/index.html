@@ -164,8 +164,8 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
 </main>
 </div>
 <footer class="src-note"><div class="strip"></div><div class="wrap">
-<p>Information from <a href="https://www.cm-moita.pt/conhecer/agenda-de-eventos/evento/liga-dos-livros-77" target="_blank" rel="noopener">Câmara Municipal da Moita</a>. Check the date, time and price before you leave home.</p>
-<p>Labels with “≈” are automatic guesses and may be wrong.</p>
+<p>Information from <a href="https://www.cm-moita.pt/conhecer/agenda-de-eventos/evento/liga-dos-livros-77" target="_blank" rel="noopener">Câmara Municipal da Moita</a>. Before you go, check the date, time and price.</p>
+<p>The “≈” sign marks an estimate, which may be wrong.</p>
 <p><a href="../../sobre/">About</a></p>
 </div></footer>
 <script>
@@ -215,8 +215,8 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
   draw();
   sv.addEventListener('click', () => {
     saved = saved.includes(id) ? saved.filter(x => x !== id) : [...saved, id];
-    try { localStorage.setItem('afp-saved', JSON.stringify(saved)); msg.textContent = saved.includes(id) ? 'Saved on this phone. You’ll find it under “Saved” in the agenda.' : ''; }
-    catch (err) { msg.textContent = 'This browser couldn’t save it.'; }
+    try { localStorage.setItem('afp-saved', JSON.stringify(saved)); msg.textContent = saved.includes(id) ? 'Event saved. Find it under “Saved” on the home page.' : ''; }
+    catch (err) { msg.textContent = 'I couldn’t save the event. If you’re in private mode, open the site in a normal window.'; }
     draw();
   });
 

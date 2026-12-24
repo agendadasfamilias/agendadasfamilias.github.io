@@ -346,7 +346,7 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 
 <footer class="site"><div class="strip"></div><div class="wrap">
 <p>{~Projeto pessoal de um pai, sem publicidade e sem ligação às câmaras. O mérito é de quem organiza os eventos e de quem faz as agendas de onde eles vêm.~}</p>
-<p>{~Confirma sempre data, hora e preço na página original. Etiquetas com «≈» são deduzidas e podem estar erradas.~}</p>
+<p>{~Antes de ires, confirma a data, a hora e o preço no site oficial do evento. O sinal «≈» indica uma estimativa, que pode estar errada.~}</p>
 <p class="links"><a href="{{P}}sobre/">{~Sobre a agenda~}</a><a href="{{P}}sugerir/">{~Sugerir evento~}</a></p>
 </div></footer>
 
@@ -355,12 +355,12 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 <header><h2 id="sheet-title">{~Filtros~}</h2><button type="button" class="x" aria-label="{~Fechar~}">×</button></header>
 <div class="body">
 <div class="grp" role="group" aria-label="{~Onde?~}"><h3>{~Onde?~}</h3><button type="button" class="btn" id="sheet-where" aria-haspopup="dialog"><span id="sheet-where-txt"></span> <span aria-hidden="true">▾</span></button></div>
-<div class="grp" role="group" aria-label="{~Destaques~}"><h3>{~Destaques~}</h3><p class="hint">{~Novidades: entraram na agenda nos últimos 7 dias. Últimos dias: exposições e programas que acabam nos próximos 3 dias.~}</p><div class="opts" data-k="hl"></div></div>
-<div class="grp" role="group" aria-label="{~Idade das crianças~}"><h3>{~Idade das crianças~}</h3><p class="hint">{~Eventos sem idade indicada aparecem à parte, no fim da lista.~}</p><div class="opts" data-k="age"></div></div>
+<div class="grp" role="group" aria-label="{~Destaques~}"><h3>{~Destaques~}</h3><p class="hint">{~«Novidades» são eventos adicionados nos últimos 7 dias. «Últimos dias» são exposições e programas que acabam nos próximos 3 dias.~}</p><div class="opts" data-k="hl"></div></div>
+<div class="grp" role="group" aria-label="{~Idade das crianças~}"><h3>{~Idade das crianças~}</h3><p class="hint">{~Os eventos sem idade indicada aparecem no fim da lista.~}</p><div class="opts" data-k="age"></div></div>
 <div class="grp" role="group" aria-label="{~Preço~}"><h3>{~Preço~}</h3><div class="opts" data-k="price"></div></div>
-<div class="grp" role="group" aria-label="{~Espaço~}"><h3>{~Espaço~}</h3><p class="hint">{~Deduzido do nome do local; pode falhar.~}</p><div class="opts" data-k="space"></div></div>
+<div class="grp" role="group" aria-label="{~Espaço~}"><h3>{~Espaço~}</h3><p class="hint">{~É uma estimativa a partir do nome do local e pode estar errada.~}</p><div class="opts" data-k="space"></div></div>
 <div class="grp" role="group" aria-label="{~Hora~}"><h3>{~Hora~}</h3><div class="opts" data-k="part"></div></div>
-<div class="grp" role="group" aria-label="{~Tipo de atividade~}"><h3>{~Tipo de atividade~}</h3><p class="hint">{~Cada tipo tem o seu azulejo e a sua cor, os mesmos dos cartões.~}</p><div class="opts kinds" data-k="kind"></div></div>
+<div class="grp" role="group" aria-label="{~Tipo de atividade~}"><h3>{~Tipo de atividade~}</h3><p class="hint">{~Cada tipo tem uma cor e um azulejo, iguais aos que vês na lista de eventos.~}</p><div class="opts kinds" data-k="kind"></div></div>
 <div class="grp" role="group" aria-label="{~Inscrição~}"><h3>{~Inscrição~}</h3><div class="opts" data-k="book"></div></div>
 </div>
 <footer><button class="btn" type="button" id="sheet-clear">{~Limpar~}</button><button class="btn primary" type="submit" id="sheet-go">{~Ver eventos~}</button></footer>
@@ -373,11 +373,11 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 <div class="body">
 <div class="near">
 <button type="button" class="btn" id="near-on" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>{~Perto de mim~}</button>
-<p class="hint">{~A tua localização não sai do teu telemóvel.~}</p>
+<p class="hint">{~Não guardo nem partilho a tua localização.~}</p>
 <p role="status" id="near-msg"></p>
-<div id="near-km" hidden><div class="opts" role="group" aria-label="{~Até que distância?~}"></div><p class="hint">{~Distâncias em linha reta: a viagem pode ser maior.~}</p></div>
+<div id="near-km" hidden><div class="opts" role="group" aria-label="{~Até que distância?~}"></div><p class="hint">{~As distâncias são aproximadas. Por estrada, podem ser maiores.~}</p></div>
 </div>
-<p class="hint">{~Ou escolhe regiões e concelhos. Sem escolha, vês tudo.~}</p>
+<p class="hint">{~Ou escolhe as regiões e os concelhos que queres ver.~}</p>
 <div id="regions"></div>
 </div>
 <footer><button class="btn" type="button" id="where-all">{~Todas as regiões~}</button><button class="btn primary" type="submit" id="where-go">{~Ver eventos~}</button></footer>
@@ -388,7 +388,7 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 <form method="dialog" id="cal-form">
 <header><h2 id="cal-title">{~Escolher datas~}</h2><button type="button" class="x" aria-label="{~Fechar~}">×</button></header>
 <div class="body">
-<p class="calsum" id="cal-sum">{~Toca num dia, ou no primeiro e no último dia de um período.~}</p>
+<p class="calsum" id="cal-sum">{~Escolhe um dia. Para veres vários dias, toca no primeiro e no último.~}</p>
 <div id="months"></div>
 </div>
 <footer><button class="btn" type="button" id="cal-clear">{~Limpar~}</button><button class="btn primary" type="submit" id="cal-go">{~Ver eventos~}</button></footer>
@@ -789,8 +789,8 @@ function badges(e){
   else if (e.p === null) b.push('<span class="badge est">{~Preço por confirmar~}</span>');
   else b.push(`<span class="badge" title="${esc(e.pl)}">${esc((e.pl || '').length > 22 ? `${String(e.p).replace('.', ',')} €` : e.pl)}</span>`);
   b.push(e.ags === 'indicado' ? `<span class="badge">${esc(L(e.agl))}</span>` : '<span class="badge est">{~Idade não indicada~}</span>');
-  if (e.sp !== 'Não indicado') b.push(`<span class="badge est" title="{~Deduzido do nome do local~}">≈ ${esc(L(e.sp))}</span>`);
-  if (e.q) b.push('<span class="badge est" title="{~Escolhido à mão: quem organiza não diz que é para famílias~}">≈ {~Para famílias~}</span>');
+  if (e.sp !== 'Não indicado') b.push(`<span class="badge est" title="{~Estimativa a partir do nome do local~}">≈ ${esc(L(e.sp))}</span>`);
+  if (e.q) b.push('<span class="badge est" title="{~Escolhi este evento, mas o organizador não diz que é para famílias~}">≈ {~Para famílias~}</span>');
   if (e.ins) b.push('<span class="badge warn">{~Inscrição~}</span>');
   return b.join('');
 }
@@ -844,7 +844,7 @@ function emptyHelp(s, text){
   if (query) add('{~Limpar pesquisa~}', {}, true);
   if (s.from || s.preset !== 'all') add('{~Ver todas as datas~}', {preset:'all', from:'', to:''});
   if (s.price) add('{~Tirar~} «' + LABEL.price[s.price] + '»', {price:''});
-  if (s.near && s.km) add('{~Procurar mais longe~}', {km: KMS.find(k => k > s.km && total(run({...s, km: k}, text))) || 0});
+  if (s.near && s.km) add('{~Ver a qualquer distância~}', {km: KMS.find(k => k > s.km && total(run({...s, km: k}, text))) || 0});
   if (s.cc.length || s.near) add('{~Ver todas as regiões~}', {cc: [], near: false});
   for (const k of MULTI) if (k !== 'cc' && s[k].length) add('{~Tirar filtro de~} ' + {hl:'{~destaques~}',age:'{~idade~}',space:'{~espaço~}',part:'{~hora~}',kind:'{~tipo~}'}[k], {[k]: []});
   if (s.book) add('{~Tirar filtro de~} {~inscrição~}', {book:''});
@@ -881,7 +881,7 @@ function render(){
 
   const u = document.getElementById('understood');
   u.hidden = !intent.labels.length;
-  u.innerHTML = intent.labels.length ? `{~Percebi:~} <b>${intent.labels.map(esc).join(' · ')}</b>${intent.rest ? ` {~e~} «${esc(intent.rest)}»` : ''} <button type="button" class="btn" id="apply-intent">{~Fixar como filtros~}</button>` : '';
+  u.innerHTML = intent.labels.length ? `{~Percebi:~} <b>${intent.labels.map(esc).join(' · ')}</b>${intent.rest ? ` {~e~} «${esc(intent.rest)}»` : ''} <button type="button" class="btn" id="apply-intent">{~Usar como filtros~}</button>` : '';
 
   const r = run(s, text);
   let {main, unk} = r;
@@ -890,11 +890,11 @@ function render(){
   if (!main.length && !unk.length){
     lastTries = emptyHelp(s, text);
     list.innerHTML = `<div class="empty"><img src="{{A}}shapes/vazio.svg" alt=""><h2>${isSaved ? '{~Ainda não guardaste eventos~}' : '{~Nenhum evento encontrado~}'}</h2>
-      <p>${isSaved ? '{~Toca no marcador de um evento para o guardar aqui.~}' : lastTries.length ? '{~Experimenta:~}' : '{~Não há eventos para mostrar.~}'}</p>
+      <p>${isSaved ? '{~Para guardares um evento, toca no botão com o marcador.~}' : lastTries.length ? '{~Experimenta:~}' : '{~Não há eventos para mostrar.~}'}</p>
       <div class="sug">${isSaved ? '<a class="btn primary" href="#">{~Ver todos os eventos~}</a>' : lastTries.map(([n,l],i) => `<button class="btn" type="button" data-try="${i}">${esc(l)} (${n})</button>`).join('')}</div></div>`;
   } else {
-    list.innerHTML = (text && text.fuzzy ? '<p class="status" style="padding:12px 0 0">{~Sem resultados exatos; a mostrar resultados aproximados.~}</p>' : '') +
-      groups(main, s) + (unk.length ? `<details class="unk"${main.length ? '' : ' open'}><summary>{~Idade não indicada~} (${unk.length})</summary><p>{~Estes eventos não dizem para que idades são. Podem servir — confirma na página do evento.~}</p>${groups(unk, s)}</details>` : '');
+    list.innerHTML = (text && text.fuzzy ? '<p class="status" style="padding:12px 0 0">{~Não encontrei exatamente o que procuras. Estes são os eventos mais parecidos.~}</p>' : '') +
+      groups(main, s) + (unk.length ? `<details class="unk"${main.length ? '' : ' open'}><summary>{~Idade não indicada~} (${unk.length})</summary><p>{~Estes eventos não indicam a idade recomendada. Confirma no site oficial se são adequados.~}</p>${groups(unk, s)}</details>` : '');
   }
   document.getElementById('count').textContent = isSaved ? `${total(r)} {~guardados~}`
     : `${main.length} ${main.length === 1 ? '{~evento~}' : '{~eventos~}'}${unk.length ? ` (+${unk.length} {~sem idade indicada~})` : ''}${s.from || s.preset !== 'all' ? ' · ' + rangeLabel(...rangeOf(s)) : ''}`;
@@ -990,9 +990,9 @@ whereDlg.addEventListener('click', ev => {
 document.getElementById('near-on').addEventListener('click', async () => {
   const msg = document.getElementById('near-msg');
   if (hereNear){ hereNear = false; drawWhere(); return; }
-  msg.textContent = '{~A ver onde estás…~}';
+  msg.textContent = '{~A procurar a tua localização…~}';
   try { await locate(); }
-  catch (err) { msg.textContent = err.code === 1 ? '{~Não tenho acesso à tua localização. Podes escolher uma região.~}' : '{~Não consegui ver onde estás. Tenta outra vez.~}'; return; }
+  catch (err) { msg.textContent = err.code === 1 ? '{~O browser não autorizou o acesso à tua localização. Autoriza-o nas definições ou escolhe uma região.~}' : '{~Não consegui encontrar a tua localização. Tenta outra vez ou escolhe uma região.~}'; return; }
   msg.textContent = '';
   hereNear = true; here.clear(); drawWhere();
 });
@@ -1040,9 +1040,9 @@ function drawCal(){
   if (pick?.a){
     const b = pick.b || pick.a;
     const n = pool.filter(e => during(e, pick.a, b)).length;
-    sum.textContent = `${rangeLabel(pick.a, b)}${pick.b ? '' : ' · {~toca noutro dia para escolher um período~}'}`;
+    sum.textContent = `${rangeLabel(pick.a, b)}${pick.b ? '' : ' · {~para veres vários dias, toca também no último~}'}`;
     go.textContent = `{~Ver~} ${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}`; go.disabled = false;
-  } else { sum.textContent = '{~Toca num dia, ou no primeiro e no último dia de um período. Os pontos marcam dias com eventos.~}'; go.textContent = '{~Ver eventos~}'; go.disabled = true; }
+  } else { sum.textContent = '{~Escolhe um dia. Para veres vários dias, toca no primeiro e no último. Os dias com um ponto têm eventos.~}'; go.textContent = '{~Ver eventos~}'; go.disabled = true; }
 }
 function openCal(){
   const r = rangeOf(st);
@@ -1098,7 +1098,7 @@ function suggest(){
     opts = IDEAS.map(t => ({type:'term', label: t, value: t}));
   } else {
     const it = understand(raw);
-    if (it.labels.length) opts.push({type:'filter', label: '{~Filtrar:~} ' + it.labels.join(' · '), sub: it.rest ? `{~e procurar~} «${it.rest}»` : '{~aplicar como filtros~}'});
+    if (it.labels.length) opts.push({type:'filter', label: '{~Filtrar:~} ' + it.labels.join(' · '), sub: it.rest ? `{~e procurar~} «${it.rest}»` : '{~usar como filtros~}'});
     const words = terms(toPt(it.rest || ''));
     const text = textMatch(it.rest);
     const s = effective();

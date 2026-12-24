@@ -164,8 +164,8 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
 </main>
 </div>
 <footer class="src-note"><div class="strip"></div><div class="wrap">
-<p>Information from <a href="https://www.gaiacultura.pt/vamos-guardar-o-natal/" target="_blank" rel="noopener">Gaia Cultura</a> and the <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Vamos%20guardar%20o%20Natal%21&amp;dates=20261221/20261231&amp;ctz=Europe/Lisbon&amp;location=Biblioteca%20P%C3%BAblica%20Municipal%20de%20Gaia%2C%20Rua%20de%20Angola%20%7C%204430-014%20Vila%20Nova%20de%20Gaia&amp;details=Oficinas%20de%20Natal%20BPMG%20%2726%0AParticipa%C3%A7%C3%A3o%20gratuita%2C%20mediante%20inscri%C3%A7%C3%A3o%20pr%C3%A9via%0Ahttps%3A%2F%2Fwww.gaiacultura.pt%2Fvamos-guardar-o-natal%2F" target="_blank" rel="noopener">organiser’s site</a>. Check the date, time and price before you leave home.</p>
-<p>Labels with “≈” are automatic guesses and may be wrong.</p>
+<p>Information from <a href="https://www.gaiacultura.pt/vamos-guardar-o-natal/" target="_blank" rel="noopener">Gaia Cultura</a> and the <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Vamos%20guardar%20o%20Natal%21&amp;dates=20261221/20261231&amp;ctz=Europe/Lisbon&amp;location=Biblioteca%20P%C3%BAblica%20Municipal%20de%20Gaia%2C%20Rua%20de%20Angola%20%7C%204430-014%20Vila%20Nova%20de%20Gaia&amp;details=Oficinas%20de%20Natal%20BPMG%20%2726%0AParticipa%C3%A7%C3%A3o%20gratuita%2C%20mediante%20inscri%C3%A7%C3%A3o%20pr%C3%A9via%0Ahttps%3A%2F%2Fwww.gaiacultura.pt%2Fvamos-guardar-o-natal%2F" target="_blank" rel="noopener">organiser’s site</a>. Before you go, check the date, time and price.</p>
+<p>The “≈” sign marks an estimate, which may be wrong.</p>
 <p><a href="../../sobre/">About</a></p>
 </div></footer>
 <script>
@@ -215,8 +215,8 @@ html.dark .facts,html.dark .hero,html.dark .btn.wa{--ink:#141414;--paper:#f3ece0
   draw();
   sv.addEventListener('click', () => {
     saved = saved.includes(id) ? saved.filter(x => x !== id) : [...saved, id];
-    try { localStorage.setItem('afp-saved', JSON.stringify(saved)); msg.textContent = saved.includes(id) ? 'Saved on this phone. You’ll find it under “Saved” in the agenda.' : ''; }
-    catch (err) { msg.textContent = 'This browser couldn’t save it.'; }
+    try { localStorage.setItem('afp-saved', JSON.stringify(saved)); msg.textContent = saved.includes(id) ? 'Event saved. Find it under “Saved” on the home page.' : ''; }
+    catch (err) { msg.textContent = 'I couldn’t save the event. If you’re in private mode, open the site in a normal window.'; }
     draw();
   });
 

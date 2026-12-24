@@ -104,14 +104,14 @@ html.dark .f input[aria-invalid=true]{border-color:#ff7a68}
 
 <form id="form" novalidate>
 <label class="f"><span>Event name <b aria-hidden="true">*</b></span><input name="titulo" required autocomplete="off" placeholder="e.g. Christmas story time"></label>
-<label class="f"><span>Link with the details <b aria-hidden="true">*</b></span><small>The organiser’s page, the ticket page or the post where you saw it.</small><input name="link" type="url" inputmode="url" required autocomplete="off" placeholder="https://…"></label>
+<label class="f"><span>Link with the details <b aria-hidden="true">*</b></span><small>For example, the organiser’s website or the post where you saw the event.</small><input name="link" type="url" inputmode="url" required autocomplete="off" placeholder="https://…"></label>
 <label class="f"><span>Day and time</span><input name="quando" autocomplete="off" placeholder="e.g. Saturday 10 January, 11 am"></label>
 <label class="f"><span>Where</span><input name="onde" autocomplete="off" placeholder="e.g. Biblioteca Almeida Garrett, Porto"></label>
 <label class="f"><span>Ages and price</span><small>If you know.</small><input name="idade" autocomplete="off" placeholder="e.g. from age 4, free"></label>
 <label class="f"><span>Anything else?</span><textarea name="notas"></textarea></label>
 <fieldset class="who">
 <legend>Your contact <i>(optional)</i></legend>
-<p>Only so I can ask you about this suggestion, if I need to. It isn’t shown on the site.</p>
+<p>I’ll only contact you if I have questions about your suggestion. Your contact won’t appear on the site.</p>
 <label class="f"><span>Name</span><input name="nome" autocomplete="name"></label>
 <label class="f"><span>Email or phone</span><input name="contacto" autocomplete="email"></label>
 </fieldset>
@@ -144,7 +144,7 @@ form.addEventListener('submit', async ev => {
     el.setAttribute('aria-invalid', ok ? 'false' : 'true');
     if (!ok) {
       const p = document.createElement('p'); p.className = 'err'; p.id = 'e-' + el.name;
-      p.textContent = v ? 'This link doesn’t look valid.' : 'Please fill this in.';
+      p.textContent = v ? 'Enter the full link. It should start with https://' : 'Fill in this field.';
       el.setAttribute('aria-describedby', p.id); el.after(p); bad = bad || el;
     }
   }
@@ -166,10 +166,10 @@ form.addEventListener('submit', async ev => {
       const j = await r.json().catch(() => ({}));
       clearTimeout(limit);
       if (!r.ok || String(j.success) !== 'true') throw 0;
-      finish('I’ve got your suggestion. If it’s for families, I’ll add it once I’ve checked the details.');
+      finish('I got your suggestion. I’ll check the details and, if it’s for families, add it to the agenda.');
     } catch (e) {
       const p = document.createElement('p'); p.className = 'err'; p.setAttribute('role', 'alert');
-      p.append('Your suggestion wasn’t sent: the sending service isn’t responding. What you wrote is still here, so you can try again later. If you have a GitHub account, you can also ');
+      p.append('I couldn’t send your suggestion. What you wrote is still in the form. Try again later. If you have a GitHub account, you can also ');
       const l = document.createElement('a'); l.href = issueUrl(d); l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'send it there';
       p.append(l, '.'); btn.after(p);
     }
@@ -178,7 +178,7 @@ form.addEventListener('submit', async ev => {
     return;
   }
   window.open(issueUrl(d), '_blank', 'noopener');
-  finish('GitHub is open in another window with your suggestion filled in. All that’s left is to press “Create”.');
+  finish('I opened GitHub in another window, with your suggestion filled in. To send it, press “Create”.');
 });
 // A GitHub issue with everything filled in except the contact fields (issues are public).
 function issueUrl(d) {
