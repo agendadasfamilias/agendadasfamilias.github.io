@@ -1065,8 +1065,8 @@ if (['2026-12-24', '2026-12-25'].includes(today) && !matchMedia('(prefers-reduce
   snow.className = 'snow'; snow.setAttribute('aria-hidden', 'true');
   // The delay is negative, so that it is already snowing when the page opens; the big flakes fall faster, as if closer.
   snow.innerHTML = Array.from({length: n}, (_, i) => {
-    const z = rnd(10, 22), t = 24 - z * .55 + rnd(-1.5, 1.5);
-    return `<i style="left:${((i + rnd(0, 1)) / n * 100).toFixed(1)}%;width:${z.toFixed(1)}px;height:${z.toFixed(1)}px;opacity:${(.2 + z / 42).toFixed(2)};--x:${rnd(-26, 26).toFixed(0)}px;--t:${t.toFixed(1)}s;--w:-${rnd(0, t).toFixed(1)}s"></i>`;
+    const z = rnd(7, 12), t = 25 - z + rnd(-1.5, 1.5);
+    return `<i style="left:${((i + rnd(0, 1)) / n * 100).toFixed(1)}%;width:${z.toFixed(1)}px;height:${z.toFixed(1)}px;opacity:${(.15 + z / 32).toFixed(2)};--x:${rnd(-26, 26).toFixed(0)}px;--t:${t.toFixed(1)}s;--w:-${rnd(0, t).toFixed(1)}s"></i>`;
   }).join('');
   document.querySelector('.brand').prepend(snow);
   new IntersectionObserver(([x]) => snow.classList.toggle('off', !x.isIntersecting)).observe(snow);

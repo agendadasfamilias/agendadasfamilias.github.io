@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:aco-grandola-e-natal-mercadinho-9d6818@agenda-familias-porto
-DTSTAMP:20261224T215827Z
+DTSTAMP:20261224T221509Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 SUMMARY:Grândola é natal | Mercadinho

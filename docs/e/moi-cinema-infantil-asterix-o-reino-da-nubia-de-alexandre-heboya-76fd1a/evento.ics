@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:moi-cinema-infantil-asterix-o-reino-da-nubia-de-alexandre-heboya-76fd1
  a@agenda-familias-porto
-DTSTAMP:20261224T215827Z
+DTSTAMP:20261224T221509Z
 DTSTART;TZID=Europe/Lisbon:20270228T110000
 DTEND;TZID=Europe/Lisbon:20270228T123000
 SUMMARY:Cinema infantil | Astérix: O reino da Núbia\, de Alexandre Heboy
