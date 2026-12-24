@@ -63,6 +63,14 @@ def drop_manual_repeats(events):
     return [e for e in events if e['id'].startswith('m-') or (e.get('u') or '').rstrip('/') not in hand]
 
 
+def locate():
+    """Coordinates of venues not seen before, for «Perto de mim». Without them, the centre of the town is used."""
+    try:
+        py('places.py', '240', timeout=300)
+    except Exception as err:
+        print(f'places skipped: {err}')
+
+
 VENUES = ('ccb-', 'luca-', 'mar-', 'gul-')
 
 
@@ -111,6 +119,7 @@ def manual_only():
     keep = drop_manual_repeats([e for e in old if not e['id'].startswith('m-')] + fresh)
     keep.sort(key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    locate()
     py('build.py', ROOT)
 
 
@@ -165,6 +174,7 @@ def main():
         merged[e['id']] = e
     keep = sorted((e for e in drop_magazine_repeats(drop_agenda_repeats(drop_manual_repeats(list(merged.values())))) if end_day(e) >= cutoff), key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    locate()
     py('build.py', ROOT)
 
 

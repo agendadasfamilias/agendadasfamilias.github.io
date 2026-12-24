@@ -60,6 +60,20 @@ def day(iso):
         return None
 
 
+def places():
+    try:
+        return json.load(open(os.path.join(ROOT, 'data', 'locais.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+
+
+def spot(e, known):
+    """[lat, lon], with a 1 at the end when it is only the neighbourhood or the town (see places.py)."""
+    town = e.get('cc') or 'Porto'
+    p = known.get(f'{town}|{e.get("v") or ""}') or known.get(f'{town}|')
+    return {} if not p else {'at': p[:2] + ([] if p[2] in ('local', 'mao') else [1])}
+
+
 def region(e):
     cc = e.get('cc') or 'Porto'
     return next((k for k, r in REGIONS.items() if cc in r['towns']), 'outras')
@@ -421,11 +435,11 @@ def main():
             shutil.copytree(src, os.path.join(DOCS, sub), dirs_exist_ok=True)
 
     # Agenda pages: upcoming only, short descriptions.
-    ids = {e['id'] for e in events}
+    ids, known = {e['id'] for e in events}, places()
     for lang, pre in LANGS.items():
         out = os.path.join(DOCS, pre)
         tpl = words(read('template.html').replace('{{WORDMARK}}', read('wordmark.html').strip()), lang)
-        write(os.path.join(out, 'index.html'), agenda_page(tpl, [dict(e, d=short(e.get('d'), 1500)) for e in upcoming], lang, stamp))
+        write(os.path.join(out, 'index.html'), agenda_page(tpl, [dict(e, d=short(e.get('d'), 1500), **spot(e, known)) for e in upcoming], lang, stamp))
         for key in [k for k in REGIONS if k != 'outras']:
             name = L(REGIONS[key]['name'], lang)
             write(os.path.join(out, key, 'index.html'), DOOR.format(

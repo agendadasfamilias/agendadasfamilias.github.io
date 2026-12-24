@@ -84,7 +84,7 @@ button,input{font:inherit;color:inherit}
 .wherebtn b{font:900 25px/1.05 var(--display);text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .wherebtn:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
 #where .hint{margin:16px 0 14px}
-.reg{border:0;margin:0;padding:14px 0 16px;border-top:2px solid var(--ink)}
+.reg{position:relative;border:0;margin:0;padding:14px 0 16px;border-top:2px solid var(--ink)}
 .reg legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .reg label{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}
 .reg label.all b{font:900 25px/1.05 var(--display);text-transform:uppercase}
@@ -168,6 +168,16 @@ section:nth-of-type(4n+4) .dayhead{--dot:var(--green)}
 .where span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .where b{flex:none;font-weight:800}
 .where span+b::before{content:"·";margin:0 5px}
+.where i{flex:none;font-style:normal;font-weight:800}
+.where i::before{content:"·";margin:0 5px}
+.where.km{flex-wrap:wrap}.where.km span{flex:0 0 100%}.where.km span+b::before{content:none}
+.near{padding:16px 0 18px}
+.near .btn{gap:8px}
+.near .btn svg{width:20px;height:20px}
+#where .near .hint{margin:8px 0 0}
+.near .opts{margin-top:12px}
+.near [role=status]{margin:8px 0 0;font-size:15px;font-weight:600}
+.near [role=status]:empty{display:none}
 .badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;margin-right:-36px}
 .badge{display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:999px;font-size:12.5px;font-weight:650;background:var(--ink);color:var(--paper)}
 .badge.free{background:var(--white);color:var(--ink);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
@@ -361,7 +371,13 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 <form method="dialog" id="where-form">
 <header><h2 id="where-title">{~Onde?~}</h2><button type="button" class="x" aria-label="{~Fechar~}">×</button></header>
 <div class="body">
-<p class="hint">{~Escolhe uma ou mais regiões, ou só alguns concelhos. Sem escolha, vês tudo.~}</p>
+<div class="near">
+<button type="button" class="btn" id="near-on" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>{~Perto de mim~}</button>
+<p class="hint">{~A tua localização não sai do teu telemóvel.~}</p>
+<p role="status" id="near-msg"></p>
+<div id="near-km" hidden><div class="opts" role="group" aria-label="{~Até que distância?~}"></div><p class="hint">{~Distâncias em linha reta: a viagem pode ser maior.~}</p></div>
+</div>
+<p class="hint">{~Ou escolhe regiões e concelhos. Sem escolha, vês tudo.~}</p>
 <div id="regions"></div>
 </div>
 <footer><button class="btn" type="button" id="where-all">{~Todas as regiões~}</button><button class="btn primary" type="submit" id="where-go">{~Ver eventos~}</button></footer>
@@ -535,14 +551,38 @@ const LABEL = {
 };
 // Regions («r:porto») and, inside them, the towns that have events.
 for (const [k, r] of Object.entries(REG)) { LABEL.cc['r:' + k] = r.n; for (const c of r.c) LABEL.cc[c] = L(c); }
+// «Perto de mim»: the position is only in this variable. It is never sent nor kept, and nobody is asked for it before touching the button.
+let pos = null;
+const KMS = [5, 10, 25, 50, 0];                  // 0 = any distance
+const kmLabel = k => k ? '{~até 9 km~}'.replace('9', k) : '{~Qualquer distância~}';
+const cap = t => t[0].toUpperCase() + t.slice(1);
+const rad = Math.PI / 180;
+function kmTo(e){
+  if (!pos || !e.at) return null;
+  const h = Math.sin((e.at[0] - pos[0]) * rad / 2) ** 2 + Math.cos(pos[0] * rad) * Math.cos(e.at[0] * rad) * Math.sin((e.at[1] - pos[1]) * rad / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+const nearOk = (e, s) => { if (!s.near || !pos) return true; const k = kmTo(e); return !s.km || (k !== null && k <= s.km); };
+// «a 3 km»; with «≈» when only the town or the neighbourhood of the event is known.
+function kmText(e){
+  const k = kmTo(e);
+  if (k === null) return '';
+  return (e.at[2] ? '≈ ' : '') + (k < 1 ? '{~a menos de 1 km~}' : '{~a 9 km~}'.replace('9', Math.round(k)));
+}
+function locate(){
+  return new Promise((ok, no) => {
+    if (!navigator.geolocation) return no({code: 2});
+    navigator.geolocation.getCurrentPosition(p => { pos = [p.coords.latitude, p.coords.longitude]; ok(); }, no, {timeout: 15000, maximumAge: 300000});
+  });
+}
 const inWhere = (e, cc) => !cc.length || cc.includes(e.cc) || cc.includes('r:' + TOWN[e.cc]);
-const whereText = cc => cc.length ? cc.map(c => LABEL.cc[c]).join(', ') : '{~Todas as regiões~}';
+const whereText = ({cc, near, km}) => near ? '{~Perto de mim~}' + (km ? ', ' + kmLabel(km) : '') : cc.length ? cc.map(c => LABEL.cc[c]).join(', ') : '{~Todas as regiões~}';
 // The only region chosen, or '' when there are several or none: the weather and city holidays depend on it.
 const oneRegion = cc => { const ks = new Set(cc.map(c => c.startsWith('r:') ? c.slice(2) : TOWN[c])); return ks.size === 1 ? [...ks][0] : ''; };
 for (const k of new Set(evs.flatMap(e => e.k))) if (k !== 'Outro') LABEL.kind[k] = L(k);
 const SINGLE = new Set(['price','book']);
 const MULTI = ['cc','hl','age','space','part','kind'];
-const defaults = () => ({preset:'all', from:'', to:'', cc:[], hl:[], age:[], price:'', space:[], part:[], kind:[], book:''});
+const defaults = () => ({preset:'all', from:'', to:'', cc:[], near:false, km:25, hl:[], age:[], price:'', space:[], part:[], kind:[], book:''});
 const isNew = e => !!e.f && e.f >= addDays(today, -7);
 const endsSoon = e => e.multi && e.ed <= addDays(today, 3);
 
@@ -556,7 +596,7 @@ function tests(s, text){
     e => !spaces.length || spaces.includes(e.sp),
     e => !s.part.length || (e.part ? s.part.includes(e.part) : e.multi),
     e => !s.kind.length || s.kind.some(k => e.k.includes(k)),
-    e => inWhere(e, s.cc),
+    e => s.near ? nearOk(e, s) : inWhere(e, s.cc),
     e => !s.hl.length || s.hl.some(h => h === 'new' ? isNew(e) : endsSoon(e)),
     e => !s.book || (s.book === 'yes' ? e.ins : !e.ins),
     e => !text || text.ids.has(e.id),
@@ -714,11 +754,16 @@ for (const k of MULTI) if (!Array.isArray(st[k])) st[k] = [];
 {
   const u = new URL(location), want = (u.searchParams.get('onde') || '').split(',').filter(k => REG[k]);
   let old = ''; try { old = localStorage.getItem('cidade') || ''; localStorage.removeItem('cidade'); } catch (e) {}
-  if (want.length) st.cc = want.map(k => 'r:' + k);
+  if (want.length){ st.cc = want.map(k => 'r:' + k); st.near = false; }
   else if (REG[old] && !st.cc.length) st.cc = ['r:' + old];
   if (u.searchParams.has('onde')) history.replaceState(null, '', location.pathname + location.hash);
 }
 st.cc = st.cc.filter(c => LABEL.cc[c]);
+if (!KMS.includes(st.km)) st.km = 25;
+// Coming back with «Perto de mim» on: it goes on only if the browser already has permission, so that opening the site never asks.
+const wasNear = st.near === true;
+st.near = false;
+if (wasNear) navigator.permissions?.query({name: 'geolocation'}).then(p => p.state === 'granted' && locate().then(() => { if (!st.cc.length){ st.near = true; render(); } })).catch(() => {});
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem('afp-saved') || '[]')); } catch (e) {}
 const persist = () => { try { localStorage.setItem('afp3', JSON.stringify(st)); localStorage.setItem('afp-saved', JSON.stringify([...saved])); } catch (e) {} };
@@ -729,6 +774,7 @@ let intent = {patch: {}, labels: [], rest: ''};
 function effective(){
   const s = JSON.parse(JSON.stringify(st));
   for (const [k, v] of Object.entries(intent.patch)) s[k] = Array.isArray(v) && k !== 'cc' ? [...new Set([...(s[k] || []), ...v])] : v;
+  if (intent.patch.cc) s.near = false;
   return s;
 }
 
@@ -760,7 +806,7 @@ function card(e){
   return `<li class="card" style="--c:var(--${lookOf(e)[0]})">${thumb(e)}<div>
     <div class="when"><span class="kind">${esc(L(kindOf(e) || 'Outro'))}</span>${whenLine(e)}</div>
     <h3{{PT}}>${esc(e.t)}</h3>${e.tt ? `<p class="tt">${esc(e.tt)}</p>` : ''}
-    <div class="where"{{PT}}>${e.v ? `<span>${esc(e.v)}</span>` : ''}<b>${esc(L(e.cc))}</b></div>
+    <div class="where${st.near && pos ? ' km' : ''}"{{PT}}>${e.v ? `<span>${esc(e.v)}</span>` : ''}<b>${esc(L(e.cc))}</b>${st.near && pos ? `<i>${kmText(e)}</i>` : ''}</div>
     <div class="badges">${badges(e)}</div></div>
     <a class="hit" href="{{P}}e/${encodeURIComponent(e.id)}/" aria-label="${esc(e.t)}, ${esc(e.v || '')}"></a>
     <button class="save" type="button" data-id="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? '{~Tirar dos guardados~}' : '{~Guardar~}'}: ${esc(e.t)}">${BM}</button>
@@ -779,7 +825,7 @@ function groups(list, s){
   return [...days.keys()].sort().map(d => {
     const x = parseDay(d);
     const name = d === today ? '{~Hoje~}' : d === tomorrow ? '{~Amanhã~}' : DOWL[x.getDay()];
-    const items = days.get(d).sort((a,b) => (a.multi - b.multi) || (a.h||'99').localeCompare(b.h||'99'));
+    const items = days.get(d).sort((a,b) => (s.near && pos ? kmTo(a) - kmTo(b) : 0) || (a.multi - b.multi) || (a.h||'99').localeCompare(b.h||'99'));
     return `<section><h2 class="dayhead">${name} <small>${x.getDate()} ${MON[x.getMonth()]} · ${items.length} ${items.length === 1 ? '{~evento~}' : '{~eventos~}'}</small></h2><ul class="cards">${items.map(card).join('')}</ul></section>`;
   }).join('');
 }
@@ -798,7 +844,8 @@ function emptyHelp(s, text){
   if (query) add('{~Limpar pesquisa~}', {}, true);
   if (s.from || s.preset !== 'all') add('{~Ver todas as datas~}', {preset:'all', from:'', to:''});
   if (s.price) add('{~Tirar~} «' + LABEL.price[s.price] + '»', {price:''});
-  if (s.cc.length) add('{~Ver todas as regiões~}', {cc: []});
+  if (s.near && s.km) add('{~Procurar mais longe~}', {km: KMS.find(k => k > s.km && total(run({...s, km: k}, text))) || 0});
+  if (s.cc.length || s.near) add('{~Ver todas as regiões~}', {cc: [], near: false});
   for (const k of MULTI) if (k !== 'cc' && s[k].length) add('{~Tirar filtro de~} ' + {hl:'{~destaques~}',age:'{~idade~}',space:'{~espaço~}',part:'{~hora~}',kind:'{~tipo~}'}[k], {[k]: []});
   if (s.book) add('{~Tirar filtro de~} {~inscrição~}', {book:''});
   tries.sort((a,b) => b[0]-a[0]);
@@ -816,8 +863,8 @@ function render(){
 
   const s = effective();
   const text = textMatch(intent.rest);
-  document.getElementById('where-txt').textContent = whereText(st.cc);
-  loadWeather(oneRegion(s.cc));
+  document.getElementById('where-txt').textContent = whereText(st);
+  loadWeather(s.near ? '' : oneRegion(s.cc));
 
   const custom = st.from ? rangeLabel(st.from, st.to || st.from) : '';
   document.getElementById('dates').innerHTML =
@@ -853,7 +900,7 @@ function render(){
     : `${main.length} ${main.length === 1 ? '{~evento~}' : '{~eventos~}'}${unk.length ? ` (+${unk.length} {~sem idade indicada~})` : ''}${s.from || s.preset !== 'all' ? ' · ' + rangeLabel(...rangeOf(s)) : ''}`;
   const nm = document.getElementById('mini-n'); nm.hidden = !pills.length; nm.textContent = pills.length;
   const q = document.getElementById('q').value.trim();
-  document.getElementById('mini-sum').innerHTML = esc([custom || (PRESETS.find(p => p[0] === st.preset) || PRESETS[0])[1], ...(st.cc.length ? [whereText(st.cc)] : []), ...pills.map(p => p[2]), ...(q ? [`«${q}»`] : [])].join(' · '))
+  document.getElementById('mini-sum').innerHTML = esc([custom || (PRESETS.find(p => p[0] === st.preset) || PRESETS[0])[1], ...(st.near ? [st.km ? cap(kmLabel(st.km)) : whereText(st)] : st.cc.length ? [whereText(st)] : []), ...pills.map(p => p[2]), ...(q ? [`«${q}»`] : [])].join(' · '))
     + `<small>${isSaved ? total(r) + ' {~guardados~}' : main.length + (main.length === 1 ? ' {~evento~}' : ' {~eventos~}')}</small>`;
   persist();
 }
@@ -883,7 +930,7 @@ function drawSheet(){
       return `<button type="button" class="opt" data-k="${k}" data-v="${esc(v)}" aria-pressed="${on}" ${!n && !on ? 'disabled' : ''}>${esc(l)} <small>${n}</small>${why ? `<em>· ${esc(why)}</em>` : ''}</button>`;
     }).join('');
   });
-  document.getElementById('sheet-where-txt').textContent = whereText(draft.cc);
+  document.getElementById('sheet-where-txt').textContent = whereText(draft);
   const n = total(run(draft, text));
   document.getElementById('sheet-go').textContent = `{~Ver~} ${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}`;
 }
@@ -899,45 +946,66 @@ sheet.addEventListener('click', ev => {
     drawSheet();
   }
 });
-document.getElementById('sheet-clear').addEventListener('click', () => { draft = {...defaults(), cc: draft.cc, preset: draft.preset, from: draft.from, to: draft.to}; drawSheet(); });
+document.getElementById('sheet-clear').addEventListener('click', () => { draft = {...defaults(), cc: draft.cc, near: draft.near, km: draft.km, preset: draft.preset, from: draft.from, to: draft.to}; drawSheet(); });
 document.getElementById('sheet-form').addEventListener('submit', ev => { ev.preventDefault(); remember(st, draft); st = draft; sheet.close(); render(); scrollTo({top:0}); });
 
 // ---------- where: regions, with their towns inside ----------
 const whereDlg = document.getElementById('where');
 let here = new Set();                       // the towns ticked
+let hereNear = false, hereKm = 25;          // «Perto de mim», instead of regions
 let inSheet = false;                        // opened from the filters: it stays on top of them and goes back to them
 function drawWhere(first){
   const base = inSheet ? draft : st, text = textMatch(intent.rest), box = document.getElementById('regions');
   if (first) box.innerHTML = Object.entries(REG).map(([k, r]) => `<fieldset class="reg"><legend>${esc(r.n)}</legend>
-    <label class="all"><input type="checkbox" data-r="${k}"><b>${esc(r.n)}</b><small>${total(run({...base, cc: ['r:' + k]}, text))}</small></label>
-    ${r.c.length > 1 ? `<div class="towns">${r.c.map(c => `<label><input type="checkbox" data-c="${esc(c)}"><span>${esc(L(c))}</span><small>${total(run({...base, cc: [c]}, text))}</small></label>`).join('')}</div>` : ''}</fieldset>`).join('');
+    <label class="all"><input type="checkbox" data-r="${k}"><b>${esc(r.n)}</b><small>${total(run({...base, near: false, cc: ['r:' + k]}, text))}</small></label>
+    ${r.c.length > 1 ? `<div class="towns">${r.c.map(c => `<label><input type="checkbox" data-c="${esc(c)}"><span>${esc(L(c))}</span><small>${total(run({...base, near: false, cc: [c]}, text))}</small></label>`).join('')}</div>` : ''}</fieldset>`).join('');
   for (const i of box.querySelectorAll('[data-c]')) i.checked = here.has(i.dataset.c);
   for (const i of box.querySelectorAll('[data-r]')) { const c = REG[i.dataset.r].c, n = c.filter(x => here.has(x)).length; i.checked = n === c.length; i.indeterminate = n > 0 && n < c.length; }
-  const n = total(run({...base, cc: [...here]}, text));
+  document.getElementById('near-on').setAttribute('aria-pressed', hereNear);
+  const nk = document.getElementById('near-km'); nk.hidden = !hereNear;
+  if (hereNear) nk.querySelector('.opts').innerHTML = KMS.map(k => `<button type="button" class="opt" data-km="${k}" aria-pressed="${k === hereKm}">${esc(cap(kmLabel(k)))} <small>${total(run({...base, cc: [], near: true, km: k}, text))}</small></button>`).join('');
+  const n = total(run({...base, cc: [...here], near: hereNear, km: hereKm}, text));
   document.getElementById('where-go').textContent = inSheet ? '{~Voltar aos filtros~}' : `{~Ver~} ${n} ${n === 1 ? '{~evento~}' : '{~eventos~}'}`;
 }
 function openWhere(fromSheet){
   inSheet = fromSheet === true;
   here = new Set((inSheet ? draft : st).cc.flatMap(c => c.startsWith('r:') ? REG[c.slice(2)].c : [c]));
+  hereNear = (inSheet ? draft : st).near; hereKm = (inSheet ? draft : st).km;
+  document.getElementById('near-msg').textContent = '';
   drawWhere(true); openDialog(whereDlg);
 }
 document.getElementById('open-where').addEventListener('click', openWhere);
 document.getElementById('sheet-where').addEventListener('click', () => openWhere(true));
 whereDlg.addEventListener('change', ev => {
   const i = ev.target;
+  hereNear = false;
   for (const c of i.dataset.r ? REG[i.dataset.r].c : [i.dataset.c]) i.checked ? here.add(c) : here.delete(c);
   drawWhere();
 });
-whereDlg.addEventListener('click', ev => { if (ev.target === whereDlg || ev.target.closest('.x')) whereDlg.close(); });
-document.getElementById('where-all').addEventListener('click', () => { here.clear(); drawWhere(); });
+whereDlg.addEventListener('click', ev => {
+  if (ev.target === whereDlg || ev.target.closest('.x')) { whereDlg.close(); return; }
+  const b = ev.target.closest('[data-km]');
+  if (b){ hereKm = +b.dataset.km; drawWhere(); whereDlg.querySelector(`[data-km="${hereKm}"]`).focus(); }
+});
+document.getElementById('near-on').addEventListener('click', async () => {
+  const msg = document.getElementById('near-msg');
+  if (hereNear){ hereNear = false; drawWhere(); return; }
+  msg.textContent = '{~A ver onde estás…~}';
+  try { await locate(); }
+  catch (err) { msg.textContent = err.code === 1 ? '{~Não tenho acesso à tua localização. Podes escolher uma região.~}' : '{~Não consegui ver onde estás. Tenta outra vez.~}'; return; }
+  msg.textContent = '';
+  hereNear = true; here.clear(); drawWhere();
+});
+document.getElementById('where-all').addEventListener('click', () => { here.clear(); hereNear = false; drawWhere(); });
 document.getElementById('where-form').addEventListener('submit', ev => {
   ev.preventDefault();
   // A whole region is kept as a region, so towns that get events later are included; every region = no choice.
   const cc = Object.entries(REG).flatMap(([k, r]) => r.c.every(c => here.has(c)) ? ['r:' + k] : r.c.filter(c => here.has(c)));
   const chosen = cc.length === Object.keys(REG).length && cc.every(c => c.startsWith('r:')) ? [] : cc;
   whereDlg.close();
-  if (inSheet) { draft.cc = chosen; drawSheet(); return; }
-  st = {...st, cc: chosen}; render(); scrollTo({top: 0});
+  const where = {cc: hereNear ? [] : chosen, near: hereNear, km: hereKm};
+  if (inSheet) { Object.assign(draft, where); drawSheet(); return; }
+  st = {...st, ...where}; render(); scrollTo({top: 0});
 });
 
 // ---------- calendar ----------
@@ -1060,6 +1128,7 @@ function setQuery(v){ q.value = v; query = v.trim(); intent = understand(query);
 function applyIntent(){
   const before = JSON.parse(JSON.stringify(st));
   for (const [k, v] of Object.entries(intent.patch)) st[k] = Array.isArray(v) ? [...new Set([...(st[k] || []), ...v])] : v;
+  if (intent.patch.cc) st.near = false;
   remember(before, st);
   setQuery(intent.rest);
 }

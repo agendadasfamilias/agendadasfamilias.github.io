@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:lx-a-descoberta-do-castelo-de-sao-jorge-e62efe@agenda-familias-porto
-DTSTAMP:20261223T210652Z
+DTSTAMP:20261224T021153Z
 DTSTART;VALUE=DATE:20251125
 DTEND;VALUE=DATE:20280101
 SUMMARY:À descoberta do Castelo de São Jorge

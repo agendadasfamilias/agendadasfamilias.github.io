@@ -58,10 +58,10 @@ jobs:
           git config user.name "agenda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # If main changed while this ran, start from the new main and rebuild on top of it.
-          cp data/events.json data/traducoes.json "$RUNNER_TEMP/"
+          cp data/events.json data/traducoes.json data/locais.json "$RUNNER_TEMP/"
           git fetch -q origin main
           git reset -q --hard origin/main
-          cp "$RUNNER_TEMP/events.json" "$RUNNER_TEMP/traducoes.json" data/
+          cp "$RUNNER_TEMP/events.json" "$RUNNER_TEMP/traducoes.json" "$RUNNER_TEMP/locais.json" data/
           python scraper/build.py
           git add data docs
           if git diff --cached --quiet; then
