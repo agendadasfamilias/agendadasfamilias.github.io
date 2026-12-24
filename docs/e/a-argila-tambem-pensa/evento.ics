@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:a-argila-tambem-pensa@agenda-familias-porto
-DTSTAMP:20261224T124500Z
+DTSTAMP:20261224T215219Z
 DTSTART;TZID=Europe/Lisbon:20261220T110000
 DTEND;TZID=Europe/Lisbon:20261220T123000
 SUMMARY:A Argila Também Pensa

@@ -305,6 +305,11 @@ html.dark .dd.sel::before{background:var(--yellow)}
 html.dark .dd.sel i{background:#141414}
 html.dark .dd.in,html.dark .dd.a,html.dark .dd.b{--band:#4d4012}
 html.dark .card,html.dark .opt.kt[aria-pressed=true],html.dark .pill,html.dark .brand a.saved[aria-current=page],html.dark .sugg [role=option][aria-selected=true],html.dark .sugg [role=option]:hover{--ink:#141414;--paper:#f3ece0;--white:#fffbf4;--soft:#4a453f;color:#141414}
+/* Christmas snow, only in the header: behind the words, it falls once (under 5 s) and only a line of it stays, on the ground. */
+.brand:has(.snow){position:relative}.brand:has(.snow)>.wrap{position:relative;z-index:1}
+.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.snow i{position:absolute;border-radius:50%;background:#fffbf4}
+@media(prefers-reduced-motion:no-preference){.snow i{animation:snow var(--t) var(--w) linear backwards}@keyframes snow{from{transform:translate(var(--x),-440px);opacity:var(--o)}50%{transform:translate(calc(var(--x)*-.5),-220px)}92%{opacity:var(--o)}}}
 html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 </style>
 </head>
@@ -1051,6 +1056,17 @@ document.getElementById('where-form').addEventListener('submit', ev => {
   if (inSheet) { Object.assign(draft, where); drawSheet(); return; }
   st = {...st, ...where}; render(); scrollTo({top: 0});
 });
+
+// Snow in the header on 24 and 25 December 2026. Can be deleted after that.
+if (['2026-12-24', '2026-12-25'].includes(today)){
+  const snow = document.createElement('div'), rnd = (a, b) => a + Math.random() * (b - a);
+  snow.className = 'snow'; snow.setAttribute('aria-hidden', 'true');
+  snow.innerHTML = Array.from({length: Math.min(90, Math.round(innerWidth / 7))}, (_, i) => {
+    const z = rnd(3, 8), stays = i % 2 === 0, o = rnd(.45, .95).toFixed(2);
+    return `<i style="left:${rnd(0, 100).toFixed(1)}%;bottom:${rnd(-2, 3).toFixed(1)}px;width:${z.toFixed(1)}px;height:${z.toFixed(1)}px;opacity:${stays ? o : 0};--o:${o};--x:${rnd(-24, 24).toFixed(0)}px;--t:${rnd(2.2, 3.4).toFixed(1)}s;--w:${rnd(0, 1.5).toFixed(1)}s"></i>`;
+  }).join('');
+  document.querySelector('.brand').prepend(snow);
+}
 
 document.getElementById('sort').addEventListener('change', async ev => {
   const v = ev.target.value, msg = document.getElementById('sort-msg');

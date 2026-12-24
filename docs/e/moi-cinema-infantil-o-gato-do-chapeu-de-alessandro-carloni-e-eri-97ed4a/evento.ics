@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:moi-cinema-infantil-o-gato-do-chapeu-de-alessandro-carloni-e-eri-97ed4
  a@agenda-familias-porto
-DTSTAMP:20261224T124500Z
+DTSTAMP:20261224T215219Z
 DTSTART;TZID=Europe/Lisbon:20270131T110000
 DTEND;TZID=Europe/Lisbon:20270131T123000
 SUMMARY:Cinema infantil | O Gato do chapéu\, de Alessandro Carloni e Eric
