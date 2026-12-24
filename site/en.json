@@ -271,7 +271,19 @@
  "A procurar a tua localização…": "Finding your location…",
  "O browser não autorizou o acesso à tua localização. Autoriza-o nas definições ou escolhe uma região.": "Your browser blocked access to your location. Allow it in the settings or choose a region.",
  "Não consegui encontrar a tua localização. Tenta outra vez ou escolhe uma região.": "I couldn’t find your location. Try again or choose a region.",
- "Ver a qualquer distância": "Show any distance",
  "«Perto de mim» usa a tua localização só para calcular distâncias. Não a guardo nem a partilho.": "“Near me” uses your location only to work out distances. I don’t store or share it.",
- "As coordenadas dos locais vêm do": "Venue coordinates come from"
+ "As coordenadas dos locais vêm do": "Venue coordinates come from",
+ "Aumentar a distância": "Increase the distance",
+ "Ordenar por": "Sort by",
+ "Data": "Date",
+ "Distância": "Distance",
+ "Mais de 50 km": "Over 50 km",
+ "Pagos": "Paid",
+ "O browser não autorizou o acesso à tua localização. Autoriza-o nas definições para ordenares por distância.": "Your browser blocked access to your location. Allow it in the settings to sort by distance.",
+ "Não consegui encontrar a tua localização. Tenta outra vez.": "I couldn’t find your location. Try again.",
+ "Tipo": "Type",
+ "Sem hora indicada": "No time given",
+ "Desde bebé": "From birth",
+ "A partir de 1 ano": "Ages 1 and up",
+ "A partir dos 9 anos": "Ages 9 and up"
 }

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:gul-arte-por-receita-8442df@agenda-familias-porto
-DTSTAMP:20261224T021517Z
+DTSTAMP:20261224T022030Z
 DTSTART;TZID=Europe/Lisbon:20270207T110000
 DTEND;TZID=Europe/Lisbon:20270207T123000
 SUMMARY:Arte por receita

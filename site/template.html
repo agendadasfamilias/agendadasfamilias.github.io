@@ -145,6 +145,11 @@ button,input{font:inherit;color:inherit}
 
 /* List */
 main .wrap{padding-bottom:56px}
+main .status{align-items:center;flex-wrap:wrap}
+.sort{flex:none;display:flex;align-items:center;gap:8px}
+.sort select{appearance:none;-webkit-appearance:none;font-family:inherit;font-size:16px;font-weight:700;color:var(--ink);background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23141414' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center/12px;border:2px solid var(--ink);border-radius:999px;min-height:44px;padding:0 36px 0 16px;cursor:pointer}
+html.dark .sort select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23f3ece0' stroke-width='2'/%3E%3C/svg%3E")}
+#sort-msg:empty{display:none}
 .dayhead{position:sticky;top:var(--top);z-index:10;background:var(--paper);margin:0;padding:20px 0 10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;font:900 40px/.9 var(--display);text-transform:uppercase;border-bottom:2px solid var(--ink)}
 .dayhead.stuck{padding-top:8px;padding-bottom:8px;font-size:26px}
 .dayhead.stuck small{font-size:16px}
@@ -340,13 +345,15 @@ html.dark .sugg .intent b,html.dark .opt em{color:#8fb0ff}
 </div>
 
 <main><div class="wrap">
-<div class="status"><span id="count" aria-live="polite"></span><span id="fresh"></span></div>
+<div class="status"><span id="count" aria-live="polite"></span><label class="sort">{~Ordenar por~}<select id="sort"><option value="date">{~Data~}</option><option value="hour">{~Hora~}</option><option value="near">{~Distância~}</option><option value="price">{~Preço~}</option><option value="age">{~Idade~}</option><option value="kind">{~Tipo~}</option></select></label></div>
+<p class="hint" id="sort-msg" role="status"></p>
 <div id="list"></div>
 </div></main>
 
 <footer class="site"><div class="strip"></div><div class="wrap">
 <p>{~Projeto pessoal de um pai, sem publicidade e sem ligação às câmaras. O mérito é de quem organiza os eventos e de quem faz as agendas de onde eles vêm.~}</p>
 <p>{~Antes de ires, confirma a data, a hora e o preço no site oficial do evento. O sinal «≈» indica uma estimativa, que pode estar errada.~}</p>
+<p id="fresh"></p>
 <p class="links"><a href="{{P}}sobre/">{~Sobre a agenda~}</a><a href="{{P}}sugerir/">{~Sugerir evento~}</a></p>
 </div></footer>
 
@@ -582,7 +589,8 @@ const oneRegion = cc => { const ks = new Set(cc.map(c => c.startsWith('r:') ? c.
 for (const k of new Set(evs.flatMap(e => e.k))) if (k !== 'Outro') LABEL.kind[k] = L(k);
 const SINGLE = new Set(['price','book']);
 const MULTI = ['cc','hl','age','space','part','kind'];
-const defaults = () => ({preset:'all', from:'', to:'', cc:[], near:false, km:25, hl:[], age:[], price:'', space:[], part:[], kind:[], book:''});
+const SORTS = ['date','hour','near','price','age','kind'];
+const defaults = () => ({preset:'all', from:'', to:'', cc:[], near:false, km:25, hl:[], age:[], price:'', space:[], part:[], kind:[], book:'', sort:'date'});
 const isNew = e => !!e.f && e.f >= addDays(today, -7);
 const endsSoon = e => e.multi && e.ed <= addDays(today, 3);
 
@@ -761,9 +769,10 @@ for (const k of MULTI) if (!Array.isArray(st[k])) st[k] = [];
 st.cc = st.cc.filter(c => LABEL.cc[c]);
 if (!KMS.includes(st.km)) st.km = 25;
 // Coming back with «Perto de mim» on: it goes on only if the browser already has permission, so that opening the site never asks.
-const wasNear = st.near === true;
+const wasNear = st.near === true, byNear = st.sort === 'near';
 st.near = false;
-if (wasNear) navigator.permissions?.query({name: 'geolocation'}).then(p => p.state === 'granted' && locate().then(() => { if (!st.cc.length){ st.near = true; render(); } })).catch(() => {});
+if (byNear || !SORTS.includes(st.sort)) st.sort = 'date';
+if (wasNear || byNear) navigator.permissions?.query({name: 'geolocation'}).then(p => p.state === 'granted' && locate().then(() => { if (byNear) st.sort = 'near'; if (wasNear && !st.cc.length) st.near = true; render(); })).catch(() => {});
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem('afp-saved') || '[]')); } catch (e) {}
 const persist = () => { try { localStorage.setItem('afp3', JSON.stringify(st)); localStorage.setItem('afp-saved', JSON.stringify([...saved])); } catch (e) {} };
@@ -779,7 +788,19 @@ function effective(){
 }
 
 // ---------- rendering ----------
+// The day an event is shown under: the next one it happens on, inside the dates chosen.
+function shownDay(e, r){
+  let d = e.sd < today ? today : e.sd;
+  if (r && d < r[0]) d = r[0];
+  return e.o ? e.o.find(x => x >= d) || d : d;
+}
+const showKm = () => pos && (st.near || st.sort === 'near');
 function whenLine(e){
+  // Without the day as a heading, the card has to say it.
+  const day = st.sort === 'date' || (e.multi && !e.o && e.sd <= today) ? '' : fmtDay(shownDay(e, rangeOf(effective()))) + ' · ';
+  return day + whenHour(e);
+}
+function whenHour(e){
   if (e.multi) return (e.h ? esc(e.h) + ' · ' : '') + '{~até~} ' + fmtDay(e.ed);
   return esc(e.h || '{~Hora por confirmar~}');
 }
@@ -806,19 +827,41 @@ function card(e){
   return `<li class="card" style="--c:var(--${lookOf(e)[0]})">${thumb(e)}<div>
     <div class="when"><span class="kind">${esc(L(kindOf(e) || 'Outro'))}</span>${whenLine(e)}</div>
     <h3{{PT}}>${esc(e.t)}</h3>${e.tt ? `<p class="tt">${esc(e.tt)}</p>` : ''}
-    <div class="where${st.near && pos ? ' km' : ''}"{{PT}}>${e.v ? `<span>${esc(e.v)}</span>` : ''}<b>${esc(L(e.cc))}</b>${st.near && pos ? `<i>${kmText(e)}</i>` : ''}</div>
+    <div class="where${showKm() ? ' km' : ''}"{{PT}}>${e.v ? `<span>${esc(e.v)}</span>` : ''}<b>${esc(L(e.cc))}</b>${showKm() ? `<i>${kmText(e)}</i>` : ''}</div>
     <div class="badges">${badges(e)}</div></div>
     <a class="hit" href="{{P}}e/${encodeURIComponent(e.id)}/" aria-label="${esc(e.t)}, ${esc(e.v || '')}"></a>
     <button class="save" type="button" data-id="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? '{~Tirar dos guardados~}' : '{~Guardar~}'}: ${esc(e.t)}">${BM}</button>
   </li>`;
 }
+// Not sorted by date: each sort says the heading of an event, the order of the headings and, inside them, what comes first.
+const minAge = e => { if (e.ags !== 'indicado') return 99; const m = /^\d+/.exec(e.agl); return m ? +m[0] : 0; };
+const KINDS = Object.keys(LOOK);
+const BANDS = {
+  near: e => { const k = kmTo(e), m = k === null ? 0 : KMS.find(x => x && k <= x) || 0; return [m || 1e9, m ? cap(kmLabel(m)) : '{~Mais de 50 km~}', k ?? 1e9]; },
+  price: e => e.p === null ? [2, '{~Preço por confirmar~}', 0] : e.p === 0 ? [0, '{~Grátis~}', 0] : [1, '{~Pagos~}', e.p],
+  hour: e => e.part ? ['mtn'.indexOf(e.part), LABEL.part[e.part], +e.h.replace(/\D/g, '')] : [9, '{~Sem hora indicada~}', 0],
+  age: e => { const m = minAge(e); return [m, m === 99 ? '{~Idade não indicada~}' : m === 0 ? '{~Desde bebé~}' : m === 1 ? '{~A partir de 1 ano~}' : '{~A partir dos 9 anos~}'.replace('9', m), 0]; },
+  kind: e => { const k = kindOf(e); return [k ? KINDS.indexOf(k) : 99, L(k || 'Outro'), 0]; },
+};
+function bands(list, s, r){
+  const by = new Map();
+  for (const e of list){
+    const [at, name, val] = BANDS[s.sort](e);
+    if (!by.has(at)) by.set(at, {name, items: []});
+    by.get(at).items.push({e, val, d: shownDay(e, r)});
+  }
+  return [...by.keys()].sort((a, b) => a - b).map(at => {
+    const {name, items} = by.get(at);
+    items.sort((a, b) => a.val - b.val || a.d.localeCompare(b.d) || (a.e.multi - b.e.multi) || (a.e.h||'99').localeCompare(b.e.h||'99'));
+    return `<section><h2 class="dayhead">${esc(name)} <small>${items.length} ${items.length === 1 ? '{~evento~}' : '{~eventos~}'}</small></h2><ul class="cards">${items.map(x => card(x.e)).join('')}</ul></section>`;
+  }).join('');
+}
 function groups(list, s){
   const r = rangeOf(s);
+  if (s.sort !== 'date' && (s.sort !== 'near' || pos)) return bands(list, s, r);
   const days = new Map();
   for (const e of list){
-    let d = e.sd < today ? today : e.sd;
-    if (r && d < r[0]) d = r[0];
-    if (e.o) d = e.o.find(x => x >= d) || d;
+    const d = shownDay(e, r);
     if (!days.has(d)) days.set(d, []);
     days.get(d).push(e);
   }
@@ -844,7 +887,7 @@ function emptyHelp(s, text){
   if (query) add('{~Limpar pesquisa~}', {}, true);
   if (s.from || s.preset !== 'all') add('{~Ver todas as datas~}', {preset:'all', from:'', to:''});
   if (s.price) add('{~Tirar~} «' + LABEL.price[s.price] + '»', {price:''});
-  if (s.near && s.km) add('{~Ver a qualquer distância~}', {km: KMS.find(k => k > s.km && total(run({...s, km: k}, text))) || 0});
+  if (s.near && s.km) add('{~Aumentar a distância~}', {km: KMS.find(k => k > s.km && total(run({...s, km: k}, text))) || 0});
   if (s.cc.length || s.near) add('{~Ver todas as regiões~}', {cc: [], near: false});
   for (const k of MULTI) if (k !== 'cc' && s[k].length) add('{~Tirar filtro de~} ' + {hl:'{~destaques~}',age:'{~idade~}',space:'{~espaço~}',part:'{~hora~}',kind:'{~tipo~}'}[k], {[k]: []});
   if (s.book) add('{~Tirar filtro de~} {~inscrição~}', {book:''});
@@ -860,6 +903,7 @@ function render(){
   sl.setAttribute('aria-current', isSaved ? 'page' : 'false');
   sl.setAttribute('href', isSaved ? '#' : '#guardados');
   savedCount();
+  document.getElementById('sort').value = st.sort;
 
   const s = effective();
   const text = textMatch(intent.rest);
@@ -946,7 +990,7 @@ sheet.addEventListener('click', ev => {
     drawSheet();
   }
 });
-document.getElementById('sheet-clear').addEventListener('click', () => { draft = {...defaults(), cc: draft.cc, near: draft.near, km: draft.km, preset: draft.preset, from: draft.from, to: draft.to}; drawSheet(); });
+document.getElementById('sheet-clear').addEventListener('click', () => { draft = {...defaults(), sort: draft.sort, cc: draft.cc, near: draft.near, km: draft.km, preset: draft.preset, from: draft.from, to: draft.to}; drawSheet(); });
 document.getElementById('sheet-form').addEventListener('submit', ev => { ev.preventDefault(); remember(st, draft); st = draft; sheet.close(); render(); scrollTo({top:0}); });
 
 // ---------- where: regions, with their towns inside ----------
@@ -1006,6 +1050,18 @@ document.getElementById('where-form').addEventListener('submit', ev => {
   const where = {cc: hereNear ? [] : chosen, near: hereNear, km: hereKm};
   if (inSheet) { Object.assign(draft, where); drawSheet(); return; }
   st = {...st, ...where}; render(); scrollTo({top: 0});
+});
+
+document.getElementById('sort').addEventListener('change', async ev => {
+  const v = ev.target.value, msg = document.getElementById('sort-msg');
+  msg.textContent = '';
+  if (v === 'near' && !pos){
+    msg.textContent = '{~A procurar a tua localização…~}';
+    try { await locate(); }
+    catch (err) { ev.target.value = st.sort; msg.textContent = err.code === 1 ? '{~O browser não autorizou o acesso à tua localização. Autoriza-o nas definições para ordenares por distância.~}' : '{~Não consegui encontrar a tua localização. Tenta outra vez.~}'; return; }
+    msg.textContent = '';
+  }
+  st.sort = v; render();
 });
 
 // ---------- calendar ----------
