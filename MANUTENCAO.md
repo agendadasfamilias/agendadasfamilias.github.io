@@ -40,6 +40,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos 
 |---|---|
 | `scraper/fetch.py` | Descarrega as páginas de eventos: a secção Famílias e os eventos de outras secções com a etiqueta «Famílias» (exceto os de 13+ anos) |
 | `scraper/parse.py` | Extrai título, datas, local, preço, tipo |
+| `scraper/images.py` | Testa a imagem de cada evento. Se não servir para a pré-visualização dos links, usa-se uma imagem dos azulejos. Resultado em `data/imagens.json` |
 | `scraper/partilha.js` | Desenha as imagens que aparecem quando partilhas um link (`site/partilha/`). Só é preciso correr se mudarem os azulejos ou os nomes dos tipos |
 | `scraper/places.py` | Procura no OpenStreetMap as coordenadas dos locais novos e guarda-as em `data/locais.json`. Para corrigir um local, muda lá os números e escreve `"mao"` no fim: nunca mais é alterado |
 | `scraper/others.py` | Recolhe Gaia, Maia, Vila do Conde, Matosinhos, Lisboa (dados abertos da Agenda Cultural de Lisboa), CCB, LU.CA, Museu da Marioneta, Gulbenkian, Cascais (Cascais 360º), Almada, Odivelas, Sintra, as agendas das regiões de Setúbal (Acontece, Fórum Luísa Todi, Moita, Palmela, Montijo, Sesimbra), Braga (biblioteca municipal, Theatro Circo, gnration, Barcelos, Famalicão) e Aveiro (câmara, Teatro Aveirense, Ílhavo, Vagos, Águeda) e as sugestões da revista Estrelas & Ouriços (só factos e link). Se um destes sites falhar, é ignorado nessa vez e o resto publica-se na mesma |

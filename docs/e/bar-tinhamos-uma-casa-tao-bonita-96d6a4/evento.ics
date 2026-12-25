@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bar-tinhamos-uma-casa-tao-bonita-96d6a4@agenda-familias-porto
-DTSTAMP:20261225T115658Z
+DTSTAMP:20261225T115955Z
 DTSTART;TZID=Europe/Lisbon:20270124T160000
 DTEND;TZID=Europe/Lisbon:20270124T173000
 SUMMARY:Tínhamos uma Casa tão Bonita

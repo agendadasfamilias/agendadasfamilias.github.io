@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:blc-contos-que-esticam-miudos-que-brincam-hora-do-conto-oficina-a14c84
  @agenda-familias-porto
-DTSTAMP:20261225T115658Z
+DTSTAMP:20261225T115955Z
 DTSTART;TZID=Europe/Lisbon:20270123T110000
 DTEND;TZID=Europe/Lisbon:20270123T123000
 SUMMARY:Contos que Esticam\, Miúdos que Brincam – hora do conto + ofici

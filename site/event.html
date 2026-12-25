@@ -14,11 +14,10 @@
 <meta property="og:title" content="{{TITLE}}">
 <meta property="og:description" content="{{DESC_META}}">
 <meta property="og:url" content="{{URL}}">
-<!-- Our own picture, not the organiser's: many of theirs don't load in Messenger, LinkedIn and the like. -->
+<!-- The organiser's picture only if it was tried and is good for previews; otherwise our tiles (scraper/images.py). -->
 <meta property="og:image" content="{{SHAREIMG}}">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="{{SHAREW}}">
+<meta property="og:image:height" content="{{SHAREH}}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#141414">
 <link rel="icon" href="{{A}}shapes/favicon-32.png" sizes="32x32" type="image/png">

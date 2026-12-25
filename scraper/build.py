@@ -308,6 +308,16 @@ def english(e):
     return {k: '' if same(tr.get(k), e.get(k)) else tr[k] for k in ('t', 'st', 'd')} if tr else {'t': '', 'st': '', 'd': ''}
 
 
+IMAGES = {}                                             # filled in main(): see images.py
+
+
+def share_image(e, lang):
+    """The picture for link previews: the organiser's if images.py found it good, otherwise our tiles."""
+    ok, w, h = (IMAGES.get(e.get('i')) or [0, 0, 0])[:3]
+    url, w, h = (e['i'], w, h) if ok else (f'{SITE}/partilha/{tile(e)}-{lang}.png', 1200, 630)
+    return {'SHAREIMG': esc(url), 'SHAREW': str(w), 'SHAREH': str(h)}
+
+
 def event_page(tpl, e, upcoming, lang):
     path = f'e/{e["id"]}/'
     url = f'{SITE}/{LANGS[lang]}{path}'
@@ -333,7 +343,7 @@ def event_page(tpl, e, upcoming, lang):
         'OTHERLANG': f'../../en/{path}' if lang == 'pt' else f'../../../{path}',
         'ALTPT': esc(f'{SITE}/{path}'), 'ALTEN': esc(f'{SITE}/en/{path}'), 'ICS': f'{up}{path}evento.ics',
         'TITLE': esc(e['t']), 'SUB': esc(e.get('st')), 'DESC_META': esc(desc_meta), 'URL': esc(url),
-        'SHAREIMG': f'{SITE}/partilha/{tile(e)}-{lang}.png',
+        **share_image(e, lang),
         'IMG': esc(e.get('i')), 'WHEN': esc(wtext), 'VENUE': esc(e.get('v')), 'ADDRESS': esc(e.get('a')),
         'MAPS': esc(maps), 'TAGS': tags(e, lang), 'BODY': body, 'SRC': esc(e['u']), 'MORE': esc(e.get('m')),
         'END': esc((day(e.get('e')) or day(e['s'])).isoformat()), 'DAYS': esc(','.join(e.get('o') or [])),
@@ -428,6 +438,11 @@ def main():
     upcoming = [e for e in events if ((e.get('e') or e['s'])[:10]) >= today]
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     read = lambda name: open(os.path.join(TPL, name), encoding='utf-8').read()
+
+    try:
+        IMAGES.update(json.load(open(os.path.join(os.path.dirname(DATA), 'imagens.json'), encoding='utf-8')))
+    except (OSError, ValueError):
+        pass
 
     os.makedirs(DOCS, exist_ok=True)
     for sub in ('vendor', 'fonts', 'shapes', 'partilha'):

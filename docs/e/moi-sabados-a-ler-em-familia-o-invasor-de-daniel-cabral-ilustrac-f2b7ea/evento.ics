@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:moi-sabados-a-ler-em-familia-o-invasor-de-daniel-cabral-ilustrac-f2b7e
  a@agenda-familias-porto
-DTSTAMP:20261225T115658Z
+DTSTAMP:20261225T115955Z
 DTSTART;TZID=Europe/Lisbon:20270123T153000
 DTEND;TZID=Europe/Lisbon:20270123T170000
 SUMMARY:Sábados a ler em família – “O invasor” de Daniel Cabral\; 

@@ -63,6 +63,14 @@ def drop_manual_repeats(events):
     return [e for e in events if e['id'].startswith('m-') or (e.get('u') or '').rstrip('/') not in hand]
 
 
+def pictures():
+    """Which organisers' pictures work in link previews; the others are replaced by our tiles."""
+    try:
+        py('images.py', '150', timeout=200)
+    except Exception as err:
+        print(f'images skipped: {err}')
+
+
 def locate():
     """Coordinates of venues not seen before, for «Perto de mim». Without them, the centre of the town is used."""
     try:
@@ -120,6 +128,7 @@ def manual_only():
     keep.sort(key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     locate()
+    pictures()
     py('build.py', ROOT)
 
 
@@ -175,6 +184,7 @@ def main():
     keep = sorted((e for e in drop_magazine_repeats(drop_agenda_repeats(drop_manual_repeats(list(merged.values())))) if end_day(e) >= cutoff), key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     locate()
+    pictures()
     py('build.py', ROOT)
 
 

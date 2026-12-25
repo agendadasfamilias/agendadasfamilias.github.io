@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:vc-passagem-de-ano-2026-2027-vila-do-conde-190ef5@agenda-familias-port
  o
-DTSTAMP:20261225T115658Z
+DTSTAMP:20261225T115955Z
 DTSTART;TZID=Europe/Lisbon:20261231T223000
 DTEND;TZID=Europe/Lisbon:20270101T000000
 SUMMARY:Passagem de Ano 2026/2027 | Vila do Conde
