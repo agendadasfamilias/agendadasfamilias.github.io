@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-grandola-e-natal-reino-do-gelo-da-diversao-2e589e@agenda-familias-
+ porto
+DTSTAMP:20261225T121701Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261228
+SUMMARY:GRÂNDOLA É NATAL | reino do gelo & da diversão
+LOCATION:
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/aco-grandola-e-natal
+ -reino-do-gelo-da-diversao-2e589e/
+URL:https://agendadasfamilias.github.io/e/aco-grandola-e-natal-reino-do-ge
+ lo-da-diversao-2e589e/
+END:VEVENT
+END:VCALENDAR

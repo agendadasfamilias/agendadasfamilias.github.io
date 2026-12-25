@@ -2223,6 +2223,42 @@
 "f": "2026-12-24"
 },
 {
+"t": "Grândola é natal | Mercado municipal",
+"st": "",
+"u": "https://www.aconteceagenda.pt/evento-75/grandola-e-natal-mercado-municipal",
+"m": "",
+"s": "2026-12-05T12:00:00Z",
+"e": "2027-01-06T12:00:00Z",
+"h": "",
+"v": "",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Feira e festa"
+],
+"d": "",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.aconteceagenda.pt/amrs2/uploads/event/image/25308/grafismo_natal_2026_instagram_06.png",
+"id": "aco-grandola-e-natal-mercado-municipal-55b8a9",
+"src": "Acontece (Região de Setúbal)",
+"cc": "Grândola",
+"f": "2026-12-25"
+},
+{
 "t": "C.O.R.E.T.O. – Comissão Organizadora de Risadas, Entremeadas e Tretas Orquestradas",
 "st": "D’Orfeu",
 "u": "https://www.agenda-porto.pt/evento/0512-coreto-comissao-organizadora-de-risadas-entremeadas-e-tretas-orquestradas-1795019691212/",
@@ -3116,6 +3152,42 @@
 "src": "Acontece (Região de Setúbal)",
 "cc": "Grândola",
 "f": "2026-12-23"
+},
+{
+"t": "GRÂNDOLA É NATAL | reino do gelo & da diversão",
+"st": "",
+"u": "https://www.aconteceagenda.pt/evento-75/grandola-e-natal-reino-do-gelo-da-diversao",
+"m": "",
+"s": "2026-12-12T12:00:00Z",
+"e": "2026-12-27T12:00:00Z",
+"h": "",
+"v": "",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.aconteceagenda.pt/amrs2/uploads/event/image/25305/grafismo_natal_2026_instagram_03.png",
+"id": "aco-grandola-e-natal-reino-do-gelo-da-diversao-2e589e",
+"src": "Acontece (Região de Setúbal)",
+"cc": "Grândola",
+"f": "2026-12-25"
 },
 {
 "t": "Natal em Movimento",
@@ -5238,53 +5310,6 @@
 "f": "2026-12-21"
 },
 {
-"t": "Exposição de Presépios",
-"st": "",
-"u": "https://www.agendalx.pt/events/event/exposicao-de-presepios-3/",
-"m": "",
-"s": "2026-12-24T12:00:00Z",
-"e": "2027-01-06T12:00:00Z",
-"h": "",
-"v": "Luiza Andaluz Centro de Conhecimento",
-"a": "",
-"ag": [
-"0-3",
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Exposição e visita"
-],
-"d": "Nesta exposição vai encontrar mais de uma centena de presépios das Servas de Nossa Senhora de Fátima, de diversos tipos e origens. Horário: vários horários.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://www.agendalx.pt/content/uploads/2026/11/1-EXPO-PRESEPIOS-scaled.jpg",
-"id": "lx-exposicao-de-presepios-6327bd",
-"src": "Agenda Cultural de Lisboa",
-"cc": "Lisboa",
-"o": [
-"2026-12-24",
-"2026-12-25",
-"2026-12-26",
-"2026-12-30",
-"2026-12-31",
-"2027-01-01",
-"2027-01-02",
-"2027-01-06"
-],
-"q": 1,
-"f": "2026-12-23"
-},
-{
 "t": "Torre dos Clérigos em modo natalício",
 "st": "",
 "u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
@@ -5318,6 +5343,52 @@
 "id": "eo-torre-dos-clerigos-em-modo-natalicio-087f82",
 "src": "revista Estrelas & Ouriços",
 "cc": "Porto",
+"f": "2026-12-23"
+},
+{
+"t": "Exposição de Presépios",
+"st": "",
+"u": "https://www.agendalx.pt/events/event/exposicao-de-presepios-3/",
+"m": "",
+"s": "2026-12-25T12:00:00Z",
+"e": "2027-01-06T12:00:00Z",
+"h": "",
+"v": "Luiza Andaluz Centro de Conhecimento",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Exposição e visita"
+],
+"d": "Nesta exposição vai encontrar mais de uma centena de presépios das Servas de Nossa Senhora de Fátima, de diversos tipos e origens. Horário: vários horários.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.agendalx.pt/content/uploads/2026/11/1-EXPO-PRESEPIOS-scaled.jpg",
+"id": "lx-exposicao-de-presepios-6327bd",
+"src": "Agenda Cultural de Lisboa",
+"cc": "Lisboa",
+"o": [
+"2026-12-25",
+"2026-12-26",
+"2026-12-30",
+"2026-12-31",
+"2027-01-01",
+"2027-01-02",
+"2027-01-06"
+],
+"q": 1,
 "f": "2026-12-23"
 },
 {
@@ -13800,6 +13871,42 @@
 "src": "Acontece (Região de Setúbal)",
 "cc": "Seixal",
 "f": "2026-12-23"
+},
+{
+"t": "The Legendary Tigerman",
+"st": "",
+"u": "https://agenda.barcelos.pt/evento/the-legendary-tigerman-6199",
+"m": "",
+"s": "2027-02-21T12:00:00Z",
+"e": "2027-02-21T12:00:00Z",
+"h": "16:00",
+"v": "Theatro Gil Vicente",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": 0,
+"pl": "Gratuito",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "The Legendary Tigerman irá acompanhar ao vivo duas curtas-metragens de ficção do ator e realizador Charley Bowers, que integram sequências de animação em stop-motion, uma técnica que fascinava o cineasta. Este cine-concerto promove o encontro entre o génio surrealista de Charley Bowers e a versatilidade composicional de The Legendary Tigerman. Bowers, figura redescoberta na década de 1960, destacou-se por uma estética única na comédia norte-americana, fundindo o live action com elaboradas sequências de stop-motion, criadas a partir de engrenagens e objetos quotidianos. O músico Paulo Furtado, reconhecido pelo seu vasto percurso na criação de bandas sonoras, assume a interpretação musical ao vivo de duas curtasmetragens fundamentais: “Uma Escorregadela” (1927) e “Aí Está” (1928). Afastando-se do registo puramente rock, Tigerman explora aqui uma sonoridade híbrida, em que a guitarra dialoga com sintetizadores modulares e texturas orgânicas, adaptando-se ao humor bizarro e à opulência visual de Bowers. M6 40’ 5,00€ 2,50€ Cartão Pentágono | Menores de 10 anos | Pessoas com deficiência | Gratuito para acompanhante fevereiro 21 fev. 2027 • 16h Theatro Gil Vicente Largo Dr. Martins de Lima Ver localização no mapa Preço 5€ Comprar Bilhete Município de Barcelos - Theatro Gil Vicente Promotor",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://agenda.barcelos.pt/upload/event/6199/large-6b2a5763cc931.jpeg",
+"id": "bar-the-legendary-tigerman-54a833",
+"src": "Agenda Barcelos",
+"cc": "Barcelos",
+"f": "2026-12-25"
 },
 {
 "t": "Chão de Meninos, de Madalena Victorino",

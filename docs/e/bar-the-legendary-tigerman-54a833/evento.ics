@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-the-legendary-tigerman-54a833@agenda-familias-porto
+DTSTAMP:20261225T121701Z
+DTSTART;TZID=Europe/Lisbon:20270221T160000
+DTEND;TZID=Europe/Lisbon:20270221T173000
+SUMMARY:The Legendary Tigerman
+LOCATION:Theatro Gil Vicente
+DESCRIPTION:The Legendary Tigerman irá acompanhar ao vivo duas curtas-met
+ ragens de ficção do ator e realizador Charley Bowers\, que integram seq
+ uências de animação em stop-motion\, uma técnica que fascinava o cine
+ asta. Este cine-concerto promove o encontro entre o génio surrealista de
+  Charley Bowers e a versatilidade composicional de The Legendary Tigerman
+ . Bowers\, figura redescoberta na década de 1960\, destacou-se por uma e
+ stética única na comédia norte-americana\, fundindo o live action com 
+ elaboradas sequências de stop-motion\, criadas a partir de engrenagens e
+  objetos quotidianos. O músico Paulo Furtado\,…\n\nhttps://agendadasfa
+ milias.github.io/e/bar-the-legendary-tigerman-54a833/
+URL:https://agendadasfamilias.github.io/e/bar-the-legendary-tigerman-54a83
+ 3/
+END:VEVENT
+END:VCALENDAR

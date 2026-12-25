@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:gnr-oficina-de-construcao-de-cartazes-5f281f@agenda-familias-porto
-DTSTAMP:20261225T115955Z
+DTSTAMP:20261225T121701Z
 DTSTART;TZID=Europe/Lisbon:20270109T103000
 DTEND;TZID=Europe/Lisbon:20270109T120000
 SUMMARY:Oficina de construção de cartazes

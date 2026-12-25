@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-grandola-e-natal-mercado-municipal-55b8a9@agenda-familias-porto
+DTSTAMP:20261225T121701Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270107
+SUMMARY:Grândola é natal | Mercado municipal
+LOCATION:
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/aco-grandola-e-natal
+ -mercado-municipal-55b8a9/
+URL:https://agendadasfamilias.github.io/e/aco-grandola-e-natal-mercado-mun
+ icipal-55b8a9/
+END:VEVENT
+END:VCALENDAR
