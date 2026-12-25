@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:aco-viva-o-natal-no-concelho-de-palmela-60aad7@agenda-familias-porto
-DTSTAMP:20261224T221509Z
+DTSTAMP:20261225T115658Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270107
 SUMMARY:Viva o Natal no concelho de Palmela

@@ -333,6 +333,7 @@ def event_page(tpl, e, upcoming, lang):
         'OTHERLANG': f'../../en/{path}' if lang == 'pt' else f'../../../{path}',
         'ALTPT': esc(f'{SITE}/{path}'), 'ALTEN': esc(f'{SITE}/en/{path}'), 'ICS': f'{up}{path}evento.ics',
         'TITLE': esc(e['t']), 'SUB': esc(e.get('st')), 'DESC_META': esc(desc_meta), 'URL': esc(url),
+        'SHAREIMG': f'{SITE}/partilha/{tile(e)}-{lang}.png',
         'IMG': esc(e.get('i')), 'WHEN': esc(wtext), 'VENUE': esc(e.get('v')), 'ADDRESS': esc(e.get('a')),
         'MAPS': esc(maps), 'TAGS': tags(e, lang), 'BODY': body, 'SRC': esc(e['u']), 'MORE': esc(e.get('m')),
         'END': esc((day(e.get('e')) or day(e['s'])).isoformat()), 'DAYS': esc(','.join(e.get('o') or [])),
@@ -372,7 +373,7 @@ DOOR = """<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
-<meta property="og:image" content="{site}/shapes/icone-180.png"><meta property="og:url" content="{url}"><link rel="canonical" href="{url}">
+<meta property="og:image" content="{site}/partilha/site.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="{url}"><link rel="canonical" href="{url}">
 <script>location.replace('../?onde={key}' + location.search.replace('?', '&') + location.hash)</script></head>
 <body><p><a href="../?onde={key}">{title}</a></p></body></html>
 """
@@ -408,7 +409,7 @@ def agenda_page(tpl, lst, lang, stamp):
     show = {t for e in lst for t in [e.get('cc') or 'Porto', e.get('agl'), e.get('sp'), *e.get('k', [])] if t} | {'Outro', 'Férias escolares'}
     tr = {t: L(t, lang) for t in sorted(show) if L(t, lang) != t}
     t = fill(tpl, {
-        'A': root, 'P': '', 'PT': PT[lang], 'OTHERLANG': root + LANGS['en' if lang == 'pt' else 'pt'] or './',
+        'A': root, 'P': '', 'SITE': SITE, 'PT': PT[lang], 'OTHERLANG': root + LANGS['en' if lang == 'pt' else 'pt'] or './',
         'ALTPT': f'{SITE}/', 'ALTEN': f'{SITE}/en/', 'PAGEURL': f'{SITE}/{LANGS[lang]}',
         'PAGETITLE': esc(title), 'PAGEDESC': esc(desc), 'TAGLINE': esc(tagline(lst, lang)), 'JUMP': JUMP if lang == 'pt' else '',
     })
@@ -429,7 +430,7 @@ def main():
     read = lambda name: open(os.path.join(TPL, name), encoding='utf-8').read()
 
     os.makedirs(DOCS, exist_ok=True)
-    for sub in ('vendor', 'fonts', 'shapes'):
+    for sub in ('vendor', 'fonts', 'shapes', 'partilha'):
         src = os.path.join(TPL, sub)
         if os.path.isdir(src):
             shutil.copytree(src, os.path.join(DOCS, sub), dirs_exist_ok=True)
@@ -451,7 +452,7 @@ def main():
         about = '<p>The site is in English, but the organisers write their events in Portuguese. The English titles and descriptions are automatic translations and can have mistakes; each event page also has the original text.</p>\n'
         for page in ('sugerir', 'sobre'):
             write(os.path.join(out, page, 'index.html'), fill(words(read(page + '.html'), lang), {
-                'A': '../' * (1 + pre.count('/')), 'OTHERLANG': f'../en/{page}/' if lang == 'pt' else f'../../{page}/',
+                'A': '../' * (1 + pre.count('/')), 'SITE': SITE, 'OTHERLANG': f'../en/{page}/' if lang == 'pt' else f'../../{page}/',
                 'ALTPT': f'{SITE}/{page}/', 'ALTEN': f'{SITE}/en/{page}/', 'ABOUTLANG': about if lang == 'en' else ''}))
 
         # One page per event; the calendar file is the same in both languages.

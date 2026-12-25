@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tsb-estas-duende-da-cabeca@agenda-familias-porto
-DTSTAMP:20261224T221509Z
+DTSTAMP:20261225T115658Z
 DTSTART;TZID=Europe/Lisbon:20261220T160000
 DTEND;TZID=Europe/Lisbon:20261220T173000
 SUMMARY:Estás Duende da Cabeça
