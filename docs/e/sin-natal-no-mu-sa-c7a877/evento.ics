@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sin-natal-no-mu-sa-c7a877@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Natal no MU.SA
+LOCATION:Sintra
+DESCRIPTION:Neste Natal\, os Museus Municipais de Sintra convidam criança
+ s\, famílias e visitantes a celebrar a época festiva com um programa es
+ pecial dedicado à cultura\, à arte e ao património\, que decorre entre
+  5 de dezembro e 3 de janeiro. MU.SA – Museu das Artes de Sintra “Sin
+ tra em Festa: Tesouros de Natal da Rede de Museus Municipais” A exposi
+ ção propõe uma viagem pelo património e pelas memórias associadas à
+  época natalícia\, reunindo um conjunto diversificado de peças proveni
+ entes dos diferentes acervos dos Museus Municipais de Sintra – Casa-Mus
+ eu Leal da Câmara\, MU.SA - Museu das Artes de Sintra\,…\n\nhttps://ag
+ endadasfamilias.github.io/e/sin-natal-no-mu-sa-c7a877/
+URL:https://agendadasfamilias.github.io/e/sin-natal-no-mu-sa-c7a877/
+END:VEVENT
+END:VCALENDAR

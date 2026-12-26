@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:can-animacao-de-natal-pista-de-patinagem-545d3a@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270107
+SUMMARY:Animação de Natal - Pista de patinagem
+LOCATION:Cantanhede\, Praça Marquês de Marialva
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/can-animacao-de-nata
+ l-pista-de-patinagem-545d3a/
+URL:https://agendadasfamilias.github.io/e/can-animacao-de-natal-pista-de-p
+ atinagem-545d3a/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:agc-deste-lado-do-espelho-atividades-na-bancada-de-ciencia-278df9@agen
+ da-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270103
+SUMMARY:Deste lado do espelho - Atividades na Bancada de Ciência
+LOCATION:UC Exploratório - Rotunda das Lages
+DESCRIPTION:Atividades na Bancada de Ciência Quem visitar a exposição c
+ entral do UC Exploratório\, Espelhos - Dentro e fora da realidade \, dia
+ riamente durante todo o mês de dezembro\, vai encontrar uma Bancada de C
+ iência que convida à participação em atividades relacionadas com espe
+ lhos e óptica\, sempre dinamizadas por um mediador da exposição. Duran
+ te uma hora\, todos os visitantes são desafiados a revisitarem alguns m
+ ódulos da exposição para\, Deste lado do espelho \, se deixarem surpre
+ ender com experiências simples e divertidas para toda a família: do esp
+ elho infinito ao óculo mágico\, da lupa USB ao…\n\nhttps://agendadasf
+ amilias.github.io/e/agc-deste-lado-do-espelho-atividades-na-bancada-de-ci
+ encia-278df9/
+URL:https://agendadasfamilias.github.io/e/agc-deste-lado-do-espelho-ativid
+ ades-na-bancada-de-ciencia-278df9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:fam-famalicao-o-lugar-do-natal-e98f67@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270111
+SUMMARY:Famalicão - O Lugar do Natal
+LOCATION:
+DESCRIPTION:Venha Conhecer a Aldeia Natal! 22_Nov a 10_Jan Espetáculo Mul
+ timédia Praceta Cupertino De Miranda Horário: Domingo a Quinta: 18h00\,
+  19h00\, 20h00\, 21h00 e 22h00 | Sextas\, Sábados e Vésperas de Feriado
+ : 18h00\, 19h00\, 20h00\, 21h00\, 22h00 e 23h00 Mercado De Natal Praça D
+ . Maria II Horário: Inauguração a 22 de novembro: 18h00 – 00h00 | Se
+ gunda-feira: encerrado | Terça-feira a quinta-feira: 15h00 - 22h00 | Sex
+ ta-feira: 15h00 - 00h00 | Sábado: 10h00 – 00h00 | Domingo: 10h00 - 22h
+ 00 | 30 de novembro e 07 de dezembro: 15h00 – 00h00 | 01 e 08 de dezemb
+ ro: 10h00 – 22h00 | 24 e 31 de dezembro: 10h00 -…\n\nhttps://agendada
+ sfamilias.github.io/e/fam-famalicao-o-lugar-do-natal-e98f67/
+URL:https://agendadasfamilias.github.io/e/fam-famalicao-o-lugar-do-natal-e
+ 98f67/
+END:VEVENT
+END:VCALENDAR

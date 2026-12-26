@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:brg-braganca-encantada-619627@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270107
+SUMMARY:Bragança Encantada
+LOCATION:
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/brg-braganca-encanta
+ da-619627/
+URL:https://agendadasfamilias.github.io/e/brg-braganca-encantada-619627/
+END:VEVENT
+END:VCALENDAR

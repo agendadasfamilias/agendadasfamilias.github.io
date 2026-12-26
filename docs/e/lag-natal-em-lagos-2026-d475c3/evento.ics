@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lag-natal-em-lagos-2026-d475c3@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270106
+SUMMARY:Natal em Lagos 2026
+LOCATION:Concelho de Lagos
+DESCRIPTION:28 de novembro a 5 de janeiro Local: Concelho de Lagos Org.: C
+ M Lagos Em Lagos\, o Natal ganha uma luz diferente\, entre a tradição d
+ esta época e a paisagem de um concelho voltado para o mar. Sob o mote 
+ “ Lagos\, Baía de Natal - Onde a estrela do Natal encontra o mar ”\,
+  ruas e praças enchem-se de cor e alegria\, dando lugar a uma programaç
+ ão que promete despertar o espírito natalício em residentes e visitant
+ es. A Praça do Infante volta a ser o centro das festividades\, acolhendo
+  a Aldeia de Natal\, a Casa do Pai Natal\, o Mercadinho e várias divers
+ ões para os mais pequenos. A programação estende-se…\n\nhttps://agen
+ dadasfamilias.github.io/e/lag-natal-em-lagos-2026-d475c3/
+URL:https://agendadasfamilias.github.io/e/lag-natal-em-lagos-2026-d475c3/
+END:VEVENT
+END:VCALENDAR

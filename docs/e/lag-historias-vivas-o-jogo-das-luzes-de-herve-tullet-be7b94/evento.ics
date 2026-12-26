@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lag-historias-vivas-o-jogo-das-luzes-de-herve-tullet-be7b94@agenda-fam
+ ilias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;TZID=Europe/Lisbon:20270110T103000
+DTEND;TZID=Europe/Lisbon:20270110T120000
+SUMMARY:Histórias vivas | O jogo das luzes\, de Hervé Tullet
+LOCATION:Centro Ciência Viva de Lagos
+DESCRIPTION:10 de janeiro | 10h30 Local: Centro Ciência Viva de Lagos Org
+ .: CCVL Duração: 60 min Class. etária: 3-6 anos Inscrições aqui E se
+  a luz pudesse transformar tudo à nossa volta? Vamos descobrir como as l
+ uzes\, as sombras e as cores podem criar mundos mágicos\, revelar formas
+  inesperadas e dar vida às histórias mais surpreendentes. Quando a luz 
+ entra em jogo\, a criatividade não tem limites! Um convite à exploraç
+ ão e descoberta para os pequenos mais curiosos.\n\nhttps://agendadasfami
+ lias.github.io/e/lag-historias-vivas-o-jogo-das-luzes-de-herve-tullet-be7
+ b94/
+URL:https://agendadasfamilias.github.io/e/lag-historias-vivas-o-jogo-das-l
+ uzes-de-herve-tullet-be7b94/
+END:VEVENT
+END:VCALENDAR

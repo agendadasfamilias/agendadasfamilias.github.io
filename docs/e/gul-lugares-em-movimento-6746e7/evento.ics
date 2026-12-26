@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-lugares-em-movimento-6746e7@agenda-familias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;TZID=Europe/Lisbon:20270320T150000
+DTEND;TZID=Europe/Lisbon:20270320T163000
+SUMMARY:Lugares em movimento
+LOCATION:CAM – Centro de Arte Moderna Gulbenkian\, Nave
+DESCRIPTION:Esta visita incide sobre o movimento\, a dança e a expressão
+  corporal como ferramentas para a leitura e a interpretação dos objetos
+  artísticos.\n\nhttps://agendadasfamilias.github.io/e/gul-lugares-em-mov
+ imento-6746e7/
+URL:https://agendadasfamilias.github.io/e/gul-lugares-em-movimento-6746e7/
+END:VEVENT
+END:VCALENDAR

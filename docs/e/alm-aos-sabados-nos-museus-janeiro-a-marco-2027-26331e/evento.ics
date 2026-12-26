@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:alm-aos-sabados-nos-museus-janeiro-a-marco-2027-26331e@agenda-familias
+ -porto
+DTSTAMP:20261226T220002Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270321
+SUMMARY:Aos Sábados nos Museus - janeiro a março 2027
+LOCATION:Vários locais
+DESCRIPTION:Os museus de Almada dão vida aos seus fins de semana! Entre v
+ isitas guiadas\, conversas e oficinas para toda a família\, há sempre a
+ lgo a acontecer para todos os gostos e idades. Todas as atividades são g
+ ratuitas mediante inscrição prévia. Informações e inscrições: muse
+ us.comunica@cm-almada.pt CASA DA CIDADE OFICINAS PARA FAMÍLIAS 9 jan | 1
+ 5H A LIBERDADE NUMA CARTA Mediação: Eurídice Santos Na Casa da Cidade\
+ , há cartas que nos falam da saudade. Cartas de quem lá está\, cartas 
+ escritas à mão\, livres no coração. Na casa da cidade dá-se forma e 
+ cor à liberdade! > 5 anos 16 jan | 15H SUPER CIDADES…\n\nhttps://agend
+ adasfamilias.github.io/e/alm-aos-sabados-nos-museus-janeiro-a-marco-2027-
+ 26331e/
+URL:https://agendadasfamilias.github.io/e/alm-aos-sabados-nos-museus-janei
+ ro-a-marco-2027-26331e/
+END:VEVENT
+END:VCALENDAR

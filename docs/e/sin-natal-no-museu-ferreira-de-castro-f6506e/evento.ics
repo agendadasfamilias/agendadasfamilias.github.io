@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sin-natal-no-museu-ferreira-de-castro-f6506e@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Natal no Museu Ferreira de Castro
+LOCATION:MFC – Museu Ferreira de Castro
+DESCRIPTION:Neste Natal\, os Museus Municipais de Sintra convidam criança
+ s\, famílias e visitantes a celebrar a época festiva com um programa es
+ pecial dedicado à cultura\, à arte e ao património\, que decorre entre
+  5 de dezembro e 3 de janeiro. MFC – Museu Ferreira de Castro “Na mal
+ a de Ferreira de castro: Um postal de Natal pelo mundo” – Oficina Cri
+ ativa Nesta atividade artística e transcultural\, os mais novos são con
+ vidados a embarcar numa verdadeira” Volta ao Mundo" através da imagina
+ ção e do desenho. Cada participante vai criar e ilustrar um postal de N
+ atal único\, destinado a uma criança de outro país. O…\n\nhttps://ag
+ endadasfamilias.github.io/e/sin-natal-no-museu-ferreira-de-castro-f6506e/
+URL:https://agendadasfamilias.github.io/e/sin-natal-no-museu-ferreira-de-c
+ astro-f6506e/
+END:VEVENT
+END:VCALENDAR

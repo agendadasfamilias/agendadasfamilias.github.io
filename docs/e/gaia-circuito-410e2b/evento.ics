@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gaia-circuito-410e2b@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Circu’ito
+LOCATION:Itinerante
+DESCRIPTION:5\, 8\, 13\, 19 e 27 de dezembro e 3 de janeiro. Animação ci
+ rcense itinerante com números de equilíbrio\, destreza\, manipulação 
+ e humor\, promovendo o contacto direto com o público e momentos de diver
+ são para todas as idades. Itinerante.\n\nhttps://agendadasfamilias.githu
+ b.io/e/gaia-circuito-410e2b/
+URL:https://agendadasfamilias.github.io/e/gaia-circuito-410e2b/
+END:VEVENT
+END:VCALENDAR

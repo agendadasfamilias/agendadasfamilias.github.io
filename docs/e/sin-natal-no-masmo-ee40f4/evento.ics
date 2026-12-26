@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sin-natal-no-masmo-ee40f4@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Natal no MASMO
+LOCATION:MASMO – Museu Arqueológico de São Miguel de Odrinhas
+DESCRIPTION:Neste Natal\, os Museus Municipais de Sintra convidam criança
+ s\, famílias e visitantes a celebrar a época festiva com um programa es
+ pecial dedicado à cultura\, à arte e ao património\, que decorre entre
+  5 de dezembro e 3 de janeiro. MASMO – Museu Arqueológico de São Migu
+ el de Odrinhas “Visita-Descoberta: Ilumina o teu Natal!” Utilizando a
+ s técnicas da pintura\, do recorte e da colagem\, os participantes são 
+ convidados a construir uma lucerna (principal forma de iluminação na é
+ poca romana) tendo como inspiração um exemplar encontrado no sítio arq
+ ueológico do Casal do Rebolo\, em Almargem do Bispo\,…\n\nhttps://agen
+ dadasfamilias.github.io/e/sin-natal-no-masmo-ee40f4/
+URL:https://agendadasfamilias.github.io/e/sin-natal-no-masmo-ee40f4/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sin-natal-no-museu-anjos-teixeira-4f13fe@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Natal no Museu Anjos Teixeira
+LOCATION:MAT – Museu Anjos Teixeira
+DESCRIPTION:Neste Natal\, os Museus Municipais de Sintra convidam criança
+ s\, famílias e visitantes a celebrar a época festiva com um programa es
+ pecial dedicado à cultura\, à arte e ao património\, que decorre entre
+  5 de dezembro e 3 de janeiro. MAT – Museu Anjos Teixeira “Dando form
+ a ao Natal” Inspirando-se no universo dos mestres escultores Artur e Pe
+ dro Anjos Teixeira os visitantes poderão recriar os mais reconhecidos s
+ ímbolos do Natal. A atividade é de realização autónoma e está dispo
+ nível em permanência no horário de abertura do museu. Saiba mais AQUI 
+ .\n\nhttps://agendadasfamilias.github.io/e/sin-natal-no-museu-anjos-teixe
+ ira-4f13fe/
+URL:https://agendadasfamilias.github.io/e/sin-natal-no-museu-anjos-teixeir
+ a-4f13fe/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-tardes-steam-na-casa-natal-8f4a73@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261231
+SUMMARY:Tardes steam na Casa - Natal
+LOCATION:Casa Municipal da Cidadania
+DESCRIPTION:Promover e estimular nas crianças e jovens o interesse e dese
+ nvolvimento de competências das áreas STEAM (Ciência\, Tecnologia\, En
+ genharia\, Arte e Matemática). Neste contexto\, surge o programa Tardes 
+ STEAM na CASA – Natal\, que consiste num conjunto de atividades diversi
+ ficadas\, a decorrer na Casa Municipal da Cidadania\, no período de inte
+ rrupção letiva do Natal\, contribuindo para o enriquecimento e aquisiç
+ ão de conhecimentos nestas áreas\, a ocupação saudável dos tempos li
+ vres e o desenvolvimento de competências sociais em crianças\, incentiv
+ ando o trabalho em equipa\, a expressão individual e a…\n\nhttps://age
+ ndadasfamilias.github.io/e/ave-tardes-steam-na-casa-natal-8f4a73/
+URL:https://agendadasfamilias.github.io/e/ave-tardes-steam-na-casa-natal-8
+ f4a73/
+END:VEVENT
+END:VCALENDAR

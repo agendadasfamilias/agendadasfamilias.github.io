@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-artelab-86d7c5@agenda-familias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;TZID=Europe/Lisbon:20270307T100000
+DTEND;TZID=Europe/Lisbon:20270307T113000
+SUMMARY:ArteLab
+LOCATION:Fundação Calouste Gulbenkian\, Sala Polivalente
+DESCRIPTION:O Museu Gulbenkian abre o seu Estúdio das Artes às famílias
+  com crianças a partir dos 6 anos\, convidando-as a explorar processos c
+ riativos em conjunto.\n\nhttps://agendadasfamilias.github.io/e/gul-artela
+ b-86d7c5/
+URL:https://agendadasfamilias.github.io/e/gul-artelab-86d7c5/
+END:VEVENT
+END:VCALENDAR

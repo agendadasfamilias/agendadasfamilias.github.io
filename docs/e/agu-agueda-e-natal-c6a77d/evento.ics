@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:agu-agueda-e-natal-c6a77d@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270111
+SUMMARY:Águeda é Natal
+LOCATION:
+DESCRIPTION:O Águeda é Natal afirma-se como um dos eventos mais emblemá
+ ticos da época natalícia\, transformando a cidade num espaço de luz\, 
+ cor e magia. Mais informação em https://www.cm-agueda.pt/visite/agueda-
+ e-natal\n\nhttps://agendadasfamilias.github.io/e/agu-agueda-e-natal-c6a77
+ d/
+URL:https://agendadasfamilias.github.io/e/agu-agueda-e-natal-c6a77d/
+END:VEVENT
+END:VCALENDAR

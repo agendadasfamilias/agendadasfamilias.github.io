@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:val-valenca-e-natal-907a75@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270106
+SUMMARY:Valença é Natal
+LOCATION:
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/val-valenca-e-natal-
+ 907a75/
+URL:https://agendadasfamilias.github.io/e/val-valenca-e-natal-907a75/
+END:VEVENT
+END:VCALENDAR

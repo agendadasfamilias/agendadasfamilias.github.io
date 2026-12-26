@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-aldeia-de-natal-8a0075@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270103
+SUMMARY:Aldeia de Natal
+LOCATION:Creixomil
+DESCRIPTION:5.ª edição da Aldeia de Natal\, pela Paróquia de S. Tiago 
+ de Creixomil. Cartaz Permanente 08 dez. • 02 jan. 2027 Creixomil Creixo
+ mil - Barcelos Ver localização no mapa Município de Barcelos - Turismo
+  Promotor\n\nhttps://agendadasfamilias.github.io/e/bar-aldeia-de-natal-8a
+ 0075/
+URL:https://agendadasfamilias.github.io/e/bar-aldeia-de-natal-8a0075/
+END:VEVENT
+END:VCALENDAR

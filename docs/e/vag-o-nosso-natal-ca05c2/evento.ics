@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vag-o-nosso-natal-ca05c2@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270104
+SUMMARY:O Nosso Natal
+LOCATION:
+DESCRIPTION:A Câmara Municipal de Vagos apresenta O Nosso Natal\, que est
+ e ano decorre pela primeira vez na Quinta do Ega\, de 19 de dezembro de 2
+ 026 a 3 de janeiro de 2027. O evento junta as associações do concelho n
+ um Natal feito com e para a comunidade\, com mercado de Natal e artesanat
+ o\, gastronomia\, stands e tendas das associações\, animação\, carros
+ sel\, espaço de artes plásticas\, espaço de adoção de animais do can
+ il municipal e o Museu do Brincar. Um comboio de Natal vai levar os visit
+ antes até ao recinto. O Nosso Natal funciona nos dias úteis das 11h00 
+ às 21h00 e aos sábados e domingos das 11h00 às…\n\nhttps://agendadas
+ familias.github.io/e/vag-o-nosso-natal-ca05c2/
+URL:https://agendadasfamilias.github.io/e/vag-o-nosso-natal-ca05c2/
+END:VEVENT
+END:VCALENDAR

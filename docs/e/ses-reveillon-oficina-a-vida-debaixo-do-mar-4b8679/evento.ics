@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-reveillon-oficina-a-vida-debaixo-do-mar-4b8679@agenda-familias-por
+ to
+DTSTAMP:20261226T220001Z
+DTSTART;TZID=Europe/Lisbon:20261230T150000
+DTEND;TZID=Europe/Lisbon:20261230T163000
+SUMMARY:Réveillon - Oficina A Vida Debaixo do Mar
+LOCATION:Espaço Infantojuvenil da Biblioteca Municipal de Sesimbra
+DESCRIPTION:Dia 30 | qua | 15h Réveillon Oficina A Vida Debaixo do Mar po
+ r Cristina Saraiva Vem descobrir os animais marinhos que habitam na nossa
+  região e dá asas à tua imaginação\, criando com areia\, uma represe
+ ntação da vida marinha. A nossa imaginação não tem limites! Particip
+ a e dá vida ao oceano através da arte! Destinatários: crianças e jove
+ ns Informações: biblioteca.leitura.sesimbra@cm-sesimbra.pt Espaço Infa
+ ntojuvenil da Biblioteca Municipal de Sesimbra\n\nhttps://agendadasfamili
+ as.github.io/e/ses-reveillon-oficina-a-vida-debaixo-do-mar-4b8679/
+URL:https://agendadasfamilias.github.io/e/ses-reveillon-oficina-a-vida-deb
+ aixo-do-mar-4b8679/
+END:VEVENT
+END:VCALENDAR

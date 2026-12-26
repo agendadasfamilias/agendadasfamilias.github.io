@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:gul-cuidadores-de-sementes-cd7526@agenda-familias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;TZID=Europe/Lisbon:20270314T103000
+DTEND;TZID=Europe/Lisbon:20270314T120000
+SUMMARY:Cuidadores de sementes
+LOCATION:Fundação Calouste Gulbenkian\, Jardim Gulbenkian Ponto de encon
+ tro: Átrio
+DESCRIPTION:Nesta oficina vamos fabricar bombas de sementes silvestres\, p
+ ara ajudar a primavera chegar em todo o seu esplendor!\n\nhttps://agendad
+ asfamilias.github.io/e/gul-cuidadores-de-sementes-cd7526/
+URL:https://agendadasfamilias.github.io/e/gul-cuidadores-de-sementes-cd752
+ 6/
+END:VEVENT
+END:VCALENDAR

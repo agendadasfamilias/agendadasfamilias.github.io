@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-de-pequenino-teatro-e-marionetas-a-viagem-de-mustafa-de-ange-35856
+ f@agenda-familias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;TZID=Europe/Lisbon:20270213T160000
+DTEND;TZID=Europe/Lisbon:20270213T173000
+SUMMARY:De pequenino teatro e marionetas | A viagem de Mustafa\, de Ângel
+ a Ribeiro
+LOCATION:Fórum Cultural José Manuel Figueiredo – Baixa da Banheira
+DESCRIPTION:Mustafa vive longe. Muito longe. Mas lá longe\, na terra de M
+ ustafa\, os dias não são como os de cá. Lá\, os dias são feitos de g
+ uerra. E de medo. Então Mustafa tapa os ouvidos. E fecha os olhos. E\, n
+ o silêncio\, encontra um novo lugar no seu coração. Um dia\, Mustafa f
+ az uma longa\, longa viagem. Para encontrar esse lugar. Porque os lugares
+  não têm donos. O espetáculo coloca em cena dois tipos de viagens: as 
+ minhas\, de lazer\, e as dos refugiados\, pela sobrevivência. Mustafa vi
+ aja para sobreviver: esta é a sua história\, mas também podia ser a mi
+ nha ou a tua. Uma história que nos fala sobre a…\n\nhttps://agendadasf
+ amilias.github.io/e/moi-de-pequenino-teatro-e-marionetas-a-viagem-de-must
+ afa-de-ange-35856f/
+URL:https://agendadasfamilias.github.io/e/moi-de-pequenino-teatro-e-marion
+ etas-a-viagem-de-mustafa-de-ange-35856f/
+END:VEVENT
+END:VCALENDAR

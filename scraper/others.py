@@ -29,7 +29,14 @@ MON = {'jan': 1, 'fev': 2, 'mar': 3, 'abr': 4, 'mai': 5, 'jun': 6, 'jul': 7, 'ag
 FAMILY = (r'para (?:as |os |a )?(?:criancas|familias|toda a familia|os mais novos|os mais pequenos|miudos|pais e filhos)|'
           r'miudos e graudos|toda a familia|familias e amigos|\binfantil|\bbebes?\b|pais e filhos|hora do conto|pai natal|'
           r'(?:destinatarios|publico.alvo|publico)\W{1,4}(?:[a-z]+ ){0,3}?(?:criancas|familias|bebes)|'
-          r'colonias? de|\(vp\)|versao portuguesa|\bdos \d{1,2} aos \d{1,2} anos|\bas criancas\b|ferias (?:de natal|da pascoa|de verao|escolares)')
+          r'colonias? de|\(vp\)|versao portuguesa|\bdos (?:\d|1[0-2]) aos \d{1,2} anos|\bas criancas\b|ferias (?:de natal|da pascoa|de verao|escolares|desportivas)|'
+          r'\b(?:os|dos|aos) mais novos|para a infancia|familias com criancas|\bnas criancas\b|diversao para todas as idades|(?:publico|etaria|idades?): ?\d ?- ?\d{1,2} anos|'
+          r'carrossel|carrosseis|pista de gelo|insuflave|comboio de natal')
+# Names that are enough on their own. Christmas villages and town programmes rarely say «famílias», and a long programme
+# may mention «seniores» once: the words in ADULT do not count against these, unless they are in the name itself.
+TITLE = (r'^aldeia (?:de |do )?(?:pai )?natal|^aldeia presepio|vila natal|pista de (?:gelo|patinagem)|parada de natal|comboio (?:de natal|turistico|do patrimonio)|animacao de natal|'
+         r'floresta encantada|^\w+ encantada$|\be natal(?: 20\d\d)?$|mar de natal|lugar do natal|nosso natal|vive o natal|natal com todos|^natal (?:em|no|na) (?!comercio)|festividades de natal|^boas festas em |'
+         r'^de pequenino|para a infancia|marioneta')
 ADULT = r'maiores de 1[2-8]|\bm/1[2-8]\b|\bsenior|estrangeiros|empresari'
 
 
@@ -44,7 +51,14 @@ def slug_id(prefix, key, title):
     return f'{prefix}-{words}-{hashlib.sha1(key.encode()).hexdigest()[:6]}'
 
 
+def titled(title):
+    t = norm(title).strip(' "“”')
+    return bool(re.search(TITLE, t)) and not re.search(ADULT, t)
+
+
 def is_family(*texts):
+    if titled(texts[0]):
+        return True
     t = norm(' '.join(texts))
     return bool(re.search(FAMILY, t)) and not re.search(ADULT, t)
 
@@ -355,7 +369,7 @@ def matosinhos_event(url, src, today, cc='Matosinhos', prefix='mat', cats=None):
         time='' if varies else hhmm(hours), hours=hours if several else '',
         price=price, desc=desc[:3000], img=meta(s, 'og:image'), cc=cc, src=src,
         id=slug_id(prefix, url, title),
-        family=bool((is_family(title, summary, body) or re.search(MAT_FAMILY, info)) and not re.search(MAT_NOT + '|' + ADULT, info))), end < today
+        family=titled(title) or bool((is_family(title, summary, body) or re.search(MAT_FAMILY, info)) and not re.search(MAT_NOT + '|' + ADULT, info))), end < today
 
 
 def matosinhos():
@@ -418,7 +432,7 @@ def weekly_hours(t):
 
 def lisboa():
     today, seen, out, chosen = datetime.date.today().isoformat(), set(), [], picks()
-    for tag in ('tags=familias&', 'tags=criancas&', 'tags=bebes&') + (('',) if chosen else ()):   # last, everything: for the ones chosen by hand
+    for tag in ('tags=familias&', 'tags=teg-familias&', 'tags=criancas&', 'tags=bebes&') + (('',) if chosen else ()):   # last, everything: for the ones chosen by hand
         for page in range(1, 16):
             got = json.loads(get(f'{LX}?{tag}per_page=50&page={page}') or '[]')
             for e in got:
@@ -427,7 +441,7 @@ def lisboa():
                 seen.add(e['id'])
                 aud = list(e.get('target_audience') or {})
                 tags = list(e.get('tags_name_list') or {})
-                pick = not {'familias', 'criancas', 'bebes'} & set(aud + tags)
+                pick = not {'familias', 'teg-familias', 'criancas', 'bebes'} & set(aud + tags)
                 if pick and e['link'].rstrip('/') not in chosen or {'14', '16', '18'} & set(aud):
                     continue
                 days = sorted(d for d in e.get('occurences') or [] if d >= today)
@@ -486,7 +500,10 @@ def cascais():
             return re.sub('^' + label, '', text(f)).strip()
         cats = field('categoria-evento', '')
         body = re.sub(r'^Descrição\s*', '', field('texto-web', ''))
-        if 'infantil' not in norm(cats):       # guessing from the text brought in adult courses
+        # Guessing from the whole text brought in adult courses: only what the page says about the public counts.
+        who = re.search(r'publico.alvo ?: ?.{0,90}', norm(body))
+        kids = who and re.search(r'famil|crianc', who.group(0)) or re.search(r'convida (?:as )?(?:criancas|familias)', norm(body))
+        if 'infantil' not in norm(cats) and not kids or 'para adultos' in norm(title):
             continue
         # «10 Jan 2027», «22 a 30 Dez 2026», «05 Jan a 31 Dez 2027», «12 Dez 2026 a 3 Jan 2027»
         ds = norm(field('date', 'Data'))
@@ -854,8 +871,8 @@ def marioneta():
 # Gulbenkian: only the cards marked «Famílias» or «Crianças».
 def gulbenkian():
     today, urls, out = datetime.date.today(), {}, []
-    for aud in (30876, 30875):
-        s = soup(get(f'https://gulbenkian.pt/agenda/?filter%5Bafter%5D={today}&filter%5Btax%5D%5Baudience%5D%5B%5D={aud}&page=1'))
+    for aud, page in ((a, n) for a in (30876, 30875) for n in range(1, 4)):       # page 2 also brings page 1
+        s = soup(get(f'https://gulbenkian.pt/agenda/?filter%5Bafter%5D={today}&filter%5Btax%5D%5Baudience%5D%5B%5D={aud}&page={page}'))
         for a in s.select('a[href]'):
             metas = [text(x).rstrip(' /') for x in a.select('.fcg-card__meta-item')]
             if {'Famílias', 'Crianças'} & set(metas):
@@ -889,8 +906,9 @@ def gulbenkian():
 # Almada: the council's calendar, filtered by «Famílias». Dates are in English on the pages.
 def almada():
     base, today, out, paths = 'https://www.cm-almada.pt', datetime.date.today(), [], {}
-    for page in range(3):
-        s = soup(get(f'{base}/eventos?public_target=10389&page={page}'))
+    # The public «Famílias», and the categories «Crianças» and «Crianças e Jovens»: many events only carry one of them.
+    for key, page in ((k, n) for k in ('public_target=10389', 'field_category_target_id=10207', 'field_category_target_id=10958') for n in range(3)):
+        s = soup(get(f'{base}/eventos?{key}&page={page}'))
         for a in s.select('article.node-teaser-search'):
             link = a.select_one('h3 a[href], a[href]')
             if link:
@@ -906,7 +924,7 @@ def almada():
         cats = [text(x) for x in s.select('.field--name-field-category .field__item')]
         body = text(max(s.select('.text-formatted'), key=lambda x: len(text(x)), default=None))
         lo = re.search(r'\b[mM]/(\d{1,2})\s*anos', body)
-        if end < today or (end - start).days > MAX_DAYS or lo and int(lo.group(1)) >= 13 or 'senior' in norm(title):
+        if end < today or (end - start).days > MAX_DAYS or lo and int(lo.group(1)) >= 13 or 'senior' in norm(title) or for_schools(body) or re.search(r'^plano nacional de cinema|esgotad', norm(title)):
             continue
         when = dict(start=f'{start}T12:00:00Z', end=f'{end}T12:00:00Z', time=ds[0][1] if start == end and ds[0][1] != '00:00' else '')
         if re.search(r'todos os sab', norm(title + ' ' + body)):
@@ -959,7 +977,8 @@ def sintra():
     s = soup(get(base + '/'))
     tab = next((a for a in s.select('a[href^="#"]') if norm(text(a)) == 'infantojuvenil'), None)
     box = tab and s.find(id=tab['href'][1:])
-    for a in dict.fromkeys(x['href'] for x in (box.select('a[href*="icagenda/"]') if box else [])):
+    kids = {x['href'].split('?')[0] for x in (box.select('a[href*="icagenda/"]') if box else [])}
+    for a in dict.fromkeys(x['href'].split('?')[0] for x in s.select('a[href*="icagenda/"]')):       # the other parts too: the museums' Christmas workshops are under «Exposições»
         p = soup(get(base + a))
         for x in p(['script', 'style', 'nav', 'header', 'footer']):
             x.decompose()
@@ -969,6 +988,8 @@ def sintra():
         m = re.search(r'Local (.+?) (Neste |No |Na |Um |Uma |A |O |Em |Os |As |Há )(.+?)(?: Todas as datas|$)', t)
         if not ds or not title or max(ds) < today.isoformat():
             continue
+        if a not in kids and (not is_family(title, t) or for_schools(t) or re.search(CMS_NOT, norm(title))):
+            continue
         out.append(raw(url=base + a, title=title, start=f'{min(ds)}T12:00:00Z', end=f'{max(ds)}T12:00:00Z',
                        venue=m.group(1) if m and len(m.group(1)) < 90 else 'Sintra', desc=(m.group(2) + m.group(3))[:2800] if m else '',
                        img=meta(p, 'og:image'), cc='Sintra', src='Agenda Cultural de Sintra', id=slug_id('sin', a, title), family=True))
@@ -977,8 +998,8 @@ def sintra():
 
 # ---------------------------------------------------------------- Setúbal, Braga and Aveiro
 # Councils on the same CMS as Matosinhos. None reserves its contents from automatic reading (robots.txt checked on 23 Dec 2026).
-CMS_NOT = MAT_NOT + r'|municipio em agenda|temporada do cineteatro|passagem de ano|reveillon|dadivas de sangue|^agenda (?:municipal|cultural)|^programacao |boas festas e bom ano|^social \||esgotad|^candidaturas'
-CMS_KIDS = r'crianc|infant|famil'
+CMS_NOT = MAT_NOT + r'|municipio em agenda|temporada do cineteatro|passagem de ano|reveillon(?!.*oficina)|dadivas de sangue|^agenda (?:municipal|cultural)|^programacao |boas festas e bom ano|^social \||esgotad|^candidaturas|^rastreio'
+CMS_KIDS = r'crianc|infan[ct]|famil'
 # Library and museum sessions for classes, not for families.
 SCHOOLS = (r'\b(?:1|uma) turma\b|(?:para|a) (?:as )?(?:escolas|jardins de infancia|instituicoes de ensino)|publico escolar|grupos escolares|'
            r'publico.alvo:? *(?:creches?|pre.escolar|1.? ?(?:ciclo|ceb)|atl|escolas|alunos|comunidade escolar)|minimo de \d+ (?:e|participantes)')
@@ -1003,10 +1024,10 @@ def nice(t, desc=''):
     return t.strip()
 
 
-def cms(base, lists, cc, src, prefix, pages=12, kids=False, towns=None):
+def cms(base, lists, cc, src, prefix, pages=12, kids=False, towns=None, seen=None):
     """Events for children and families in one of these sites. lists: pages with events; the ones with %d have several pages.
     kids: the list is only for children. towns: the list covers several towns; the event's category says which."""
-    today, seen, out = datetime.date.today().isoformat(), set(), []
+    today, seen, out = datetime.date.today().isoformat(), set() if seen is None else seen, []
     for path in lists:
         for page in range(1, pages + 1 if '%d' in path else 2):
             h = get(base + (path % page if '%d' in path else path))
@@ -1021,7 +1042,7 @@ def cms(base, lists, cc, src, prefix, pages=12, kids=False, towns=None):
                 current += 1
                 days = (datetime.date.fromisoformat(e['end'][:10]) - datetime.date.fromisoformat(e['start'][:10])).days
                 info = norm(' '.join((e['title'], e['desc'])))
-                if days > MAX_DAYS or re.search(CMS_NOT, norm(e['title'])) or re.search(r'\bseniores\b|\bm/1[2-8]\b', info) or for_schools(e['desc']):
+                if days > MAX_DAYS or re.search(CMS_NOT, norm(e['title'])) or not titled(e['title']) and re.search(r'\bseniores\b|\bm/1[2-8]\b|vencer a idade', info) or for_schools(e['desc']):
                     continue
                 if towns:
                     town = [c for c in cats if c in towns]
@@ -1030,7 +1051,7 @@ def cms(base, lists, cc, src, prefix, pages=12, kids=False, towns=None):
                     e['cc'] = town[0]
                 if re.match(r'exposicao|exibicao do filme|cinema', norm(e['title'])) and not re.search(r'crianc|infant', info):
                     continue
-                e['title'] = nice(htmllib.unescape(e['title']).replace(' amp; ', ' & '), e['desc'])
+                e['title'] = nice(htmllib.unescape(e['title']).replace(' amp; ', ' & ').replace('#039;', "'"), e['desc'])
                 if not e['time'] and e['start'] == e['end']:
                     e['time'] = weekly_hours(e['desc'])
                 e['tags'] = [c.split('|')[-1].strip() for c in cats if c not in (towns or ()) and not c.startswith(('CIRA', 'AGENDA'))]
@@ -1069,7 +1090,9 @@ def sesimbra():
 
 # «Acontece», the agenda of the association of municipalities of the Setúbal region: its list for children.
 def acontece():
-    got = cms('https://www.aconteceagenda.pt', [f'/listagem-infantil?events_list_32_page=%d&start_date={datetime.date.today()}'], '', 'Acontece (Região de Setúbal)', 'aco', kids=True, towns=AMRS)
+    got = cms('https://www.aconteceagenda.pt', [f'/listagem-infantil?events_list_32_page=%d&start_date={datetime.date.today()}'], '', 'Acontece (Região de Setúbal)', 'aco', kids=True, towns=AMRS, seen=(seen := set()))
+    # The whole agenda, for the ones that are for families but are not in that list.
+    got += [e for e in cms('https://www.aconteceagenda.pt', [f'/agenda-regional-35?events_list_35_page=%d&start_date={datetime.date.today()}'], '', 'Acontece (Região de Setúbal)', 'aco', towns=AMRS, seen=seen) if e['family']]
     out = []
     for e in got:
         if not any(same_event(e, o) for o in out):
@@ -1146,8 +1169,13 @@ def theatro_circo():
         s = soup(get(u))
         top = s.select_one('.title-top')
         when = pt_range(re.sub(r'\([^)]*\)', '', text(top.select_one('.event-meta')))) if top else None
-        if not when or when[1] < today or (when[1] - when[0]).days > 60:      # year-long groups with enrolment
+        if not when or when[1] < today:
             continue
+        group = (when[1] - when[0]).days > 60      # a group that meets once a month: only its first day, while enrolment is open
+        if group:
+            if when[0] < today:
+                continue
+            when = (when[0], when[0])
         head = [text(x) for x in top.select('h1, h2')]
         info = [text(x) for x in top.select('.info-box > div:not(.bottom) > span')]
         body = ' '.join(text(x) for x in s.select('section.text p'))
@@ -1167,7 +1195,7 @@ def theatro_circo():
             hours = hours.replace(' (público geral)', '')
         img = meta(s, 'og:image')
         out.append(raw(url=u, title=head[0] + (f' – {head[1]}' if len(head) > 1 and len(head[0]) < 12 else ''), start=f'{when[0]}T12:00:00Z', end=f'{when[1]}T12:00:00Z',
-                       time=weekly_hours(hours), venue='Theatro Circo', desc=' '.join(x for x in (body[:2600], f'Horário: {hours}' if hours else '') if x),
+                       time=weekly_hours(hours), venue='Theatro Circo', desc=' '.join(x for x in ('Esta é a primeira de várias sessões.' if group else '', body[:2600], f'Horário: {hours}' if hours else '') if x),
                        price=cost.group(0).strip() if cost else '', tags=[x.strip() for x in text(top.select_one('.event-meta')).split('→')[-1].split(',') if x.strip() != 'Infantojuvenil'],
                        img=img, cc='Braga', src='Theatro Circo', id=slug_id('tci', u, head[0]), family=True))
     return out
@@ -1252,7 +1280,7 @@ def barcelos():
             body = t.split(parts[-1], 1)[-1].strip(' •') if parts[-1] in t else ''
             body = re.split(r' (?:Partilhar|Adicionar ao|Eventos relacionados|Outros eventos)', body)[0]
             info = norm(' '.join((kind, title, body)))
-            if re.search(CMS_NOT, norm(title)) or not (is_family(kind, title, body) or re.search(CMS_KIDS, norm(kind + ' ' + title))) or re.search(r'\bm/1[2-8]\b', info):
+            if re.search(CMS_NOT, norm(title)) or not (is_family(title, kind, body) or re.search(CMS_KIDS, norm(kind + ' ' + title))) or re.search(r'\bm/1[2-8]\b', info):
                 continue
             time_ = next((hhmm(p.split()[-1]) for p in parts if re.fullmatch(r'\d{1,2}h\d{0,2}', p)), '')
             img = c.select_one('img')
@@ -1423,7 +1451,7 @@ def paredes():
         kind, by = text(c.select_one('.agenda-card__tipo')), text(c.select_one('.agenda-card__subtitulo'))
         cells = [text(x) for x in c.select('.agenda-card__meta div')]
         m = re.match(r'(?:(\d\d)\.(\d\d)(?:\.(\d{4}))?\s*[—–-]\s*)?(\d\d)\.(\d\d)\.(\d{4})', cells[0] if cells else '')
-        if not m or 'Famílias' not in kind:
+        if not m or not re.search('Famílias|Serviço Educativo', kind):
             continue
         end = datetime.date(int(m.group(6)), int(m.group(5)), int(m.group(4)))
         when = (datetime.date(int(m.group(3) or end.year), int(m.group(2)), int(m.group(1))) if m.group(1) else end, end)
@@ -1589,7 +1617,7 @@ def cantanhede():
         s = soup(get(base + a['href']))
         body, kind, title = text(s.select_one('[id$=lblDetalhe]')), text(s.select_one('.cat-info')), text(a)
         body = body.replace('bens essenciais para famílias', 'bens essenciais')
-        if re.search(CMS_NOT, norm(title)) or not (is_family(kind, title, body) or re.search(CMS_KIDS, norm(kind + ' ' + title))) or for_schools(body):
+        if re.search(CMS_NOT, norm(title)) or not (is_family(title, kind, body) or re.search(CMS_KIDS, norm(kind + ' ' + title))) or for_schools(body):
             continue
         img = c.select_one('img')
         out.append(raw(url=base + a['href'], title=title, venue=text(c.select_one('[id$=lblLocal]')).replace(' ,', ','), time=hhmm(text(c.select_one('[id$=lblHora]'))),
@@ -1651,7 +1679,7 @@ def nuxt(h):
 def agenda_coimbra():
     base, today, groups = 'https://agenda.coimbra.pt', datetime.date.today(), {}
     for e in nuxt(get(base + '/')):
-        if 'children' in e['categories'] or re.search(CMS_KIDS, norm(e['title'])):
+        if e['key'] and e['title']:
             # «Explorastórias - Não é nada difícil» and «… - tarde» are the same, at another time.
             groups.setdefault(re.sub(r'\s*[-–]\s*(?:manhã|tarde)$', '', e['title'], flags=re.I), {})[e['key']] = e
     out = []
@@ -1671,6 +1699,8 @@ def agenda_coimbra():
         s = soup(get(f"{base}/event/{e['key']}"))
         body = max((text(d) for d in s.select('[class*=whitespace-pre], .prose, p')), key=len, default='') or meta(s, 'og:description')
         info = norm(title + ' ' + body)
+        if not any('children' in e['categories'] for e in es.values()) and not re.search(CMS_KIDS, norm(title)) and not is_family(title, body):
+            continue
         if (re.search(r'pre.escolar|1.? ?.? ?ciclo|\batl\b', info) and 'famil' not in info) or for_schools(body) or re.search(ADULT, info):
             continue
         about = e['metadata']
@@ -1700,6 +1730,9 @@ def leiria():
         body = text(s.body).split('Eventos Relacionados')[0].split('Sinopse', 1)[-1].strip()
         hours = re.search(r'\d{1,2}h\d{2}(?: Até \d{1,2}h\d{2})?', text(s.body).split('Sinopse')[0])
         if not (is_family(title, body) or re.search(CMS_KIDS, norm(title)) or re.search(r'maes e bebes|ideias e brincadeiras', norm(title))) or for_schools(body):
+            continue
+        # «Público escolar; famílias»: on a school day, before half past four, it is for classes.
+        if 'publico escolar' in norm(body) and when[0] == when[-1] and when[0].weekday() < 5 and hours and hhmm(hours.group(0)) < '16:30':
             continue
         out.append(raw(url=u, title=title, venue=text(a.select_one('.local')), time=hhmm(hours.group(0)) if hours and when[0] == when[-1] else '', desc=body[:3000],
                        price=free(body), img=meta(s, 'og:image'), tags=kinds, cc='Leiria', src='Leiriagenda', id=slug_id('lei', u, title), family=True, **span((when[0], when[-1]))))

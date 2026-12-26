@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mdr-festividades-de-natal-em-santana-c691c6@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270106
+SUMMARY:Festividades de Natal em Santana
+LOCATION:Santana Centro
+DESCRIPTION:A magia do Natal está de regresso a Santana! De 6 de dezembro
+  a 5 de janeiro\, esta cidade transforma-se num verdadeiro cenário natal
+ ício\, onde a luz\, a cor\, a tradição e a alegria se juntam para cele
+ brar esta época.\n\nhttps://agendadasfamilias.github.io/e/mdr-festividad
+ es-de-natal-em-santana-c691c6/
+URL:https://agendadasfamilias.github.io/e/mdr-festividades-de-natal-em-san
+ tana-c691c6/
+END:VEVENT
+END:VCALENDAR

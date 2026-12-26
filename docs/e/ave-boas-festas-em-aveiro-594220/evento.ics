@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-boas-festas-em-aveiro-594220@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270112
+SUMMARY:Boas Festas em Aveiro
+LOCATION:
+DESCRIPTION:A Abertura do Boas Festas em Aveiro 2026/27 inicia-se com a ma
+ gia única do Desfile de Moliceiros sobre o tema das Estrela que nos guia
+  pelo Canal Central até ao Cais da Fonte Nova\, onde podemos assistir à
+  inauguração da nova Árvore de Natal\, envolvidos pelo espetáculo mul
+ timédia\, que dá as boas vindas à celebração festiva desta época. P
+ rogramação\n\nhttps://agendadasfamilias.github.io/e/ave-boas-festas-em-
+ aveiro-594220/
+URL:https://agendadasfamilias.github.io/e/ave-boas-festas-em-aveiro-594220
+ /
+END:VEVENT
+END:VCALENDAR

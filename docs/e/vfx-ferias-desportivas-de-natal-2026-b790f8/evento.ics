@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vfx-ferias-desportivas-de-natal-2026-b790f8@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261231
+SUMMARY:Férias Desportivas de Natal 2026
+LOCATION:Sociedade Filarmónica Recreio Alverquense\, em Alverca do Ribate
+ jo
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/vfx-ferias-desportiv
+ as-de-natal-2026-b790f8/
+URL:https://agendadasfamilias.github.io/e/vfx-ferias-desportivas-de-natal-
+ 2026-b790f8/
+END:VEVENT
+END:VCALENDAR

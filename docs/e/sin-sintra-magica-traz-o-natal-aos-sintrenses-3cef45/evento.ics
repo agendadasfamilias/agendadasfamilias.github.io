@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sin-sintra-magica-traz-o-natal-aos-sintrenses-3cef45@agenda-familias-p
+ orto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+SUMMARY:Sintra Mágica traz o Natal aos Sintrenses
+LOCATION:Sintra
+DESCRIPTION:O Sintra Mágica regressa de 27 de novembro a 3 de janeiro\, c
+ om uma programação que inclui concertos\, espetáculos\, animação de 
+ rua e atividades para Sintrenses e visitantes\, no Centro Histórico e no
+  Parque da Liberdade\, na Vila de Sintra\, e em Montelavar. Durante esta 
+ época festiva\, o concelho recebe diversas iniciativas e atrações que 
+ convidam as famílias Sintrenses e visitantes a viver o espírito de Nata
+ l. No Centro Histórico\, a Volta do Duche e o Terreiro Real contam com i
+ luminações\, instalações temáticas\, carrosséis\, uma roda gigante 
+ e animação de rua. No Parque da Liberdade\, o Monte da…\n\nhttps://ag
+ endadasfamilias.github.io/e/sin-sintra-magica-traz-o-natal-aos-sintrenses
+ -3cef45/
+URL:https://agendadasfamilias.github.io/e/sin-sintra-magica-traz-o-natal-a
+ os-sintrenses-3cef45/
+END:VEVENT
+END:VCALENDAR

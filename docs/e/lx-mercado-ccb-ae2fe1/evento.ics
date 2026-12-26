@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lx-mercado-ccb-ae2fe1@agenda-familias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+RDATE;VALUE=DATE:20270307,20270404,20270502,20270606,20270704
+SUMMARY:Mercado CCB
+LOCATION:Centro Cultural de Belém
+DESCRIPTION:O Mercado CCB regressa ao Centro Cultural de Belém para mais 
+ uma temporada\, reafirmando-se como um espaço de encontro entre criadore
+ s\, artesãos e a comunidade. Ao longo de dez edições\, entre sete...\n
+ \nhttps://agendadasfamilias.github.io/e/lx-mercado-ccb-ae2fe1/
+URL:https://agendadasfamilias.github.io/e/lx-mercado-ccb-ae2fe1/
+END:VEVENT
+END:VCALENDAR

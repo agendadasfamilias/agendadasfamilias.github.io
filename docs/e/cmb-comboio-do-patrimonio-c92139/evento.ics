@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cmb-comboio-do-patrimonio-c92139@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270102
+SUMMARY:Comboio do Património
+LOCATION:Vários locais
+DESCRIPTION:Entre 16 de dezembro e 1 de janeiro\, em dias selecionados\, o
+  Comboio do Património proporciona ainda passeios gratuitos pela zona hi
+ stórica de Coimbra\, com partida da Avenida João das Regras. Passeio de
+  Comboio pela Zona Histórica de Coimbra 10h30\, 11h30\, 12h30\, 14h00\, 
+ 15h00\, 16h00\, 17h00 e 18h00 | Ponto de partida: Avenida João das Regra
+ s *GRATUITO | Dias: 16\, 17\, 18\, 21\, 22\, 23\, 24\, 28\, 29\, 30 e 31 
+ de dezembro de 2026 e 1 de janeiro de 2027 Todos os públicos\n\nhttps://
+ agendadasfamilias.github.io/e/cmb-comboio-do-patrimonio-c92139/
+URL:https://agendadasfamilias.github.io/e/cmb-comboio-do-patrimonio-c92139
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ave-sons-da-ria-melodias-de-dezembro-oficinas-com-vida-835ec7@agenda-f
+ amilias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;TZID=Europe/Lisbon:20261230T143000
+DTEND;TZID=Europe/Lisbon:20261230T160000
+SUMMARY:Sons da Ria: Melodias de Dezembro | Oficinas com Vida
+LOCATION:CMIA - Centro Municipal de Interpretação Ambiental
+DESCRIPTION:Jogo de memória auditiva para identificação de diferentes e
+ spécies de aves da ria de Aveiro através dos sons produzidos por cada u
+ ma. Posterior ação prática ao ar livre\, para tentativa de identifica
+ ção das espécies audíveis na área envolvente ao CMIA. Público: 5 - 
+ 14 anos\n\nhttps://agendadasfamilias.github.io/e/ave-sons-da-ria-melodias
+ -de-dezembro-oficinas-com-vida-835ec7/
+URL:https://agendadasfamilias.github.io/e/ave-sons-da-ria-melodias-de-deze
+ mbro-oficinas-com-vida-835ec7/
+END:VEVENT
+END:VCALENDAR

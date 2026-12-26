@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:via-soutelo-vive-o-natal-bc5f70@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261228
+SUMMARY:“Soutelo Vive o Natal”
+LOCATION:Freixieiro de Soutelo - Viana do Castelo
+DESCRIPTION:Programa: 12 DE DEZEMBRO 14h00 – 19h00 | Mercadinho e Exposi
+ ção de Natal 15h00 | Oficina de Pintura 17h00 | Inauguração das Luzes
+  de Natal \, com atuação musical natalícia - Dubaquito 18h00 | Caminha
+ da «Uma Luz\, Um Caminho – À Descoberta do Menino» Presépio ao Vivo
+  \, na Igreja de São Pedro\, acompanhado pelos Cantares ao Menino. 13 DE
+  DEZEMBRO 09h00 | Inauguração do Pinheiro de Natal – Igreja Paroquial
+  de Freixieiro de Soutelo 10h00 – 19h00 | Mercadinho e Exposição de N
+ atal 11h00 | Oficina «Carta ao Pai Natal» 16h00 | Espetáculo de Magia 
+ 18h00 | Cantares Natalícios – Coro da Igreja de São…\n\nhttps://age
+ ndadasfamilias.github.io/e/via-soutelo-vive-o-natal-bc5f70/
+URL:https://agendadasfamilias.github.io/e/via-soutelo-vive-o-natal-bc5f70/
+END:VEVENT
+END:VCALENDAR

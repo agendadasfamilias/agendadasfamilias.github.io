@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:arc-floresta-encantada-d51265@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270111
+SUMMARY:Floresta Encantada
+LOCATION:Porta do Mezio
+DESCRIPTION:A Floresta Encantada está de regresso a Arcos de Valdevez\, d
+ e 28 de novembro a 10 de janeiro. A Porta do Mezio volta a estar iluminad
+ a e a trazer consigo a magia desta época tão especial A edição deste 
+ ano traz novidades especiais e encantadas que vão fazer as delícias de 
+ todos 28 de novembro a 10 de janeiro Das 11h00 às 24h00 Porta do Mezio -
+  Arcos de Valdevez\n\nhttps://agendadasfamilias.github.io/e/arc-floresta-
+ encantada-d51265/
+URL:https://agendadasfamilias.github.io/e/arc-floresta-encantada-d51265/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mat-natal-com-todos-6f7b68@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270111
+SUMMARY:Natal com Todos
+LOCATION:Mercados Municipais
+DESCRIPTION:Nos Mercados de Matosinhos\, o Natal faz-se com todos Consulte
+  o programa em: https://www.matosinhosinvest.pt/evento/natal-com-todos\n\
+ nhttps://agendadasfamilias.github.io/e/mat-natal-com-todos-6f7b68/
+URL:https://agendadasfamilias.github.io/e/mat-natal-com-todos-6f7b68/
+END:VEVENT
+END:VCALENDAR

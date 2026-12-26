@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vfx-feira-de-natal-roda-gigante-artesanato-e-magia-065797@agenda-famil
+ ias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261231
+SUMMARY:Feira de Natal - Roda gigante\, artesanato e magia
+LOCATION:Avenida Infante D. Pedro\, em Alverca do Ribatejo – Parque de e
+ stacionamento junto ao Centro de Formação do Futebol Clube de Alverca
+DESCRIPTION:Horário: Vésperas de feriado\, sextas-feiras e sábados das 
+ 14h00 às 00h30\; Restantes dias das 14h00 às 22h00\; Encerra nos dias 2
+ 4 e 25 de dezembro.\n\nA Feira de Natal do Concelho de Vila Franca de Xir
+ a\, este ano na sua 4.a edição\, realiza-se\, entre 27 de novembro e 30
+  de dezembro\, na AV. Infante D. Pedro – parque de estacionamento junto
+  ao Centro de Formação do Futebol Clube de Alverca\, que se enche de br
+ ilho\, luz e magia para receber todos os visitantes. A iniciativa contar
+ á\, como habitualmente\, com uma pista de gelo\, roda gigante\, carrosse
+ l parisiense\, divertimentos infantis e espaços destinados ao comércio 
+ de artesanato e bens alimentares. Entrada livre. Acesso aos equipamentos 
+ de diversão mediante pagamento de um bilhete entre os 2€ e…\n\nhttps
+ ://agendadasfamilias.github.io/e/vfx-feira-de-natal-roda-gigante-artesana
+ to-e-magia-065797/
+URL:https://agendadasfamilias.github.io/e/vfx-feira-de-natal-roda-gigante-
+ artesanato-e-magia-065797/
+END:VEVENT
+END:VCALENDAR

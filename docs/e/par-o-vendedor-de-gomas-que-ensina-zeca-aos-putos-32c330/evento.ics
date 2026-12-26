@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:par-o-vendedor-de-gomas-que-ensina-zeca-aos-putos-32c330@agenda-famili
+ as-porto
+DTSTAMP:20261226T220002Z
+DTSTART;TZID=Europe/Lisbon:20270212T213000
+DTEND;TZID=Europe/Lisbon:20270212T230000
+SUMMARY:O Vendedor de Gomas que ensina Zeca aos Putos
+LOCATION:Centro Cultural de Paredes
+DESCRIPTION:Durante décadas\, um vendedor de gomas percorreu escolas de t
+ odo o país na sua bicicleta\, sempre carregada de guloseimas\, discos ga
+ stos e histórias improváveis. Era conhecido em todo o lado: o som da bu
+ zina tinha o mesmo poder que a campainha da escola. Mas\, mais do entupir
+  as veias de várias gerações\, o que verdadeiramente o apaixonava era 
+ dar a conhecer às crianças o encanto dos cantautores de Abril. Após a 
+ morte do pai\, Rita e Manel regressam à casa onde cresceram para enfrent
+ ar aquilo que mais custa arrumar: as memórias. No centro daquela casa es
+ tá a tal bicicleta carregadinha de gomas e…\n\nhttps://agendadasfamili
+ as.github.io/e/par-o-vendedor-de-gomas-que-ensina-zeca-aos-putos-32c330/
+URL:https://agendadasfamilias.github.io/e/par-o-vendedor-de-gomas-que-ensi
+ na-zeca-aos-putos-32c330/
+END:VEVENT
+END:VCALENDAR

@@ -119,7 +119,7 @@ TYPE_RULES = [
     ('Cinema', r'cinema|filme'),
     ('Exposição e visita', r'exposi|visita|museu'),
     ('Ar livre e desporto', r'desporto|corrida|caminhada|natureza|bicicleta|jogos tradicionais|parque infantil'),
-    ('Feira e festa', r'feira|mercad|festa|desfile|parada|festival|carrossel|pista de gelo|aldeia de natal|casa do pai natal'),
+    ('Feira e festa', r'feira|mercad|festa|desfile|parada|festival|carrossel|pista de gelo|aldeia de natal|casa do pai natal|animacao de natal|festividades de natal|\be natal(?: 20\d\d)?$|mar de natal|lugar do natal|nosso natal|vive o natal|natal com todos|^natal (?:em|no|na) |boas festas em|traz o natal|encantada$'),
 ]
 
 
@@ -128,7 +128,7 @@ HOLIDAY_RX = r'\bferias\b|\bcolonias?\b|interrupcao letiva|pausa letiva|campo de
 
 def kind(ev):
     tags = norm(' '.join(ev['tags']))
-    text = norm(ev['title'] + ' ' + ev['subtitle'])
+    text = norm(ev['title'] + ' ' + ev['subtitle']).strip()
     out = []
     for src in (tags, text):
         out = [k for k, rx in TYPE_RULES if re.search(rx, src)][:2]

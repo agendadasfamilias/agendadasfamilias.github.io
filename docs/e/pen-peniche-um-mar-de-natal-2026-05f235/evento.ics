@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pen-peniche-um-mar-de-natal-2026-05f235@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270107
+SUMMARY:Peniche\, Um Mar de Natal 2026
+LOCATION:Concelho de Peniche
+DESCRIPTION:PROGRAMA Peniche\, Um Mar de Natal 2026 // Programa 27 novembr
+ o 18h00 > Jardim Principal Inauguração da Iluminação de Natal Estreia
+  do Hino de Natal da autoria da Cercipeniche Animação em Movimento com 
+ a Banda Charanga Sem Dó 28 novembro 15h00 – 19h00 > Pavilhão Multiuso
+ s dos Bombeiros Voluntários de Peniche Abertura oficial - Inauguração 
+ do "Peniche\, Um Mar de Natal" Pista de gelo ecológica\, parque de neve\
+ , parque insuflável\, circuito wipeout\, simulador de snowboard\, ateli
+ ês\, mercadinho de Natal e muita animação 28\, 29 e 30 novembro\, 1 de
+  dezembro 15h00 – 19h00 > Pavilhão Multiusos dos…\n\nhttps://agendad
+ asfamilias.github.io/e/pen-peniche-um-mar-de-natal-2026-05f235/
+URL:https://agendadasfamilias.github.io/e/pen-peniche-um-mar-de-natal-2026
+ -05f235/
+END:VEVENT
+END:VCALENDAR

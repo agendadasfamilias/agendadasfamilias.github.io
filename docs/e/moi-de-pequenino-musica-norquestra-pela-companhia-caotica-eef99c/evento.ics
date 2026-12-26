@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-de-pequenino-musica-norquestra-pela-companhia-caotica-eef99c@agend
+ a-familias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;TZID=Europe/Lisbon:20270116T160000
+DTEND;TZID=Europe/Lisbon:20270116T173000
+SUMMARY:De pequenino - Música | Norquestra \, pela companhia Caótica
+LOCATION:Fórum Cultural José Manuel Figueiredo (Café-Concerto)
+DESCRIPTION:Para onde vai a música dentro de nós? O que acontece quando 
+ tocamos ou ouvimos música? NORQUESTRA é um concerto-performance onde m
+ úsica\, participação e neurociência se encontram. António-Pedro e Jo
+ ão Clemente conduzem o público por histórias\, jogos e composições s
+ onoras\, partilhando alguns dos mistérios que deram origem ao projeto e 
+ ao seu processo de criação e investigação\, realizado em parceria com
+  neurocientistas. Ao longo do concerto\, o público é convidado a interv
+ ir\, participando para a composição espontânea de um conjunto de músi
+ cas únicas e irrepetíveis em cada sessão. Ficha artística…\n\nhttps
+ ://agendadasfamilias.github.io/e/moi-de-pequenino-musica-norquestra-pela-
+ companhia-caotica-eef99c/
+URL:https://agendadasfamilias.github.io/e/moi-de-pequenino-musica-norquest
+ ra-pela-companhia-caotica-eef99c/
+END:VEVENT
+END:VCALENDAR

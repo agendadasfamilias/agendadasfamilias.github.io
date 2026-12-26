@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-aldeia-presepio-e-mercado-de-natal-ef8d41@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270104
+SUMMARY:Aldeia Presépio e Mercado de Natal
+LOCATION:Carapeços
+DESCRIPTION:A Paróquia de Carapeços e a Comissão Organizadora inaugura 
+ a Aldeia Presépio e Mercado de Natal\, este sábado dia 5 de dezembro\, 
+ com um programação que se estende até dia 3 de janeiro. Dia 5 às 20:0
+ 0 horas é a inauguração oficial com a Banda do Galo e o Coro da Catequ
+ ese\, com a presença das diferentes associações. Domingo dia 6\, a abe
+ rtura do mercado acontece às 10:00 horas até às 13:00 horas e a partir
+  das 15:00 horas. Às 16:30 horas começa o concerto mariano pelo Grupo C
+ oral da Universidade Sénior. Cartaz Permanente 05 dez. • 03 jan. 2027 
+ Carapeços Carapeços - Barcelos Ver localização no…\n\nhttps://agend
+ adasfamilias.github.io/e/bar-aldeia-presepio-e-mercado-de-natal-ef8d41/
+URL:https://agendadasfamilias.github.io/e/bar-aldeia-presepio-e-mercado-de
+ -natal-ef8d41/
+END:VEVENT
+END:VCALENDAR

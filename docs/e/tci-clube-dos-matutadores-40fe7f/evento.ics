@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tci-clube-dos-matutadores-40fe7f@agenda-familias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Clube dos Matutadores
+LOCATION:Theatro Circo
+DESCRIPTION:Esta é a primeira de várias sessões. Matutar é pensar deva
+ gar\, como quem mastiga. É deixar uma ideia andar às voltas\, como um r
+ ebuçado na boca\, até lhe sentirmos o sabor todo. Costuma dizer-se que 
+ se pensa com a cabeça\, mas quem já matutou a sério sabe que a histór
+ ia é outra. Pensa-se com a barriga quando uma coisa nos dá um friozinho
+  por dentro. Pensa-se com os pés\, que às vezes sabem para onde ir ante
+ s de nós. Pensa-se com as mãos\, que desenham o que ainda não tem nome
+ . Pensar é uma coisa que se faz com o corpo todo. O Theatro Circo está 
+ à procura de pessoas pequenas com opiniões enormes…\n\nhttps://agenda
+ dasfamilias.github.io/e/tci-clube-dos-matutadores-40fe7f/
+URL:https://agendadasfamilias.github.io/e/tci-clube-dos-matutadores-40fe7f
+ /
+END:VEVENT
+END:VCALENDAR

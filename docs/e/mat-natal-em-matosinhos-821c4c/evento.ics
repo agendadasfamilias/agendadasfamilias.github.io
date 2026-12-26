@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mat-natal-em-matosinhos-821c4c@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270107
+SUMMARY:Natal em Matosinhos
+LOCATION:Matosinhos
+DESCRIPTION:A magia do Natal está de regresso a Matosinhos Consulte aqui 
+ o Programa completo: Natal em Matosinhos\n\nhttps://agendadasfamilias.git
+ hub.io/e/mat-natal-em-matosinhos-821c4c/
+URL:https://agendadasfamilias.github.io/e/mat-natal-em-matosinhos-821c4c/
+END:VEVENT
+END:VCALENDAR

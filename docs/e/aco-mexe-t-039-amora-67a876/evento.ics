@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-mexe-t-039-amora-67a876@agenda-familias-porto
+DTSTAMP:20261226T220001Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270228
+SUMMARY:Mexe-T'Amora
+LOCATION:
+DESCRIPTION:Esta é uma iniciativa de promoção do desporto e hábitos de
+  vida saudável e de vivência do espaço público\, com aulas abertas\, 
+ insufláveis ou jogos tradicionais. A atividade é aberta à participaç
+ ão de todos e realiza-se no âmbito dos Jogos do Seixal. Horário Sábad
+ os\, das 10 às 11.30 horas. Organização Junta de Freguesia de Amora\, 
+ com o apoio da Câmara Municipal do Seixal.\n\nhttps://agendadasfamilias.
+ github.io/e/aco-mexe-t-039-amora-67a876/
+URL:https://agendadasfamilias.github.io/e/aco-mexe-t-039-amora-67a876/
+END:VEVENT
+END:VCALENDAR

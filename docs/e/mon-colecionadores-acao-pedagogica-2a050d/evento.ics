@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mon-colecionadores-acao-pedagogica-2a050d@agenda-familias-porto
+DTSTAMP:20261226T220002Z
+DTSTART;TZID=Europe/Lisbon:20270130T103000
+DTEND;TZID=Europe/Lisbon:20270130T120000
+SUMMARY:Colecionadores [ação pedagógica]
+LOCATION:Casa da Música Jorge Peixinho
+DESCRIPTION:30 jan. Sáb. 10h30 Companhia Mascarenhas-Martins Colecionador
+ es [ação pedagógica] Casa da Música Jorge Peixinho Uma vez por mês\,
+  as redes sociais da Casa da Música Jorge Peixinho destacam uma peça do
+  Museu Jorge Peixinho. A oficina Colecionadores parte dessas peças para 
+ proporcionar aos mais novos a experiência de reinventar esses objetos e 
+ ir constituindo\, cada qual\, a sua Coleção. M/6 Máx. 15 participantes
+  90 min. (aprox.) Gratuito É necessário fazer inscrição prévia para:
+  acaopedagogica@mascarenhasmartins.pt\n\nhttps://agendadasfamilias.github
+ .io/e/mon-colecionadores-acao-pedagogica-2a050d/
+URL:https://agendadasfamilias.github.io/e/mon-colecionadores-acao-pedagogi
+ ca-2a050d/
+END:VEVENT
+END:VCALENDAR
