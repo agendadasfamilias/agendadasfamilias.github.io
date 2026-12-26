@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-angry-birds-3-o-filme-vp-0ff0a3@agenda-familias-porto
+DTSTAMP:20261226T212404Z
+DTSTART;TZID=Europe/Lisbon:20270130T163000
+DTEND;TZID=Europe/Lisbon:20270130T180000
+SUMMARY:Angry Birds 3: O Filme (VP)
+LOCATION:Teatro Municipal de Vila do Conde Avª Dr. João Canavarro 4480-6
+ 68 Vila do Conde\, Teatro Municipal de Vila do Conde Avª Dr. João Canav
+ arro 4480-668 Vila do Conde
+DESCRIPTION:Vozes Jason Sudeikis\, Josh Gad\, Rachel Bloom Realização Jo
+ hn Rice Recomendado para maiores de 6 anos\n\nhttps://agendadasfamilias.g
+ ithub.io/e/vc-angry-birds-3-o-filme-vp-0ff0a3/
+URL:https://agendadasfamilias.github.io/e/vc-angry-birds-3-o-filme-vp-0ff0
+ a3/
+END:VEVENT
+END:VCALENDAR

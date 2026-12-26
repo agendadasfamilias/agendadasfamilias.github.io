@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-o-natal-congelado-d5b226@agenda-familias-porto
+DTSTAMP:20261226T212404Z
+DTSTART;TZID=Europe/Lisbon:20261226T153000
+DTEND;TZID=Europe/Lisbon:20261226T170000
+SUMMARY:O Natal Congelado
+LOCATION:Teatro Municipal de Vila do Conde Avª Dr. João Canavarro 4480-6
+ 68 Vila do Conde\, Teatro Municipal de Vila do Conde Avª Dr. João Canav
+ arro 4480-668 Vila do Conde
+DESCRIPTION:Quando a temida Bruxa do Gelo lança um poderoso feitiço sobr
+ e o mundo\, algo inimaginável acontece: o tempo deixa de passar. Os rel
+ ógios param\, os dias deixam de avançar e o calendário fica preso para
+  sempre… antes da noite de Natal. Sem o tempo a correr\, o Natal nunca 
+ poderá chegar. Determinado a salvar esta época tão especial\, o Pai Na
+ tal enfrenta a Bruxa do Gelo. No entanto\, acaba também ele aprisionado 
+ num bloco de gelo mágico\, deixando o mundo sem esperança e sem a magia
+  do Natal. Perante este desastre\, os seus fiéis amigos partem numa gran
+ de aventura em busca de uma solução. A única…\n\nhttps://agendadasfa
+ milias.github.io/e/vc-o-natal-congelado-d5b226/
+URL:https://agendadasfamilias.github.io/e/vc-o-natal-congelado-d5b226/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-mercados-de-natal-em-vila-do-conde-3e5fb5@agenda-familias-porto
+DTSTAMP:20261226T212404Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20270104
+SUMMARY:Mercados de Natal em Vila do Conde
+LOCATION:Jardim Júlio Graça e Junto à Igreja de Nosso Senhor dos Navega
+ ntes\, Jardim Júlio Graça e Junto à Igreja de Nosso Senhor dos Navegan
+ tes
+DESCRIPTION:Jardim Júlio Graça\, 28 nov a 3 de jan Seg a qui\, 14h00 às
+  20h00 Sex\, 14h00 às 22h00 Sáb\, 11h00 às 22h00 Dom e feriados (1 e 8
+  de dez)\, 11h00 às 20h00 24 e 31 dez\, 11h00 às 16h00 25 dez e 1 de ja
+ neiro\, 15h00 às 20h00 Casa do Pai Natal | Roda gigante | Comboio carris
+  | Carrossel Veneziano | Ateliers | After Market | Sabores e compras de N
+ atal Junto à Igreja de Nosso Senhor dos Navegantes\, 29 nov a 31 dez Seg
+  a sex\, 15h00 às 19h00 Sáb\, dom e feriados (1 e 8 de dez)\, 11h00 às
+  20h00 24 e 31 dez\, 11h00 às 16h00 Encerrado: dia 25 dez Carrossel rena
+ s | Sabores e compras de Natal Comboio de Natal\, de…\n\nhttps://agenda
+ dasfamilias.github.io/e/vc-mercados-de-natal-em-vila-do-conde-3e5fb5/
+URL:https://agendadasfamilias.github.io/e/vc-mercados-de-natal-em-vila-do-
+ conde-3e5fb5/
+END:VEVENT
+END:VCALENDAR

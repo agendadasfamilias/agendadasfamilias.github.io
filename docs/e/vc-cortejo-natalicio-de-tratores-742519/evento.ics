@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-cortejo-natalicio-de-tratores-742519@agenda-familias-porto
+DTSTAMP:20261226T212404Z
+DTSTART;TZID=Europe/Lisbon:20261226T183000
+DTEND;TZID=Europe/Lisbon:20261226T200000
+SUMMARY:Cortejo Natalício de Tratores
+LOCATION:Vila do Conde\, Vila do Conde
+DESCRIPTION:O espírito e a magia do Natal voltam a invadir as ruas de Vil
+ a do Conde de uma forma original e surpreendente. O Cortejo Natalício de
+  Tratores\, com participação de 150 tratores\, promete encantar miúdos
+  e graúdos\, trazendo cor\, luz e muita animação ao coração do conce
+ lho. Os veículos agrícolas devidamente decorados com motivos e ilumina
+ ções natalícias vão desfilar numa parada única que celebra as nossas
+  tradições e a forte ligação da comunidade ao mundo rural. Desfile na
+ talício de tratores é promovido pela Associação de Jovens Agricultore
+ s Tainadas Mundiais\, com entrega de prémios aos 3…\n\nhttps://agendad
+ asfamilias.github.io/e/vc-cortejo-natalicio-de-tratores-742519/
+URL:https://agendadasfamilias.github.io/e/vc-cortejo-natalicio-de-tratores
+ -742519/
+END:VEVENT
+END:VCALENDAR

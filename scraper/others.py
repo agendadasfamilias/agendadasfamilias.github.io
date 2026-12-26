@@ -267,7 +267,10 @@ def vc_dates(start, end, time_):
 def vila_do_conde(limit=160):
     def blk(s, n):
         return s.find(attrs={'data-bl-name': n})
-    queue = VC_EVENT.findall(get(VC + 'seccao/toda-a-familia/')) + VC_EVENT.findall(get(VC + 'calendario/'))
+    # The calendar page is empty without JavaScript, so we read every section (Christmas has its own, with a new address each year).
+    home = get(VC)
+    sections = dict.fromkeys(['seccao/toda-a-familia/'] + re.findall(r'href="/?(seccao/[^"#?]+)', home + get(VC + 'seccoes/')))
+    queue = [x for u in sections for x in VC_EVENT.findall(get(VC + u))] + VC_EVENT.findall(home)
     seen, events = set(), []
     while queue and len(seen) < limit:
         p = queue.pop(0).rstrip('/') + '/'
@@ -281,13 +284,15 @@ def vila_do_conde(limit=160):
         s = soup(h)
         card = blk(s, 'Card. Card Event') or s
         tags = [text(x) for x in card.find_all(attrs={'data-bl-name': re.compile(r'^Tag \d')}) if text(x)]
-        if 'Toda a Família' not in tags:
+        title = meta(s, 'og:title') or text(blk(card, 'Title'))
+        # The search description is often cut short; the page has the whole text.
+        desc = max([meta(s, name='description')] + [text(x) for x in s.find_all(attrs={'data-bl-name': 'Text'})], key=len)
+        # Not everything for families has the tag: «promete encantar miúdos e graúdos» counts too, except in exhibitions.
+        if 'Toda a Família' not in tags and ('Exposição' in tags or not is_family(title, desc) or re.search(CMS_NOT, norm(title))):
             continue
         start, end = vc_dates(text(blk(card, 'Start')), text(blk(card, 'End')), '')
         if not start:
             continue
-        title = meta(s, 'og:title') or text(blk(card, 'Title'))
-        desc = meta(s, name='description')
         loc = text(blk(card, 'Location'))
         more = next((a['href'] for a in (blk(s, 'Bilheteira') or s).find_all('a', href=True) if a['href'].startswith('http')), '') if blk(s, 'Bilheteira') else ''
         body = norm(desc)

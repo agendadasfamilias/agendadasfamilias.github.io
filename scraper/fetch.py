@@ -40,6 +40,15 @@ def get(path):
 MORE_URL = 'https://repeater.bondlayer.com/fetch'
 # Id of the «Famílias» tag (checked on 2112-coros-pela-cidade and barbara-tinoco, Dec 2026).
 FAMILY_TAG = 'sNwTeNdrN1sTarKO'
+# Some events for children have no tag (OruKami, Dec 2026: «Espetáculo infantil … até aos 6 anos»): what their text says counts too.
+FAMILY_TEXT = re.compile(r'(?:espet[aá]culo|teatro|concerto|sess[aã]o|cinema) infantil|(?:sess[aãoõ]\w*|oficinas?|ateli[eê]\w*|espet[aá]culos?|visitas?|teatro) (?:\w+ ){0,2}para (?:as )?(?:crian[cç]as|fam[ií]lias)|M/0\+?', re.I)
+
+
+def says_family(item):
+    parts = [((item.get(k) or {}).get('all') or '') if isinstance(item.get(k), dict) else '' for k in ('_title', 'text_subtitle', 'text_sinopse')]
+    return bool(FAMILY_TEXT.search(re.sub(r'<[^>]+>', ' ', ' . '.join(parts))))
+
+
 MORE_BODY = {
     'locale': 'pt', 'target': 'production', 'geoData': {}, 'searchQuery': '',
     'projectId': 'snmlouf5g8jmtqva', 'contentId': 'nG99KZNvGn', 'favorites': {},
@@ -84,7 +93,7 @@ def more_family(section_html, tagged=False):
             pages = int(d.get('totalPages') or 0)
             items = d.get('items', [])
             if tagged:
-                items = [i for i in items if i.get('ref_tags_1o_nivel') == FAMILY_TAG or FAMILY_TAG in (i.get('multiRef_tags_1o_nivel') or {})]
+                items = [i for i in items if i.get('ref_tags_1o_nivel') == FAMILY_TAG or FAMILY_TAG in (i.get('multiRef_tags_1o_nivel') or {}) or says_family(i)]
             paths += ['evento/' + i['_slug']['all'] + '/' for i in items if i.get('_slug', {}).get('all')]
             page += 1
             time.sleep(DELAY)

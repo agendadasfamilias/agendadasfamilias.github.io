@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-ferias-de-natal-no-museu-2026-cc6ede@agenda-familias-porto
+DTSTAMP:20261226T212403Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261230
+SUMMARY:FÉRIAS DE NATAL NO MUSEU 2026
+LOCATION:
+DESCRIPTION:As férias escolares são uma oportunidade perfeita para explo
+ rar novos ambientes onde a educação se combina com a diversão. O progr
+ ama de Férias do Natal do Museu de Vila do Conde traz uma programação 
+ variada com oficinas e visitas temáticas nos seus diferentes núcleos\, 
+ promovendo momentos de descoberta\, interação e aventura. 16 DEZ I Cane
+ la que conta Histórias Com paus de canela\, criatividade e muita imagina
+ ção\, os participantes vão construir um presépio original\, dando for
+ ma a uma das histórias mais bonitas do Natal. Uma atividade que convida 
+ à descoberta\, à expressão artística e à…\n\nhttps://agendadasfami
+ lias.github.io/e/vc-ferias-de-natal-no-museu-2026-cc6ede/
+URL:https://agendadasfamilias.github.io/e/vc-ferias-de-natal-no-museu-2026
+ -cc6ede/
+END:VEVENT
+END:VCALENDAR

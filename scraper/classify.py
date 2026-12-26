@@ -52,6 +52,9 @@ def age(ev):
     m = re.search(r'\bbebes ate (?:as? )?criancas (?:d[oe]s?|ate) (?:os )?(\d{1,2}) anos', t)
     if m:
         return buckets_for(0, int(m.group(1)) + 1), 'indicado', f'0–{m.group(1)} anos'
+    m = re.search(r'\bm\s*/\s*(\d{1,2})\s*\+? ate aos (\d{1,2}) anos', t)          # «M/0+ até aos 6 anos»
+    if m:
+        return buckets_for(int(m.group(1)), int(m.group(2)) + 1), 'indicado', f'{m.group(1)}–{m.group(2)} anos'
     m = re.search(r'\bm\s*/\s*(\d{1,2})\b', t) or re.search(r'(?:a partir d[oa]s?|maiores de|mais de)\s*(\d{1,2})\s*anos', t)
     if m:
         lo = int(m.group(1))
