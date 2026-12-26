@@ -28,6 +28,7 @@ MON = {'jan': 1, 'fev': 2, 'mar': 3, 'abr': 4, 'mai': 5, 'jun': 6, 'jul': 7, 'ag
 # Words that mark an event as being for children or families, and words that rule it out.
 FAMILY = (r'para (?:as |os |a )?(?:criancas|familias|toda a familia|os mais novos|os mais pequenos|miudos|pais e filhos)|'
           r'miudos e graudos|toda a familia|familias e amigos|\binfantil|\bbebes?\b|pais e filhos|hora do conto|pai natal|'
+          r'(?:destinatarios|publico.alvo|publico)\W{1,4}(?:[a-z]+ ){0,3}?(?:criancas|familias|bebes)|'
           r'colonias? de|\(vp\)|versao portuguesa|\bdos \d{1,2} aos \d{1,2} anos|\bas criancas\b|ferias (?:de natal|da pascoa|de verao|escolares)')
 ADULT = r'maiores de 1[2-8]|\bm/1[2-8]\b|\bsenior|estrangeiros|empresari'
 
@@ -991,7 +992,7 @@ def nice(t, desc=''):
     return t.strip()
 
 
-def cms(base, lists, cc, src, prefix, pages=4, kids=False, towns=None):
+def cms(base, lists, cc, src, prefix, pages=12, kids=False, towns=None):
     """Events for children and families in one of these sites. lists: pages with events; the ones with %d have several pages.
     kids: the list is only for children. towns: the list covers several towns; the event's category says which."""
     today, seen, out = datetime.date.today().isoformat(), set(), []
@@ -1040,7 +1041,7 @@ AMRS = ['Alcácer do Sal', 'Alcochete', 'Barreiro', 'Grândola', 'Moita', 'Monti
 
 
 def moita():
-    return cms('https://www.cm-moita.pt', ['/conhecer/agenda-de-eventos?events_list_7_page=%d'], 'Moita', 'Câmara Municipal da Moita', 'moi', pages=5)
+    return cms('https://www.cm-moita.pt', ['/conhecer/agenda-de-eventos?events_list_7_page=%d'], 'Moita', 'Câmara Municipal da Moita', 'moi')
 
 
 def palmela():
