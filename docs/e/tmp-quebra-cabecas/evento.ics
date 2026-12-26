@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tmp-quebra-cabecas@agenda-familias-porto
-DTSTAMP:20261226T141351Z
+DTSTAMP:20261226T141720Z
 DTSTART;TZID=Europe/Lisbon:20270305T103000
 DTEND;TZID=Europe/Lisbon:20270305T120000
 SUMMARY:Quebra-Cabeças\, de Cláudia Nóvoa / Hipótese Contínua
