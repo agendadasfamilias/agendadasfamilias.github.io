@@ -50,6 +50,8 @@ button,input,textarea{font:inherit;color:inherit}
 main{padding-block:28px 44px}
 main p,main li{max-width:62ch}
 main p{margin:0 0 14px}
+#contar-msg{margin-top:10px;min-height:1.5em}
+.btn[hidden]{display:none}
 main a:not(.btn){font-weight:700;text-underline-offset:3px}
 h2{font:900 34px/.95 var(--display);text-transform:uppercase;margin:36px 0 12px}
 .src{list-style:none;margin:16px 0 0;padding:0;border-top:2px solid var(--ink)}
@@ -135,9 +137,15 @@ html.dark .btn{background:var(--yellow);color:#141414;border-color:var(--yellow)
 <p>O sinal «≈» indica uma estimativa. Por exemplo, «≈ Interior» é uma estimativa a partir do nome do local. «≈ Para famílias» é uma escolha minha: o organizador não diz que o evento é para famílias.</p>
 
 <h2>Sem publicidade</h2>
-<p>É um projeto pessoal, sem fins comerciais e sem ligação às câmaras nem às agendas. Não meço visitas. Os eventos que guardas e os filtros que usas ficam só no teu telemóvel ou computador.</p>
+<p>É um projeto pessoal, sem fins comerciais e sem ligação às câmaras nem às agendas. Os eventos que guardas e os filtros que usas ficam só no teu telemóvel ou computador.</p>
 <p>«Perto de mim» usa a tua localização só para calcular distâncias. Não a guardo nem a partilho. As coordenadas dos locais vêm do <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
 <p>Se me enviares uma sugestão, ela chega-me por email através do Web3Forms, um serviço externo.</p>
+
+<h2>Contagem de visitas</h2>
+<p>Conto as visitas e os cliques para saber se a agenda é útil. Não uso cookies nem guardo dados que te identifiquem. Podes desligar esta contagem aqui.</p>
+<p>A contagem é feita pelo GoatCounter, um serviço externo. <a href="https://www.goatcounter.com/help/privacy">Privacidade no GoatCounter (em inglês)</a></p>
+<button class="btn" type="button" id="contar" data-off="Desligar a contagem" data-on="Ligar a contagem">Desligar a contagem</button>
+<p id="contar-msg" aria-live="polite" data-off="As tuas visitas neste browser não são contadas." data-no="O teu browser pede aos sites para não te seguirem. Por isso, as tuas visitas não são contadas." data-fail="Não consegui guardar a tua escolha. Se estás em modo privado, abre o site numa janela normal."></p>
 
 <h2>Falta alguma coisa?</h2>
 <p>Se conheces um programa para miúdos que não está aqui, conta-me.</p>
@@ -189,5 +197,6 @@ document.getElementById('lang').addEventListener('click', ev => {
   if (location.hash) ev.currentTarget.href = ev.currentTarget.getAttribute('href').split('#')[0] + location.hash;
 });
 </script>
+<script src="../vendor/contar.js" defer></script>
 </body>
 </html>

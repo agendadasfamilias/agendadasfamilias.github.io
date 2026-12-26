@@ -51,6 +51,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos 
 | `site/template.html` | Modelo da agenda |
 | `site/en.json` | Textos em inglês |
 | `site/event.html` | Modelo da página de cada evento |
+| `site/vendor/contar.js` | Conta visitas e três cliques (site do organizador, partilhar, guardar) no [GoatCounter](https://agendadasfamilias.goatcounter.com). Não envia pesquisas, filtros nem localização |
 | `site/vendor/minisearch.js` | Biblioteca de pesquisa (MiniSearch 7.2.0, licença MIT), copiada para não depender de servidores externos |
 | `site/fonts/` | Tipos de letra (Big Shoulders Display, Instrument Serif e Bricolage Grotesque, licença OFL), guardados no site para não depender do Google |
 | `scraper/shapes.py` → `site/shapes/` | Desenha os mosaicos geométricos de cada tipo de evento e a faixa do cabeçalho (correr à mão se se quiser mudar) |

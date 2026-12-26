@@ -50,6 +50,8 @@ button,input,textarea{font:inherit;color:inherit}
 main{padding-block:28px 44px}
 main p,main li{max-width:62ch}
 main p{margin:0 0 14px}
+#contar-msg{margin-top:10px;min-height:1.5em}
+.btn[hidden]{display:none}
 main a:not(.btn){font-weight:700;text-underline-offset:3px}
 h2{font:900 34px/.95 var(--display);text-transform:uppercase;margin:36px 0 12px}
 .src{list-style:none;margin:16px 0 0;padding:0;border-top:2px solid var(--ink)}
@@ -136,9 +138,15 @@ html.dark .btn{background:var(--yellow);color:#141414;border-color:var(--yellow)
 <p>The site is in English, but the organisers write their events in Portuguese. The English titles and descriptions are automatic translations and can have mistakes; each event page also has the original text.</p>
 
 <h2>No ads</h2>
-<p>It’s a personal, non-commercial project with no link to the city councils or the listings. I don’t measure visits. The events you save and the filters you use stay on your phone or computer.</p>
+<p>It’s a personal, non-commercial project with no link to the city councils or the listings. The events you save and the filters you use stay on your phone or computer.</p>
 <p>“Near me” uses your location only to work out distances. I don’t store or share it. Venue coordinates come from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
 <p>If you send me a suggestion, it reaches me by email through Web3Forms, an external service.</p>
+
+<h2>Counting visits</h2>
+<p>I count visits and clicks to know if the agenda is useful. I don’t use cookies or keep any data that identifies you. You can turn this counting off here.</p>
+<p>GoatCounter, an external service, does the counting. <a href="https://www.goatcounter.com/help/privacy">Privacy at GoatCounter</a></p>
+<button class="btn" type="button" id="contar" data-off="Turn counting off" data-on="Turn counting on">Turn counting off</button>
+<p id="contar-msg" aria-live="polite" data-off="Your visits in this browser are not counted." data-no="Your browser asks sites not to track you, so your visits are not counted." data-fail="I couldn’t save your choice. If you’re in private mode, open the site in a normal window."></p>
 
 <h2>Is something missing?</h2>
 <p>If you know of something for kids that isn’t here, tell me.</p>
@@ -190,5 +198,6 @@ document.getElementById('lang').addEventListener('click', ev => {
   if (location.hash) ev.currentTarget.href = ev.currentTarget.getAttribute('href').split('#')[0] + location.hash;
 });
 </script>
+<script src="../../vendor/contar.js" defer></script>
 </body>
 </html>
