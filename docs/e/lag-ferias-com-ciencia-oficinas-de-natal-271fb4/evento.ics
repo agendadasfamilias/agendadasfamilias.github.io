@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:lag-ferias-com-ciencia-oficinas-de-natal-271fb4@agenda-familias-porto
-DTSTAMP:20261226T233120Z
+DTSTAMP:20261226T233948Z
 DTSTART;TZID=Europe/Lisbon:20261230T093000
 DTEND;TZID=Europe/Lisbon:20261230T110000
 SUMMARY:Férias com ciência | Oficinas de natal
