@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-o-quebra-nozes-283f42@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;TZID=Europe/Lisbon:20261227T170000
+DTEND;TZID=Europe/Lisbon:20261227T183000
+SUMMARY:O Quebra-Nozes
+LOCATION:CAE – Centro de Artes e Espectáculos
+DESCRIPTION:Bailado clássico em dois atos\, com música de Tchaikovsky\, 
+ pela Classic Stage. Dura 120 minutos\, com intervalo. Idade: a partir dos
+  6 anos.\n\nhttps://agendadasfamilias.github.io/e/m-o-quebra-nozes-283f42
+ /
+URL:https://agendadasfamilias.github.io/e/m-o-quebra-nozes-283f42/
+END:VEVENT
+END:VCALENDAR

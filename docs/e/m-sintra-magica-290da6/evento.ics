@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-sintra-magica-290da6@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+SUMMARY:Sintra Mágica
+LOCATION:Centro histórico de Sintra
+DESCRIPTION:Natal nas ruas de Sintra\, com mercados\, animação\, espetá
+ culos\, pista de gelo e roda gigante.\n\nhttps://agendadasfamilias.github
+ .io/e/m-sintra-magica-290da6/
+URL:https://agendadasfamilias.github.io/e/m-sintra-magica-290da6/
+END:VEVENT
+END:VCALENDAR

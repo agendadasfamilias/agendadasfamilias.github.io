@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-clara-e-o-seu-quebra-nozes-e984f1@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;TZID=Europe/Lisbon:20261227T173000
+DTEND;TZID=Europe/Lisbon:20261227T190000
+SUMMARY:Clara e o seu Quebra-Nozes
+LOCATION:Teatro Miguel Franco
+DESCRIPTION:Bailado da Companhia de Ballet Clássico de Leiria. Clara rece
+ be um quebra-nozes que ganha vida e viaja com ele pelo reino da neve e pe
+ lo Reino dos Doces. Idade: a partir dos 6 anos.\n\nhttps://agendadasfamil
+ ias.github.io/e/m-clara-e-o-seu-quebra-nozes-e984f1/
+URL:https://agendadasfamilias.github.io/e/m-clara-e-o-seu-quebra-nozes-e98
+ 4f1/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-cinderela-musical-de-natal-19abbc@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RDATE;VALUE=DATE:20261227,20261229,20261230,20270102,20270103,20270109,202
+ 70110
+SUMMARY:Cinderela – Musical de Natal
+LOCATION:Nova Arcada
+DESCRIPTION:Horário: 15h00 + 18h00\n\nMusical para toda a família. Dura 
+ 60 minutos. As crianças pagam 10\,80 €. Os adultos pagam 12\,96 €. N
+ o fim\, podes conhecer o elenco e tirar fotografias no cenário.\n\nhttps
+ ://agendadasfamilias.github.io/e/m-cinderela-musical-de-natal-19abbc/
+URL:https://agendadasfamilias.github.io/e/m-cinderela-musical-de-natal-19a
+ bbc/
+END:VEVENT
+END:VCALENDAR

@@ -90,6 +90,8 @@ IN_VENUE = r'\b(teatro|museu|biblioteca|casa da musica|auditorio|cinema|shopping
 
 
 def space(ev):
+    if ev.get('space') in ('Interior', 'Exterior'):       # said by hand
+        return ev['space'], 'indicado'
     v = norm(ev['venue'] + ' ' + ev['address']).replace('parque das nacoes', '')     # a district of Lisbon, not a park
     d = norm(ev['title'] + ' ' + ev['subtitle'] + ' ' + ev['desc'])
     if 'ar livre' in ev.get('tags', []) or re.search(r'ao ar livre|ar livre|ao fresco|caminhada|passeio pedestre|piquenique|percurso pelo parque', d):
@@ -105,7 +107,7 @@ def space(ev):
 
 # Groups a parent would choose between; the source's own tags are finer and overlap.
 TYPE_RULES = [
-    ('Palco', r'teatro|marioneta|espetaculo|circo|magia|magico|danca|musica|concerto|musical|clown|palhac'),
+    ('Palco', r'\bpalco\b|teatro|marioneta|espetaculo|circo|magia|magico|danca|musica|concerto|musical|clown|palhac'),
     ('Oficina', r'oficina|workshop|atelier'),
     ('Histórias', r'\bconto|historia|leitura|livro'),
     ('Cinema', r'cinema|filme'),

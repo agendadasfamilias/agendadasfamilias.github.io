@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-a-pequena-sereia-no-gelo-877f95@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RDATE;VALUE=DATE:20261227,20261228,20261229,20261230,20270102,20270103,202
+ 70109,20270110,20270116,20270117
+SUMMARY:A Pequena Sereia no Gelo
+LOCATION:AM Arena\, Alegro Alfragide
+DESCRIPTION:Musical com patinagem no gelo\, dança e banda ao vivo. Há v
+ árias sessões por dia. Os horários e os bilhetes estão na bilheteira\
+ , no piso 1 do Alegro Alfragide.\n\nhttps://agendadasfamilias.github.io/e
+ /m-a-pequena-sereia-no-gelo-877f95/
+URL:https://agendadasfamilias.github.io/e/m-a-pequena-sereia-no-gelo-877f9
+ 5/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-o-quebra-nozes-no-reino-de-natal-d527eb@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;TZID=Europe/Lisbon:20261227T160000
+DTEND;TZID=Europe/Lisbon:20261227T173000
+SUMMARY:O Quebra-Nozes no Reino de Natal
+LOCATION:Palco Hospital da Luz Ribatejo\, Jardim da Liberdade
+DESCRIPTION:Teatro musical no Reino de Natal\, no centro histórico de San
+ tarém.\n\nhttps://agendadasfamilias.github.io/e/m-o-quebra-nozes-no-rein
+ o-de-natal-d527eb/
+URL:https://agendadasfamilias.github.io/e/m-o-quebra-nozes-no-reino-de-nat
+ al-d527eb/
+END:VEVENT
+END:VCALENDAR

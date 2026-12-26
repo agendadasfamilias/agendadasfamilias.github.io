@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-afinal-o-lobo-nao-e-mau-o-musical-cd14be@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;TZID=Europe/Lisbon:20261226T113000
+DTEND;TZID=Europe/Lisbon:20261226T130000
+RDATE;TZID=Europe/Lisbon:20261227T113000
+SUMMARY:Afinal… o Lobo não é mau – O musical
+LOCATION:Cinema UCI Arrábida\, Arrábida Shopping\, Vila Nova de Gaia
+DESCRIPTION:Teatro musical ao vivo numa sala de cinema: os atores contrace
+ nam com o grande ecrã. O Lobo sai do ecrã e quer deixar de ser o vilão
+ . Dura 60 minutos. Adultos e crianças pagam o mesmo. Idade: a partir dos
+  3 anos.\n\nhttps://agendadasfamilias.github.io/e/m-afinal-o-lobo-nao-e-m
+ au-o-musical-cd14be/
+URL:https://agendadasfamilias.github.io/e/m-afinal-o-lobo-nao-e-mau-o-musi
+ cal-cd14be/
+END:VEVENT
+END:VCALENDAR

@@ -10,7 +10,7 @@ Para eventos que nenhuma fonte publica (festivais com site próprio, por exemplo
 2. Copia um bloco `{ … }` que já lá esteja, cola-o a seguir, com uma vírgula entre os dois, e muda os valores.
 3. Carrega em **Commit changes**. O site atualiza-se sozinho em poucos minutos.
 
-Campos obrigatórios: `titulo`, `data` (AAAA-MM-DD), `local`, `link`. Opcionais: `data_fim`, `hora` (HH:MM), `morada`, `concelho` (por omissão Porto; o concelho decide a região do evento), `preco` (ex. "Gratuito", "5 €"), `idade` (ex. "a partir dos 3 anos"), `tipo` (Palco, Oficina, Histórias, Cinema, Exposição, Feira, Festa…), `descricao`, `fonte` (nome da página do link), `imagem`.
+Campos obrigatórios: `titulo`, `data` (AAAA-MM-DD), `local`, `link`. Opcionais: `data_fim`, `hora` (HH:MM), `sessoes` (lista de `"AAAA-MM-DD HH:MM"`, quando os dias ou as horas variam), `morada`, `concelho` (por omissão Porto; o concelho decide a região do evento), `preco` (ex. "Gratuito", "5 €"), `idade` (ex. "a partir dos 3 anos"), `tipo` (Palco, Oficina, Histórias, Cinema, Exposição, Feira, Festa…), `espaco` (Interior ou Exterior), `descricao`, `fonte` (nome da página do link), `imagem`.
 
 Se um evento tiver um erro, só esse fica de fora; os outros entram. A mensagem aparece em Actions → Atualizar agenda. Eventos que já passaram podem ficar no ficheiro: saem da agenda sozinhos. O botão «Sugerir evento» abre um formulário no site (`site/sugerir.html`). As sugestões chegam por email (serviço Web3Forms, com a chave em `WEB3_KEY`; o endereço de email não aparece no site). Se a chave ficar vazia, o formulário usa o FormSubmit (`SEND_TO`), e sem nenhum dos dois abre um Issue no GitHub.
 

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-entre-passos-e-sonhos-75e4b1@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Entre passos e sonhos
+LOCATION:Teatro Variedades
+DESCRIPTION:Horário: 16h00 + 20h00\n\nEspetáculo de Natal da Escola de D
+ ança do Conservatório Nacional para toda a família\, do ballet clássi
+ co à dança contemporânea\, com música ao vivo. Dura 70 minutos.\n\nht
+ tps://agendadasfamilias.github.io/e/m-entre-passos-e-sonhos-75e4b1/
+URL:https://agendadasfamilias.github.io/e/m-entre-passos-e-sonhos-75e4b1/
+END:VEVENT
+END:VCALENDAR

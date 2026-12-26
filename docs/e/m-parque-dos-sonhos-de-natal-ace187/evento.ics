@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-parque-dos-sonhos-de-natal-ace187@agenda-familias-porto
+DTSTAMP:20261226T174135Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261228
+SUMMARY:Parque dos Sonhos de Natal
+LOCATION:Parque Municipal da Chamusca
+DESCRIPTION:Parque de Natal com roda\, carrosséis\, insuflável\, comboio
+ \, oficinas e espetáculos para crianças. Abre das 15h00 às 21h00. Há 
+ histórias às 16h30. No dia 27 há patinagem às 16h00 e às 18h30. As c
+ rianças até aos 3 anos não pagam.\n\nhttps://agendadasfamilias.github.
+ io/e/m-parque-dos-sonhos-de-natal-ace187/
+URL:https://agendadasfamilias.github.io/e/m-parque-dos-sonhos-de-natal-ace
+ 187/
+END:VEVENT
+END:VCALENDAR
