@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:esp-a-magia-do-natal-2026-69067a@agenda-familias-porto
+DTSTAMP:20261226T160012Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270107
+SUMMARY:A Magia do Natal 2026
+LOCATION:Espinho (vários locais)
+DESCRIPTION:18 DEZ Carta ao Pai Natal 09:30 | 14:30 | Parque João de Deus
+  [Tenda] O Natal da Lua e de Saturno - Observação Astronómica 21:00 | 
+ Centro Multimeios Concerto de Natal - Academia de Música de Espinho 21:3
+ 0 | Auditório de Espinho Luz da Paz de Belém 21:30 | Igreja Matriz de E
+ spinho 19 DEZ Atelier de Natal Pintura de Soldadinhos 10:30 | Parque Joã
+ o de Deus [Tenda] Carta ao Pai Natal 14:30 | Parque João de Deus [Tenda]
+  A Magia do Natal - Douro Music 15:00 | Parque João de Deus [Coreto] 7ª
+  Edição do Passeio de Pais Natal Motard - Moto Clube Espinho 15:30 | Ru
+ as do Concelho | Largo da Câmara…\n\nhttps://agendadasfamilias.github.
+ io/e/esp-a-magia-do-natal-2026-69067a/
+URL:https://agendadasfamilias.github.io/e/esp-a-magia-do-natal-2026-69067a
+ /
+END:VEVENT
+END:VCALENDAR

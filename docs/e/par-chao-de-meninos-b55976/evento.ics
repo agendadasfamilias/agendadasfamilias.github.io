@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:par-chao-de-meninos-b55976@agenda-familias-porto
+DTSTAMP:20261226T160013Z
+DTSTART;TZID=Europe/Lisbon:20270228T110000
+DTEND;TZID=Europe/Lisbon:20270228T123000
+SUMMARY:Chão de Meninos
+LOCATION:Centro Cultural de Paredes
+DESCRIPTION:Bilhetes: 2€ crianças / 5€ adultos O espetáculo de 28 de
+  fevereiro é dedicado ao público em geral e pensado especialmente para 
+ uma experiência em família\, convidando miúdos e graúdos a partilhare
+ m um momento cultural. Já nos dias 1 e 2 de março\, as sessões destina
+ m-se exclusivamente ao público escolar\, proporcionando aos alunos a opo
+ rtunidade de contactar com o espetáculo em contexto educativo. Este espe
+ táculo partiu do desejo de uma avó que quis contar aos seus netos o que
+  é o seu trabalho. O seu trabalho de coreógrafa. Eles vieram e fizeram-
+ se cocriadores de uma ideia que não estava lá. Não…\n\nhttps://agend
+ adasfamilias.github.io/e/par-chao-de-meninos-b55976/
+URL:https://agendadasfamilias.github.io/e/par-chao-de-meninos-b55976/
+END:VEVENT
+END:VCALENDAR

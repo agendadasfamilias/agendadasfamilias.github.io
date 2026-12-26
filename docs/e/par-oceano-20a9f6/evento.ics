@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:par-oceano-20a9f6@agenda-familias-porto
+DTSTAMP:20261226T160013Z
+DTSTART;TZID=Europe/Lisbon:20270124T110000
+DTEND;TZID=Europe/Lisbon:20270124T123000
+SUMMARY:Oceano
+LOCATION:Centro Cultural de Paredes
+DESCRIPTION:OCEANO é uma criação de Ainhoa Vidal com música original d
+ e Pedro Gonçalves\, para o público infantil. Na chegada à sala\, todos
+  são convidados a entrar na cenografia feita em crochet\, produzida por 
+ mulheres da comunidade sénior em encontros nos centros de dia\, durante 
+ 7 meses. Oceano é um espetáculo onírico\, belo e artesanal dirigido ao
+  público mais novo\, onde a poesia do fundo do mar é a matéria experie
+ ncial. O público entra na sala e encontra uma praia com o mar à sua fre
+ nte. Uma banhista leva-o numa viagem pelo meio de tubarões\, baleias\, p
+ eixes das mais distintas espécies\, algas e medusas.…\n\nhttps://agend
+ adasfamilias.github.io/e/par-oceano-20a9f6/
+URL:https://agendadasfamilias.github.io/e/par-oceano-20a9f6/
+END:VEVENT
+END:VCALENDAR

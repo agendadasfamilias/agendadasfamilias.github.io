@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:par-nico-e-sonhos-de-papel-75c5b8@agenda-familias-porto
+DTSTAMP:20261226T160013Z
+DTSTART;TZID=Europe/Lisbon:20270117T110000
+DTEND;TZID=Europe/Lisbon:20270117T123000
+SUMMARY:Nico e Sonhos de Papel
+LOCATION:Centro Cultural de Paredes
+DESCRIPTION:Quando tudo à volta desaba\, ela brinca. Entre florestas e de
+ stroços\, a criança descobre que basta fechar os olhos para viajar. Enq
+ uanto foguetes custam milhões\, seus sonhos voam sem gastar nada. No esc
+ uro das pálpebras\, acendem-se estrelas. Cada sombra vira planeta\, cada
+  gesto inventa uma galáxia. Em “Nico”\, marionetas e dança conduzem
+  uma travessia pelo espaço invisível da imaginação onde o universo n
+ ão é destino\, mas um refúgio de quem se permite sonhar. Um espetácul
+ o para todos os corpos que ainda sabem brincar\, e para aqueles que\, tal
+ vez\, tenham esquecido como se faz. Ficha Artística e…\n\nhttps://agen
+ dadasfamilias.github.io/e/par-nico-e-sonhos-de-papel-75c5b8/
+URL:https://agendadasfamilias.github.io/e/par-nico-e-sonhos-de-papel-75c5b
+ 8/
+END:VEVENT
+END:VCALENDAR

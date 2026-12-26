@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:fei-o-livro-magico-do-maestro-4ec671@agenda-familias-porto
+DTSTAMP:20261226T160013Z
+DTSTART;TZID=Europe/Lisbon:20270411T110000
+DTEND;TZID=Europe/Lisbon:20270411T123000
+SUMMARY:O Livro Mágico do Maestro
+LOCATION:Cineteatro António Lamoso
+DESCRIPTION:Bilhetes e informações no site do Cineteatro António Lamoso
+ .\n\nhttps://agendadasfamilias.github.io/e/fei-o-livro-magico-do-maestro-
+ 4ec671/
+URL:https://agendadasfamilias.github.io/e/fei-o-livro-magico-do-maestro-4e
+ c671/
+END:VEVENT
+END:VCALENDAR

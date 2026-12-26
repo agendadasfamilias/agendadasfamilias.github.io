@@ -353,7 +353,7 @@ def event_page(tpl, e, upcoming, lang):
         'SHARE_TEXT': esc(share_text),
         'START': esc(day(e['s']).isoformat()), 'ID': esc(e['id']),
         'PRICE': esc(L('Gratuito' if e.get('p') == 0 else (e.get('pl') or 'Por confirmar'), lang)),
-        'SEE': 'See on' if lang == 'en' else 'Ver no' if re.match(r'(Acontece|Batalha|Cascais 360|Centro|Fórum|LU\.CA|Museu|Teatro|Theatro|Visit Maia|gnration)', e.get('src') or '') else 'Ver na',
+        'SEE': 'See on' if lang == 'en' else 'Ver no' if re.match(r'(Acontece|Balleteatro|Batalha|Cascais 360|Centro|Cineteatro|Fórum|LU\.CA|Museu|Teatro|Theatro|Visit Maia|gnration)', e.get('src') or '') else 'Ver na',
         'EXTRA': extra_rows(e, lang), 'SRCNAME': esc(L(e.get('src') or 'Agenda Porto', lang)), 'CC': esc(L(cc, lang)),
         'RELATED': related(e, upcoming, lang), 'COLOR': color(e), 'TILE': tile(e), 'KINDS': esc(kinds(e, lang)),
     }

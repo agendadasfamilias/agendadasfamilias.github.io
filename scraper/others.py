@@ -1345,7 +1345,182 @@ def batalha():
     return out
 
 
-NEW = [('Casa da Música', casa_da_musica), ('Batalha', batalha), ('Moita', moita), ('Palmela', palmela), ('Montijo', montijo), ('Sesimbra', sesimbra), ('Acontece', acontece), ('Fórum Luísa Todi', luisa_todi),
+# ---------------------------------------------------------------- Councils and venues around Porto (robots.txt checked on 26 Dec 2026)
+# Loures, Lousada and Mafra refuse the connection; Ticketline's terms forbid automatic reading. None of them is read.
+def in_window(when, today):
+    return when and when[1] >= today and (when[1] - when[0]).days <= MAX_DAYS
+
+
+def no_year(t, today):
+    """«20 Dezembro» → this year, or next year only when this year's date was more than 60 days ago."""
+    for y in (today.year - 1, today.year, today.year + 1):
+        w = pt_range(f'{t} {y}')
+        if w and (today - w[1]).days < 60:
+            return w
+
+
+def span(when):
+    return dict(start=f'{when[0]}T12:00:00Z', end=f'{when[1]}T12:00:00Z')
+
+
+# Póvoa de Varzim: one request has the 100 newest events; the page of each family event says where. The site asks for 15 s between pages.
+def povoa():
+    today, out = datetime.date.today(), []
+    for e in json.loads(get('https://www.cm-pvarzim.pt/wp-json/wp/v2/event?per_page=100') or '[]'):
+        m = e['meta']
+        try:
+            when = [datetime.date.fromisoformat(m[k]) for k in ('_event_start_date', '_event_end_date')]
+        except (KeyError, TypeError, ValueError):
+            continue
+        title, body = text(soup(e['title']['rendered'])), text(soup(e['content']['rendered']))
+        intro = text(soup(e['excerpt']['rendered']))
+        if not in_window(when, today) or not is_family(title, intro, body) or for_schools(body) or re.search(CMS_NOT + '|apoio a alunos|professores|docentes|parentalidade', norm(title)):
+            continue
+        time.sleep(15)
+        place = soup(get(e['link'])).select_one('.entry-field-location')
+        hours = m.get('event_schedule') or ''
+        out.append(raw(url=e['link'], title=title, venue=re.sub(r'^Local\s*', '', text(place)), time=weekly_hours(hours),
+                       price='Gratuito' if re.search(r'(?:entrada|participacao) (?:e )?(?:livre|gratuita)', norm(body)) else '',
+                       desc=' '.join(x for x in (intro if intro[:60] not in body else '', body[:2800]) if x),
+                       img=(e.get('yoast_head_json') or {}).get('og_image', [{}])[0].get('url', ''), cc='Póvoa de Varzim',
+                       src='Câmara Municipal da Póvoa de Varzim', id=slug_id('pov', e['link'], title), family=True, **span(when)))
+    return out
+
+
+# Gondomar: the dates have no year («20 Dezembro», «5 a 8 Janeiro»).
+def gondomar():
+    today, out = datetime.date.today(), []
+    urls = dict.fromkeys(re.findall(r'href="(https://www\.cm-gondomar\.pt/eventos/[^"/]+/)"', get('https://www.cm-gondomar.pt/eventos/')))
+    for u in list(urls)[:30]:
+        s = soup(get(u))
+        rows = {text(d.select_one('.labelTitle')).lower(): text(d.select_one('.value')) for d in s.select('.event-details .detail') if d.select_one('.value')}
+        title, body = text(s.select_one('.event .title-001')), text(s.select_one('.event .content-002'))
+        when = no_year(rows.get('data', ''), today)
+        if not in_window(when, today) or not title or not is_family(title, body) or for_schools(body) or re.search(CMS_NOT, norm(title)):
+            continue
+        price = rows.get('entrada', '')
+        out.append(raw(url=u, title=title, venue=rows.get('local', ''), time=hhmm(rows.get('hora') or rows.get('horário') or ''),
+                       price='Entrada livre' if 'livre' in price.lower() else price, desc=body[:3000], img=meta(s, 'og:image'), cc='Gondomar',
+                       src='Câmara Municipal de Gondomar', id=slug_id('gon', u, title), family=True, **span(when)))
+    return out
+
+
+# Centro Cultural de Paredes: what the venue files under «Famílias».
+def paredes():
+    today, out = datetime.date.today(), []
+    for c in soup(get('https://www.ccparedes.pt/agenda/')).select('a.agenda-card'):
+        kind, by = text(c.select_one('.agenda-card__tipo')), text(c.select_one('.agenda-card__subtitulo'))
+        cells = [text(x) for x in c.select('.agenda-card__meta div')]
+        m = re.match(r'(?:(\d\d)\.(\d\d)(?:\.(\d{4}))?\s*[—–-]\s*)?(\d\d)\.(\d\d)\.(\d{4})', cells[0] if cells else '')
+        if not m or 'Famílias' not in kind:
+            continue
+        end = datetime.date(int(m.group(6)), int(m.group(5)), int(m.group(4)))
+        when = (datetime.date(int(m.group(3) or end.year), int(m.group(2)), int(m.group(1))) if m.group(1) else end, end)
+        if not in_window(when, today):
+            continue
+        s, title = soup(get(c['href'])), text(c.select_one('.agenda-card__titulo'))
+        bits = [text(x) for x in s.select('.elementor-widget-text-editor')]
+        price = next((m.group(1).strip() for m in (re.match(r'Bilhetes: ((?:[^€]{0,20}€(?: (?:crianças|adultos))?(?: / )?)+)', b) for b in bits) if m), '')
+        adult = re.search(r'(\d+) ?€ adultos', price)        # nobody goes in without an adult
+        age = next((b for b in bits if re.fullmatch(r'M/ ?\d+', b)), '')
+        body = ' '.join(b for b in bits if len(b) > 150 and 'cookies' not in b.lower())
+        if when[0] < end and re.search(r'exclusivamente ao publico escolar', norm(body)):     # the first day is for families, the others for schools
+            when = (when[0], when[0]) if when[0] >= today else None
+        if not when:
+            continue
+        out.append(raw(url=c['href'], title=nice(title), subtitle=by, venue='Centro Cultural de Paredes', time=hhmm(cells[1]) if len(cells) > 1 else '',
+                       price=price, pmin=float(adult.group(1)) if adult else None, tags=['espetáculo'], desc=' '.join(x for x in (body[:2800], f'Classificação: {age}.' if age else '') if x),
+                       img=meta(s, 'og:image'), cc='Paredes', src='Centro Cultural de Paredes', id=slug_id('par', c['href'], title), family=True, **span(when)))
+    return out
+
+
+def espinho():
+    base, today, out = 'https://portal.cm-espinho.pt', datetime.date.today(), []
+    for u in list(dict.fromkeys(re.findall(r'href="(/pt/eventos/[^"/]+/)"', get(base + '/pt/eventos/'))))[:30]:
+        s = soup(get(base + u))
+        rows = {}
+        for c in s.select('.detail-event-infomation .col-event-information'):
+            bits = [text(x) for x in c.find_all('span', recursive=False)]
+            if len(bits) == 2:
+                rows[bits[0].rstrip(': ').lower()] = bits[1]
+        title, body = text(s.select_one('h1.main-title-content')), text(s.select_one('.full-text-detail'))
+        rows = {k: '' if v == '-' else v for k, v in rows.items()}
+        tags = [text(t) for t in s.select('.top-info-media .theme-tag')]
+        when = pt_range(rows.get('data', '').replace(' - ', ' a '))
+        if not in_window(when, today) or re.search(r'cancelad|adiad', norm(title + ' ' + body[:200])) or re.search(CMS_NOT, norm(title)):
+            continue
+        if not is_family(title, body) and not re.search(r'infantil|pre.?.escolar', norm(' '.join(tags))) or for_schools(body):
+            continue
+        out.append(raw(url=base + u, title=title, venue=rows.get('local', ''), price=rows.get('preço', ''), time=hhmm(rows.get('hora', '')) if when[0] == when[1] else '',
+                       tags=tags, desc=' '.join(x for x in (body[:2800], f"Sessões: {rows['sessões']}." if rows.get('sessões') else '') if x),
+                       img=meta(s, 'og:image'), cc='Espinho', src='Câmara Municipal de Espinho', id=slug_id('esp', u, title), family=True, **span(when)))
+    return out
+
+
+# São João da Madeira asks for 5 s between pages.
+def sao_joao_da_madeira():
+    base, today, out = 'https://www.cm-sjm.pt/', datetime.date.today(), []
+    for c in soup(get(base + 'pt/agenda')).select('article.agenda-item'):
+        a, days = c.select_one('h3 a'), [x['datetime'][:10] for x in c.select('time[datetime]')]
+        if not a or not days:
+            continue
+        when = [datetime.date.fromisoformat(d) for d in (days[0], days[-1])]
+        title = text(a)
+        if not in_window(when, today) or re.search(CMS_NOT, norm(title)):
+            continue
+        time.sleep(5)
+        body = text(soup(get(base + a['href'])).select_one('.activity--detail--box .title'))
+        venue, img = text(c.select_one('h4')), c.find('img')
+        body = body[len(venue):].strip() if venue and body.startswith(venue) else body
+        if not is_family(title, body) or for_schools(body):
+            continue
+        out.append(raw(url=base + a['href'], title=title.replace(' | ', ': '), venue=venue, desc=body[:3000], img=base + img['src'] if img else '',
+                       cc='São João da Madeira', src='Câmara Municipal de São João da Madeira', id=slug_id('sjm', a['href'], title), family=True, **span(when)))
+    return out
+
+
+# Cineteatro António Lamoso: the list has no descriptions, so only titles that speak for themselves are kept.
+def feira():
+    today, out = datetime.date.today(), []
+    for c in soup(get('https://cineteatro.cm-feira.pt/')).select('article.entry'):
+        title, img = text(c.find('h2')), c.find('img')
+        m = re.search(r'(\d{1,2} \w{3} \d{4}) \| (\d\dh\d\d)', text(c.select_one('.tags')))
+        when = m and pt_range(m.group(1))
+        if not in_window(when, today) or hhmm(m.group(2)) >= '18:00' or not (is_family(title) or re.search(r'magic|crianc|marionet|conto', norm(title))):
+            continue
+        name, _, by = title.partition(' | ')
+        if by.count(' | '):       # «cycle | title | company»
+            name, _, by = by.partition(' | ')
+        buy = c.select_one('a[href*="bol.pt"]')
+        out.append(raw(url='https://cineteatro.cm-feira.pt/', more=buy['href'] if buy else '', title=name, subtitle=by, venue='Cineteatro António Lamoso',
+                       time=hhmm(m.group(2)), tags=['espetáculo'], desc='Bilhetes e informações no site do Cineteatro António Lamoso.', img=img.get('src', '') if img else '', cc='Santa Maria da Feira',
+                       src='Cineteatro António Lamoso', id=slug_id('fei', title, name), family=True, **span(when)))
+    return out
+
+
+# Balleteatro: the workshops of its education service that say they are for children.
+def balleteatro():
+    base, today, out = 'https://www.balleteatro.pt', datetime.date.today(), []
+    for c in soup(get(base + '/agenda/')).select('.agenda__item'):
+        a, info = c.find('a', href=True), [text(x) for x in c.select('.item__info__where > span')]
+        if not a or not c.select_one('.category.servico-educativo') or len(info) != 3:
+            continue
+        when = no_year(info[0], today)
+        s = in_window(when, today) and soup(get(base + a['href']))
+        body = text(s.select_one('.description')) if s else ''
+        ages = re.search(r'Destinatários: (\d+) ?[-–a] ?(\d+) anos', text(s)) if s else None
+        if not (ages and int(ages.group(1)) < 12):
+            continue
+        what, img = [text(x) for x in c.select('.item__info__what > span')], c.find('img')
+        price = re.search(r'Valor da Inscrição\s*:?\s*(\d+ ?€)', text(s))
+        out.append(raw(url=base + a['href'], title=what[0], subtitle=what[1] if len(what) > 1 else '', venue=info[2], time=hhmm(info[1]),
+                       price=price.group(1) if price else '', tags=['oficina'], desc=f'Idade: dos {ages.group(1)} aos {ages.group(2)} anos. {body[:2700]}',
+                       img=base + img['src'] if img else '', cc='Porto', src='Balleteatro', id=slug_id('bal', a['href'], what[0]), family=True, **span(when)))
+    return out
+
+
+NEW = [('Póvoa de Varzim', povoa), ('Gondomar', gondomar), ('Paredes', paredes), ('Espinho', espinho), ('São João da Madeira', sao_joao_da_madeira),
+       ('Santa Maria da Feira', feira), ('Balleteatro', balleteatro), ('Casa da Música', casa_da_musica), ('Batalha', batalha), ('Moita', moita), ('Palmela', palmela), ('Montijo', montijo), ('Sesimbra', sesimbra), ('Acontece', acontece), ('Fórum Luísa Todi', luisa_todi),
        ('Aveiro', aveiro), ('Ílhavo', ilhavo), ('Vagos', vagos), ('Famalicão', famalicao), ('Biblioteca de Braga', blcs), ('Theatro Circo', theatro_circo), ('Barcelos', barcelos),
        ('gnration', gnration), ('Teatro Aveirense', teatro_aveirense), ('Águeda', agueda)]
 SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Matosinhos', matosinhos),

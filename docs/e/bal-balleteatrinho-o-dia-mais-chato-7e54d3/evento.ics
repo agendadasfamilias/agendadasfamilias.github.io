@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bal-balleteatrinho-o-dia-mais-chato-7e54d3@agenda-familias-porto
+DTSTAMP:20261226T160013Z
+DTSTART;TZID=Europe/Lisbon:20270123T160000
+DTEND;TZID=Europe/Lisbon:20270123T173000
+SUMMARY:Balleteatrinho O Dia Mais Chato
+LOCATION:Balleteatro - Coliseu Porto Ageas
+DESCRIPTION:Idade: dos 4 aos 8 anos. O Balleteatrinho é um atelier onde o
+ s participantes são convidados a experimentar o movimento e a interpreta
+ ção de uma obra literária infantil. Trata-se de um atelier de sensibil
+ ização e introdução ao mundo da dança\, do teatro\, do cinema\, do c
+ irco\, das artes plásticas e da música\, a partir do estímulo à criat
+ ividade e imaginação. No final da sessão\, os familiares são convidad
+ os a assistir ao resultado do atelier numa pequena peça apresentada pelo
+ s participantes. Conceito: Isabel Barros Biografia Ana Beatriz Meireles A
+ na Beatriz Meireles é e specializada em Dança e…\n\nhttps://agendadas
+ familias.github.io/e/bal-balleteatrinho-o-dia-mais-chato-7e54d3/
+URL:https://agendadasfamilias.github.io/e/bal-balleteatrinho-o-dia-mais-ch
+ ato-7e54d3/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sjm-natal-fabrica-dos-sonhos-45a1d4@agenda-familias-porto
+DTSTAMP:20261226T160012Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270104
+SUMMARY:Natal: Fábrica dos Sonhos
+LOCATION:Praça Luís Ribeiro
+DESCRIPTION:Neste Natal\, a magia acontece na Fábrica dos Brinquedos do P
+ ai Natal! Um espaço onde a imaginação\, a criatividade e a história i
+ ndustrial da cidade se fundem para criar experiências inesquecíveis em 
+ família. Ao entrar na Fábrica\, os visitantes serão transportados para
+  um universo de brincadeiras\, onde ajudantes do Pai Natal trabalham ardu
+ amente para preparar a época mais especial do ano. Por aqui\, há muito 
+ para fazer e ainda mais para descobrir: oficinas criativas\, pinturas fac
+ iais\, performances artísticas\, hora do conto e espetáculos que promet
+ em encantar miúdos e graúdos. Quem vem descobrir…\n\nhttps://agendada
+ sfamilias.github.io/e/sjm-natal-fabrica-dos-sonhos-45a1d4/
+URL:https://agendadasfamilias.github.io/e/sjm-natal-fabrica-dos-sonhos-45a
+ 1d4/
+END:VEVENT
+END:VCALENDAR

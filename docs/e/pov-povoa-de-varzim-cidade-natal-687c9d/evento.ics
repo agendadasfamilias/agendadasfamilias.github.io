@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pov-povoa-de-varzim-cidade-natal-687c9d@agenda-familias-porto
+DTSTAMP:20261226T160012Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270110
+SUMMARY:Póvoa de Varzim\, Cidade Natal
+LOCATION:Póvoa de Varzim
+DESCRIPTION:A magia da época mais bonita do ano está prestes a chegar. D
+ e 29 de novembro a 9 de janeiro de 2027\, a iniciativa ‘Póvoa de Varzi
+ m\, Cidade Natal’ vai transformar a nossa cidade num verdadeiro cenári
+ o de sonho\, repleto de luz\, música e animação para toda a família. 
+ O arranque oficial das festividades faz-se com um momento mágico que pro
+ mete iluminar os rostos de todos os presentes\, a 29 de novembro\, pelas 
+ 17h30\, na Praça do Almada\, com o espetáculo de fogo de artifício\, a
+  anteceder a abertura oficial das iluminações decorativas e da grande 
+ Árvore de Natal. Esta abertura é engrandecida com…\n\nhttps://agendad
+ asfamilias.github.io/e/pov-povoa-de-varzim-cidade-natal-687c9d/
+URL:https://agendadasfamilias.github.io/e/pov-povoa-de-varzim-cidade-natal
+ -687c9d/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:par-o-espuma-do-mar-3dafdc@agenda-familias-porto
+DTSTAMP:20261226T160013Z
+DTSTART;TZID=Europe/Lisbon:20270307T110000
+DTEND;TZID=Europe/Lisbon:20270307T123000
+SUMMARY:O Espuma do Mar
+LOCATION:Centro Cultural de Paredes
+DESCRIPTION:Era uma vez uma menina que vivia junto às ondas do mar. Todas
+  as manhãs era acordada pelo som dos búzios. Um dia\, levantou-se cheia
+  de saudades e foi escrever\, na areia\, uma carta para o Espuma do Mar. 
+ Instalação performativa que\, através de paisagens sonoras\, luz e cor
+ \, convoca uma experiência perceptiva imersiva entre o onírico e o real
+ \, onde escutar\, ver e sentir nos convida a imaginar. Um trajeto maríti
+ mo onde o espectador se torna interveniente. O projeto é acompanhado por
+  um objeto de leitura com linguagem em SPC (Símbolos Pictográficos para
+  a Comunicação)\, concebido pela terapeuta da…\n\nhttps://agendadasfa
+ milias.github.io/e/par-o-espuma-do-mar-3dafdc/
+URL:https://agendadasfamilias.github.io/e/par-o-espuma-do-mar-3dafdc/
+END:VEVENT
+END:VCALENDAR

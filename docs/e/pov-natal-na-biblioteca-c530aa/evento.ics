@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pov-natal-na-biblioteca-c530aa@agenda-familias-porto
+DTSTAMP:20261226T160012Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261230
+SUMMARY:Natal na Biblioteca
+LOCATION:Sala infantil e juvenil da Biblioteca Municipal
+DESCRIPTION:A Magia do Natal chega à Biblioteca Municipal Rocha Peixoto c
+ om um conjunto de atividades pensadas para encantar\, estimular e criar m
+ emórias que ficam para sempre. Entre oficinas criativas\, sessões de co
+ nto\, cinema de animação\, dezembro transforma-se num convite à imagin
+ ação para crianças dos 6 aos 12 anos\, apelando aos valores da solidar
+ iedade\, amizade e espirito familiar. Um Natal vivido com livros\, histó
+ rias e mãos que criam. Programa: 5 de dezembro\, sábado\, 15h30: “His
+ tórias com Yoga – À descoberta das emoções” com Isabel Morim\; 7 
+ de dezembro\, segunda-feira\, 10h00: Oficina “Decorações de…\n\nhtt
+ ps://agendadasfamilias.github.io/e/pov-natal-na-biblioteca-c530aa/
+URL:https://agendadasfamilias.github.io/e/pov-natal-na-biblioteca-c530aa/
+END:VEVENT
+END:VCALENDAR

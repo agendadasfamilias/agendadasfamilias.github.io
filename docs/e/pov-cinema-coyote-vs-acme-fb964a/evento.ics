@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pov-cinema-coyote-vs-acme-fb964a@agenda-familias-porto
+DTSTAMP:20261226T160013Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Cinema “Coyote Vs. Acme”
+LOCATION:Cine-Teatro Garrett
+DESCRIPTION:No dia 30 de dezembro\, às 18h00 (versão portuguesa) e às 2
+ 1h45 (versão original)\, será exibido\, no Cine-Teatro Garrett\, o film
+ e “Coyote Vs. Acme”. Sinopse: Todos sabemos qual é a maior obsessão
+  do Coyote: montar todo o tipo de embustes para eliminar\, de uma vez por
+  todas\, o Papa-Léguas\, o seu grande inimigo. Mas depois de anos de esf
+ orços infrutíferos e\, pior\, de ser sempre a vítima das suas própria
+ s armadilhas\, Coyote resolve confrontar os verdadeiros causadores dos se
+ us infortúnios: os gestores da Acme Corporation\, a empresa responsável
+  por fabricar os produtos que tem usado nas suas…\n\nhttps://agendadasf
+ amilias.github.io/e/pov-cinema-coyote-vs-acme-fb964a/
+URL:https://agendadasfamilias.github.io/e/pov-cinema-coyote-vs-acme-fb964a
+ /
+END:VEVENT
+END:VCALENDAR

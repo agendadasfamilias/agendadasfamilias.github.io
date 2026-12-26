@@ -3,20 +3,20 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bat-historia-interminavel-2a2241@agenda-familias-porto
-DTSTAMP:20261226T150115Z
+DTSTAMP:20261226T160013Z
 DTSTART;TZID=Europe/Lisbon:20270109T151500
 DTEND;TZID=Europe/Lisbon:20270109T164500
 SUMMARY:História Interminável
 LOCATION:Batalha Centro de Cinema\, Praça da Batalha\, 47
 DESCRIPTION:Bastian\, um rapaz solitário perseguido na escola por bullies
- \, descobre um misterioso livro que o transporta para Fantasia — um rei
- no ameaçado pelo Nada. Imerso na leitura\, acompanha Atreyu\, um jovem g
- uerreiro que\, com o dragão Falkor\, luta para salvar o seu universo. En
- tre realidade e imaginação\, Bastian descobre o poder transformador das
-  histórias. Um clássico dos anos 80 que marcou uma geração\, Históri
- a Interminável regressa ao grande ecrã numa cópia restaurada em 4K\, c
- onvidando-nos a redescobrir a magia de sonhar. Classificação: M/8.\n\nh
- ttps://agendadasfamilias.github.io/e/bat-historia-interminavel-2a2241/
+  \, descobre um misterioso livro que o transporta para Fantasia — um re
+ ino ameaçado pelo Nada. Imerso na leitura\, acompanha Atreyu\, um jovem 
+ guerreiro que\, com o dragão Falkor\, luta para salvar o seu universo. E
+ ntre realidade e imaginação\, Bastian descobre o poder transformador da
+ s histórias. Um clássico dos anos 80 que marcou uma geração\, Histór
+ ia Interminável regressa ao grande ecrã numa cópia restaurada em 4K\, 
+ convidando-nos a redescobrir a magia de sonhar. Classificação: M/8.\n\n
+ https://agendadasfamilias.github.io/e/bat-historia-interminavel-2a2241/
 URL:https://agendadasfamilias.github.io/e/bat-historia-interminavel-2a2241
  /
 END:VEVENT
