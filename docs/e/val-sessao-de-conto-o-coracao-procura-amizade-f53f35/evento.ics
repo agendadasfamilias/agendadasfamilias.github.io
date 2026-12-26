@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:val-sessao-de-conto-o-coracao-procura-amizade-f53f35@agenda-familias-p
  orto
-DTSTAMP:20261226T221511Z
+DTSTAMP:20261226T233120Z
 DTSTART;TZID=Europe/Lisbon:20261229T140000
 DTEND;TZID=Europe/Lisbon:20261229T153000
 SUMMARY:Sessão de Conto "O Coração Procura Amizade"
