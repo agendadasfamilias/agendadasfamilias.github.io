@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bat-truques-de-cinema-0fc721@agenda-familias-porto
+DTSTAMP:20261226T142903Z
+DTSTART;TZID=Europe/Lisbon:20270206T151500
+DTEND;TZID=Europe/Lisbon:20270206T164500
+SUMMARY:Truques de Cinema
+LOCATION:Batalha Centro de Cinema\, Praça da Batalha\, 47
+DESCRIPTION:Nesta sessão de curtas-metragens\, viajamos pela história do
+  cinema através de seis pequenos filmes que exploram a magia dos efeitos
+  visuais. Uma lagarta transforma-se numa borboleta\, um robô ganha vida 
+ e cavalos parecem desafiar as leis do movimento. Dos primórdios do stop 
+ motion às experiências de cinema sem câmara\, passando por intervenç
+ ões na película e jogos de perspetiva\, esta sessão convida-nos a desc
+ obrir diferentes formas de brincar com as imagens e de explorar as possib
+ ilidades do cinema. Classificação: M/6.\n\nhttps://agendadasfamilias.gi
+ thub.io/e/bat-truques-de-cinema-0fc721/
+URL:https://agendadasfamilias.github.io/e/bat-truques-de-cinema-0fc721/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:csm-mozart-e-strauss-historias-contadas-pela-orquestra-388d32@agenda-f
+ amilias-porto
+DTSTAMP:20261226T142902Z
+DTSTART;TZID=Europe/Lisbon:20270117T120000
+DTEND;TZID=Europe/Lisbon:20270117T133000
+SUMMARY:Mozart e Strauss: histórias contadas pela orquestra
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Descrição e bilhetes na página da Casa da Música.\n\nhttps
+ ://agendadasfamilias.github.io/e/csm-mozart-e-strauss-historias-contadas-
+ pela-orquestra-388d32/
+URL:https://agendadasfamilias.github.io/e/csm-mozart-e-strauss-historias-c
+ ontadas-pela-orquestra-388d32/
+END:VEVENT
+END:VCALENDAR

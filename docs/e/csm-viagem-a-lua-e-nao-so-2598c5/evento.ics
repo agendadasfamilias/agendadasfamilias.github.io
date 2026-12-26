@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:csm-viagem-a-lua-e-nao-so-2598c5@agenda-familias-porto
+DTSTAMP:20261226T142903Z
+DTSTART;TZID=Europe/Lisbon:20270227T150000
+DTEND;TZID=Europe/Lisbon:20270227T163000
+SUMMARY:Viagem: à Lua e não só!
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Público: Famílias e público geral (>6 anos). Descrição e 
+ bilhetes na página da Casa da Música.\n\nhttps://agendadasfamilias.gith
+ ub.io/e/csm-viagem-a-lua-e-nao-so-2598c5/
+URL:https://agendadasfamilias.github.io/e/csm-viagem-a-lua-e-nao-so-2598c5
+ /
+END:VEVENT
+END:VCALENDAR

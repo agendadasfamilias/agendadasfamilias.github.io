@@ -32,7 +32,7 @@ def audience(aud):
 def age(ev):
     if audience(ev.get('aud') or []):
         return audience(ev['aud'])
-    m = re.search(r'\(>\s*(\d{1,2}) anos\)', ev['desc'])          # «Famílias e público geral (>6 anos)»
+    m = re.search(r'\(>\s*(\d{1,2}) anos', ev['desc'])          # «Famílias e público geral (>6 anos)»
     r = m or re.search(r'(\d{1,2})\s*\+', ev['price'])
     if r:
         lo = int(r.group(1))
@@ -124,7 +124,9 @@ def kind(ev):
         if out:
             break
     # School-holiday programmes (camps, multi-day workshops) are a type parents look for on their own.
-    if re.search(HOLIDAY_RX, norm(' '.join([ev['title'], ev['subtitle'], ev['desc']]))):
+    # A film may only have holidays in its story.
+    where = [ev['title'], ev['subtitle']] + ([] if ev['id'].startswith('bat-') else [ev['desc']])
+    if re.search(HOLIDAY_RX, norm(' '.join(where))):
         out.append('Férias escolares')
     return out or ['Outro']
 
@@ -160,6 +162,7 @@ def main(src, dst):
         if e.get('section') != 'Famílias' and asrc == 'indicado' and mlo and int(mlo.group(1)) >= 13:
             continue
         pmin, plabel, psrc = price(e)
+        pmin = e.get('pmin') or pmin        # the source read a better one
         plabel = re.sub(r'\s*' + AGE_TAG.pattern + r'\s*$', '', plabel).strip() or ('Gratuito' if pmin == 0 else 'Preço não indicado')
         sp, ssrc = space(e)
         ex = extras(e)

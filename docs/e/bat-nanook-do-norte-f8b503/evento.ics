@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bat-nanook-do-norte-f8b503@agenda-familias-porto
+DTSTAMP:20261226T142903Z
+DTSTART;TZID=Europe/Lisbon:20270220T151500
+DTEND;TZID=Europe/Lisbon:20270220T164500
+SUMMARY:Nanook do Norte
+LOCATION:Batalha Centro de Cinema\, Praça da Batalha\, 47
+DESCRIPTION:Na sua primeira longa-metragem\, Robert Flaherty\, pioneiro no
+  género do documentário\, leva-nos numa viagem até ao Ártico canadian
+ o para conhecer o quotidiano do povo inuíte e a sua luta pela sobrevivê
+ ncia num ambiente extremo. Entre a observação e a encenação\, Flahert
+ y regista e dramatiza a vida de Nanook e a sua família enquanto enfrenta
+ m o frio\, caçam\, pescam e constroem um iglu\, com coragem e engenho. N
+ anook tem fascinado Paula Gaitán — e Luz Nos Trópicos ecoa alguma das
+  suas ideias e imagens. Cem anos depois\, revisitamo-lo em conjunto com M
+ aribel Mendes Sobreira\, filósofa\, professora e…\n\nhttps://agendadas
+ familias.github.io/e/bat-nanook-do-norte-f8b503/
+URL:https://agendadasfamilias.github.io/e/bat-nanook-do-norte-f8b503/
+END:VEVENT
+END:VCALENDAR

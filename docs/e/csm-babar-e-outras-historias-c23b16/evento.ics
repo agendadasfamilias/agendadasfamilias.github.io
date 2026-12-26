@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:csm-babar-e-outras-historias-c23b16@agenda-familias-porto
+DTSTAMP:20261226T142903Z
+DTSTART;TZID=Europe/Lisbon:20270515T150000
+DTEND;TZID=Europe/Lisbon:20270515T163000
+SUMMARY:Babar e outras histórias
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Público: Famílias e público geral (>6 anos). Descrição e 
+ bilhetes na página da Casa da Música.\n\nhttps://agendadasfamilias.gith
+ ub.io/e/csm-babar-e-outras-historias-c23b16/
+URL:https://agendadasfamilias.github.io/e/csm-babar-e-outras-historias-c23
+ b16/
+END:VEVENT
+END:VCALENDAR

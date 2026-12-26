@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:csm-bebethoven-cb2001@agenda-familias-porto
+DTSTAMP:20261226T142903Z
+DTSTART;TZID=Europe/Lisbon:20270314T100000
+DTEND;TZID=Europe/Lisbon:20270314T113000
+SUMMARY:Bebéthoven
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Público: Famílias (crianças dos 3 meses aos 6 anos). Descri
+ ção e bilhetes na página da Casa da Música.\n\nhttps://agendadasfamil
+ ias.github.io/e/csm-bebethoven-cb2001/
+URL:https://agendadasfamilias.github.io/e/csm-bebethoven-cb2001/
+END:VEVENT
+END:VCALENDAR

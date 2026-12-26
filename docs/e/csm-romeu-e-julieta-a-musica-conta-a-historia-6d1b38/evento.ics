@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:csm-romeu-e-julieta-a-musica-conta-a-historia-6d1b38@agenda-familias-p
+ orto
+DTSTAMP:20261226T142903Z
+DTSTART;TZID=Europe/Lisbon:20270418T120000
+DTEND;TZID=Europe/Lisbon:20270418T133000
+SUMMARY:Romeu e Julieta: A Música Conta a História
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Descrição e bilhetes na página da Casa da Música.\n\nhttps
+ ://agendadasfamilias.github.io/e/csm-romeu-e-julieta-a-musica-conta-a-his
+ toria-6d1b38/
+URL:https://agendadasfamilias.github.io/e/csm-romeu-e-julieta-a-musica-con
+ ta-a-historia-6d1b38/
+END:VEVENT
+END:VCALENDAR

@@ -57,6 +57,35 @@ def drop_magazine_repeats(events):
     return rest + keep
 
 
+def join_venues(events):
+    """Casa da Música and Batalha announce earlier and give every date; the Agenda Porto has the description.
+    When both have the event, the Agenda Porto's entry (and its address, already shared) stays, with the venue's dates."""
+    import re, unicodedata
+
+    def name(e):
+        t = unicodedata.normalize('NFKD', e['t']).encode('ascii', 'ignore').decode().lower()
+        return ' '.join(re.findall(r'[a-z0-9]+', t)) + ' '
+    out, own = [], [e for e in events if e['id'].startswith(('csm-', 'bat-'))]
+    porto = [e for e in events if e.get('src') == 'Agenda Porto']
+    for v in own:
+        twin = next((e for e in porto if e['v'] == v['v'] and (name(e).startswith(name(v)) or name(v).startswith(name(e)))
+                     and e['s'][:10] <= end_day(v) and end_day(e) >= v['s'][:10]), None)
+        if not twin:
+            out.append(v)
+            continue
+        for k in ('s', 'e', 'h', 'hx', 'o'):
+            twin.pop(k, None)
+            if k in v:
+                twin[k] = v[k]
+        if twin.get('p') is None and v.get('p') is not None:
+            twin.update(p=v['p'], pl=v['pl'], ps=v['ps'])
+        if v['ags'] == 'indicado' and twin.get('ags') != 'indicado' or twin.get('agl') == 'Bebés e crianças':
+            twin.update(ag=v['ag'], agl=v['agl'], ags=v['ags'])
+    print(f'Venues: {len(own)}, {len(own) - len(out)} joined with the Agenda Porto')
+    mine = {id(e) for e in own}
+    return [e for e in events if id(e) not in mine] + out
+
+
 def drop_manual_repeats(events):
     """An event added by hand wins over the same page read from a source."""
     hand = {e['u'].rstrip('/') for e in events if e['id'].startswith('m-') and e.get('u')}
@@ -181,7 +210,7 @@ def main():
         # 'f' = first day this event was seen, for «Novidades».
         e['f'] = (merged.get(e['id']) or {}).get('f') or today.isoformat()
         merged[e['id']] = e
-    keep = sorted((e for e in drop_magazine_repeats(drop_agenda_repeats(drop_manual_repeats(list(merged.values())))) if end_day(e) >= cutoff), key=lambda e: e['s'])
+    keep = sorted((e for e in drop_magazine_repeats(join_venues(drop_agenda_repeats(drop_manual_repeats(list(merged.values()))))) if end_day(e) >= cutoff), key=lambda e: e['s'])
     json.dump(keep, open(DATA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     locate()
     pictures()

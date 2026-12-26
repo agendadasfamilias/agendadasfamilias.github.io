@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:csm-beethoven-quando-a-sinfonia-danca-a40897@agenda-familias-porto
+DTSTAMP:20261226T142903Z
+DTSTART;TZID=Europe/Lisbon:20270307T120000
+DTEND;TZID=Europe/Lisbon:20270307T133000
+SUMMARY:Beethoven: Quando a Sinfonia Dança
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Descrição e bilhetes na página da Casa da Música.\n\nhttps
+ ://agendadasfamilias.github.io/e/csm-beethoven-quando-a-sinfonia-danca-a4
+ 0897/
+URL:https://agendadasfamilias.github.io/e/csm-beethoven-quando-a-sinfonia-
+ danca-a40897/
+END:VEVENT
+END:VCALENDAR

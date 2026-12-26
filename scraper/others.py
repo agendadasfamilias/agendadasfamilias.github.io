@@ -1251,7 +1251,100 @@ def barcelos():
     return out
 
 
-NEW = [('Moita', moita), ('Palmela', palmela), ('Montijo', montijo), ('Sesimbra', sesimbra), ('Acontece', acontece), ('Fórum Luísa Todi', luisa_todi),
+# ---------------------------------------------------------------- Two venues in Porto that announce earlier than the Agenda Porto
+# run.py joins these with the Agenda Porto's own entry when both have the event (join_venues).
+def sessions(slots):
+    """{date: {times}} → the first time and «10h00 + 11h30», when they are the same on every day."""
+    every = {tuple(sorted(t)) for t in slots.values()}
+    if len(every) == 1:
+        times = every.pop()
+        return dict(time=times[0], hours=' + '.join(t.replace(':', 'h') for t in times) if len(times) > 1 else '')
+    return dict(time='', hours=' · '.join(f"{d.day}/{d.month}: {' + '.join(t.replace(':', 'h') for t in sorted(slots[d]))}" for d in sorted(slots)))
+
+
+# Casa da Música. Its terms allow non-commercial use with the source and a link: facts, picture and link, never the texts.
+CDM = 'https://casadamusica.com/agenda/'
+
+
+def casa_da_musica():
+    today = datetime.date.today()
+    last, found = today + datetime.timedelta(days=MAX_DAYS), {}
+
+    def cards(url):
+        for c in soup(get(url)).select('[itemtype="https://schema.org/Event"]'):
+            a, when = c.select_one('[itemprop=name]'), c.select_one('time')
+            if a and when:
+                yield c, a, datetime.datetime.fromisoformat(when['datetime'])
+    # What the venue files under «Música para Famílias», and the activities of its education service.
+    music = {text(a) for _, a, _ in cards(CDM + '?' + urllib.parse.urlencode({'filter[tax][musical_styles][]': 609}))}
+    for page in range(1, 25):
+        got = list(cards(f'{CDM}page/{page}/'))
+        for c, a, when in got:
+            sub = text(c.select_one('.uppercase.mt-xs')) if c.select_one('.uppercase.mt-xs') else ''
+            if today <= when.date() <= last and (text(a) in music or 'casa educa' in sub.lower()):
+                g = found.setdefault(text(a), dict(c=c, url=a['href'], sub=sub, slots={}))
+                g['slots'].setdefault(when.date(), set()).add(when.strftime('%H:%M'))
+        if not got or got[-1][2].date() > last:
+            break
+    out = []
+    for title, g in found.items():
+        page = text(soup(get(g['url'])))
+        m = re.search(r'P[ÚU]BLICO ALVO\s*(.{4,90}?(?:anos\)?|$))', page)
+        public = m.group(1).strip() if m else ''
+        lo = re.search(r'>\s*(\d+)', public)
+        if title not in music and not re.match(r'fam[ií]lias', public, re.I) or lo and int(lo.group(1)) >= 12:
+            continue
+        cost = re.findall(r'\d+,\d\d', text(g['c'].select_one('.whitespace-nowrap.text-base')) if g['c'].select_one('.whitespace-nowrap.text-base') else '')
+        price = ' – '.join(f'{c} €' for c in cost)
+        # The list only shows the child's price, 0,50 €, but nobody goes in without an adult.
+        two = re.search(r'€ ?([\d,]+) Criança até (\d+) anos € ?([\d,]+) Adulto', page)
+        if two:
+            eur = lambda x: f"{float(x.replace(',', '.')):.2f} €".replace('.', ',')
+            price = f'{eur(two.group(3))} adulto, {eur(two.group(1))} criança até aos {two.group(2)} anos'
+        img, when = g['c'].find('img'), on_days(g['slots'], today)
+        out.append(raw(url=g['url'], title=title, venue='Casa da Música', address='Av. da Boavista, 604-610', price=price, pmin=float(two.group(3).replace(',', '.')) if two else None,
+                       desc=' '.join(x for x in (f'Público: {public}.' if public else '', 'Descrição e bilhetes na página da Casa da Música.') if x),
+                       tags=['oficina'] if 'oficina' in g['sub'].lower() else ['concerto'], img=img.get('src', '') if img else '',
+                       cc='Porto', src='Casa da Música', id=slug_id('csm', title, title), family=True, **{**when, **sessions(g['slots'])}))
+    return out
+
+
+# Batalha Centro de Cinema: the calendar has every film; each film's page says if it belongs to «Sessões para Famílias».
+BATALHA = 'https://www.batalhacentrodecinema.pt/'
+
+
+def batalha():
+    today, found = datetime.date.today(), {}
+
+    def part(x, name):
+        x = x.find(attrs={'data-bl-name': name}) if x else None
+        return text(x) if x else ''
+    for c in soup(get(BATALHA + 'calendario/')).find_all(attrs={'data-bl-name': 'Card. Card Viewing'}):
+        a, hour = c.find('a', href=True), part(c, 'hour')
+        m = re.match(r'(\d{1,2}) ([A-Za-z]{3})', part(c, 'Start'))
+        # Family sessions are in the morning or afternoon.
+        if not a or not m or m.group(2).lower() not in MON or part(c, 'Tag') != 'Filme' or not '08:00' <= hour < '18:00':
+            continue
+        month = MON[m.group(2).lower()]
+        d = datetime.date(today.year + (month < today.month - 2), month, int(m.group(1)))
+        g = found.setdefault(a['href'], dict(c=c, title=part(c, 'Titulo'), by=part(c, 'Directors film'), slots={}))
+        g['slots'].setdefault(d, set()).add(hour)
+    out = []
+    for path, g in found.items():
+        when = on_days(g['slots'], today)
+        s = when and soup(get(BATALHA + path))
+        if not s or 'Programa: Sessões para Famílias' not in text(s):
+            continue
+        age = part(s, 'Age restriction').replace('Classificação etária', '').strip()
+        img, body = g['c'].find('img'), re.sub(r' ([,.;:])', r'\1', max((t for t in (text(p) for p in s.find_all('p')) if len(t) > 120), key=len, default=''))
+        out.append(raw(url=BATALHA + path, title=g['title'], subtitle=f"Sessões para Famílias · {g['by']}" if g['by'] else 'Sessões para Famílias',
+                       venue='Batalha Centro de Cinema', address='Praça da Batalha, 47', desc=' '.join(x for x in (body[:2600], f'Classificação: {age}.' if age else '') if x),
+                       tags=['cinema'], img=(img.get('data-src') or '') if img else '', cc='Porto', src='Batalha Centro de Cinema',
+                       id=slug_id('bat', path, g['title']), family=True, **{**when, **sessions(g['slots'])}))
+    return out
+
+
+NEW = [('Casa da Música', casa_da_musica), ('Batalha', batalha), ('Moita', moita), ('Palmela', palmela), ('Montijo', montijo), ('Sesimbra', sesimbra), ('Acontece', acontece), ('Fórum Luísa Todi', luisa_todi),
        ('Aveiro', aveiro), ('Ílhavo', ilhavo), ('Vagos', vagos), ('Famalicão', famalicao), ('Biblioteca de Braga', blcs), ('Theatro Circo', theatro_circo), ('Barcelos', barcelos),
        ('gnration', gnration), ('Teatro Aveirense', teatro_aveirense), ('Águeda', agueda)]
 SOURCES = [('Gaia', gaia), ('Maia', maia), ('Vila do Conde', vila_do_conde), ('Matosinhos', matosinhos),

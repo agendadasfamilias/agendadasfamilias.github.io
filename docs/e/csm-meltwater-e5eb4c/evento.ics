@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:csm-meltwater-e5eb4c@agenda-familias-porto
+DTSTAMP:20261226T142903Z
+DTSTART;TZID=Europe/Lisbon:20270410T150000
+DTEND;TZID=Europe/Lisbon:20270410T163000
+SUMMARY:Meltwater
+LOCATION:Casa da Música\, Av. da Boavista\, 604-610
+DESCRIPTION:Público: Famílias e público geral (>6 anos. Descrição e b
+ ilhetes na página da Casa da Música.\n\nhttps://agendadasfamilias.githu
+ b.io/e/csm-meltwater-e5eb4c/
+URL:https://agendadasfamilias.github.io/e/csm-meltwater-e5eb4c/
+END:VEVENT
+END:VCALENDAR
