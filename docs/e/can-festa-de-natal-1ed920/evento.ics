@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:can-festa-de-natal-1ed920@agenda-familias-porto
+DTSTAMP:20261226T162550Z
+DTSTART;TZID=Europe/Lisbon:20261227T150000
+DTEND;TZID=Europe/Lisbon:20261227T163000
+SUMMARY:Festa de Natal
+LOCATION:Sanguinheira\, Centro Social de Recreio e Cultura da Sanguinheira
+DESCRIPTION:O Centro Social de Recreio e Cultura da Sanguinheira promove\,
+  no próximo domingo\, 27 de dezembro\, às 15h00\, a sua Festa de Natal\
+ , aberta a toda a comunidade. A tarde terá início com uma atuação das
+  alunas de Hip-Hop\, seguindo-se um espetáculo de fado com Suzi Silva\, 
+ acompanhada pelos músicos José Brites\, José Loureiro e Vítor Morgado
+ . A festa termina com a chegada do Pai Natal e a distribuição de prenda
+ s às crianças inscritas. Uma tarde de música e convívio para celebrar
+  a quadra natalícia na Sanguinheira. A entrada é livre.\n\nhttps://agen
+ dadasfamilias.github.io/e/can-festa-de-natal-1ed920/
+URL:https://agendadasfamilias.github.io/e/can-festa-de-natal-1ed920/
+END:VEVENT
+END:VCALENDAR

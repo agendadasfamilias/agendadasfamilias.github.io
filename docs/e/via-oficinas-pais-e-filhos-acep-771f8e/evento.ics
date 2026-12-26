@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:via-oficinas-pais-e-filhos-acep-771f8e@agenda-familias-porto
+DTSTAMP:20261226T162550Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270131
+SUMMARY:Oficinas Pais e Filhos - ACEP
+LOCATION:Associação Cultural e de Educação Popular\, R. Manuel José M
+ arques\, 4900-745 Viana do Castelo
+DESCRIPTION:Sábado\, 9 de janeiro 10h: Babyoga 1 11h: Babyoga 2 10h: Ofic
+ ina de Escrita Criativa “Cria a tua história” (gratuito) Sábado\, 1
+ 6 de janeiro 10h: Babyoga 3 11h: Playoga 10h: Oficina de Artes Plásticas
+  “Construção de Robô”(gratuito) Sábado\, 23 de janeiro 10h: Babyo
+ ga 1 11h: Babyoga 2 10h: Ludoteca: Puzzles “Peça a Peça” (gratuito)
+  Sábado\, 30 de janeiro 10h: Babyoga 3 11h: Playoga 10h: Ludoteca “Com
+ emoração do Dia Internacional do Lego ® (gratuito)\n\nhttps://agendada
+ sfamilias.github.io/e/via-oficinas-pais-e-filhos-acep-771f8e/
+URL:https://agendadasfamilias.github.io/e/via-oficinas-pais-e-filhos-acep-
+ 771f8e/
+END:VEVENT
+END:VCALENDAR

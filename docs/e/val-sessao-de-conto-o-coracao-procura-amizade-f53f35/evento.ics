@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:val-sessao-de-conto-o-coracao-procura-amizade-f53f35@agenda-familias-p
+ orto
+DTSTAMP:20261226T162550Z
+DTSTART;TZID=Europe/Lisbon:20261229T140000
+DTEND;TZID=Europe/Lisbon:20261229T153000
+SUMMARY:Sessão de Conto "O Coração Procura Amizade"
+LOCATION:
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/val-sessao-de-conto-
+ o-coracao-procura-amizade-f53f35/
+URL:https://agendadasfamilias.github.io/e/val-sessao-de-conto-o-coracao-pr
+ ocura-amizade-f53f35/
+END:VEVENT
+END:VCALENDAR

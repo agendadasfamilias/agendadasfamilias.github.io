@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:via-oficina-com-pinta-dezembro-268d7b@agenda-familias-porto
+DTSTAMP:20261226T162549Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:Oficina com Pinta - Dezembro
+LOCATION:Oficina com Pinta\, Praça General Barbosa\, no 127\, 4900-590 Vi
+ ana do Castelo
+DESCRIPTION:A Oficina com Pinta é uma Livraria e espaço multidisciplinar
+ \, situada em Viana do Castelo\, especializada em Literatura Infantil e J
+ uvenil. Sendo conscientes da importância do Livro e da Leitura\, da infl
+ uência positiva que tal pode ter na vida e desenvolvimento da criança e
+  do adolescente\, é nosso fito ser inspiração\, colaborar com as famí
+ lias e educadores na promoção de hábitos e rotinas de leitura através
+  da apresentação de uma seleção de livros cuidada\, apelativa\, com q
+ ualidade textual\, visual e temática. Ao mesmo tempo\, é um espaço que
+ \, tendo todo o potencial para se transformar e adaptar…\n\nhttps://age
+ ndadasfamilias.github.io/e/via-oficina-com-pinta-dezembro-268d7b/
+URL:https://agendadasfamilias.github.io/e/via-oficina-com-pinta-dezembro-2
+ 68d7b/
+END:VEVENT
+END:VCALENDAR
