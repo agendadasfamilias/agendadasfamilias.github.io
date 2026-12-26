@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:1312-elfina-patina@agenda-familias-porto
-DTSTAMP:20261226T142902Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261226T150114Z
+DTSTART;TZID=Europe/Lisbon:20261213T150000
+DTEND;TZID=Europe/Lisbon:20261213T163000
 SUMMARY:Elfina Patina
 LOCATION:Vários locais
 DESCRIPTION:Uma Elfa sobre rodas\, desliza pelas ruas carregada com uma to

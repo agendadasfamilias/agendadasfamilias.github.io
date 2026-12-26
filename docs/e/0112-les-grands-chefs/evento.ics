@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0112-les-grands-chefs@agenda-familias-porto
-DTSTAMP:20261226T142902Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261226T150114Z
+DTSTART;TZID=Europe/Lisbon:20261201T150000
+DTEND;TZID=Europe/Lisbon:20261201T163000
 SUMMARY:Les Grands Chefs
 LOCATION:Vários locais
 DESCRIPTION:Tudo estava pronto para a grande ceia de Natal\, mas os chefs 

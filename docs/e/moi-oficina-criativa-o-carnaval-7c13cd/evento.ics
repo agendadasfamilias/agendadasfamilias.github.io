@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-oficina-criativa-o-carnaval-7c13cd@agenda-familias-porto
+DTSTAMP:20261226T150115Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:Oficina criativa - “O carnaval”
+LOCATION:Biblioteca Municipal Bruno Vieira Amaral – Vale da Amoreira
+DESCRIPTION:Carnaval é um momento especial\, que desperta a imaginação 
+ e a alegria\, vem até à nossa biblioteca criar a tua própria máscara.
+  Destinatários: crianças e famílias.\n\nhttps://agendadasfamilias.gith
+ ub.io/e/moi-oficina-criativa-o-carnaval-7c13cd/
+URL:https://agendadasfamilias.github.io/e/moi-oficina-criativa-o-carnaval-
+ 7c13cd/
+END:VEVENT
+END:VCALENDAR

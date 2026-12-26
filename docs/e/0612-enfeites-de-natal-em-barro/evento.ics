@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0612-enfeites-de-natal-em-barro@agenda-familias-porto
-DTSTAMP:20261226T142902Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261226T150114Z
+DTSTART;TZID=Europe/Lisbon:20261206T110000
+DTEND;TZID=Europe/Lisbon:20261206T123000
 SUMMARY:Enfeites de Natal em Barro
 LOCATION:Largo do Amor de Perdição
 DESCRIPTION:Crianças e pais desenham juntos o enfeite que querem criar 

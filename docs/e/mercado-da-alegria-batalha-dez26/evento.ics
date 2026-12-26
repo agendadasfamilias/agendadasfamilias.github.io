@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:mercado-da-alegria-batalha-dez26@agenda-familias-porto
-DTSTAMP:20261226T142902Z
+DTSTAMP:20261226T150114Z
 DTSTART;TZID=Europe/Lisbon:20261226T100000
 DTEND;TZID=Europe/Lisbon:20261226T113000
 SUMMARY:Mercado da Alegria (Batalha)

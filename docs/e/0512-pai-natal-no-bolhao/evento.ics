@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0512-pai-natal-no-bolhao@agenda-familias-porto
-DTSTAMP:20261226T142902Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261226T150114Z
+DTSTART;TZID=Europe/Lisbon:20261205T110000
+DTEND;TZID=Europe/Lisbon:20261205T123000
 SUMMARY:Pai Natal no Bolhão
 LOCATION:Mercado do Bolhão\, R. Formosa\, 322
 DESCRIPTION:O Mercado do Bolhão recebe uma visita muito esperada: o Pai N

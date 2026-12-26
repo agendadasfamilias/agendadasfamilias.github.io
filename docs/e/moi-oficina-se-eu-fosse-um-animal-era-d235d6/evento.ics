@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-oficina-se-eu-fosse-um-animal-era-d235d6@agenda-familias-porto
+DTSTAMP:20261226T150115Z
+DTSTART;TZID=Europe/Lisbon:20270123T160000
+DTEND;TZID=Europe/Lisbon:20270123T173000
+SUMMARY:OFICINA - Se eu fosse um animal\, era...
+LOCATION:Biblioteca Municipal de Alhos Vedros
+DESCRIPTION:Depois de ouvirem a história\, as famílias exploram um pouco
+  sobre os animais que nela participam. Cada participante identifica o ani
+ mal que mais gosta e partilha a sua escolha. A proposta é fazerem a cara
+  do animal escolhido. Podem incluir nos trabalhos pintura\, colagens\, im
+ itação dos movimentos e sons dos animais. Destinatários: Crianças e F
+ amílias. Lotação: 25 participantes.\n\nhttps://agendadasfamilias.githu
+ b.io/e/moi-oficina-se-eu-fosse-um-animal-era-d235d6/
+URL:https://agendadasfamilias.github.io/e/moi-oficina-se-eu-fosse-um-anima
+ l-era-d235d6/
+END:VEVENT
+END:VCALENDAR

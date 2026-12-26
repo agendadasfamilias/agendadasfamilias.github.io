@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:pequenos-grandes-artistas-1794580037339@agenda-familias-porto
-DTSTAMP:20261226T142902Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261226T150114Z
+DTSTART;TZID=Europe/Lisbon:20261212T110000
+DTEND;TZID=Europe/Lisbon:20261212T123000
 SUMMARY:Pequenos Grandes Artistas
 LOCATION:Galeria Presença\, R. de Miguel Bombarda\, 570
 DESCRIPTION:Uma floresta imaginária\, figuras que se transformam e encont

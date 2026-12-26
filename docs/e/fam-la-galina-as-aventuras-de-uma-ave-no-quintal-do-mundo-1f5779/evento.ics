@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:fam-la-galina-as-aventuras-de-uma-ave-no-quintal-do-mundo-1f5779@agend
+ a-familias-porto
+DTSTAMP:20261226T150115Z
+DTSTART;TZID=Europe/Lisbon:20270123T180000
+DTEND;TZID=Europe/Lisbon:20270123T193000
+SUMMARY:La Galina - As aventuras de uma ave no quintal do mundo
+LOCATION:
+DESCRIPTION:Gondifelos | Casa da Pedreira - 18h00 Entrada gratuita | Públ
+ ico-alvo: famílias | Autora: Grasiela Müller | Promotor: Fértil Cultur
+ al Em uma aldeia não muito distante\, atrás dos montes\, havia um galin
+ heiro não muito populoso\, porém habitado pela protagonista da nossa hi
+ stória: La Galina. Desde os tempos da pergunta 'Quem chegou primeiro: o 
+ ovo ou a galinha?' a curiosidade já morava na casca\, na clara\, na gema
+  e\, depois\, nos pensamentos dessa galinha. A galinha sentia profundamen
+ te uma vontade de saber o que existia atrás dos montes. Todos os dias\, 
+ juntamente com os bichos que viviam atrás das…\n\nhttps://agendadasfam
+ ilias.github.io/e/fam-la-galina-as-aventuras-de-uma-ave-no-quintal-do-mun
+ do-1f5779/
+URL:https://agendadasfamilias.github.io/e/fam-la-galina-as-aventuras-de-um
+ a-ave-no-quintal-do-mundo-1f5779/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:fam-o-livro-com-frio-39c140@agenda-familias-porto
+DTSTAMP:20261226T150115Z
+DTSTART;TZID=Europe/Lisbon:20270123T103000
+DTEND;TZID=Europe/Lisbon:20270123T120000
+SUMMARY:O Livro com Frio
+LOCATION:
+DESCRIPTION:Programa BMCCB (Arte entre Livros) Biblioteca Municipal Camilo
+  Castelo Branco - 10h30 Público-alvo: famílias | Autor: André Madaleno
+  | Inscrições: 252 312 699 Este livro está cheio de frio e precisa urg
+ entemente de se aquecer\, mas parece que ninguém sabe como o fazer! E tu
+ ? Sabes como aquecer um livro?\n\nhttps://agendadasfamilias.github.io/e/f
+ am-o-livro-com-frio-39c140/
+URL:https://agendadasfamilias.github.io/e/fam-o-livro-com-frio-39c140/
+END:VEVENT
+END:VCALENDAR

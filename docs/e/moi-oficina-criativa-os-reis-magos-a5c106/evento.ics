@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:moi-oficina-criativa-os-reis-magos-a5c106@agenda-familias-porto
+DTSTAMP:20261226T150115Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270107
+SUMMARY:Oficina criativa - “Os Reis Magos”
+LOCATION:Biblioteca Municipal Bruno Vieira Amaral – Vale da Amoreira
+DESCRIPTION:Vem participar na construção dos Reis Magos\, com materiais 
+ reciclados e diverte-te no meio da magia. Destinatários: Crianças e fam
+ ílias.\n\nhttps://agendadasfamilias.github.io/e/moi-oficina-criativa-os-
+ reis-magos-a5c106/
+URL:https://agendadasfamilias.github.io/e/moi-oficina-criativa-os-reis-mag
+ os-a5c106/
+END:VEVENT
+END:VCALENDAR
