@@ -68,7 +68,7 @@ MON = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'ago
 DOW = ['segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado', 'domingo']
 MON_EN = 'January February March April May June July August September October November December'.split()
 DOW_EN = 'Monday Tuesday Wednesday Thursday Friday Saturday Sunday'.split()
-ID_RE = re.compile(r'^[a-z0-9][a-z0-9-]{0,150}$')
+ID_RE = re.compile(r'^[a-z0-9][a-z0-9_-]{0,150}$')
 
 esc = lambda s: html.escape(str(s or ''), quote=True)
 
