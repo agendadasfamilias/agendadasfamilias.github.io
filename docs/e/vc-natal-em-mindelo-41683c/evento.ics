@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-natal-em-mindelo-41683c@agenda-familias-porto
+DTSTAMP:20261226T221510Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270108
+SUMMARY:Natal em Mindelo
+LOCATION:Mindelo\, Mindelo
+DESCRIPTION:Gala de Natal "Que Noite é esta? Bem-vindos à nossa casa"\n\
+ nhttps://agendadasfamilias.github.io/e/vc-natal-em-mindelo-41683c/
+URL:https://agendadasfamilias.github.io/e/vc-natal-em-mindelo-41683c/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-natal-com-todos-concertos-pelo-concelho-aquaeductus-ensemble-9ab35f
+ @agenda-familias-porto
+DTSTAMP:20261226T221511Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270104
+SUMMARY:Natal com Todos - Concertos pelo Concelho | Aquaeductus Ensemble
+LOCATION:
+DESCRIPTION:No âmbito da programação de Natal promovida pela Câmara Mu
+ nicipal\, entre novembro e janeiro\, as freguesias do concelho vão acolh
+ er os concertos de Natal pelo coletivo de músicos do Conservatório de M
+ úsica de Vila do Conde\, “Aquaeductus Ensemble”. 28 novembro 21h30 -
+  Igreja Matriz de Árvore (Divino Salvador) 29 novembro 16h00 - Igreja Pa
+ roquial de Guilhabreu 19h00 - Igreja de S. Cristóvão de Rio Mau (Român
+ ica) 30 novembro 21h30 - Igreja de Santiago de Labruge 1 dezembro 16h00 -
+  Igreja Paroquial da Junqueira 19h00 - Igreja Paroquial de Touguinhó (Di
+ vino Salvador) 4 dezembro 21h30 - Igreja de…\n\nhttps://agendadasfamili
+ as.github.io/e/vc-natal-com-todos-concertos-pelo-concelho-aquaeductus-ens
+ emble-9ab35f/
+URL:https://agendadasfamilias.github.io/e/vc-natal-com-todos-concertos-pel
+ o-concelho-aquaeductus-ensemble-9ab35f/
+END:VEVENT
+END:VCALENDAR
