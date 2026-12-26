@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-mercado-de-natal-vairao-12af39@agenda-familias-porto
+DTSTAMP:20261226T213741Z
+DTSTART;TZID=Europe/Lisbon:20261205T180000
+DTEND;TZID=Europe/Lisbon:20261205T193000
+SUMMARY:Mercado de Natal | Vairão
+LOCATION:Vairão Rua do Convento\, nº 21\, Vairão Rua do Convento\, nº 
+ 21
+DESCRIPTION:O Natal está a chegar e\, como já é tradição\, o Mercado 
+ de Natal está de volta ao Convento de Vairão! 🎄 No dia 5 de dezembro
+ \, a partir das 15h\, voltamos a encher o Convento de Vairão de luz\, co
+ r e espírito natalício. Vão estar presentes os movimentos\, associaç
+ ões e grupos da freguesia\, com comes e bebes\, doces de Natal\, artesan
+ ato\, pequenas lembranças e outras surpresas. Ao visitar\, petiscar e co
+ mprar nas barraquinhas\, está a apoiar diretamente quem dá vida a Vair
+ ão e a ajudar estes grupos a continuar o seu trabalho ao longo do ano 
+ ❤️ Durante a tarde e o início da noite\, haverá animação para…\
+ n\nhttps://agendadasfamilias.github.io/e/vc-mercado-de-natal-vairao-12af3
+ 9/
+URL:https://agendadasfamilias.github.io/e/vc-mercado-de-natal-vairao-12af3
+ 9/
+END:VEVENT
+END:VCALENDAR

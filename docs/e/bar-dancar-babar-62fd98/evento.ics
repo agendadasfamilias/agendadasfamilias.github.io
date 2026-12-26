@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bar-dancar-babar-62fd98@agenda-familias-porto
+DTSTAMP:20261226T213742Z
+DTSTART;TZID=Europe/Lisbon:20270228T160000
+DTEND;TZID=Europe/Lisbon:20270228T173000
+SUMMARY:Dançar Babar
+LOCATION:Theatro Gil Vicente
+DESCRIPTION:Babar é um pequeno elefante\, elegante e majestoso\, conhecid
+ o pelo seu belo fato verde e coroa dourada. Foi uma personagem que nasceu
+  das histórias que Cécile de Brunhoff\, pianista\, contava aos seus doi
+ s filhos\, Laurent e Mathieu. A pedido dos meninos\, o pai\, Jean de Brun
+ hoff\, deu-lhe vida\, transformando estas aventuras num livro ilustrado p
+ ublicado em 1931 com o título: Histoire de Babar\, le petit éléphant. 
+ Jean de Brunhoff morre precocemente em 1937\, e foi o seu filho mais velh
+ o\, Laurent\, que\, aos 21 anos\, decidiu continuar a história de Babar.
+  Publicou cerca de 50 livros ao longo de várias…\n\nhttps://agendadasf
+ amilias.github.io/e/bar-dancar-babar-62fd98/
+URL:https://agendadasfamilias.github.io/e/bar-dancar-babar-62fd98/
+END:VEVENT
+END:VCALENDAR

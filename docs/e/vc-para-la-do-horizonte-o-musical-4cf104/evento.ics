@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-para-la-do-horizonte-o-musical-4cf104@agenda-familias-porto
+DTSTAMP:20261226T213741Z
+DTSTART;TZID=Europe/Lisbon:20261122T160000
+DTEND;TZID=Europe/Lisbon:20261122T173000
+SUMMARY:"Para Lá do Horizonte - O Musical"
+LOCATION:Auditório CCO Av. Dr. João Canavarro\, 335 4480-668\, Vila do C
+ onde\, Auditório CCO Av. Dr. João Canavarro\, 335 4480-668\, Vila do Co
+ nde
+DESCRIPTION:Há sonhos que são maiores do que o mundo que conhecemos… e
+  aventuras que começam quando temos coragem de dar o primeiro passo! No 
+ dia 22 de novembro\, o FesTacco 2026 convida os mais pequenos — e os gr
+ aúdos também! — a embarcar numa viagem inesquecível com “Para Lá 
+ do Horizonte – O Musical”. Numa ilha onde as tradições passam de ge
+ ração em geração\, uma jovem sonhadora sente o chamamento do oceano e
+  de um destino que vai muito além do horizonte. Quando uma antiga ameaç
+ a coloca em perigo a natureza e a sua comunidade\, começa uma aventura c
+ heia de desafios\, descobertas surpreendentes e…\n\nhttps://agendadasfa
+ milias.github.io/e/vc-para-la-do-horizonte-o-musical-4cf104/
+URL:https://agendadasfamilias.github.io/e/vc-para-la-do-horizonte-o-musica
+ l-4cf104/
+END:VEVENT
+END:VCALENDAR

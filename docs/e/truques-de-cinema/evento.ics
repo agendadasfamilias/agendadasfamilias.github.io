@@ -2,8 +2,8 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
-UID:bat-truques-de-cinema-0fc721@agenda-familias-porto
-DTSTAMP:20261226T212404Z
+UID:truques-de-cinema@agenda-familias-porto
+DTSTAMP:20261226T213741Z
 DTSTART;TZID=Europe/Lisbon:20270206T151500
 DTEND;TZID=Europe/Lisbon:20270206T164500
 SUMMARY:Truques de Cinema
@@ -15,8 +15,8 @@ DESCRIPTION:Nesta sessão de curtas-metragens\, viajamos pela história do
  motion às experiências de cinema sem câmara\, passando por intervenç
  ões na película e jogos de perspetiva\, esta sessão convida-nos a desc
  obrir diferentes formas de brincar com as imagens e de explorar as possib
- ilidades do cinema. Classificação: M/6.\n\nhttps://agendadasfamilias.gi
- thub.io/e/bat-truques-de-cinema-0fc721/
-URL:https://agendadasfamilias.github.io/e/bat-truques-de-cinema-0fc721/
+ ilidades do cinema.\n\nhttps://agendadasfamilias.github.io/e/truques-de-c
+ inema/
+URL:https://agendadasfamilias.github.io/e/truques-de-cinema/
 END:VEVENT
 END:VCALENDAR

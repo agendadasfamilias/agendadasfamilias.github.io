@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-natal-no-mercado-municipal-b65cf8@agenda-familias-porto
+DTSTAMP:20261226T213741Z
+DTSTART;TZID=Europe/Lisbon:20261219T100000
+DTEND;TZID=Europe/Lisbon:20261219T113000
+SUMMARY:Natal no Mercado Municipal
+LOCATION:Mercado Municipal Eng. Eduardo Pacheco\, Mercado Municipal Eng. E
+ duardo Pacheco
+DESCRIPTION:No dia 19 de dezembro\, o Terraço do Mercado recebe um evento
+  que reúne o conjunto de concessionários em torno de uma experiência c
+ entral dedicada à gastronomia\, à partilha e à interação com o públ
+ ico. A Peixaria Sul será o ponto de preparação das iguarias\, dando pr
+ otagonismo aos sabores e à riqueza dos produtos gastronómicos\, enquant
+ o a zona central do Terrado do Mercado se transforma num espaço de degus
+ tação\, descoberta e convívio. Ao longo do dia\, os visitantes são co
+ nvidados a descobrir os diferentes concessionários\, conhecer as suas pr
+ opostas e participar numa experiência que celebra a…\n\nhttps://agenda
+ dasfamilias.github.io/e/vc-natal-no-mercado-municipal-b65cf8/
+URL:https://agendadasfamilias.github.io/e/vc-natal-no-mercado-municipal-b6
+ 5cf8/
+END:VEVENT
+END:VCALENDAR

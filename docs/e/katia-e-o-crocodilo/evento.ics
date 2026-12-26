@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
-UID:bat-katia-e-o-crocodilo-dda218@agenda-familias-porto
-DTSTAMP:20261226T212404Z
+UID:katia-e-o-crocodilo@agenda-familias-porto
+DTSTAMP:20261226T213741Z
 DTSTART;TZID=Europe/Lisbon:20270123T151500
 DTEND;TZID=Europe/Lisbon:20270123T164500
-SUMMARY:Kátia e o Crocodilo
+SUMMARY:Kátia e o Crocodilo\, de Věra Plívová-Šimková
 LOCATION:Batalha Centro de Cinema\, Praça da Batalha\, 47
 DESCRIPTION:Um amigo da escola pede a Kátia que cuide dos animais da sua 
  turma durante as férias de verão: dois coelhos\, um macaco\, ratos\, um
@@ -16,8 +16,8 @@ DESCRIPTION:Um amigo da escola pede a Kátia que cuide dos animais da sua
  ma criança\, observamos o contexto político\, social e cultural que ant
  ecedeu a Primavera de Praga — e que também serviu de pano de fundo à 
  comédia satírica The Firemen’s Ball\, de Miloš Forman\, realizado na
-  mesma época. Classificação: M/6 (Recomendado a…\n\nhttps://agendada
- sfamilias.github.io/e/bat-katia-e-o-crocodilo-dda218/
-URL:https://agendadasfamilias.github.io/e/bat-katia-e-o-crocodilo-dda218/
+  mesma época.\n\nhttps://agendadasfamilias.github.io/e/katia-e-o-crocodi
+ lo/
+URL:https://agendadasfamilias.github.io/e/katia-e-o-crocodilo/
 END:VEVENT
 END:VCALENDAR

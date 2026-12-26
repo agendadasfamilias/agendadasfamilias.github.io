@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-hora-do-conto-feliz-natal-toupeirinha-de-orianne-lallemand-a1f2ea@a
+ genda-familias-porto
+DTSTAMP:20261226T213741Z
+DTSTART;TZID=Europe/Lisbon:20261209T160000
+DTEND;TZID=Europe/Lisbon:20261209T173000
+SUMMARY:Hora do Conto - "Feliz Natal\,Toupeirinha!" de Orianne Lallemand
+LOCATION:Jardim Júlio Graça\, Jardim Júlio Graça
+DESCRIPTION:Atividade agendada para a Fábrica das Memórias do Mercado de
+  Natal\, no Jardim Júlio Graça.\n\nhttps://agendadasfamilias.github.io/
+ e/vc-hora-do-conto-feliz-natal-toupeirinha-de-orianne-lallemand-a1f2ea/
+URL:https://agendadasfamilias.github.io/e/vc-hora-do-conto-feliz-natal-tou
+ peirinha-de-orianne-lallemand-a1f2ea/
+END:VEVENT
+END:VCALENDAR

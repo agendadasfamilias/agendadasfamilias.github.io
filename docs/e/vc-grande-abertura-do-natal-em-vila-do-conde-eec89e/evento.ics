@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-grande-abertura-do-natal-em-vila-do-conde-eec89e@agenda-familias-po
+ rto
+DTSTAMP:20261226T213741Z
+DTSTART;TZID=Europe/Lisbon:20261129T180000
+DTEND;TZID=Europe/Lisbon:20261129T193000
+SUMMARY:Grande abertura do Natal em Vila do Conde
+LOCATION:Cais da Alfândega\, Cais da Alfândega
+DESCRIPTION:É já no próximo dia 29 de novembro\, às 18h00\, que a Magi
+ a do Natal chega a Vila do Conde. Espetáculo de Videomapping - Cais da A
+ lfândega Performance com Esfera Aérea Chegada do Pai Natal Ligação da
+ s iluminações decorativas de Natal A magia do Natal ganha vida com uma 
+ sessão de fogo de artifício\, que marca o início de uma noite especial
+ \, seguida da Grande Parada de Natal . O cortejo percorre as ruas da cida
+ de\, partindo do Cais da Alfândega e tendo como destino o Jardim Júlio 
+ Graça\, levando alegria\, música e encanto a todos os que se juntam a e
+ sta celebração. 19h00 | Abertura do Mercado de…\n\nhttps://agendadasf
+ amilias.github.io/e/vc-grande-abertura-do-natal-em-vila-do-conde-eec89e/
+URL:https://agendadasfamilias.github.io/e/vc-grande-abertura-do-natal-em-v
+ ila-do-conde-eec89e/
+END:VEVENT
+END:VCALENDAR

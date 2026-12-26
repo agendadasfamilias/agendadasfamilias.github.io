@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-o-dia-mais-curto-38dde7@agenda-familias-porto
+DTSTAMP:20261226T213741Z
+DTSTART;TZID=Europe/Lisbon:20261220T160000
+DTEND;TZID=Europe/Lisbon:20261220T173000
+SUMMARY:O Dia Mais Curto
+LOCATION:Teatro Municipal de Vila do Conde\, Teatro Municipal de Vila do C
+ onde
+DESCRIPTION:Um conjunto de curtas-metragens de animação que explora tema
+ s como a amizade e a coragem\, com personagens peculiares e momentos muit
+ o engraçados. Ideal para toda a família\, esta sessão promete divertir
+  e emocionar.\n\nhttps://agendadasfamilias.github.io/e/vc-o-dia-mais-curt
+ o-38dde7/
+URL:https://agendadasfamilias.github.io/e/vc-o-dia-mais-curto-38dde7/
+END:VEVENT
+END:VCALENDAR

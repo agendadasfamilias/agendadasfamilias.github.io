@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:arc-pequenos-construtores-castrejos-8a6ef7@agenda-familias-porto
-DTSTAMP:20261226T212404Z
+DTSTAMP:20261226T213741Z
 DTSTART;TZID=Europe/Lisbon:20261226T150000
 DTEND;TZID=Europe/Lisbon:20261226T163000
 SUMMARY:Pequenos Construtores Castrejos

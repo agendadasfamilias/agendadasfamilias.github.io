@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-vila-joga-61f880@agenda-familias-porto
+DTSTAMP:20261226T213741Z
+DTSTART;TZID=Europe/Lisbon:20261107T160000
+DTEND;TZID=Europe/Lisbon:20261107T173000
+SUMMARY:Vila Joga
+LOCATION:Centro Municipal de Juventude de Vila do Conde\, Centro Municipal
+  de Juventude de Vila do Conde
+DESCRIPTION:Sessão de jogos de tabuleiro em colaboração com o café "A 
+ Jogar É Que a Gente Se Entende" todos os primeiros sábados do mês no V
+ ila Jovem\, espaço inserido no interior do Centro Municipal de Juventude
+ . O plano perfeito para o seu sábado à tarde e onde toda a família é 
+ bem vinda!\n\nhttps://agendadasfamilias.github.io/e/vc-vila-joga-61f880/
+URL:https://agendadasfamilias.github.io/e/vc-vila-joga-61f880/
+END:VEVENT
+END:VCALENDAR

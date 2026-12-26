@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vc-festacco-2026-adca99@agenda-familias-porto
+DTSTAMP:20261226T213741Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261129
+SUMMARY:FesTacco 2026
+LOCATION:Auditório do CCO Av. Dr. João Canavarro\, 335 4480-668\, Vila d
+ o Conde\, Auditório do CCO Av. Dr. João Canavarro\, 335 4480-668\, Vila
+  do Conde
+DESCRIPTION:De 7 a 28 de novembro\, o Auditório do CCO\, em Vila do Conde
+ \, recebe mais uma edição do FesTacco – Festival de Teatro Amador\, c
+ om uma programação diversificada\, dedicada a públicos de todas as ida
+ des. O festival arranca com Quem Não Chora\, Não Mama!\, uma revista à
+  portuguesa marcada pelo humor\, pela música e pela crítica social. A p
+ rogramação inclui ainda Esta Boneca é Minha\, um espetáculo para cria
+ nças e famílias\, A Revolução das Estátuas\, uma farsa sobre o poder
+  e a mudança\, Um Sarilho para Casar\, uma comédia repleta de peripéci
+ as\, e Para Lá do Horizonte – O Musical\, uma aventura musical…\n\nh
+ ttps://agendadasfamilias.github.io/e/vc-festacco-2026-adca99/
+URL:https://agendadasfamilias.github.io/e/vc-festacco-2026-adca99/
+END:VEVENT
+END:VCALENDAR
