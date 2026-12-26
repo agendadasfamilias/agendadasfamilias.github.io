@@ -7,7 +7,7 @@ publishing an empty agenda.
 data/events.json keeps every event that ended less than KEEP_DAYS ago, so the
 page of an event someone shared keeps working for a while after it ends.
 """
-import datetime, json, os, subprocess, sys, tempfile
+import concurrent.futures, datetime, json, os, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.join(ROOT, 'scraper')
@@ -166,12 +166,14 @@ def main():
         pages = os.path.join(tmp, 'pages')
         raw = os.path.join(tmp, 'raw.json')
         new = os.path.join(tmp, 'events.json')
+        # The other councils are read at the same time as the Agenda Porto, which alone can take over ten minutes: GitHub stops the job after 30.
+        nearby = os.path.join(tmp, 'nearby.json')
+        others = concurrent.futures.ThreadPoolExecutor(1).submit(py, 'others.py', nearby, timeout=720)
         py('fetch.py', pages, DATA)
         py('parse.py', pages, raw)
         # Neighbouring municipalities: a failure there is reported but never blocks publishing.
-        nearby = os.path.join(tmp, 'nearby.json')
         try:
-            py('others.py', nearby, timeout=720)
+            others.result()
             both = json.load(open(raw, encoding='utf-8')) + json.load(open(nearby, encoding='utf-8'))
             json.dump(both, open(raw, 'w', encoding='utf-8'), ensure_ascii=False)
         except Exception as err:
