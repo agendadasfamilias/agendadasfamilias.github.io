@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mdr-festas-de-natal-2026-17f7c7@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270111
+SUMMARY:Festas de Natal 2026
+LOCATION:
+DESCRIPTION:O programa das Festas de Natal e de Fim de Ano 2026/2027\, tem
+  início no dia 1 de dezembro\, pelas 19h00\, na Praça do Povo\, com a t
+ radicional cerimónia de inauguração da iluminação de Natal\, seguida
+  do Concerto das Luzes\, que assinala oficialmente o arranque da quadra f
+ estiva. Neste dia abre também o Mercadinho de Natal na Avenida Arriaga\,
+  o Presépio\, a Aldeia Etnográfica no Largo da Restauração\, o Natal 
+ das Crianças no Jardim Municipal\, assim como o Pavilhão do Bordado Mad
+ eira e Artesanato Regional. De 1 de dezembro a 10 de janeiro\, serão 177
+  atuações\, entre concertos\, grupos folclóricos\,…\n\nhttps://agend
+ adasfamilias.github.io/e/mdr-festas-de-natal-2026-17f7c7/
+URL:https://agendadasfamilias.github.io/e/mdr-festas-de-natal-2026-17f7c7/
+END:VEVENT
+END:VCALENDAR

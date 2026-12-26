@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ang-azores-gamefest-0a8970@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Azores GameFest
+LOCATION:Parque Multissetorial da Ilha Terceira
+DESCRIPTION:O Azores GameFest\, um dos maiores eventos de Gaming e Esports
+  dos Açores regressa à Ilha Terceira\, no Pavilhão Multiusos do Parque
+  Multissetorial\, entre os dias 29 e 31 de janeiro e promete novas áreas
+ \, torneios\, convidados\, workshops e painéis com muitas novidades e co
+ nteúdos dedicados aos fãs do gaming mas também para toda a família.\n
+ \nhttps://agendadasfamilias.github.io/e/ang-azores-gamefest-0a8970/
+URL:https://agendadasfamilias.github.io/e/ang-azores-gamefest-0a8970/
+END:VEVENT
+END:VCALENDAR

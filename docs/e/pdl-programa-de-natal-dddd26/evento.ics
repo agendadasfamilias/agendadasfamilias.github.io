@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pdl-programa-de-natal-dddd26@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270102
+SUMMARY:Programa de Natal
+LOCATION:
+DESCRIPTION:Ao longo da quadra\, a cidade recebe animação para todas as 
+ idades\, com o regresso de várias atrações tradicionais\, atividades p
+ ara famílias e escolas no Mercado da Graça\, música nas ruas do centro
+  histórico\, concertos e iniciativas desportivas e culturais. A noite de
+  31 de dezembro será marcada por um programa musical com bandas e DJ\, f
+ ogo de artifício à meia-noite e festa de entrada no novo ano. Para faci
+ litar o acesso à baixa e apoiar o comércio local\, a autarquia volta a 
+ disponibilizar estacionamento gratuito em condições específicas e um a
+ utocarro de Natal gratuito\, a que se junta uma…\n\nhttps://agendadasfa
+ milias.github.io/e/pdl-programa-de-natal-dddd26/
+URL:https://agendadasfamilias.github.io/e/pdl-programa-de-natal-dddd26/
+END:VEVENT
+END:VCALENDAR

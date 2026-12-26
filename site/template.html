@@ -1171,7 +1171,7 @@ const ICON = {
 };
 const VENUES = [...new Set(evs.map(e => e.v).filter(Boolean))];
 const THEMES = (() => {
-  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa','setubal','braga','aveiro','coimbra','viana','castelo','leiria','santarem','faro','algarve']);
+  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa','setubal','braga','aveiro','coimbra','viana','castelo','leiria','santarem','faro','algarve','madeira','acores','funchal']);
   const n = new Map();
   for (const e of evs) for (const w of new Set(norm(e.t + ' ' + e.st).split(/[^a-z]+/))) if (w.length > 3 && !GENERIC.has(w) && !STOP.has(w)) n.set(w, (n.get(w) || 0) + 1);
   return [...n].filter(([, c]) => c >= 3).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w]) => w);

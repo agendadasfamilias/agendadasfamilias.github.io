@@ -13,8 +13,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EVENTS, OUT = (os.path.join(ROOT, 'data', n) for n in ('events.json', 'locais.json'))
 API = 'https://nominatim.openstreetmap.org/search?'
 RETRY = 60
-# Outside these limits (mainland Portugal) a result is wrong.
+# Outside these limits a result is wrong: south, north, west, east.
 BOX = (36.9, 42.2, -9.6, -6.1)
+MADEIRA, AZORES = (32.3, 33.2, -17.4, -16.2), (36.8, 39.8, -31.4, -25.0)
+# Towns on the islands: several share their name with other places («Santa Cruz», «Calheta»).
+ISLANDS = {**dict.fromkeys(['Funchal', 'Câmara de Lobos', 'Santa Cruz', 'Machico', 'Santana', 'São Vicente', 'Porto Moniz', 'Calheta', 'Ponta do Sol', 'Ribeira Brava', 'Porto Santo'], ('Madeira', MADEIRA)),
+           **dict.fromkeys(['Ponta Delgada', 'Angra do Heroísmo', 'Ribeira Grande', 'Praia da Vitória', 'Horta'], ('Açores', AZORES))}
 FULL = {'Gaia': 'Vila Nova de Gaia', 'Famalicão': 'Vila Nova de Famalicão'}
 NOWHERE = r'^(?:varios|diversos) (?:locais|espacos)|^online'
 last = [0.0]
@@ -31,6 +35,11 @@ def ask(q):
     url = API + urllib.parse.urlencode(dict(q=q, format='jsonv2', countrycodes='pt', addressdetails=1, limit=5))
     req = urllib.request.Request(url, headers={'User-Agent': 'family-events-agenda/1.0', 'Accept-Language': 'pt'})
     return json.load(urllib.request.urlopen(req, timeout=20))
+
+
+def in_box(key, at):
+    box = ISLANDS.get(key.split('|')[0], ('', BOX))[1]
+    return box[0] < at[0] < box[1] and box[2] < at[1] < box[3]
 
 
 def km(a, b):
@@ -110,7 +119,8 @@ def main(seconds=240):
                 break
             if not venue:
                 full = FULL.get(town, town)
-                got = [r for r in ask(f'{full}, Portugal') if inside(r, full, None, others)]
+                where = ISLANDS[town][0] + ', Portugal' if town in ISLANDS else 'Portugal'
+                got = [r for r in ask(f'{full}, {where}') if inside(r, full, None, others) and in_box(town, (float(r['lat']), float(r['lon'])))]
                 if got:
                     best = next((r for r in got if r.get('addresstype') in ('city', 'town')), got[0])
                     done[key] = [round(float(best['lat']), 4), round(float(best['lon']), 4), 'concelho']
@@ -123,7 +133,7 @@ def main(seconds=240):
             new += 1
     except Exception as err:          # no network, or the service refuses: what is known stays
         print(f'places: stopped ({type(err).__name__}: {err})')
-    done = {k: v for k, v in sorted(done.items()) if (BOX[0] < v[0] < BOX[1] and BOX[2] < v[1] < BOX[3])}
+    done = {k: v for k, v in sorted(done.items()) if in_box(k, v)}
     open(OUT, 'w', encoding='utf-8').write(json.dumps(done, ensure_ascii=False).replace('], "', '],\n"') + '\n')
     n = [done.get(k, [0, 0, 'falta'])[2] for k in todo if not k.endswith('|')]
     print(f'places: {new} new; ' + ', '.join(f'{n.count(x)} {x}' for x in sorted(set(n))))

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mdr-natal-na-ribeira-brava-7f4bc3@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20270110
+SUMMARY:Natal na Ribeira Brava
+LOCATION:Marginal da Ribeira Brava
+DESCRIPTION:De 30 de novembro a 9 de janeiro\, a Ribeira Brava transforma-
+ se num cenário de magia e encanto\, com um programa de Natal repleto de 
+ iniciativas\, para toda a família. A noite de abertura promete muitas no
+ vidades e surpresas! Os jardins da Câmara Municipal iluminam-se com um e
+ spetáculo de videomapping\, acompanhado pelas vozes do Coro Infantojuven
+ il da Ribeira Brava\, num momento que promete dar início à quadra natal
+ ícia de forma especial. A festa continua com a inauguração do Mercadin
+ ho de Natal\, ao som da Orquestra Bandolinística da Ribeira Brava e com 
+ a animação musical de Júlia Ochoa. Para…\n\nhttps://agendadasfamilia
+ s.github.io/e/mdr-natal-na-ribeira-brava-7f4bc3/
+URL:https://agendadasfamilias.github.io/e/mdr-natal-na-ribeira-brava-7f4bc
+ 3/
+END:VEVENT
+END:VCALENDAR

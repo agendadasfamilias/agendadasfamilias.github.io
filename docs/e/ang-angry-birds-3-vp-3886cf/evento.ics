@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ang-angry-birds-3-vp-3886cf@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Angry Birds 3 (VP)
+LOCATION:Centro Cultural e de Congressos de Angra do Heroísmo
+DESCRIPTION:Horário: 9 e 10 de janeiro de 2027\, às 15h00 e às 18h00\, 
+ no Centro Cultural e de Congressos de Angra do Heroísmo\n\nRed e Silver\
+ , agora pais de três filhos\, precisam de encontrar o equilíbrio entre 
+ a vida familiar e uma nova missão de proporções mundiais. Quando uma n
+ ova vilã ameaça provocar o aquecimento global\, os protagonistas terão
+  de unir esforços para enfrentar esta ameaça e salvar o mundo da extin
+ ção. Uma nova aventura repleta de comédia\, ação e diversão para to
+ da a família. Em exibição: 9 e 10 de janeiro de 2027\, às 15h00 e às
+  18h00\, no Centro Cultural e de Congressos de Angra do Heroísmo. Traile
+ r Género\, versão\, duração e idade mínima Filme dos géneros coméd
+ ia\, animação\, aventura e ficção…\n\nhttps://agendadasfamilias.git
+ hub.io/e/ang-angry-birds-3-vp-3886cf/
+URL:https://agendadasfamilias.github.io/e/ang-angry-birds-3-vp-3886cf/
+END:VEVENT
+END:VCALENDAR

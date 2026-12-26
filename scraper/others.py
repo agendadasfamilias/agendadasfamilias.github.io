@@ -1917,7 +1917,156 @@ def ourem():
     return tribe('https://www.ourem.pt', 'Ourém', 'Câmara Municipal de Ourém', 'our')
 
 
-NEW = [('Leiria', leiria), ('Caldas da Rainha', caldas), ('Óbidos', obidos), ('Porto de Mós', porto_de_mos), ('Peniche', peniche),
+# ---------------------------------------------------------------- Madeira and the Azores
+# robots.txt checked on 26 Dec 2026. Left out because of it: Horta. The sites of the Azores government refuse automatic visits,
+# teatro.cm-funchal.pt was down, and the agenda of Câmara de Lobos has old events only.
+MADEIRA = ['Câmara de Lobos', 'Santa Cruz', 'Ponta do Sol', 'Ribeira Brava', 'São Vicente', 'Porto Moniz', 'Porto Santo', 'Machico', 'Santana', 'Calheta', 'Funchal']
+# The agenda does not say the town; these venues are in Funchal.
+IN_FUNCHAL = r'porta ?33|santo antonio|baltazar dias|atelier vicente|masf|arte sacra|santo amaro|quinta magnolia|centro de congressos|casa da luz|restock|tratuario|boa viagem|jardim municipal|praca do povo|avenida arriaga'
+WEEKDAYS = ['segunda', 'terca', 'quarta', 'quinta', 'sexta', 'sabado', 'domingo']
+
+
+def weekly(when, body):
+    """«todas as quartas-feiras», «Sábados - 11h30»: only those days. [] when the text does not say it."""
+    t = norm(body)
+    on = {n for n, d in enumerate(WEEKDAYS) if re.search(rf'(?:todas as|todos os|aos|as|nos|\|) {d}s?(?:-feiras?)?\b|\b{d}s(?:-feiras)? ?-', t)}
+    if not on or (when[1] - when[0]).days < 7:
+        return []
+    return [(when[0] + datetime.timedelta(days=n)).isoformat() for n in range((when[1] - when[0]).days + 1) if (when[0] + datetime.timedelta(days=n)).weekday() in on]
+
+
+def madeira():
+    base, today, out, seen = 'https://cultura.madeira.gov.pt', datetime.date.today(), [], set()
+    for start in range(0, 72, 12):
+        cards = soup(get(f'{base}/index.php/agenda-cultural' + (f'?start={start}' if start else ''))).select('.eb-event-item-grid-default-layout')
+        for c in cards:
+            a, kind = c.select_one('.eb-event-title'), ''
+            if not a or a['href'] in seen:
+                continue
+            seen.add(a['href'])
+            title, kind = re.sub(r' (?:Out|Set)\. \d{4} - \w+\. \d{4}$', '', text(a).strip('"“” ')), a['href'].split('/')[-2]
+            if kind in ('exposicoes', 'conferencias') and not re.search(CMS_KIDS, norm(title)):
+                continue
+            s = soup(get(base + a['href']))
+            # The dates have no year: the start is the last one that fits, the end comes after it.
+            ds = [(int(d), MON[m]) for d, m in re.findall(r'(\d{1,2}) de ([a-z]{3})', norm(text(c.select_one('.eb-event-date-time')))) if m in MON]
+            when = dates_without_year(ds, today)
+            body = text(s.select_one('.eb-description-details, .eb-description, #eb-event-page'))
+            body = re.split(r'Informação do evento', body)[0]
+            body = re.sub(r'^\W*' + re.escape(text(a).strip('"“” ')) + r'\W*', '', body)
+            days = weekly(when, body) if when else []
+            if not when or when[1] < today or not (days or in_window(when, today)) or re.search(CMS_NOT, norm(title)):
+                continue
+            if not (is_family(title, body) or re.search(r'publico mais jovem|criancas (?:a partir )?dos \d|para todas as idades', norm(body)) and not re.search(ADULT, norm(body))) or for_schools(body):
+                continue
+            venue = text(c.select_one('.eb-event-location a'))
+            t = norm(f'{title} {venue}')
+            town = next((x for x in MADEIRA if norm(x) in t), '') or ('Funchal' if re.search(IN_FUNCHAL, t) or not venue and re.search(IN_FUNCHAL, norm(body)) else next((x for x in MADEIRA if norm(x) in norm(body)), 'Madeira'))
+            if re.fullmatch(r'centro d[aeo]s? .*|.* - centro', norm(venue)):      # the middle of the town, not a cultural centre
+                venue = ''
+            img = c.select_one('img.eb-event-thumb')
+            plan = re.search(r'Calendário: *(.{10,400})$', body)      # the opening time is not the time of the other days
+            hours = plan[1] if plan else '\n'.join(x.strip() for x in re.findall(r'[^\n.]*\d{1,2}h\d{2}[^\n.]*', body)) if days else ''
+            out.append(raw(url=base + a['href'], title=title, venue=venue, time=hhmm(text(c.select_one('.eb-time'))) if when[0] == when[1] else '',
+                           hours=hours[:400], days=days, desc=body[:3000], price=free(body),
+                           img=base + urllib.parse.quote(img['src'], safe='/%') if img else '', tags=[kind], cc=town, src='Cultura Madeira', id=slug_id('mdr', a['href'], title), family=True, **span(when)))
+        if len(cards) < 12:
+            break
+    return out
+
+
+def dates_without_year(ds, today):
+    if not ds:
+        return None
+    (d1, m1), (d2, m2) = ds[0], ds[-1]
+    best = None
+    for y in (today.year - 1, today.year, today.year + 1):
+        try:
+            a = datetime.date(y, m1, d1)
+            b = datetime.date(y + ((m2, d2) < (m1, d1)), m2, d2)
+        except ValueError:
+            continue
+        if b >= today and best is None:
+            best = (a, b)
+    return best
+
+
+def angra():
+    today, out = datetime.date.today(), []
+    for c in soup(get('https://angradoheroismo.pt/eventos/')).select('.em-item[data-href]'):
+        a = c.select_one('.em-item-title a')
+        title = unicodedata.normalize('NFKC', text(a))          # some titles come in «𝗯𝗼𝗹𝗱» letters
+        ds = [datetime.date(int(y), int(m), int(d)) for d, m, y in re.findall(r'(\d\d)/(\d\d)/(\d{4})', text(c.select_one('.em-event-date')))]
+        t = norm(title)
+        if not ds or ds[-1] < today or re.search(CMS_NOT + r'|^exposicao|^conferencia|^concerto|^lancamento|^documento do mes|passagem de ano', t) and not re.search(CMS_KIDS, t):
+            continue
+        when = (ds[0], ds[-1])
+        s = soup(get(a['href']))
+        full = unicodedata.normalize('NFKC', text(s))
+        body = full.split('Sinopse', 1)[-1].split('Adira à nossa newsletter')[0].strip(' |')
+        kind = (re.search(r'Eventos \W*(Cinema|Conferências e Literatura|Desporto|Exposições|Formações|Música|Teatro)', full) or [''] * 2)[1]
+        kind = 'Cinema' if t.startswith('cinema') else '' if kind == 'Cinema' else kind      # the Christmas programme is filed under films
+        title = re.sub(r'^Cinema: ', '', title)
+        days = weekly(when, body)
+        if not (days or in_window(when, today)) or not (is_family(title, body[:4000]) or re.search(CMS_KIDS + r'|\(?\bvp\b', t) or re.search(r'atividades infantis', norm(body))) or for_schools(body):
+            continue
+        hours, venue = text(c.select_one('.em-event-time')), text(c.select_one('.em-event-location'))
+        out.append(raw(url=a['href'], title=title, venue='' if norm(venue) == 'angra do heroismo' else venue, time=hhmm(hours) if ':' in hours and '00:00' not in hours else '',
+                       hours=(re.search(r'Em exibição: ([^.]{10,200})', body) or ['', ''])[1], desc=body[:3000], price=free(body), img=(c.select_one('.em-item-image img') or {}).get('src', '').split('?')[0], tags=[kind] if kind else [], days=days, cc='Angra do Heroísmo',
+                       src='Câmara Municipal de Angra do Heroísmo', id=slug_id('ang', a['href'], title), family=True, **span(when)))
+    return out
+
+
+def micaelense():
+    base, today, out = 'https://www.teatromicaelense.pt', datetime.date.today(), []
+    kids = get(base + '/agenda/servico-educativo/')
+    for u in dict.fromkeys(re.findall(r'href="(/agenda/20\d\d-\d\d-\d\d/[^"]+)"', get(base + '/agenda/'))):
+        day = datetime.date.fromisoformat(u.split('/')[2])
+        if day < today:
+            continue
+        s = soup(get(base + u))
+        title = re.sub(r'^Teatro Micaelense - | \(\d{4}-\d\d-\d\d\)$', '', meta(s, 'og:title'))
+        body = text(s.body).split('Bilheteira Aluguer de Espaços', 1)[-1]
+        ages = re.search(r'\bm/? ?(\d{1,2})\b', norm(body))
+        if ages and int(ages[1]) >= 12 or not (u in kids or is_family(title, body)) or for_schools(body):
+            continue
+        price = re.search(r'\d+[.,]\d\d ?€|€ ?\d+(?:[.,]\d\d)?', body)
+        intro = ' '.join(text(p) for p in s.select('.prose p') if len(text(p)) > 80 and not re.search(r'criação e interpretação|coprodução', text(p)))
+        out.append(raw(url=base + u, title=nice(title), venue='Teatro Micaelense', time=hhmm((re.search(r'20\d\d, (\d{1,2}H\d\d)', body) or ['', ''])[1].lower()),
+                       desc=(f'M/{int(ages[1])}. ' if ages else '') + (intro or body)[:2900], price=price[0] if price else free(body), img=urllib.parse.urljoin(base, meta(s, 'og:image')),
+                       tags=['Teatro'], cc='Ponta Delgada', src='Teatro Micaelense', id=slug_id('mic', u, title), family=True, **span((day, day))))
+    return out
+
+
+def ponta_delgada():
+    return cms('https://www.cm-pontadelgada.pt', ['/municipio/agenda'], 'Ponta Delgada', 'Câmara Municipal de Ponta Delgada', 'pdl')
+
+
+def ribeira_grande():
+    return cms('https://www.cm-ribeiragrande.pt', ['/municipio/comunicacao/agenda'], 'Ribeira Grande', 'Câmara Municipal da Ribeira Grande', 'rib')
+
+
+# Open data (dados.gov.pt, CC BY): the events of Pombal as RSS; the date is the one of the event. Checked on 26 Dec 2026 and not used:
+# Portal da Cultura (nothing for children with a date ahead), Cantanhede (the page also gives the hours), Benavente (empty), Ourém (does not answer).
+def pombal():
+    today, out = datetime.date.today(), []
+    for i in re.findall(r'<item>(.*?)</item>', get('https://www.cm-pombal.pt/pages/322.rss'), re.S):
+        tag = lambda n: htmllib.unescape((re.search(rf'<{n}>(.*?)</{n}>', i, re.S) or ['', ''])[1]).strip()
+        try:
+            at = datetime.datetime.strptime(tag('pubDate')[5:22], '%d %b %Y %H:%M')
+        except ValueError:
+            continue
+        title, inside = tag('title'), soup(tag('description'))
+        body, img = re.sub(r'^Sinopse: ', '', text(inside)), inside.select_one('img[src]')
+        if at.date() < today or re.search(CMS_NOT, norm(title)) or not (is_family(title, body) or re.search(CMS_KIDS, norm(title))) or for_schools(body):
+            continue
+        out.append(raw(url=tag('link'), title=nice(title), time=f'{at:%H:%M}', desc=body[:3000], price=free(body), img=img['src'] if img else '',
+                       cc='Pombal', src='Câmara Municipal de Pombal', id=slug_id('pbl', tag('link'), title), family=True, **span((at.date(), at.date()))))
+    return out
+
+
+NEW = [('Pombal', pombal), ('Madeira', madeira), ('Angra do Heroísmo', angra), ('Teatro Micaelense', micaelense), ('Ponta Delgada', ponta_delgada), ('Ribeira Grande', ribeira_grande),
+       ('Leiria', leiria), ('Caldas da Rainha', caldas), ('Óbidos', obidos), ('Porto de Mós', porto_de_mos), ('Peniche', peniche),
        ('Tomar', tomar), ('Almeirim', almeirim), ('Benavente', benavente), ('Ourém', ourem),
        ('Teatro das Figuras', figuras), ('Lagos', lagos), ('Lagoa', lagoa), ('Tavira', tavira),
        ('Viana do Castelo', viana), ('Arcos de Valdevez', arcos), ('Valença', valenca), ('Coimbragenda', coimbragenda), ('Agenda Coimbra', agenda_coimbra),

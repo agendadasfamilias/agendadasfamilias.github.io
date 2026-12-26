@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ang-programa-do-natal-em-angra-2026-c07e2d@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270111
+SUMMARY:Programa do Natal em Angra 2026
+LOCATION:
+DESCRIPTION:O Programa de Natal oferece uma agenda diversificada para toda
+ s as idades\, com concertos\, cinema\, animação de rua\, atividades inf
+ antis\, exposições\, oficinas e momentos de celebração religiosa. Ao 
+ longo de várias semanas\, a cidade ganha uma atmosfera festiva com a Ald
+ eia de Natal e várias iniciativas culturais\, promovendo o convívio e o
+  espírito de partilha típico desta época. Programa sujeito a alteraç
+ ões. PROGRAMA DE NATAL 2026 20 de novembro de 2026 a 10 de janeiro de 20
+ 27 20 NOV. SEXTA Abertura da iluminação de Natal 18h30\, Praça Velha A
+ bertura da Aldeia de Natal 18h30\, Praça Velha Grupo…\n\nhttps://agend
+ adasfamilias.github.io/e/ang-programa-do-natal-em-angra-2026-c07e2d/
+URL:https://agendadasfamilias.github.io/e/ang-programa-do-natal-em-angra-2
+ 026-c07e2d/
+END:VEVENT
+END:VCALENDAR

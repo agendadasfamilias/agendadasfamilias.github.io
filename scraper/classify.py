@@ -96,7 +96,7 @@ def space(ev):
         return 'Exterior', 'indicado'
     if re.match(r'biblioteca', norm(ev['venue'])):
         return 'Interior', 'estimado'
-    if re.search(r'\b(parque|jardim) de serralves\b', v) or (re.search(OUT_VENUE, norm(ev['venue']).replace('parque das nacoes', '')) and 'um teatro em cada bairro' not in v):
+    if re.search(r'\b(parque|jardim) de serralves\b', v) or (re.search(OUT_VENUE, norm(ev['venue']).replace('parque das nacoes', '').replace('parque multissetorial', '')) and 'um teatro em cada bairro' not in v):
         return 'Exterior', 'estimado'
     if re.search(IN_VENUE, v):
         return 'Interior', 'estimado'

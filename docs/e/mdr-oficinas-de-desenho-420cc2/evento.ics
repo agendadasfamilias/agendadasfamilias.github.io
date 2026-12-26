@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mdr-oficinas-de-desenho-420cc2@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+RDATE;VALUE=DATE:20261230,20270102,20270106,20270109,20270113,20270116,202
+ 70120,20270123,20270127,20270130,20270203,20270206,20270210,20270213,2027
+ 0217,20270220,20270224,20270227,20270303,20270306,20270310,20270313,20270
+ 317,20270320,20270324,20270327,20270331,20270403,20270407,20270410,202704
+ 14,20270417,20270421,20270424,20270428,20270501,20270505,20270508,2027051
+ 2,20270515,20270519,20270522,20270526,20270529,20270602,20270605,20270609
+ ,20270612,20270616,20270619,20270623,20270626,20270630
+SUMMARY:Oficinas de Desenho
+LOCATION:PORTA33
+DESCRIPTION:Horário: Quartas-feiras - 18h00 às 19h30 Sábados - 11h30 à
+ s 13h00\n\nPrática do desenho como atividade de mapeamento das relaçõe
+ s perceptivas com o mundo e com o próprio universo do pensamento. Ativid
+ ade desenvolvida a partir do programa expositivo com a colaboração\, en
+ tre outros\, de artistas residentes\, do jardim\, dos gatos e das tartaru
+ gas. Quartas-feiras - 18h00 às 19h30. Adultos e crianças a partir dos 1
+ 0 anos. Sábados - 11h30 às 13h00. Crianças dos 7 aos 12 anos. Inscriç
+ ões\n\nhttps://agendadasfamilias.github.io/e/mdr-oficinas-de-desenho-420
+ cc2/
+URL:https://agendadasfamilias.github.io/e/mdr-oficinas-de-desenho-420cc2/
+END:VEVENT
+END:VCALENDAR

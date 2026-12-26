@@ -51,6 +51,9 @@ REGIONS = {
     'faro': dict(name='Faro e Algarve', at='latitude=37.02&longitude=-7.93', inside='em Faro e no resto do Algarve',
                  towns=['Faro', 'Loulé', 'Olhão', 'Tavira', 'Portimão', 'Lagos', 'Lagoa', 'Silves', 'Albufeira', 'São Brás de Alportel', 'Vila Real de Santo António', 'Castro Marim', 'Alcoutim',
                         'Monchique', 'Aljezur', 'Vila do Bispo']),
+    'madeira': dict(name='Madeira e Porto Santo', at='latitude=32.65&longitude=-16.91', inside='na Madeira e no Porto Santo',
+                    towns=['Funchal', 'Câmara de Lobos', 'Santa Cruz', 'Machico', 'Santana', 'São Vicente', 'Porto Moniz', 'Calheta', 'Ponta do Sol', 'Ribeira Brava', 'Porto Santo', 'Madeira']),
+    'acores': dict(name='Açores', at='latitude=37.74&longitude=-25.67', inside='nos Açores', towns=['Ponta Delgada', 'Angra do Heroísmo', 'Ribeira Grande', 'Praia da Vitória', 'Horta']),
     'outras': dict(name='Outras zonas', at='', inside='noutras zonas', towns=[]),
 }
 LANGS = {'pt': '', 'en': 'en/'}
@@ -224,6 +227,7 @@ def ics(e, url):
         en = s
     # With several sessions the entry takes the whole day and lists them: this does not know which one you chose.
     several = e.get('hs') or e.get('hd') or e.get('hv')
+    zone = 'Atlantic/Azores' if region(e) == 'acores' else 'Europe/Lisbon'      # Madeira keeps Lisbon time
     m = None if several else re.match(r'(\d{1,2})[:h](\d{2})', e.get('h') or '')
     clean = lambda t: re.sub(r'([,;\\])', r'\\\1', re.sub(r'\s+', ' ', t or '')).strip()
     lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//agenda-familias-porto//PT', 'BEGIN:VEVENT',
@@ -232,11 +236,11 @@ def ics(e, url):
     if m and en == s:
         start = datetime.datetime(s.year, s.month, s.day, int(m.group(1)), int(m.group(2)))
         end = start + datetime.timedelta(hours=1, minutes=30)
-        lines += [f'DTSTART;TZID=Europe/Lisbon:{start:%Y%m%dT%H%M%S}', f'DTEND;TZID=Europe/Lisbon:{end:%Y%m%dT%H%M%S}']
+        lines += [f'DTSTART;TZID={zone}:{start:%Y%m%dT%H%M%S}', f'DTEND;TZID={zone}:{end:%Y%m%dT%H%M%S}']
     else:
         lines += [f'DTSTART;VALUE=DATE:{s:%Y%m%d}', f'DTEND;VALUE=DATE:{en + datetime.timedelta(days=1):%Y%m%d}']
     if len(days) > 1:
-        lines.append('RDATE;TZID=Europe/Lisbon:' + ','.join(f'{d:%Y%m%d}T{start:%H%M%S}' for d in days[1:]) if m else
+        lines.append(f'RDATE;TZID={zone}:' + ','.join(f'{d:%Y%m%d}T{start:%H%M%S}' for d in days[1:]) if m else
                      'RDATE;VALUE=DATE:' + ','.join(f'{d:%Y%m%d}' for d in days[1:]))
     lines += [f'SUMMARY:{clean(e["t"])}', f'LOCATION:{clean(", ".join(x for x in [e.get("v"), e.get("a")] if x))}',
               f'DESCRIPTION:{clean("Horário: " + e["hx"]) + chr(92) + "n" + chr(92) + "n" if several else ""}{clean(short(e.get("d"), 600))}\\n\\n{url}', f'URL:{url}', 'END:VEVENT', 'END:VCALENDAR']

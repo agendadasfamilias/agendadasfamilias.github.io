@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mdr-natal-no-masf-c23b8e@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270107
+SUMMARY:Natal no MASF
+LOCATION:Museu de Arte Sacra do Funchal
+DESCRIPTION:O Museu de Arte Sacra do Funchal (MASF)\, preparou um programa
+  especial para esta época festiva. De 9 de dezembro a 6 de janeiro: Rote
+ iro "Festa das Festas" - Visite o museu e faça o roteiro festivo ao long
+ o da coleção. Dia 12 de dezembro | 10h00 - 13h00. Oficina de Arquinhos 
+ - nesta oficina para adultos venha partilhar memórias e criar o seu pró
+ prio arquinhos para enriquecer a sua lapinha! . O valor inclui todos os m
+ ateriais. Visita temática - Nos dias 16 e 18 de dezembro. Dia 16 de deze
+ mbro às 13h00 e dia 18 às 18h00\, onde poderá refletir sobre esta épo
+ ca festiva\, a partir da coleção do…\n\nhttps://agendadasfamilias.git
+ hub.io/e/mdr-natal-no-masf-c23b8e/
+URL:https://agendadasfamilias.github.io/e/mdr-natal-no-masf-c23b8e/
+END:VEVENT
+END:VCALENDAR

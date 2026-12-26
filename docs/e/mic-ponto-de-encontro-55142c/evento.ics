@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mic-ponto-de-encontro-55142c@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;TZID=Atlantic/Azores:20270124T110000
+DTEND;TZID=Atlantic/Azores:20270124T123000
+SUMMARY:Ponto de encontro
+LOCATION:Teatro Micaelense
+DESCRIPTION:M/6. Ponto de Encontro é um espetáculo que nos leva para den
+ tro de um teatro momentos antes do espetáculo começar. Entre aqueciment
+ os estranhos\, regras misteriosas\, superstições\, fantasmas e uma voz 
+ que nunca se cala\, acompanhamos a preparação de uma artista que tenta 
+ fazer tudo a tempo… mesmo quando parece que o espetáculo nunca chega a
+  acontecer. Neste espaço onde artistas e público se encontram\, descobr
+ imos que o teatro é feito de imaginação\, escuta e partilha. Um lugar 
+ onde se ensaia\, se erra\, se inventa e onde a magia acontece antes\, dur
+ ante e depois de “subir o pano”. No final\, o palco…\n\nhttps://age
+ ndadasfamilias.github.io/e/mic-ponto-de-encontro-55142c/
+URL:https://agendadasfamilias.github.io/e/mic-ponto-de-encontro-55142c/
+END:VEVENT
+END:VCALENDAR

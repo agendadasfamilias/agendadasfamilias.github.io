@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mdr-natal-em-santa-cruz-2026-0df328@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270109
+SUMMARY:Natal em Santa Cruz 2026
+LOCATION:
+DESCRIPTION:No próximo dia 21 de novembro\, Santa Cruz dá as boas-vindas
+  à época mais mágica do ano\, assinalando o início das suas festivida
+ des de Natal. A partir desta data\, e até o dia 8 de janeiro de 2027\, o
+  concelho veste-se de luz\, cor e encanto\, convidando residentes e visit
+ antes a viverem o espírito natalício num ambiente de alegria\, partilha
+  e convívio. As ruas e os espaços públicos ganham uma nova vida\, com 
+ a iluminação e a decoração natalícias a criarem uma atmosfera especi
+ al\, onde a tradição\, a cultura e a magia do Natal se encontram. Será
+  o início de um programa festivo pensado para todas as…\n\nhttps://age
+ ndadasfamilias.github.io/e/mdr-natal-em-santa-cruz-2026-0df328/
+URL:https://agendadasfamilias.github.io/e/mdr-natal-em-santa-cruz-2026-0df
+ 328/
+END:VEVENT
+END:VCALENDAR

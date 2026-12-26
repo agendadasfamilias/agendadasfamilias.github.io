@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ang-aventuras-fantasticas-8f7cac@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;TZID=Atlantic/Azores:20261230T150000
+DTEND;TZID=Atlantic/Azores:20261230T163000
+SUMMARY:Aventuras Fantásticas
+LOCATION:
+DESCRIPTION:A BPARLSR dinamiza a atividade “Aventuras Fantásticas”\, 
+ com base na coleção homónima dos britânicos Ian Livingstone e Steve J
+ ackson\, criadores dos famosos “livros-jogos”\, em que o leitor é de
+ safiado a enfrentar sucessivos obstáculos\, em níveis de dificuldade pr
+ ogressivos. Esta iniciativa destina-se a jovens dos 11 aos 17 anos e deco
+ rre em todas as quartas-feiras das 15h00 às 17h00\, com orientação de 
+ Henrique Bulcão. As inscrições são limitadas. Os interessados devem d
+ irigir-se ao balcão da secção infantojuvenil a fim de se inscreverem. 
+ Saiba mais em:…\n\nhttps://agendadasfamilias.github.io/e/ang-aventuras-
+ fantasticas-8f7cac/
+URL:https://agendadasfamilias.github.io/e/ang-aventuras-fantasticas-8f7cac
+ /
+END:VEVENT
+END:VCALENDAR

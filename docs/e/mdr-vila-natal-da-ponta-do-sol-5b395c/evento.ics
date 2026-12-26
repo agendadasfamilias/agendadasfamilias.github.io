@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mdr-vila-natal-da-ponta-do-sol-5b395c@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270106
+SUMMARY:Vila Natal da Ponta do Sol
+LOCATION:
+DESCRIPTION:De 4 de dezembro a 5 de janeiro\, a Ponta do Sol prepara-se pa
+ ra viver mais uma época natalícia repleta de música\, animação\, tra
+ dição e atividades para todas as idades. Consulte o programa em Vila Na
+ tal\n\nhttps://agendadasfamilias.github.io/e/mdr-vila-natal-da-ponta-do-s
+ ol-5b395c/
+URL:https://agendadasfamilias.github.io/e/mdr-vila-natal-da-ponta-do-sol-5
+ b395c/
+END:VEVENT
+END:VCALENDAR

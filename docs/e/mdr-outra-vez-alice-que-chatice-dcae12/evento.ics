@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mdr-outra-vez-alice-que-chatice-dcae12@agenda-familias-porto
+DTSTAMP:20261226T170624Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261228
+SUMMARY:Outra Vez Alice Que Chatice
+LOCATION:Cine Teatro de Santo António
+DESCRIPTION:Horário: Até 27 de dezembro Cine Teatro Santo António | Fun
+ chal3ªf e 5ªf - 11h15 e 15h15 4ªf e 6ªf - 9h30 e 11h15 Sábados e fer
+ iados - 17h00 Dom. 20 e 27 dez - 11h00\n\n165.ª Produção da Associaç
+ ão Teatro Experimental do Funchal - ATEF. Encenação: Zacarias Gomes. U
+ m espetáculo pensado especialmente para um público mais jovem. Reservas
+  - 933 369 136 ou Este endereço de email está protegido contra piratas.
+  Necessita ter o JavaScript autorizado para o visualizar. M/03. "Outra ve
+ z ALICE que chatice" é uma criação dramatúrgica desta Companhia\, a p
+ artir do conto “Alice no País das Maravilhas” de Lewis Carrol\, vers
+ ão adaptada e encenada por Zacarias Gomes. destinada a todo o público q
+ ue se atreve a questionar o mundo. Porque\, no País das Maravilhas\, at
+ é o fim pode…\n\nhttps://agendadasfamilias.github.io/e/mdr-outra-vez-a
+ lice-que-chatice-dcae12/
+URL:https://agendadasfamilias.github.io/e/mdr-outra-vez-alice-que-chatice-
+ dcae12/
+END:VEVENT
+END:VCALENDAR
