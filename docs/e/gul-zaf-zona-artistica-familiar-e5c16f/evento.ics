@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:gul-zaf-zona-artistica-familiar-e5c16f@agenda-familias-porto
-DTSTAMP:20261226T170624Z
+DTSTAMP:20261226T172932Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 RDATE;VALUE=DATE:20270214,20270314
 SUMMARY:ZAF – Zona Artística Familiar
 LOCATION:CAM – Centro de Arte Moderna Gulbenkian\, Espaço Educativo
-DESCRIPTION:Uma oficina mensal para famílias\, de acesso livre\, onde a e
- xperimentação é a palavra de ordem.\n\nhttps://agendadasfamilias.githu
- b.io/e/gul-zaf-zona-artistica-familiar-e5c16f/
+DESCRIPTION:Horário: 10h00 + 14h30\n\nUma oficina mensal para famílias\,
+  de acesso livre\, onde a experimentação é a palavra de ordem.\n\nhttp
+ s://agendadasfamilias.github.io/e/gul-zaf-zona-artistica-familiar-e5c16f/
 URL:https://agendadasfamilias.github.io/e/gul-zaf-zona-artistica-familiar-
  e5c16f/
 END:VEVENT

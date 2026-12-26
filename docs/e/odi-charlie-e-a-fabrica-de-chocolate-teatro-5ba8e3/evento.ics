@@ -4,22 +4,23 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:odi-charlie-e-a-fabrica-de-chocolate-teatro-5ba8e3@agenda-familias-por
  to
-DTSTAMP:20261226T170624Z
+DTSTAMP:20261226T172932Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270301
 SUMMARY:Charlie e a fábrica de chocolate
 LOCATION:Sala Ruy de Carvalho - Centro Cultural Malaposta - Rua de Angola\
  , Olival Basto
-DESCRIPTION:Sinopse Numa pequena cidade vive Charlie Bucket\, um rapaz hum
- ilde\, sonhador e de bom coração\, que partilha uma casa modesta com os
-  seus pais e quatro avós. Apesar das dificuldades\, Charlie mantém a es
- perança e encontra alegria nas coisas simples\, como a rara tablete de c
- hocolate que recebe no seu aniversário. Quando Willy Wonka\, o misterios
- o dono de uma famosa fábrica de chocolate\, anuncia que escondeu cinco b
- ilhetes dourados em tabletes\, Charlie sonha com a possibilidade de entra
- r nesse mundo mágico. Contra todas as probabilidades\, Charlie encontra 
- um bilhete dourado e ganha uma visita à…\n\nhttps://agendadasfamilias.
- github.io/e/odi-charlie-e-a-fabrica-de-chocolate-teatro-5ba8e3/
+DESCRIPTION:Horário: 15h00 às 16h00 - Sáb. 11h30 às 12h30 - Dom.\n\nSi
+ nopse Numa pequena cidade vive Charlie Bucket\, um rapaz humilde\, sonhad
+ or e de bom coração\, que partilha uma casa modesta com os seus pais e 
+ quatro avós. Apesar das dificuldades\, Charlie mantém a esperança e en
+ contra alegria nas coisas simples\, como a rara tablete de chocolate que 
+ recebe no seu aniversário. Quando Willy Wonka\, o misterioso dono de uma
+  famosa fábrica de chocolate\, anuncia que escondeu cinco bilhetes doura
+ dos em tabletes\, Charlie sonha com a possibilidade de entrar nesse mundo
+  mágico. Contra todas as probabilidades\, Charlie encontra um bilhete do
+ urado e ganha uma visita à…\n\nhttps://agendadasfamilias.github.io/e/o
+ di-charlie-e-a-fabrica-de-chocolate-teatro-5ba8e3/
 URL:https://agendadasfamilias.github.io/e/odi-charlie-e-a-fabrica-de-choco
  late-teatro-5ba8e3/
 END:VEVENT

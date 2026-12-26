@@ -793,7 +793,7 @@
 "k": [
 "Outro"
 ],
-"d": "Idade: Todos. 14 de Novembro - Caldas acende a magia do Natal - Grande espectáculo de inauguração da iluminação de Natal | Praça 25 de Abril | 17h00 1 de Dezembro - Chegada do Pai Natal | Praça 25 de Abril | 10h00 4 a 6 de Dezembro - Caldas Food Festival | Avenida 1º de Maio 30 e 31 de Dezembro - Passagem de Ano | Expoeste | 22h30 Organização e informações: Município de Caldas da Rainha - Unidade de Eventos e Feiras Telefone: 262 240 000 Email: eventos@mcr.pt Este site utiliza cookies para lhe fornecer a melhor experiência de navegação. Ao clicar em “ Aceitar todos”, permitirá que sejam utilizados todos os cookies. Contudo, poderá visitar as \"Definições de Cookies\" para configurar o seu consentimento de forma controlada. Este site usa cookies para melhorar a sua experiência enquanto navega pelo site. Destes cookies, os cookies que são categorizados como necessários são armazenados no seu navegador, pois são essenciais para o funcionamento das funcionalidades básicas do site. Também usamos cookies de terceiros que nos ajudam a analisar e entender como você utiliza este site. Esses cookies serão armazenados no seu navegador apenas com o seu consentimento. Você também tem a opção de cancelar esses cookies. Porém, a desativação de alguns desses cookies pode afetar a sua experiência de navegação. O Google Analytics é um serviço de análise da web que fornece estatísticas e ferramentas analíticas básicas para otimização de mecanismos de pesquisa (SEO) e fins de marketing. Para o analytics é inserida a cookie da nossa responsabilidade \"google_analytics\" para que o analytics possa ou não operar, as cookies geradas por este não são do nosso controlo. Os cookies necessários são absolutamente essenciais para o funcionamento adequado do site. Esta categoria inclui apenas cookies que garantem as funcionalidades básicas e recursos de segurança do site. Esses cookies não armazenam nenhuma informação pessoal. A Lista de cookies essenciais: - \"cookielawinfo-checkbox-necessary\" : Cookie usada para identificar se os cookies são demonstrados ao utilizador. - \"viewed_cookie_policy\" : Cookie utilizada na condição se o utilizador aceitou ou não as cookies e estas não foram ignoradas. Dias úteis das 9h00 às 17h00 Gabinete de Apoio ao Munícipe das 9h00 às 16h00 Praça 25 de Abril 2500-110 Caldas da Rainha, Portugal [+351] 262 240 000 geral@mcr.pt Dias úteis das 9h00 às 17h00 Gabinete de Apoio ao Munícipe das 9h00 às 16h00 Praça 25 de Abril 2500-110 Caldas da Rainha, Portugal [+351] 262 240 000 geral@mcr.pt",
+"d": "Idade: Todos. 14 de Novembro - Caldas acende a magia do Natal - Grande espectáculo de inauguração da iluminação de Natal | Praça 25 de Abril | 17h00 1 de Dezembro - Chegada do Pai Natal | Praça 25 de Abril | 10h00 4 a 6 de Dezembro - Caldas Food Festival | Avenida 1º de Maio 30 e 31 de Dezembro - Passagem de Ano | Expoeste | 22h30 Organização e informações: Município de Caldas da Rainha - Unidade de Eventos e Feiras Telefone: 262 240 000 Email: eventos@mcr.pt Dias úteis das 9h00 às 17h00 Gabinete de Apoio ao Munícipe das 9h00 às 16h00 Praça 25 de Abril 2500-110 Caldas da Rainha, Portugal [+351] 262 240 000 geral@mcr.pt Dias úteis das 9h00 às 17h00 Gabinete de Apoio ao Munícipe das 9h00 às 16h00 Praça 25 de Abril 2500-110 Caldas da Rainha, Portugal [+351] 262 240 000 geral@mcr.pt",
 "ins": false,
 "dur": "",
 "cap": null,
@@ -2096,6 +2096,7 @@
 "id": "odi-charlie-e-a-fabrica-de-chocolate-teatro-5ba8e3",
 "src": "Câmara Municipal de Odivelas",
 "cc": "Odivelas",
+"hx": "15h00 às 16h00 - Sáb. 11h30 às 12h30 - Dom.",
 "f": "2026-12-23"
 },
 {
@@ -4825,6 +4826,42 @@
 "f": "2026-12-23"
 },
 {
+"t": "Valença ATL Natal em Movimento",
+"st": "",
+"u": "https://cm-valenca.pt/events/valenca-atl-natal-em-movimento/",
+"m": "",
+"s": "2026-12-16T12:00:00Z",
+"e": "2026-12-30T12:00:00Z",
+"h": "",
+"v": "",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Férias escolares"
+],
+"d": "",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://cm-valenca.pt/wp-content/uploads/2026/11/valencaATLNatal.jpg",
+"id": "val-valenca-atl-natal-em-movimento-2e765d",
+"src": "Câmara Municipal de Valença",
+"cc": "Valença",
+"f": "2026-12-26"
+},
+{
 "t": "Caça às bolas de Natal",
 "st": "",
 "u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
@@ -4894,42 +4931,6 @@
 "src": "revista Estrelas & Ouriços",
 "cc": "Lisboa",
 "f": "2026-12-23"
-},
-{
-"t": "Valença ATL Natal em Movimento",
-"st": "",
-"u": "https://cm-valenca.pt/events/valenca-atl-natal-em-movimento/",
-"m": "",
-"s": "2026-12-16T12:00:00Z",
-"e": "2026-12-30T12:00:00Z",
-"h": "",
-"v": "",
-"a": "",
-"ag": [
-"0-3",
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Não indicado",
-"sps": "estimado",
-"k": [
-"Férias escolares"
-],
-"d": "",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://cm-valenca.pt/wp-content/uploads/2026/11/valencaATLNatal.jpg",
-"id": "val-valenca-atl-natal-em-movimento-2e765d",
-"src": "Câmara Municipal de Valença",
-"cc": "Valença",
-"f": "2026-12-26"
 },
 {
 "t": "Hora do Conto",
@@ -7926,41 +7927,6 @@
 "h": "15:15"
 },
 {
-"t": "O Pai Natal está nesta hora do conto",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
-"m": "",
-"s": "2026-12-27T12:00:00Z",
-"e": "2026-12-27T12:00:00Z",
-"h": "11:00",
-"v": "MAR Shopping Matosinhos",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 0,
-"pl": "0€",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Histórias"
-],
-"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
-"src": "revista Estrelas & Ouriços",
-"cc": "Matosinhos",
-"f": "2026-12-23"
-},
-{
 "t": "Festa de Natal",
 "st": "",
 "u": "https://www.cm-cantanhede.pt/mcsite/evento/24689/festa-de-natal",
@@ -8068,6 +8034,41 @@
 "src": "Câmara Municipal de Porto de Mós",
 "cc": "Porto de Mós",
 "f": "2026-12-26"
+},
+{
+"t": "O Pai Natal está nesta hora do conto",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
+"m": "",
+"s": "2026-12-27T12:00:00Z",
+"e": "2026-12-27T12:00:00Z",
+"h": "11:00",
+"v": "MAR Shopping Matosinhos",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 0,
+"pl": "0€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
+"src": "revista Estrelas & Ouriços",
+"cc": "Matosinhos",
+"f": "2026-12-23"
 },
 {
 "t": "Entre o Sol e a Lua",
@@ -9753,6 +9754,7 @@
 "id": "odi-atividades-de-ocupacao-de-tempos-livres-janeiro-2027-inscric-e08856",
 "src": "Câmara Municipal de Odivelas",
 "cc": "Odivelas",
+"hx": "09h00 às 23h59",
 "f": "2026-12-23"
 },
 {
@@ -9789,6 +9791,7 @@
 "id": "moi-oficina-criativa-os-reis-magos-a5c106",
 "src": "Câmara Municipal da Moita",
 "cc": "Moita",
+"hx": "Das 15:00H às 17:00H.",
 "f": "2026-12-26"
 },
 {
@@ -10432,6 +10435,7 @@
 "id": "mar-a-fada-oriana-companhia-teatro-do-museu-f9c0da",
 "src": "Museu da Marioneta",
 "cc": "Lisboa",
+"hx": "9/1: 10h30 · 10/1: 15h00",
 "f": "2026-12-23"
 },
 {
@@ -10754,6 +10758,7 @@
 "id": "ave-a-cupula-magica-de-sao-goncalinho-sabados-em-familia-147aa8",
 "src": "Agenda Aveiro",
 "cc": "Aveiro",
+"hx": "15h00 - 16h30",
 "f": "2026-12-23"
 },
 {
@@ -10858,40 +10863,6 @@
 "src": "gnration",
 "cc": "Braga",
 "f": "2026-12-23"
-},
-{
-"t": "História Interminável",
-"st": "Sessões para Famílias · Wolfgang Petersen",
-"u": "https://www.batalhacentrodecinema.pt/program/the-neverending-story-1764258365047/",
-"m": "",
-"s": "2027-01-09T12:00:00Z",
-"e": "2027-01-09T12:00:00Z",
-"h": "15:15",
-"v": "Batalha Centro de Cinema",
-"a": "Praça da Batalha, 47",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "8+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Bastian, um rapaz solitário perseguido na escola por bullies , descobre um misterioso livro que o transporta para Fantasia — um reino ameaçado pelo Nada. Imerso na leitura, acompanha Atreyu, um jovem guerreiro que, com o dragão Falkor, luta para salvar o seu universo. Entre realidade e imaginação, Bastian descobre o poder transformador das histórias. Um clássico dos anos 80 que marcou uma geração, História Interminável regressa ao grande ecrã numa cópia restaurada em 4K, convidando-nos a redescobrir a magia de sonhar. Classificação: M/8.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/the-neverending-story-batalha.jpg?fit=fill&w=800",
-"id": "bat-historia-interminavel-2a2241",
-"src": "Batalha Centro de Cinema",
-"cc": "Porto",
-"f": "2026-12-26"
 },
 {
 "t": "Sábado com Histórias - “Não penses em Tigres”",
@@ -11190,6 +11161,40 @@
 "src": "Câmara Municipal de Angra do Heroísmo",
 "cc": "Angra do Heroísmo",
 "hx": "9 e 10 de janeiro de 2027, às 15h00 e às 18h00, no Centro Cultural e de Congressos de Angra do Heroísmo",
+"f": "2026-12-26"
+},
+{
+"t": "História Interminável",
+"st": "Sessões para Famílias · Wolfgang Petersen",
+"u": "https://www.batalhacentrodecinema.pt/program/the-neverending-story-1764258365047/",
+"m": "",
+"s": "2027-01-09T12:00:00Z",
+"e": "2027-01-09T12:00:00Z",
+"h": "15:15",
+"v": "Batalha Centro de Cinema",
+"a": "Praça da Batalha, 47",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "8+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Bastian, um rapaz solitário perseguido na escola por bullies, descobre um misterioso livro que o transporta para Fantasia — um reino ameaçado pelo Nada. Imerso na leitura, acompanha Atreyu, um jovem guerreiro que, com o dragão Falkor, luta para salvar o seu universo. Entre realidade e imaginação, Bastian descobre o poder transformador das histórias. Um clássico dos anos 80 que marcou uma geração, História Interminável regressa ao grande ecrã numa cópia restaurada em 4K, convidando-nos a redescobrir a magia de sonhar. Classificação: M/8.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/the-neverending-story-batalha.jpg?fit=fill&w=800",
+"id": "bat-historia-interminavel-2a2241",
+"src": "Batalha Centro de Cinema",
+"cc": "Porto",
 "f": "2026-12-26"
 },
 {
@@ -11625,7 +11630,7 @@
 "m": "",
 "s": "2027-01-10T12:00:00Z",
 "e": "2027-03-14T12:00:00Z",
-"h": "",
+"h": "10:00",
 "v": "CAM – Centro de Arte Moderna Gulbenkian",
 "a": "Espaço Educativo",
 "ag": [
@@ -11652,6 +11657,7 @@
 "id": "gul-zaf-zona-artistica-familiar-e5c16f",
 "src": "Gulbenkian",
 "cc": "Lisboa",
+"hx": "10h00 + 14h30",
 "o": [
 "2027-01-10",
 "2027-02-14",
@@ -11976,6 +11982,39 @@
 "f": "2026-12-23"
 },
 {
+"t": "Clube Maternah - Mães e Bebés",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/clube-maternah--maes-e-bebes-9",
+"m": "",
+"s": "2027-01-13T12:00:00Z",
+"e": "2027-01-13T12:00:00Z",
+"h": "15:00",
+"v": "Ludoteca Municipal de Leiria",
+"a": "",
+"ag": [
+"0-3"
+],
+"ags": "indicado",
+"agl": "0–3 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "O Clube Maternah nasce com o propósito de criar um espaço acolhedor, seguro e descontraído onde grávidas, mães e os seus bebés podem encontrar-se, conviver e partilhar experiências, dúvidas e desafios da maternidade. Pensado especialmente para acompanhar as mães durante a licença de maternidade, o clube pretende proporcionar momentos de proximidade, partilha de experiências e criação de laços entre mães que estão a viver fases semelhantes dentro da maternidade. Através de encontros informais e momentos de interação entre mães e bebés, o clube procura promover o bem-estar materno, combater o isolamento e fortalecer redes de apoio e amizade. Porque cuidar de um bebé também é cuidar de quem cuida. Ficha técnica Organização Maternah Apoio Biblioteca Municipal Afonso Lopes Vieira Outras Informações Atividades previstas: Rodas de conversa, momentos de interação entre mães e bebés e pontualmente, sessões temáticas com profissionais convidados. Participação gratuita, mas com inscrição obrigatória, através do instagram @ser.maternah , onde as interessadas poderão obter o acesso ao grupo de WhatsApp e acompanhar por lá as informações sobre os encontros. Público-alvo: Grávidas e mães com bebés, com especial enfoque nas mães em licença de maternidade.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/d0c1202078cbfd27fedc87c263a73a70/maternah_2026_v5.png",
+"id": "lei-clube-maternah-maes-e-bebes-7ef9f8",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
 "t": "O impossível ao vivo",
 "st": "",
 "u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
@@ -12009,39 +12048,6 @@
 "src": "revista Estrelas & Ouriços",
 "cc": "Porto",
 "f": "2026-12-23"
-},
-{
-"t": "Clube Maternah - Mães e Bebés",
-"st": "",
-"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/clube-maternah--maes-e-bebes-9",
-"m": "",
-"s": "2027-01-13T12:00:00Z",
-"e": "2027-01-13T12:00:00Z",
-"h": "15:00",
-"v": "Ludoteca Municipal de Leiria",
-"a": "",
-"ag": [
-"0-3"
-],
-"ags": "indicado",
-"agl": "0–3 anos",
-"p": 0,
-"pl": "Gratuito",
-"ps": "indicado",
-"sp": "Não indicado",
-"sps": "estimado",
-"k": [
-"Outro"
-],
-"d": "O Clube Maternah nasce com o propósito de criar um espaço acolhedor, seguro e descontraído onde grávidas, mães e os seus bebés podem encontrar-se, conviver e partilhar experiências, dúvidas e desafios da maternidade. Pensado especialmente para acompanhar as mães durante a licença de maternidade, o clube pretende proporcionar momentos de proximidade, partilha de experiências e criação de laços entre mães que estão a viver fases semelhantes dentro da maternidade. Através de encontros informais e momentos de interação entre mães e bebés, o clube procura promover o bem-estar materno, combater o isolamento e fortalecer redes de apoio e amizade. Porque cuidar de um bebé também é cuidar de quem cuida. Ficha técnica Organização Maternah Apoio Biblioteca Municipal Afonso Lopes Vieira Outras Informações Atividades previstas: Rodas de conversa, momentos de interação entre mães e bebés e pontualmente, sessões temáticas com profissionais convidados. Participação gratuita, mas com inscrição obrigatória, através do instagram @ser.maternah , onde as interessadas poderão obter o acesso ao grupo de WhatsApp e acompanhar por lá as informações sobre os encontros. Público-alvo: Grávidas e mães com bebés, com especial enfoque nas mães em licença de maternidade.",
-"ins": true,
-"dur": "",
-"cap": null,
-"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/d0c1202078cbfd27fedc87c263a73a70/maternah_2026_v5.png",
-"id": "lei-clube-maternah-maes-e-bebes-7ef9f8",
-"src": "Leiriagenda",
-"cc": "Leiria",
-"f": "2026-12-26"
 },
 {
 "t": "Desenhar Depois de Crescer",
@@ -12573,6 +12579,7 @@
 "id": "ave-aveiro-em-miniatura-igreja-de-s-goncalinho-sabados-em-famili-33e48f",
 "src": "Agenda Aveiro",
 "cc": "Aveiro",
+"hx": "15h00 - 16h30",
 "f": "2026-12-23"
 },
 {
@@ -13135,77 +13142,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "Mozart e Strauss: histórias contadas pela orquestra",
-"st": "",
-"u": "https://casadamusica.com/event/mozart-e-strauss-historias-contadas-pela-orquestra/?selected_session=61944",
-"m": "",
-"s": "2027-01-17T12:00:00Z",
-"e": "2027-01-17T12:00:00Z",
-"h": "12:00",
-"v": "Casa da Música",
-"a": "Av. da Boavista, 604-610",
-"ag": [
-"0-3",
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": 14.0,
-"pl": "14,00 €",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Palco"
-],
-"d": "Descrição e bilhetes na página da Casa da Música.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://casadamusica.com/wp-content/uploads/2026/11/20270117-mozart-strauss-historias-orquestra-cartao.jpg",
-"id": "csm-mozart-e-strauss-historias-contadas-pela-orquestra-388d32",
-"src": "Casa da Música",
-"cc": "Porto",
-"f": "2026-12-26"
-},
-{
-"t": "As Aventuras do Lobo Faminto",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
-"m": "",
-"s": "2027-01-17T12:00:00Z",
-"e": "2027-01-17T12:00:00Z",
-"h": "",
-"v": "Teatro Sá da Bandeira",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 9.0,
-"pl": "9€",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Palco"
-],
-"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-as-aventuras-do-lobo-faminto-f8a1c5",
-"src": "revista Estrelas & Ouriços",
-"cc": "Porto",
-"f": "2026-12-23"
-},
-{
 "t": "Circulo de Som - Sons em Família",
 "st": "",
 "u": "https://www.cm-viana-castelo.pt/areas-de-atividade/comunicacao/agenda-de-eventos/evento/circulo-de-som-sons-em-familia",
@@ -13276,6 +13212,77 @@
 "src": "Leiriagenda",
 "cc": "Leiria",
 "f": "2026-12-26"
+},
+{
+"t": "Mozart e Strauss: histórias contadas pela orquestra",
+"st": "",
+"u": "https://casadamusica.com/event/mozart-e-strauss-historias-contadas-pela-orquestra/?selected_session=61944",
+"m": "",
+"s": "2027-01-17T12:00:00Z",
+"e": "2027-01-17T12:00:00Z",
+"h": "12:00",
+"v": "Casa da Música",
+"a": "Av. da Boavista, 604-610",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": 14.0,
+"pl": "14,00 €",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Descrição e bilhetes na página da Casa da Música.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://casadamusica.com/wp-content/uploads/2026/11/20270117-mozart-strauss-historias-orquestra-cartao.jpg",
+"id": "csm-mozart-e-strauss-historias-contadas-pela-orquestra-388d32",
+"src": "Casa da Música",
+"cc": "Porto",
+"f": "2026-12-26"
+},
+{
+"t": "As Aventuras do Lobo Faminto",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
+"m": "",
+"s": "2027-01-17T12:00:00Z",
+"e": "2027-01-17T12:00:00Z",
+"h": "",
+"v": "Teatro Sá da Bandeira",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 9.0,
+"pl": "9€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-as-aventuras-do-lobo-faminto-f8a1c5",
+"src": "revista Estrelas & Ouriços",
+"cc": "Porto",
+"f": "2026-12-23"
 },
 {
 "t": "Exposição desenho – “As casas da vila em 2d - Onde mora a família e a memória”, pelos alunos da turma e4 da escola Básica Nº 1 da Moita",
@@ -13998,6 +14005,7 @@
 "id": "ave-moldar-o-barro-sentir-a-arte-nova-sabados-em-familia-507feb",
 "src": "Agenda Aveiro",
 "cc": "Aveiro",
+"hx": "15h00 - 16h30",
 "f": "2026-12-23"
 },
 {
@@ -14178,75 +14186,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "Kátia e o Crocodilo",
-"st": "Sessões para Famílias · Věra Plívová-Šimková",
-"u": "https://www.batalhacentrodecinema.pt/program/p-katia-e-o-crocodilo/",
-"m": "",
-"s": "2027-01-23T12:00:00Z",
-"e": "2027-01-23T12:00:00Z",
-"h": "15:15",
-"v": "Batalha Centro de Cinema",
-"a": "Praça da Batalha, 47",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Um amigo da escola pede a Kátia que cuide dos animais da sua turma durante as férias de verão: dois coelhos, um macaco, ratos, uma tartaruga, um estorninho falante e até um filhote de crocodilo. Porém, quando os animais escapam acidentalmente da sua casa, o caos instala-se e a cidade mergulha numa busca delirante. Através da perspetiva de uma criança, observamos o contexto político, social e cultural que antecedeu a Primavera de Praga — e que também serviu de pano de fundo à comédia satírica The Firemen’s Ball, de Miloš Forman, realizado na mesma época. Classificação: M/6 (Recomendado a partir dos 8 anos).",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/katia-e-o-crocodilo-vera-plivova-simkova-batalha.jpg?fit=fill&w=800",
-"id": "bat-katia-e-o-crocodilo-dda218",
-"src": "Batalha Centro de Cinema",
-"cc": "Porto",
-"f": "2026-12-26"
-},
-{
-"t": "Ser diferente é normal",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-em-lisboa/",
-"m": "",
-"s": "2027-01-23T12:00:00Z",
-"e": "2027-01-23T12:00:00Z",
-"h": "11:00",
-"v": "Teatro Tivoli BBVA",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 13.0,
-"pl": "13€",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Palco"
-],
-"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-ser-diferente-e-normal-74bfea",
-"src": "revista Estrelas & Ouriços",
-"cc": "Lisboa",
-"f": "2026-12-23"
-},
-{
 "t": "Sábado com Histórias - “Dinis e Isabel: versos e rosas”",
 "st": "",
 "u": "https://www.cm-viana-castelo.pt/areas-de-atividade/comunicacao/agenda-de-eventos/evento/sabado-com-historias-dinis-e-isabel-versos-e-rosas",
@@ -14419,6 +14358,75 @@
 "src": "Teatro das Figuras",
 "cc": "Faro",
 "f": "2026-12-26"
+},
+{
+"t": "Kátia e o Crocodilo",
+"st": "Sessões para Famílias · Věra Plívová-Šimková",
+"u": "https://www.batalhacentrodecinema.pt/program/p-katia-e-o-crocodilo/",
+"m": "",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "15:15",
+"v": "Batalha Centro de Cinema",
+"a": "Praça da Batalha, 47",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Um amigo da escola pede a Kátia que cuide dos animais da sua turma durante as férias de verão: dois coelhos, um macaco, ratos, uma tartaruga, um estorninho falante e até um filhote de crocodilo. Porém, quando os animais escapam acidentalmente da sua casa, o caos instala-se e a cidade mergulha numa busca delirante. Através da perspetiva de uma criança, observamos o contexto político, social e cultural que antecedeu a Primavera de Praga — e que também serviu de pano de fundo à comédia satírica The Firemen’s Ball, de Miloš Forman, realizado na mesma época. Classificação: M/6 (Recomendado a partir dos 8 anos).",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/katia-e-o-crocodilo-vera-plivova-simkova-batalha.jpg?fit=fill&w=800",
+"id": "bat-katia-e-o-crocodilo-dda218",
+"src": "Batalha Centro de Cinema",
+"cc": "Porto",
+"f": "2026-12-26"
+},
+{
+"t": "Ser diferente é normal",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-em-lisboa/",
+"m": "",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "11:00",
+"v": "Teatro Tivoli BBVA",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 13.0,
+"pl": "13€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-ser-diferente-e-normal-74bfea",
+"src": "revista Estrelas & Ouriços",
+"cc": "Lisboa",
+"f": "2026-12-23"
 },
 {
 "t": "Água e Cor",
@@ -15407,6 +15415,7 @@
 "id": "gul-uma-fada-descontrolada-0a26ee",
 "src": "Gulbenkian",
 "cc": "Lisboa",
+"hx": "30/1: 15h30 · 31/1: 10h30 + 12h00",
 "f": "2026-12-23"
 },
 {
@@ -15550,6 +15559,7 @@
 "id": "ave-mascaras-e-mascarilhas-para-o-domingo-gordo-sabados-em-famil-274c5d",
 "src": "Agenda Aveiro",
 "cc": "Aveiro",
+"hx": "15h00 - 16h30",
 "f": "2026-12-23"
 },
 {
@@ -16295,6 +16305,7 @@
 "id": "moi-oficina-centrifuga-esculturas-com-ciencia-3edf4a",
 "src": "Câmara Municipal da Moita",
 "cc": "Moita",
+"hx": "10:00H às 13:00H",
 "f": "2026-12-23"
 },
 {
@@ -16400,6 +16411,7 @@
 "id": "ave-uma-princesa-em-feltro-a-nossa-joaninha-sabados-em-familia-93a19a",
 "src": "Agenda Aveiro",
 "cc": "Aveiro",
+"hx": "15h00 - 16h30",
 "f": "2026-12-23"
 },
 {
@@ -16436,6 +16448,7 @@
 "id": "ave-contar-historias-salgadas-sabados-em-familia-ae8c6b",
 "src": "Agenda Aveiro",
 "cc": "Aveiro",
+"hx": "15h00 - 16h30",
 "f": "2026-12-23"
 },
 {
@@ -17145,7 +17158,7 @@
 "m": "",
 "s": "2027-02-20T12:00:00Z",
 "e": "2027-02-20T12:00:00Z",
-"h": "",
+"h": "15:00",
 "v": "Fundação Calouste Gulbenkian",
 "a": "Sala 2",
 "ag": [
@@ -17172,6 +17185,7 @@
 "id": "gul-abc-da-musica-b19794",
 "src": "Gulbenkian",
 "cc": "Lisboa",
+"hx": "15h00 + 16h00",
 "f": "2026-12-23"
 },
 {
@@ -17243,6 +17257,7 @@
 "id": "ave-com-papel-e-cartao-fazemos-uma-embarcacao-sabados-em-familia-8d8f92",
 "src": "Agenda Aveiro",
 "cc": "Aveiro",
+"hx": "15h00 - 16h30",
 "f": "2026-12-23"
 },
 {
@@ -17849,7 +17864,7 @@
 "m": "",
 "s": "2027-03-06T12:00:00Z",
 "e": "2027-03-06T12:00:00Z",
-"h": "",
+"h": "15:00",
 "v": "Fundação Calouste Gulbenkian",
 "a": "Sala 2",
 "ag": [
@@ -17876,6 +17891,7 @@
 "id": "gul-a-arvore-dos-sons-213d63",
 "src": "Gulbenkian",
 "cc": "Lisboa",
+"hx": "15h00 + 16h00",
 "f": "2026-12-23"
 },
 {
@@ -17912,6 +17928,7 @@
 "id": "gul-lutar-pelo-sim-a-historia-de-judith-heumann-294add",
 "src": "Gulbenkian",
 "cc": "Lisboa",
+"hx": "6/3: 15h30 · 7/3: 10h30 + 12h00",
 "f": "2026-12-23"
 },
 {

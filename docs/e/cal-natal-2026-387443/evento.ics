@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:cal-natal-2026-387443@agenda-familias-porto
-DTSTAMP:20261226T170624Z
+DTSTAMP:20261226T172932Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270101
 SUMMARY:Natal 2026
@@ -14,10 +14,10 @@ DESCRIPTION:Idade: Todos. 14 de Novembro - Caldas acende a magia do Natal
  bril | 10h00 4 a 6 de Dezembro - Caldas Food Festival | Avenida 1º de Ma
  io 30 e 31 de Dezembro - Passagem de Ano | Expoeste | 22h30 Organização
   e informações: Município de Caldas da Rainha - Unidade de Eventos e F
- eiras Telefone: 262 240 000 Email: eventos@mcr.pt Este site utiliza cooki
- es para lhe fornecer a melhor experiência de navegação. Ao clicar em 
- “ Aceitar todos”\, permitirá que sejam…\n\nhttps://agendadasfamili
- as.github.io/e/cal-natal-2026-387443/
+ eiras Telefone: 262 240 000 Email: eventos@mcr.pt Dias úteis das 9h00 à
+ s 17h00 Gabinete de Apoio ao Munícipe das 9h00 às 16h00 Praça 25 de Ab
+ ril 2500-110 Caldas da Rainha\, Portugal…\n\nhttps://agendadasfamilias.
+ github.io/e/cal-natal-2026-387443/
 URL:https://agendadasfamilias.github.io/e/cal-natal-2026-387443/
 END:VEVENT
 END:VCALENDAR
