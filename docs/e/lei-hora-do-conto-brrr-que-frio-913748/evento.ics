@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-hora-do-conto-brrr-que-frio-913748@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270123T150000
+DTEND;TZID=Europe/Lisbon:20270123T163000
+SUMMARY:Hora do Conto - «Brrr que frio!?»
+LOCATION:Biblioteca Municipal Afonso Lopes Vieira
+DESCRIPTION:Ui\, que frio! Brrr estou mesmo gelado\, talvez um agasalho? U
+ m chá quentinho? Mas quem é que está com frio? Vem descobrir na Hora d
+ o Conto da tua biblioteca! Ficha técnica Organização Biblioteca Munici
+ pal Afonso Lopes Vieira Outras Informações As inscrições abrem dia 4 
+ de janeiro\, após preencher o link fica automaticamente inscrito. Inscri
+ ções gratuitas\, mas obrigatórias: https://forms.cloud.microsoft/e/t8G
+ ZcmkGbi Público-alvo: Crianças dos 4 aos 10 anos\n\nhttps://agendadasfa
+ milias.github.io/e/lei-hora-do-conto-brrr-que-frio-913748/
+URL:https://agendadasfamilias.github.io/e/lei-hora-do-conto-brrr-que-frio-
+ 913748/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-bebeteca-extra-na-ludoteca-senhor-neves-4b4309@agenda-familias-por
+ to
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270122T183000
+DTEND;TZID=Europe/Lisbon:20270122T200000
+SUMMARY:Bebeteca Extra na Ludoteca - «Senhor Neves»
+LOCATION:Ludoteca Municipal de Leiria
+DESCRIPTION:A neve é branca e fresquinha\, melhor\, gelada geladinha. Dá
+  para construir um boneco de neve o que é bem divertido. E se o boneco d
+ erreter? O que terá acontecido? É o que vamos descobrir na história do
+  Senhor Neves\, na Bebeteca Extra na Ludoteca! Até breve! Ficha técnica
+  Organização Biblioteca Municipal Afonso Lopes Vieira Outras Informaç
+ ões As inscrições abrem dia 4 de janeiro\, após preencher o link fica
+  automaticamente inscrito. Inscrições gratuitas\, mas obrigatórias: ht
+ tps://forms.cloud.microsoft/e/2DudLzDMTw Público-alvo: Bebés dos 6 aos 
+ 36 meses\n\nhttps://agendadasfamilias.github.io/e/lei-bebeteca-extra-na-l
+ udoteca-senhor-neves-4b4309/
+URL:https://agendadasfamilias.github.io/e/lei-bebeteca-extra-na-ludoteca-s
+ enhor-neves-4b4309/
+END:VEVENT
+END:VCALENDAR

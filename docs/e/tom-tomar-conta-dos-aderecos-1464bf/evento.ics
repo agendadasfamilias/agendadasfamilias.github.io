@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tom-tomar-conta-dos-aderecos-1464bf@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270109T100000
+DTEND;TZID=Europe/Lisbon:20270109T113000
+SUMMARY:Tomar Conta dos Adereços
+LOCATION:Complexo Cultural da Levada
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/tom-tomar-conta-dos-
+ aderecos-1464bf/
+URL:https://agendadasfamilias.github.io/e/tom-tomar-conta-dos-aderecos-146
+ 4bf/
+END:VEVENT
+END:VCALENDAR

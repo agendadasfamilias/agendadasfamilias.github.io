@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:almr-projeto-vamos-andando-regressa-com-a-caminhada-de-reis-na-ra-3d99
+ d9@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Projeto "Vamos Andando" regressa com a Caminhada de Reis na Raposa
+LOCATION:
+DESCRIPTION:Depois da primeira iniciativa\, realizada em Marianos\, o proj
+ eto "Vamos Andando" está de regresso com a segunda caminhada da temporad
+ a\, desta vez na freguesia da Raposa\, no dia 9 de janeiro de 2027. A Cam
+ inhada de Reis convida a população a começar o novo ano de forma ativa
+ \, através de um percurso que permite descobrir a freguesia e promover a
+  atividade física e o convívio\, numa iniciativa aberta à participaç
+ ão de toda a família. A concentração\, partida e chegada terão lugar
+  junto à Junta de Freguesia da Raposa\, estando prevista a saída às 09
+ h00. O percurso terá aproximadamente 5\,5 quilómetros…\n\nhttps://age
+ ndadasfamilias.github.io/e/almr-projeto-vamos-andando-regressa-com-a-cami
+ nhada-de-reis-na-ra-3d99d9/
+URL:https://agendadasfamilias.github.io/e/almr-projeto-vamos-andando-regre
+ ssa-com-a-caminhada-de-reis-na-ra-3d99d9/
+END:VEVENT
+END:VCALENDAR

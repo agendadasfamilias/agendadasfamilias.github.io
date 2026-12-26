@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-hora-do-conto-nas-freguesias-3a8b2c@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270123T103000
+DTEND;TZID=Europe/Lisbon:20270123T120000
+SUMMARY:Hora do Conto nas Freguesias
+LOCATION:Biblioteca Comunitária de Monte Real
+DESCRIPTION:Ano Novo\, Nova História! Voltamos à biblioteca comunitária
+  de Monte Real para mais um momento de partilha de contos e histórias\, 
+ já sabes o que tens de fazer? É só pedir ao pai e à mãe que te levem
+  à biblioteca da tua freguesia porque estaremos à tua espera para mais 
+ um momento mágico no mundo das histórias Esperamos por ti! Ficha técni
+ ca Organização Biblioteca Municipal Afonso Lopes Vieira Biblioteca Comu
+ nitária de Monte Real Outras Informações Público alvo: Crianças dos 
+ 3 aos 10 anos\n\nhttps://agendadasfamilias.github.io/e/lei-hora-do-conto-
+ nas-freguesias-3a8b2c/
+URL:https://agendadasfamilias.github.io/e/lei-hora-do-conto-nas-freguesias
+ -3a8b2c/
+END:VEVENT
+END:VCALENDAR

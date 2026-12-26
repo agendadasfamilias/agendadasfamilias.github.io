@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-ideias-e-brincadeiras-perdido-ou-achado-2294b9@agenda-familias-por
+ to
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+SUMMARY:Ideias e Brincadeiras - «PERDIDO OU ACHADO»
+LOCATION:Ludoteca Municipal de Leiria
+DESCRIPTION:Costuma-se ouvir que: ANO NOVO! VIDA NOVA! Mas será mesmo ass
+ im?... É janeiro estamos no inverno\, há menos sol e por vezes andamos 
+ mais tristes. Não acham? E por vezes\, até nos sentimos perdidos… E s
+ e nos perdêssemos\, será que alguém nos ajudava a encontrar? E se foss
+ e o contrário? Será que eram capazes de ajudar alguém perdido? Pois\, 
+ não se sabe… Mas podem vir descobrir no IDEIAS E BRINCADEIRAS! Venham!
+  Contamos convosco! Ficha técnica Organização Biblioteca Municipal Afo
+ nso Lopes Vieira Outras Informações As inscrições têm início a 04/0
+ 1/2027 as 09h30. Inscrições gratuitas\, mas…\n\nhttps://agendadasfami
+ lias.github.io/e/lei-ideias-e-brincadeiras-perdido-ou-achado-2294b9/
+URL:https://agendadasfamilias.github.io/e/lei-ideias-e-brincadeiras-perdid
+ o-ou-achado-2294b9/
+END:VEVENT
+END:VCALENDAR

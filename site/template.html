@@ -816,9 +816,9 @@ function whenLine(e){
   const day = st.sort === 'date' || (e.multi && !e.o && e.sd <= today) ? '' : fmtDay(shownDay(e, rangeOf(effective()))) + ' · ';
   return day + whenHour(e);
 }
-// «11:00», «11:00, 15:00, 17:00» (short, to fit in one line of the card), «9 sessões a partir das 10:30». In pages: times_text() in build.py.
+// «11:00», «11:00, 15:00, 17:00» (short, to fit in one line of the card), «10:30 e mais 8 horários». In pages: times_text() in build.py.
 function timesText(t){
-  if (t.length > 4) return `${t.length} {~sessões a partir das~} ${t[0]}`;
+  if (t.length > 3) return `${t[0]} {~e mais~} ${t.length - 1} {~horários~}`;
   return t.join(', ');
 }
 function whenHour(e, d = shownDay(e, rangeOf(effective()))){
@@ -1171,7 +1171,7 @@ const ICON = {
 };
 const VENUES = [...new Set(evs.map(e => e.v).filter(Boolean))];
 const THEMES = (() => {
-  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa','setubal','braga','aveiro','coimbra','viana','castelo']);
+  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa','setubal','braga','aveiro','coimbra','viana','castelo','leiria','santarem','faro','algarve']);
   const n = new Map();
   for (const e of evs) for (const w of new Set(norm(e.t + ' ' + e.st).split(/[^a-z]+/))) if (w.length > 3 && !GENERIC.has(w) && !STOP.has(w)) n.set(w, (n.get(w) || 0) + 1);
   return [...n].filter(([, c]) => c >= 3).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w]) => w);

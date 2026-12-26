@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:fig-pocahontas-6706c2@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270123T160000
+DTEND;TZID=Europe/Lisbon:20270123T173000
+SUMMARY:Pocahontas
+LOCATION:Teatro das Figuras
+DESCRIPTION:Idade: M/6. Pocahontas é uma jovem indígena da tribo dos Pow
+ hatans\, na Virgínia\, conhecida pela sua doçura e espírito independen
+ te. Em tempos de conflito\, os colonos ingleses invadem as terras da trib
+ o e alguns são capturados\, sendo condenados pelo Chefe Powhatan. No mom
+ ento da execução\, Pocahontas intervém e convence o pai a poupar os pr
+ isioneiros\, defendendo a paz em vez da violência. Entre eles está John
+  Smith\, que desenvolve com Pocahontas uma forte amizade que se transform
+ a em amor\, desafiando o preconceito racial entre dois povos com motivaç
+ ões distintas. Ficha técnica: Produção -…\n\nhttps://agendadasfamil
+ ias.github.io/e/fig-pocahontas-6706c2/
+URL:https://agendadasfamilias.github.io/e/fig-pocahontas-6706c2/
+END:VEVENT
+END:VCALENDAR

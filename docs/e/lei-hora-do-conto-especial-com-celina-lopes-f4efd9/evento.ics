@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-hora-do-conto-especial-com-celina-lopes-f4efd9@agenda-familias-por
+ to
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270128T180000
+DTEND;TZID=Europe/Lisbon:20270128T193000
+SUMMARY:Hora do Conto Especial com Celina Lopes
+LOCATION:Biblioteca Municipal Afonso Lopes Vieira
+DESCRIPTION:Hora do Conto Especial sobre o livro «E depois?» com a Escri
+ tora Celina Lopes e a presença de Andreia Salgueiro (Alfarroba Editora).
+  Primeiro\, a tempestade. E depois? Não sei. Não sei o que vem depois. 
+ Preparo-me. Visto o impermeável e calço as galochas. Estou pronto para 
+ descobrir. Ficha técnica Organização Biblioteca Municipal Afonso Lopes
+  Vieira Outras Informações Entrada gratuita Público-alvo: Crianças do
+ s 4 aos 10 anos Biografia Sou a Celina\, vivo em Leiria e sou mãe do Fra
+ ncisco\, do Afonso e do Miguel. Tenho 43 anos\, sou enfermeira de profiss
+ ão\, mas apaixonada por livros e histórias.…\n\nhttps://agendadasfami
+ lias.github.io/e/lei-hora-do-conto-especial-com-celina-lopes-f4efd9/
+URL:https://agendadasfamilias.github.io/e/lei-hora-do-conto-especial-com-c
+ elina-lopes-f4efd9/
+END:VEVENT
+END:VCALENDAR

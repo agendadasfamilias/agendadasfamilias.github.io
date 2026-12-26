@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvr-oficinas-ferias-de-natal-a-magia-do-sr-sal-001008@agenda-familias-
+ porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20261230T143000
+DTEND;TZID=Europe/Lisbon:20261230T160000
+SUMMARY:Oficinas “Férias de Natal” | A Magia do Sr. Sal
+LOCATION:Centro Ciência Viva de Tavira
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/tvr-oficinas-ferias-
+ de-natal-a-magia-do-sr-sal-001008/
+URL:https://agendadasfamilias.github.io/e/tvr-oficinas-ferias-de-natal-a-m
+ agia-do-sr-sal-001008/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pmo-oficinas-criativas-de-natal-4a80e5@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20261229T160000
+DTEND;TZID=Europe/Lisbon:20261229T173000
+SUMMARY:Oficinas Criativas de Natal
+LOCATION:Biblioteca Municipal de Porto de Mós
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/pmo-oficinas-criativ
+ as-de-natal-4a80e5/
+URL:https://agendadasfamilias.github.io/e/pmo-oficinas-criativas-de-natal-
+ 4a80e5/
+END:VEVENT
+END:VCALENDAR

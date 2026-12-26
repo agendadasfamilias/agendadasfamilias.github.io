@@ -42,6 +42,15 @@ REGIONS = {
                            'Oliveira do Hospital', 'Arganil', 'Góis', 'Tábua', 'Pampilhosa da Serra', 'Vila Nova de Poiares']),
     'viana': dict(name='Viana do Castelo e arredores', at='latitude=41.69&longitude=-8.83', inside='em Viana do Castelo e arredores',
                   towns=['Viana do Castelo', 'Ponte de Lima', 'Ponte da Barca', 'Arcos de Valdevez', 'Caminha', 'Vila Nova de Cerveira', 'Valença', 'Monção', 'Melgaço', 'Paredes de Coura']),
+    'leiria': dict(name='Leiria e arredores', at='latitude=39.74&longitude=-8.81', inside='em Leiria e arredores',
+                   towns=['Leiria', 'Marinha Grande', 'Batalha', 'Porto de Mós', 'Pombal', 'Alcobaça', 'Nazaré', 'Caldas da Rainha', 'Óbidos', 'Peniche', 'Bombarral', 'Ansião',
+                          'Alvaiázere', 'Figueiró dos Vinhos', 'Pedrógão Grande', 'Castanheira de Pera']),
+    'santarem': dict(name='Santarém e arredores', at='latitude=39.24&longitude=-8.69', inside='em Santarém e arredores',
+                     towns=['Santarém', 'Tomar', 'Torres Novas', 'Ourém', 'Abrantes', 'Entroncamento', 'Almeirim', 'Alpiarça', 'Benavente', 'Cartaxo', 'Chamusca', 'Constância', 'Coruche',
+                            'Ferreira do Zêzere', 'Golegã', 'Mação', 'Rio Maior', 'Salvaterra de Magos', 'Sardoal', 'Vila Nova da Barquinha']),
+    'faro': dict(name='Faro e Algarve', at='latitude=37.02&longitude=-7.93', inside='em Faro e no resto do Algarve',
+                 towns=['Faro', 'Loulé', 'Olhão', 'Tavira', 'Portimão', 'Lagos', 'Lagoa', 'Silves', 'Albufeira', 'São Brás de Alportel', 'Vila Real de Santo António', 'Castro Marim', 'Alcoutim',
+                        'Monchique', 'Aljezur', 'Vila do Bispo']),
     'outras': dict(name='Outras zonas', at='', inside='noutras zonas', towns=[]),
 }
 LANGS = {'pt': '', 'en': 'en/'}
@@ -171,7 +180,7 @@ def sessions(e):
 
 def times_text(times, lang):
     """«11:00», «11:00, 15:00 e 17:00», «9 sessões a partir das 10:30»."""
-    if len(times) > 4:
+    if len(times) > 6:
         return f'{len(times)} sessions from {times[0]}' if lang == 'en' else f'{len(times)} sessões a partir das {times[0]}'
     return ', '.join(times[:-1]) + (' and ' if lang == 'en' else ' e ') + times[-1] if len(times) > 1 else ''.join(times)
 
@@ -415,10 +424,10 @@ def event_page(tpl, e, upcoming, lang):
 
 
 def tagline(lst, lang):
-    """E.g. '252 programas para miúdos no Porto, em Lisboa, Setúbal, Braga, Aveiro, Coimbra, Viana do Castelo e arredores. Atualizado à segunda e à quinta.'"""
+    """E.g. '252 programas para miúdos em 10 regiões de Portugal. Atualizado à segunda e à quinta.'"""
     if lang == 'en':
-        return f'{len(lst)} things to do with kids in and around Porto, Lisbon, Setúbal, Braga, Aveiro, Coimbra and Viana do Castelo. Updated on Mondays and Thursdays.'
-    return f'{len(lst)} programas para miúdos no Porto, em Lisboa, Setúbal, Braga, Aveiro, Coimbra, Viana do Castelo e arredores. Atualizado à segunda e à quinta.'
+        return f'{len(lst)} things to do with kids in {len(REGIONS) - 1} regions of Portugal. Updated on Mondays and Thursdays.'
+    return f'{len(lst)} programas para miúdos em {len(REGIONS) - 1} regiões de Portugal. Atualizado à segunda e à quinta.'
 
 
 # Start page only: opens in the language chosen last time. Links with something after the address
@@ -462,13 +471,13 @@ def agenda_page(tpl, lst, lang, stamp):
     name = 'Agenda das famílias'
     if lang == 'en':
         title = f'{name} · Things to do with kids in Portugal'
-        desc = 'Family events in and around Porto, Lisbon, Setúbal, Braga, Aveiro, Coimbra and Viana do Castelo by day, with filters for place, age, price, rainy days and type of activity.'
+        desc = f'Family events in {len(REGIONS) - 1} regions of Portugal by day, with filters for place, age, price, rainy days and type of activity.'
         for e in lst:
             tr = english(e)
             e.update(d=short(tr['d'] or e.get('d'), 1500), **({'tt': tr['t']} if tr['t'] else {}))
     else:
         title = f'{name} · O que fazer com os miúdos'
-        desc = 'Eventos para famílias no Porto, em Lisboa, Setúbal, Braga, Aveiro, Coimbra, Viana do Castelo e arredores, por dia, com filtros de zona, idade, preço, dia de chuva e tipo de atividade.'
+        desc = f'Eventos para famílias em {len(REGIONS) - 1} regiões de Portugal, por dia, com filtros de zona, idade, preço, dia de chuva e tipo de atividade.'
     show = {t for e in lst for t in [e.get('cc') or 'Porto', e.get('agl'), e.get('sp'), *e.get('k', [])] if t} | {'Outro', 'Férias escolares'}
     tr = {t: L(t, lang) for t in sorted(show) if L(t, lang) != t}
     t = fill(tpl, {

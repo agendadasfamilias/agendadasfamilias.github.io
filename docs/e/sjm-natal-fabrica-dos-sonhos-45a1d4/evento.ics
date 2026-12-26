@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:sjm-natal-fabrica-dos-sonhos-45a1d4@agenda-familias-porto
-DTSTAMP:20261226T162549Z
+DTSTAMP:20261226T164533Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20270104
 SUMMARY:Natal: Fábrica dos Sonhos

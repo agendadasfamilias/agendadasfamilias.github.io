@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lag-ferias-com-ciencia-oficinas-de-natal-271fb4@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20261230T093000
+DTEND;TZID=Europe/Lisbon:20261230T110000
+SUMMARY:Férias com ciência | Oficinas de natal
+LOCATION:Centro Ciência Viva de Lagos
+DESCRIPTION:18 a 23 e 28 a 30 de dezembro | 9h30-13h00 e 14h00-17h30 Local
+ : Centro Ciência Viva de Lagos Org.: CCVL Class. etária: 6-12 anos + IN
+ FO info@lagos.cienciaviva.pt Durante o período de férias\, a ciência m
+ antém-se em plena atividade\, proporcionando às crianças oportunidades
+  contínuas de aprendizagem e descoberta. Nas Manhãs Tecnológicas\, os 
+ participantes\, acompanhados por monitores especializados\, desenvolvem p
+ rojetos próprios nas áreas da engenharia\, eletrónica e robótica\, pr
+ omovendo o pensamento criativo\, a inovação e a aplicação prática do
+  conhecimento científico. Nas Tardes Científicas\, as…\n\nhttps://age
+ ndadasfamilias.github.io/e/lag-ferias-com-ciencia-oficinas-de-natal-271fb
+ 4/
+URL:https://agendadasfamilias.github.io/e/lag-ferias-com-ciencia-oficinas-
+ de-natal-271fb4/
+END:VEVENT
+END:VCALENDAR

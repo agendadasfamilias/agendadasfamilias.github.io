@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-clube-maternah-maes-e-bebes-cfa623@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270127T150000
+DTEND;TZID=Europe/Lisbon:20270127T163000
+SUMMARY:Clube Maternah - Mães e Bebés
+LOCATION:Ludoteca Municipal de Leiria
+DESCRIPTION:O Clube Maternah nasce com o propósito de criar um espaço ac
+ olhedor\, seguro e descontraído onde grávidas\, mães e os seus bebés 
+ podem encontrar-se\, conviver e partilhar experiências\, dúvidas e desa
+ fios da maternidade. Pensado especialmente para acompanhar as mães duran
+ te a licença de maternidade\, o clube pretende proporcionar momentos de 
+ proximidade\, partilha de experiências e criação de laços entre mães
+  que estão a viver fases semelhantes dentro da maternidade. Através de 
+ encontros informais e momentos de interação entre mães e bebés\, o cl
+ ube procura promover o bem-estar materno\, combater o…\n\nhttps://agend
+ adasfamilias.github.io/e/lei-clube-maternah-maes-e-bebes-cfa623/
+URL:https://agendadasfamilias.github.io/e/lei-clube-maternah-maes-e-bebes-
+ cfa623/
+END:VEVENT
+END:VCALENDAR

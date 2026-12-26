@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tom-nico-e-sonhos-de-papel-de-magnum-soares-teatro-marionetas-d89926@a
+ genda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270109T170000
+DTEND;TZID=Europe/Lisbon:20270109T183000
+SUMMARY:Nico e Sonhos de Papel\, de Magnum Soares | Teatro Marionetas
+LOCATION:Cine-Teatro Paraíso
+DESCRIPTION:Quando tudo à volta desaba\, ela brinca. Entre florestas e de
+ stroços\, a criança descobre que basta fechar os olhos para viajar. Enq
+ uanto foguetes custam milhões\, seus sonhos voam sem gastar nada. No esc
+ uro das pálpebras\, acendem-se estrelas. Cada sombra vira planeta\, cada
+  gesto inventa uma galáxia. Em “Nico”\, marionetas e dança conduzem
+  uma travessia pelo espaço invisível da imaginação onde o universo n
+ ão é destino\, mas um refúgio de quem se permite sonhar. Um espetácul
+ o para todos os corpos que ainda sabem brincar\, e para aqueles que\, tal
+ vez\, tenham esquecido como se faz.\n\nhttps://agendadasfamilias.github.i
+ o/e/tom-nico-e-sonhos-de-papel-de-magnum-soares-teatro-marionetas-d89926/
+URL:https://agendadasfamilias.github.io/e/tom-nico-e-sonhos-de-papel-de-ma
+ gnum-soares-teatro-marionetas-d89926/
+END:VEVENT
+END:VCALENDAR

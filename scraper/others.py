@@ -1,5 +1,5 @@
 """Family events from the municipalities around Porto (Gaia, Maia, Vila do Conde, Matosinhos), from the
-Lisbon area (Lisboa, some of its museums and theatres, Cascais, Almada, Odivelas, Sintra), from the regions of Setúbal, Braga and Aveiro (see NEW) and from the Estrelas & Ouriços magazine (facts only, see estrelas_ouricos).
+Lisbon area (Lisboa, some of its museums and theatres, Cascais, Almada, Odivelas, Sintra), from the regions in NEW and from the Estrelas & Ouriços magazine (facts only, see estrelas_ouricos).
 
 Each source returns raw events in the same shape as parse.py, plus:
   cc      municipality shown on the page
@@ -1671,7 +1671,256 @@ def agenda_coimbra():
     return out
 
 
-NEW = [('Viana do Castelo', viana), ('Arcos de Valdevez', arcos), ('Valença', valenca), ('Coimbragenda', coimbragenda), ('Agenda Coimbra', agenda_coimbra),
+# ---------------------------------------------------------------- Leiria, Santarém and Faro
+# robots.txt checked on 26 Dec 2026. Left out because of it: the agenda of Portimão and the Teatro Virgínia, in Torres Novas.
+def leiria():
+    base, today, urls = 'https://leiriagenda.cm-leiria.pt/pt/agenda', datetime.date.today(), {}
+    for page in ('/proximos-eventos', '/a-decorrer'):
+        for a in soup(get(base + page)).select('.listing-container a[href*="/pt/agenda/"]'):
+            urls.setdefault(a['href'], a)
+    out = []
+    for u, a in urls.items():
+        kinds = [text(x) for x in a.select('.categorias small')]
+        dates = re.findall(r'(\d{1,2}) ([a-z]{3})\.? (\d{4})', norm(text(a.select_one('.date'))))
+        when = [datetime.date(int(y), MON[m], int(d)) for d, m, y in dates if m in MON]
+        title = text(a.select_one('.proximo_title'))
+        if not when or not in_window((when[0], when[-1]), today) or re.search(CMS_NOT, norm(title)) or not get_more(a):
+            continue
+        s = soup(get(u))
+        for x in s(['script', 'style', 'nav', 'header', 'footer']):
+            x.decompose()
+        body = text(s.body).split('Eventos Relacionados')[0].split('Sinopse', 1)[-1].strip()
+        hours = re.search(r'\d{1,2}h\d{2}(?: Até \d{1,2}h\d{2})?', text(s.body).split('Sinopse')[0])
+        if not (is_family(title, body) or re.search(CMS_KIDS, norm(title)) or re.search(r'maes e bebes|ideias e brincadeiras', norm(title))) or for_schools(body):
+            continue
+        out.append(raw(url=u, title=title, venue=text(a.select_one('.local')), time=hhmm(hours.group(0)) if hours and when[0] == when[-1] else '', desc=body[:3000],
+                       price=free(body), img=meta(s, 'og:image'), tags=kinds, cc='Leiria', src='Leiriagenda', id=slug_id('lei', u, title), family=True, **span((when[0], when[-1]))))
+    return out
+
+
+def get_more(a):
+    """Exhibitions and book launches are for grown-ups unless the title mentions children: no need to open them."""
+    t = norm(text(a))
+    return not re.search(r'exposicao|apresentacao do livro|stand-up', t) or re.search(CMS_KIDS, t)
+
+
+def free(t):
+    return 'Gratuito' if re.search(r'(?:entrada|acesso|participacao|inscric\w+)(?: e| sao)? (?:livre|gratuit[ao]s?)|\bevento gratuito', norm(t)) else ''
+
+
+# Sites on the same system (Visualforma): the page carries its data as JSON.
+def flight(h):
+    return ''.join(json.loads('"' + x + '"') for x in re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', h, re.S))
+
+
+def objects(data, start):
+    """Every JSON object of the page that begins like this."""
+    for m in re.finditer(start, data):
+        try:
+            yield json.JSONDecoder().raw_decode(data, m.start())[0]
+        except ValueError:
+            pass
+
+
+def visualforma(base, cc, src, prefix, venue=''):
+    today, seen, out, chosen = datetime.date.today(), set(), [], picks()
+    for e in objects(flight(get(base + '/agenda')), r'\{"id":\d+,"title":"[^"]*","startDate"'):
+        link, kinds = e.get('link') or '', [c['title'] for c in e.get('categories') or []]
+        when = [datetime.date.fromisoformat(d[:10]) for d in (e['startDate'], e.get('endDate') or e['startDate'])]
+        if link in seen or not link.startswith('/agenda/') or not in_window(when, today) or 'Agenda mensal' in kinds or re.search(CMS_NOT, norm(e['title'])):
+            continue
+        seen.add(link)
+        data = flight(get(base + link))
+        info = next(objects(data, r'\{"moduleCode":"e[34]"'), {}).get('data') or {}
+        parts = [v['value'] for v in objects(data, r'\{"fieldTypeId":3,"value":"') if isinstance(v.get('value'), str)]
+        for i, p in enumerate(parts):              # long texts stand apart: "$1a" → «1a:T5d3,<p>…»
+            m = re.match(r'\$([0-9a-f]+)$', p)
+            row = m and re.search(r'(?:^|\n|>)' + m.group(1) + r':T[0-9a-f]+,(.*?)(?=\n?[0-9a-f]+:[\["T{I]|$)', data, re.S)
+            parts[i] = row.group(1) if row else '' if m else p
+        body, ages, hours = text(soup(' '.join(p for p in parts if 'cookies' not in p))), str(info.get('ageRange') or ''), str(info.get('schedule') or '')
+        young = re.match(r'\D{0,4}[0-5]\b', ages) and re.search(r'oficina|teatro|cont[oa]|jogo', norm(' '.join([e['title'], *kinds])))
+        ages = re.sub(r'\bM/?(\d)', r'M/\1', ages)
+        if not (base + link in chosen or is_family(e['title'], body, ages, *kinds) or young or re.search(CMS_KIDS, norm(e['title'] + ' ' + ' '.join(kinds)))) or for_schools(body) or re.search(ADULT, norm(ages)):
+            continue
+        img = info.get('image') or e.get('image') or ''
+        img = img[-1]['link'] if isinstance(img, list) and img else img
+        out.append(raw(url=base + link, title=e['title'].strip(), venue=info.get('location') or venue, time=hhmm(hours), hours=hours if len(re.findall(r'\d{1,2}h', hours)) > 1 else '',
+                       price=str(info.get('price') or '') or free(body), desc=(f'Idade: {ages}. ' if ages else '') + body[:2900], img=urllib.parse.urljoin(base, img) if img else '',
+                       tags=kinds, cc=cc, src=src, id=slug_id(prefix, link, e['title']), family=True, **span(when)))
+    return out
+
+
+def caldas():
+    return visualforma('https://www.mcr.pt', 'Caldas da Rainha', 'Câmara Municipal das Caldas da Rainha', 'cal')
+
+
+def figuras():
+    return visualforma('https://teatrodasfiguras.pt', 'Faro', 'Teatro das Figuras', 'fig', 'Teatro das Figuras')
+
+
+def obidos():
+    base, today, out = 'https://agenda.obidos.pt/', datetime.date.today(), []
+    for u in dict.fromkeys(re.findall(r'href="(https://agenda\.obidos\.pt/evento/[^"/]+/)', get(base))):
+        s = soup(get(u))
+        for x in s(['script', 'style', 'nav', 'header', 'footer']):
+            x.decompose()
+        t = text(s.body)
+        when = span_of(text(s.select_one('.date-location')))
+        title = re.sub(r' - Agenda Cultural.*', '', meta(s, 'og:title'))
+        head, _, foot = t.partition('Data :')
+        body = head.split(' sec ', 1)[-1].split('Partilhar evento')[0].split('Website:')[0].strip()
+        if not in_window(when, today) or re.search(CMS_NOT, norm(title)) or re.search(r'Tags [^:]*escolas', head) or not (is_family(title, body) or re.search(r'\bfamilia\b', norm(head[:300]))):
+            continue
+        place = re.search(r'Local : (.+?) Adicionar ao calend', foot)
+        out.append(raw(url=u, title=title, venue=place.group(1) if place else '', time=hhmm((re.search(r'Hora : (\S+)', foot) or [''])[0].split(' : ')[-1]),
+                       price=free(head), desc=body[:3000], img=meta(s, 'og:image'), cc='Óbidos', src='Agenda Cultural de Óbidos', id=slug_id('obi', u, title), family=True, **span(when)))
+    return out
+
+
+def porto_de_mos():
+    base, today, out = 'https://www.municipio-portodemos.pt', datetime.date.today().isoformat(), []
+    for n in sorted(set(re.findall(r'/pages/1290\?event_id=(\d+)', get(base + '/'))), key=int, reverse=True)[:20]:
+        e, ended = matosinhos_event(f'{base}/pages/1290?event_id={n}', 'Câmara Municipal de Porto de Mós', today, 'Porto de Mós', 'pmo')
+        if e and not ended and not re.search(CMS_NOT, norm(e['title'])) and not for_schools(e['desc']):
+            e['family'] = e['family'] or bool(re.search(r'oficinas criativas|natal encantado', norm(e['title'])))
+            out.append(e)
+    return out
+
+
+def peniche():
+    return cms('https://www.cm-peniche.pt', ['/visitar/agenda-de-eventos'], 'Peniche', 'Câmara Municipal de Peniche', 'pen')
+
+
+# Tomar: the theatre's home page says it all; it asks for 10 s between pages, so only the children's events are opened.
+def tomar():
+    today, out = datetime.date.today(), []
+    for c in soup(get('https://cineteatro.cm-tomar.pt/')).select('.postWidget'):
+        a, title, line = c.find('a', href=True), text(c.select_one('.nome')), text(c.select_one('.resumo'))
+        when = no_year(re.sub(r' \. .*', '', line.split('|')[0]).strip(), today)
+        if not a or 'infancia' not in norm(text(c.select_one('.categoria'))) or not in_window(when, today):
+            continue
+        time.sleep(10)
+        t = text(soup(get(a['href'])).body)
+        body = re.split(r'Direção Artística|Gosta deste evento|Ficha técnica', t.partition('Sinopse:')[2])[0].strip()
+        img = re.search(r'url\((https://[^)]+)\)', str(c))
+        out.append(raw(url=a['href'], title=title, venue=next((x.strip() for x in line.split('|')[1:] if not re.search(r'\d', x)), 'Cine-Teatro Paraíso'), time=hhmm(line), desc=body[:3000],
+                       img=img.group(1) if img else '', tags=['Teatro'] if 'teatro' in norm(title) else [], cc='Tomar', src='Cine-Teatro Paraíso', id=slug_id('tom', a['href'], title), family=True, **span(when)))
+    return out
+
+
+def almeirim():
+    base, today, out = 'https://www.cm-almeirim.pt', datetime.date.today(), []
+    for c in soup(get(base + '/informacoes/eventos')).select('.blog-item'):
+        a = c.select_one('a[title]')
+        when = no_year(text(c.select_one('.badge')), today)
+        title = a['title'].split(' | Programação')[0] if a else ''
+        if not a or not in_window(when, today):
+            continue
+        s = soup(get(base + a['href']))
+        body = text(s.select_one('[class*=item-page]') or s.main or s.body).split('Copiar Link', 1)[-1].split(' Informação Data')[0].strip()
+        if re.search(CMS_NOT, norm(title)) or not is_family(title, body) and not re.search(CMS_KIDS, norm(title)) or for_schools(body):
+            continue
+        venue = re.search(r'Biblioteca Municipal(?: Marquesa de Cadaval)?|Cineteatro|Galeria Municipal', body)
+        out.append(raw(url=base + a['href'], title=title, venue=venue.group(0) if venue else '', desc=body[:3000], price=free(body), img=meta(s, 'og:image') or c.img['src'],
+                       days=saturdays(f'{when[0]}', f'{when[1]}', body), cc='Almeirim', src='Câmara Municipal de Almeirim', id=slug_id('almr', a['href'], title), family=True, **span(when)))
+    return out
+
+
+# Benavente: its list has every event, matches included, but not the dates; the page of each family event has them.
+def benavente():
+    base, today, out = 'https://www.cm-benavente.pt/index.php', datetime.date.today(), []
+    for x in json.loads(get(base + '/wp-json/wp/v2/mec-events?per_page=60&_fields=link,title,content') or '[]'):
+        title, body = (text(soup(htmllib.unescape(x[k]['rendered']))) for k in ('title', 'content'))
+        if re.search(CMS_NOT, norm(title)) or not (is_family(title, body) or re.search(CMS_KIDS, norm(title))) or for_schools(body):
+            continue
+        s = soup(get(x['link']))
+        ld = next((json.loads(d.string, strict=False) for d in s.find_all('script', type='application/ld+json') if '"Event"' in (d.string or '')), None)
+        if not ld:
+            continue
+        when = [datetime.date.fromisoformat(ld[k][:10]) for k in ('startDate', 'endDate')]
+        if not in_window(when, today):
+            continue
+        place = ld.get('location') or {}
+        out.append(raw(url=x['link'], title=title, venue=htmllib.unescape(place.get('name') or ''), address=htmllib.unescape(place.get('address') or ''), time=hhmm(ld['startDate'][11:16]) if ld['startDate'][11:16] > '06:00' else '',
+                       desc=body[:3000], price=free(body), img=meta(s, 'og:image'), cc='Benavente', src='Câmara Municipal de Benavente', id=slug_id('ben', x['link'], title), family=True, **span(when)))
+    return out
+
+
+def lagos():
+    base, today, out, seen = 'https://www.cm-lagos.pt', datetime.date.today(), [], set()
+    for start in (0, 20, 40, 60):
+        cards = soup(get(f'{base}/municipio/eventos?filter_34[1]={today}&start={start}')).select('article.item')
+        for c in cards:
+            a, title = c.find('a', href=True), text(c.select_one('.item__details--title'))
+            dates = re.findall(r'(\d{1,2}) ([a-z]{3})', norm(text(c.select_one('.item__details--date'))))
+            if not a or a['href'] in seen or not dates or re.search(CMS_NOT, norm(title)) or not get_more(c):
+                continue
+            seen.add(a['href'])
+            when = [no_year(f'{d} {[k for k in FULL if k.startswith(m)][0]}', today) for d, m in dates if any(k.startswith(m) for k in FULL)]
+            when = (when[0][0], when[-1][1]) if when and all(when) else None
+            if when and when[0] > when[1]:
+                when = (when[0].replace(year=when[1].year - 1), when[1])
+            if not in_window(when, today):
+                continue
+            s = soup(get(base + urllib.parse.quote(a['href'])))
+            for x in s(['script', 'style', 'nav', 'header', 'footer']):
+                x.decompose()
+            body = text(s.body).split('Calendário de Eventos')[0].split('Hora de Inicio')[0].lstrip('-> ').strip()
+            if not (is_family(title, body) or re.search(CMS_KIDS, norm(title))) or for_schools(body):
+                continue
+            out.append(raw(url=base + urllib.parse.quote(a['href']), title=nice(title, body), venue=text(c.select_one('.item__details--location')), time=hhmm(body), desc=body[:3000], price=free(body),
+                           img=base + c.img['src'] if c.img else '', cc='Lagos', src='Câmara Municipal de Lagos', id=slug_id('lag', a['href'], title), family=True, **span(when)))
+        if len(cards) < 20:
+            break
+    return out
+
+
+FULL = ['janeiro', 'fevereiro', 'marco', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
+
+
+def lagoa():
+    evs = cms('https://www.cm-lagoa.pt', ['/conhecer/eventos?events_list_80_page=%d&paginating=true'], 'Lagoa', 'Câmara Municipal de Lagoa', 'lgo', pages=4)
+    for e in evs:
+        if not re.search(r'\d|gratuit|livre', norm(e['price'])):    # «Custos sob consulta»
+            e['price'] = ''
+        e['days'] = saturdays(e['start'], e['end'], e['desc'])
+    return evs
+
+
+def saturdays(start, end, body):
+    """«Entre os dias 10 de outubro e 26 de dezembro, aos sábados»: only the Saturdays; [] for any other event."""
+    a, b = (datetime.date.fromisoformat(d[:10]) for d in (start, end))
+    days = [a + datetime.timedelta(days=n) for n in range((b - a).days + 1)]
+    return [d.isoformat() for d in days if d.weekday() == 5] if (b - a).days > 6 and 'aos sabados' in norm(body) else []
+
+
+def tribe(base, cc, src, prefix):
+    """Sites with The Events Calendar: one request with every event."""
+    today, out = datetime.date.today(), []
+    for e in json.loads(get(f'{base}/wp-json/tribe/events/v1/events?per_page=50&start_date={today}') or '{}').get('events', []):
+        title, body = htmllib.unescape(e['title']), text(soup(e['description']))
+        when = [datetime.date.fromisoformat(e[k][:10]) for k in ('start_date', 'end_date')]
+        if not in_window(when, today) or re.search(CMS_NOT, norm(title)) or not (is_family(title, body) or re.search(CMS_KIDS + '|ferias de', norm(title))) or for_schools(body):
+            continue
+        place = e['venue'] if isinstance(e.get('venue'), dict) else {}
+        out.append(raw(url=e['url'], title=title, venue=htmllib.unescape(place.get('venue') or ''), address=htmllib.unescape(place.get('address') or ''), time='' if e['all_day'] else e['start_date'][11:16],
+                       price=e.get('cost') or free(body), desc=body[:3000], img=(e.get('image') or {}).get('url', '') if isinstance(e.get('image'), dict) else '',
+                       tags=[c['name'] for c in e.get('categories') or []], cc=cc, src=src, id=slug_id(prefix, e['url'], title), family=True, **span(when)))
+    return out
+
+
+def tavira():
+    return tribe('https://cm-tavira.pt/site', 'Tavira', 'Câmara Municipal de Tavira', 'tvr')
+
+
+def ourem():
+    return tribe('https://www.ourem.pt', 'Ourém', 'Câmara Municipal de Ourém', 'our')
+
+
+NEW = [('Leiria', leiria), ('Caldas da Rainha', caldas), ('Óbidos', obidos), ('Porto de Mós', porto_de_mos), ('Peniche', peniche),
+       ('Tomar', tomar), ('Almeirim', almeirim), ('Benavente', benavente), ('Ourém', ourem),
+       ('Teatro das Figuras', figuras), ('Lagos', lagos), ('Lagoa', lagoa), ('Tavira', tavira),
+       ('Viana do Castelo', viana), ('Arcos de Valdevez', arcos), ('Valença', valenca), ('Coimbragenda', coimbragenda), ('Agenda Coimbra', agenda_coimbra),
        ('Cantanhede', cantanhede), ('Póvoa de Varzim', povoa), ('Gondomar', gondomar), ('Paredes', paredes), ('Espinho', espinho), ('São João da Madeira', sao_joao_da_madeira),
        ('Santa Maria da Feira', feira), ('Balleteatro', balleteatro), ('Casa da Música', casa_da_musica), ('Batalha', batalha), ('Moita', moita), ('Palmela', palmela), ('Montijo', montijo), ('Sesimbra', sesimbra), ('Acontece', acontece), ('Fórum Luísa Todi', luisa_todi),
        ('Aveiro', aveiro), ('Ílhavo', ilhavo), ('Vagos', vagos), ('Famalicão', famalicao), ('Biblioteca de Braga', blcs), ('Theatro Circo', theatro_circo), ('Barcelos', barcelos),

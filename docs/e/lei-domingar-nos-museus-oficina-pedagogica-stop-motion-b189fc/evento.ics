@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-domingar-nos-museus-oficina-pedagogica-stop-motion-b189fc@agenda-f
+ amilias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270117T103000
+DTEND;TZID=Europe/Lisbon:20270117T120000
+SUMMARY:Domingar nos Museus - Oficina pedagógica “Stop-Motion”
+LOCATION:m|i|mo - museu da imagem em movimento
+DESCRIPTION:Nesta oficina prática e criativa\, os participantes serão co
+ nvidados a explorar a técnica de animação em stop-motion \, criando pe
+ quenos filmes através da captação de fotografias sequenciais. A ativid
+ ade inclui a construção de personagens e cenários\, a realização das
+  fotografias e a montagem das sequências\, proporcionando uma experiênc
+ ia lúdica e educativa. Destinada ao público familiar\, esta oficina pre
+ tende estimular a criatividade\, a expressão artística e o trabalho col
+ aborativo entre pais e filhos\, ao mesmo tempo que introduz os participan
+ tes às noções básicas da animação e da produção…\n\nhttps://age
+ ndadasfamilias.github.io/e/lei-domingar-nos-museus-oficina-pedagogica-sto
+ p-motion-b189fc/
+URL:https://agendadasfamilias.github.io/e/lei-domingar-nos-museus-oficina-
+ pedagogica-stop-motion-b189fc/
+END:VEVENT
+END:VCALENDAR

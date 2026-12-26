@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pmo-teatro-em-busca-da-magia-de-natal-538dab@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20261227T153000
+DTEND;TZID=Europe/Lisbon:20261227T170000
+SUMMARY:Teatro "Em Busca da Magia de Natal"
+LOCATION:Campo Militar São Jorge
+DESCRIPTION:No próximo dia 27 de Dezembro (domingo)\, o CIBA transforma-s
+ e num cenário de sonho\, onde as personagens ganham vida\, as luzes dan
+ çam e a imaginação se acende em cada olhar. Neste Natal\, há uma hist
+ ória que nos ensina a ver o mundo com o coração. “Em Busca da Magia 
+ de Natal”\, criação da Companhia QualquerCoisa&Cia\, é um espectácu
+ lo onde o teatro\, a emoção e a fantasia se encontram para celebrar o N
+ atal em família - uma experiência onde crianças e adultos partilham o 
+ encanto de aprender e sentir juntos. Esta peça de teatro infantil celebr
+ a o poder das histórias\, aborda a inclusão\, reforça o…\n\nhttps://
+ agendadasfamilias.github.io/e/pmo-teatro-em-busca-da-magia-de-natal-538da
+ b/
+URL:https://agendadasfamilias.github.io/e/pmo-teatro-em-busca-da-magia-de-
+ natal-538dab/
+END:VEVENT
+END:VCALENDAR

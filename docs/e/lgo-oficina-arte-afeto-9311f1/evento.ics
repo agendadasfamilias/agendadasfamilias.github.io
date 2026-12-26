@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lgo-oficina-arte-afeto-9311f1@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20261226T100000
+DTEND;TZID=Europe/Lisbon:20261226T113000
+SUMMARY:Oficina Arte & Afeto
+LOCATION:Escola de Artes de Lagoa - Mestre Fernando Rodrigues
+DESCRIPTION:Entre os dias 10 de outubro e 26 de dezembro\, aos sábados\, 
+ entre as 10h00 e as 11h30\, a Escola de Artes de Lagoa - Mestre Fernando 
+ Rodrigues\, promove a Oficina de Desenvolvimento da Inteligência Emocion
+ al Através das Artes\, 🎨 Arte & Afeto 💙\, com a formadora Valéria
+  Gore\, para crianças entre os 12 e 14 anos . Sentir e crescer juntos at
+ ravés da arte é o desafio para esta oficina onde se pretende através d
+ a partilha em grupo\, de atividades de expressão plástica\, histórias 
+ e jogos\, ajudar jovens a reconhecer\, compreender e expressar as suas em
+ oções de forma natural e segura num espaço promotor do…\n\nhttps://a
+ gendadasfamilias.github.io/e/lgo-oficina-arte-afeto-9311f1/
+URL:https://agendadasfamilias.github.io/e/lgo-oficina-arte-afeto-9311f1/
+END:VEVENT
+END:VCALENDAR

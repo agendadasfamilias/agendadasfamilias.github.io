@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lgo-open-days-8a0c1a@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Open Days
+LOCATION:Piscinas Municipais de Lagoa | Piscina Municipal da Mexilhoeira d
+ a Carregação
+DESCRIPTION:O Município de Lagoa volta a abrir as portas das suas piscina
+ s municipais à população\, com entradas gratuitas nos dias 28\, 29 e 3
+ 0 de dezembro. Uma oportunidade para sair da rotina\, desfrutar de moment
+ os divertidos em família e aproveitar as férias de Natal de forma ativa
+  e saudável. Porque as melhores memórias também se fazem dentro de ág
+ ua! Reúna a família\, convide os amigos e venha aproveitar esta iniciat
+ iva. Entre mergulhos\, brincadeiras e muita diversão\, há muitas razõe
+ s para terminar o ano em movimento! Data: 28\, 29 e 30 de dezembro Piscin
+ as Municipais de Lagoa Horário: 08h00 às 19h00…\n\nhttps://agendadasf
+ amilias.github.io/e/lgo-open-days-8a0c1a/
+URL:https://agendadasfamilias.github.io/e/lgo-open-days-8a0c1a/
+END:VEVENT
+END:VCALENDAR

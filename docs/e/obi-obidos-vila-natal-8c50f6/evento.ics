@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:obi-obidos-vila-natal-8c50f6@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+SUMMARY:Óbidos Vila Natal
+LOCATION:Cerca do Castelo
+DESCRIPTION:Óbidos Vila Natal convida a viver o espírito da época com u
+ m programa pensado para famílias\, onde a vila se transforma num cenári
+ o de luz\, fantasia e celebração. Com animação\, atividades infantis\
+ , experiências temáticas e momentos de convívio\, o evento cria uma at
+ mosfera acolhedora que une tradição e imaginação\, tornando Óbidos u
+ m destino especial no calendário de inverno.\n\nhttps://agendadasfamilia
+ s.github.io/e/obi-obidos-vila-natal-8c50f6/
+URL:https://agendadasfamilias.github.io/e/obi-obidos-vila-natal-8c50f6/
+END:VEVENT
+END:VCALENDAR

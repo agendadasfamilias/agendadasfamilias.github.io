@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lgo-lagoa-natal-2026-b2b9a4@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270109
+SUMMARY:Lagoa Natal 2026
+LOCATION:Largo do Auditório Carlos do Carmo
+DESCRIPTION:Horário: Segunda a Sexta: 15h00 - 20h00 Fim de semana e feria
+ dos: 10h00 - 20h00 | Pausa: 13h00 - 14h00\n\nCom a chegada do Natal\, Lag
+ oa enche-se novamente de luz\, cor e fantasia\, com mais uma edição da 
+ 🎄 Lagoa Natal 🎅 convidando as crianças e as suas famílias a viver
+ em momentos mágicos com muitas brincadeiras e animação de 8 de dezembr
+ o a 8 de janeiro no Largo do Auditório Carlos do Carmo . A entrada é li
+ vre ! A 🎄 Lagoa Natal 2026 🎅 vai proporcionar experiências diverti
+ das a todos e a todas que visitarem a Feira de Natal\, com a Casa do Pai 
+ Natal a merecer o maior destaque\, entre outros equipamentos de diversão
+ \, como uma pista de gelo natural com 200m2\; um trenó do Pai Natal\; um
+  comboio do Pai…\n\nhttps://agendadasfamilias.github.io/e/lgo-lagoa-nat
+ al-2026-b2b9a4/
+URL:https://agendadasfamilias.github.io/e/lgo-lagoa-natal-2026-b2b9a4/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:almr-sabados-na-biblioteca-c23625@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+RDATE;VALUE=DATE:20270116,20270123,20270130,20270206,20270213,20270220,202
+ 70227,20270306,20270313,20270320
+SUMMARY:Sábados na Biblioteca
+LOCATION:Biblioteca Municipal Marquesa de Cadaval
+DESCRIPTION:A Biblioteca Municipal Marquesa de Cadaval apresenta a program
+ ação trimestral dos Sábados na Biblioteca\, com um conjunto de ativida
+ des dirigidas aos mais pequenos e às famílias\, entre janeiro e março 
+ de 2027. Ao longo destes três meses\, a iniciativa propõe sessões de c
+ ontos\, teatro de papel\, música para bebés e atividades criativas\, co
+ mo oficinas de origami e pintura. Uma programação que convida à descob
+ erta de histórias\, ao contacto com os livros e à expressão artística
+ \, proporcionando momentos de aprendizagem e partilha em família. As ati
+ vidades decorrem aos sábados\, de acordo com o…\n\nhttps://agendadasfa
+ milias.github.io/e/almr-sabados-na-biblioteca-c23625/
+URL:https://agendadasfamilias.github.io/e/almr-sabados-na-biblioteca-c2362
+ 5/
+END:VEVENT
+END:VCALENDAR

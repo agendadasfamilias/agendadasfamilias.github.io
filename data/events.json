@@ -256,6 +256,54 @@
 "f": "2026-12-23"
 },
 {
+"t": "Oficina Arte & Afeto",
+"st": "",
+"u": "https://www.cm-lagoa.pt/conhecer/eventos/evento/oficina-arte-afeto",
+"m": "",
+"s": "2026-10-10T12:00:00Z",
+"e": "2026-12-26T12:00:00Z",
+"h": "10:00",
+"v": "Escola de Artes de Lagoa - Mestre Fernando Rodrigues",
+"a": "",
+"ag": [
+"10+"
+],
+"ags": "indicado",
+"agl": "12–14 anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Entre os dias 10 de outubro e 26 de dezembro, aos sábados, entre as 10h00 e as 11h30, a Escola de Artes de Lagoa - Mestre Fernando Rodrigues, promove a Oficina de Desenvolvimento da Inteligência Emocional Através das Artes, 🎨 Arte & Afeto 💙, com a formadora Valéria Gore, para crianças entre os 12 e 14 anos . Sentir e crescer juntos através da arte é o desafio para esta oficina onde se pretende através da partilha em grupo, de atividades de expressão plástica, histórias e jogos, ajudar jovens a reconhecer, compreender e expressar as suas emoções de forma natural e segura num espaço promotor do bem-estar e seguro, que permite a livre expressão de emoções, sentimentos e opiniões; a exploração do mundo interior e o relacionamento com o Outro. Assim pretende-se criar condições facilitadoras do desenvolvimento pessoal que envolve o autoconhecimento, a autorregulação emocional, a autoconfiança e habilidades sociais. Para isso vamos canalizar e potencializar o efeito terapêutico da arte, aliado a outras técnicas da psicologia, como veículo da expressão das diversas emoções e explorar a nossa “paleta interior” através da introdução e discussão de temas que englobam a inteligência emocional, a partilha de experiências, atividade práticas (desenho, pintura, moldar, recortar, colar, etc.) relacionada com o tema (p.e. conhecer o meu Eu, o medo, a coragem, comunicar com o Outro, etc.) e reflexões finais. As sessões serão estruturadas por tema, mas sofrendo adaptações conforme as características e necessidades do grupo e sempre com a flexibilidade e espaço para o que o grupo quiser expor no dia. É possível, se as crianças desejarem, expor no fim as suas obras para os pais/público. A atividade será orientada por Valeria Gore, psicóloga clínica, o que garante um acompanhamento cuidadoso e personalizado a cada criança. A sua experiência permite identificar necessidades emocionais, apoiar a gestão das emoções e promover a confiança, o bem-estar e as relações mais positivas com os outros. Esta oficina destina-se a crianças entre os 12 a 14 anos e para participar é necessária inscrição prévia (limitada às vagas existentes e com custos associados) para o e-mail: escola.artes@cm-lagoa.pt A oficina tem data de início prevista para o dia 3 de outubro e terá um total de 12 sessões. Para mais informações poderá, também, utilizar o e-mail: vgore2023@outlook.pt Num ambiente seguro, acolhedor e respeitador, os jovens poderão desenvolver competências emocionais, cognitivas e motoras importantes para o seu crescimento saudável.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://www.cm-lagoa.pt/cmlagoaalgarve/uploads/event/image/1495/ofa_site_evento_1920x1080px.jpg",
+"id": "lgo-oficina-arte-afeto-9311f1",
+"src": "Câmara Municipal de Lagoa",
+"cc": "Lagoa",
+"hx": "10h00 - 11h30",
+"o": [
+"2026-10-10",
+"2026-10-17",
+"2026-10-24",
+"2026-10-31",
+"2026-11-07",
+"2026-11-14",
+"2026-11-21",
+"2026-11-28",
+"2026-12-05",
+"2026-12-12",
+"2026-12-19",
+"2026-12-26"
+],
+"f": "2026-12-26"
+},
+{
 "t": "Floresta: Uma Experiência de Raiz",
 "st": "",
 "u": "https://www.agendalx.pt/events/event/floresta-uma-experiencia-de-raiz/",
@@ -327,6 +375,91 @@
 "cc": "Lisboa",
 "q": 1,
 "f": "2026-12-23"
+},
+{
+"t": "História Viva e ao Vivo - Vestuário dos Guerreiros de Aljubarrota",
+"st": "",
+"u": "https://www.municipio-portodemos.pt/pages/1290?event_id=4602",
+"m": "",
+"s": "2026-11-04T12:00:00Z",
+"e": "2026-12-31T12:00:00Z",
+"h": "10:00",
+"v": "Campo Militar São Jorge",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "Todas as idades",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Nos meses de Novembro e Dezembro, o CIBA volta a ser palco vivo da Idade Média! Descubra a exposição “Vestuário dos Guerreiros de Aljubarrota” e conheça a indumentária e as armas dos homens que, em 1385, defenderam Portugal: soldados, arqueiros e cavaleiros vistos de perto, peça a peça. Uma experiência para toda a família, onde a História ganha vida diante dos seus olhos. De 4 de Novembro a 31 de Dezembro, de terça a domingo, das 10h00 às 17h30. A exposição está incluída no bilhete de visita ao CIBA. Venha visitar-nos!",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.municipio-portodemos.pt/cmportomos/uploads/event/image/4602/cartaz_1856.png",
+"id": "pmo-historia-viva-e-ao-vivo-vestuario-dos-guerreiros-de-aljubarr-aca45f",
+"src": "Câmara Municipal de Porto de Mós",
+"cc": "Porto de Mós",
+"hx": "10h00 às 17h30",
+"f": "2026-12-26"
+},
+{
+"t": "Arte & Afeto",
+"st": "",
+"u": "https://www.cm-lagoa.pt/conhecer/eventos/evento/arte-afeto-18",
+"m": "",
+"s": "2026-11-07T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "15:30",
+"v": "Escola de Artes de Lagoa - Mestre Fernando Rodrigues",
+"a": "",
+"ag": [
+"10+"
+],
+"ags": "indicado",
+"agl": "10–14 anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Entre os dias 7 de novembro e 23 de janeiro, aos sábados, das 15h30 às 16h30, a Escola de Artes de Lagoa - Mestre Fernando Rodrigues, promove a Oficina de Desenvolvimento da Inteligência Emocional Através das Artes, 🎨 Arte & Afeto 💙, com a formadora Valéria Gore, para crianças entre os 10 e os 14 anos . Sentir e crescer juntos através da arte é o desafio para esta oficina onde se pretende através da partilha em grupo, de atividades de expressão plástica, histórias e jogos, ajudar jovens a reconhecer, compreender e expressar as suas emoções de forma natural e segura num espaço promotor do bem-estar e seguro, que permite a livre expressão de emoções, sentimentos e opiniões; a exploração do mundo interior e o relacionamento com o Outro. Assim pretende-se criar condições facilitadoras do desenvolvimento pessoal que envolve o autoconhecimento, a autorregulação emocional, a autoconfiança e habilidades sociais. Para isso vamos canalizar e potencializar o efeito terapêutico da arte, aliado a outras técnicas da psicologia, como veículo da expressão das diversas emoções e explorar a nossa “paleta interior” através da introdução e discussão de temas que englobam a inteligência emocional, a partilha de experiências, atividade práticas (desenho, pintura, moldar, recortar, colar, etc.) relacionada com o tema (p.e. conhecer o meu Eu, o medo, a coragem, comunicar com o Outro, etc.) e reflexões finais. As sessões serão estruturadas por tema, mas sofrendo adaptações conforme as características e necessidades do grupo e sempre com a flexibilidade e espaço para o que o grupo quiser expor no dia. É possível, se as crianças desejarem, expor no fim as suas obras para os pais/público. A atividade será orientada por Valeria Gore, psicóloga clínica, o que garante um acompanhamento cuidadoso e personalizado a cada criança. A sua experiência permite identificar necessidades emocionais, apoiar a gestão das emoções e promover a confiança, o bem-estar e as relações mais positivas com os outros. Esta oficina destina-se a crianças entre os 10 e os 14 anos e para participar é necessária inscrição prévia (limitada às vagas existentes e com custos associados) para o e-mail: escola.artes@cm-lagoa.pt A oficina tem data de início prevista para o dia 7 de novembro e terá um total de 12 sessões. Para mais informações poderá, também, utilizar o e-mail: vgore2023@outlook.pt Num ambiente seguro, acolhedor e respeitador, os jovens poderão desenvolver competências emocionais, cognitivas e motoras importantes para o seu crescimento saudável.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://www.cm-lagoa.pt/cmlagoaalgarve/uploads/event/image/1540/ofaf_site_evento_1920x1080px.jpg",
+"id": "lgo-arte-afeto-307b21",
+"src": "Câmara Municipal de Lagoa",
+"cc": "Lagoa",
+"hx": "15h30 - 16h30",
+"o": [
+"2026-11-07",
+"2026-11-14",
+"2026-11-21",
+"2026-11-28",
+"2026-12-05",
+"2026-12-12",
+"2026-12-19",
+"2026-12-26",
+"2027-01-02",
+"2027-01-09",
+"2027-01-16",
+"2027-01-23"
+],
+"f": "2026-12-26"
 },
 {
 "t": "Um Sonho de Natal",
@@ -434,6 +567,42 @@
 "cc": "Porto",
 "hx": "10h30–13h00",
 "f": "2026-12-21"
+},
+{
+"t": "Natal 2026",
+"st": "",
+"u": "https://www.mcr.pt/agenda/natal-2026",
+"m": "",
+"s": "2026-11-14T12:00:00Z",
+"e": "2026-12-31T12:00:00Z",
+"h": "",
+"v": "",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Idade: Todos. 14 de Novembro - Caldas acende a magia do Natal - Grande espectáculo de inauguração da iluminação de Natal | Praça 25 de Abril | 17h00 1 de Dezembro - Chegada do Pai Natal | Praça 25 de Abril | 10h00 4 a 6 de Dezembro - Caldas Food Festival | Avenida 1º de Maio 30 e 31 de Dezembro - Passagem de Ano | Expoeste | 22h30 Organização e informações: Município de Caldas da Rainha - Unidade de Eventos e Feiras Telefone: 262 240 000 Email: eventos@mcr.pt Este site utiliza cookies para lhe fornecer a melhor experiência de navegação. Ao clicar em “ Aceitar todos”, permitirá que sejam utilizados todos os cookies. Contudo, poderá visitar as \"Definições de Cookies\" para configurar o seu consentimento de forma controlada. Este site usa cookies para melhorar a sua experiência enquanto navega pelo site. Destes cookies, os cookies que são categorizados como necessários são armazenados no seu navegador, pois são essenciais para o funcionamento das funcionalidades básicas do site. Também usamos cookies de terceiros que nos ajudam a analisar e entender como você utiliza este site. Esses cookies serão armazenados no seu navegador apenas com o seu consentimento. Você também tem a opção de cancelar esses cookies. Porém, a desativação de alguns desses cookies pode afetar a sua experiência de navegação. O Google Analytics é um serviço de análise da web que fornece estatísticas e ferramentas analíticas básicas para otimização de mecanismos de pesquisa (SEO) e fins de marketing. Para o analytics é inserida a cookie da nossa responsabilidade \"google_analytics\" para que o analytics possa ou não operar, as cookies geradas por este não são do nosso controlo. Os cookies necessários são absolutamente essenciais para o funcionamento adequado do site. Esta categoria inclui apenas cookies que garantem as funcionalidades básicas e recursos de segurança do site. Esses cookies não armazenam nenhuma informação pessoal. A Lista de cookies essenciais: - \"cookielawinfo-checkbox-necessary\" : Cookie usada para identificar se os cookies são demonstrados ao utilizador. - \"viewed_cookie_policy\" : Cookie utilizada na condição se o utilizador aceitou ou não as cookies e estas não foram ignoradas. Dias úteis das 9h00 às 17h00 Gabinete de Apoio ao Munícipe das 9h00 às 16h00 Praça 25 de Abril 2500-110 Caldas da Rainha, Portugal [+351] 262 240 000 geral@mcr.pt Dias úteis das 9h00 às 17h00 Gabinete de Apoio ao Munícipe das 9h00 às 16h00 Praça 25 de Abril 2500-110 Caldas da Rainha, Portugal [+351] 262 240 000 geral@mcr.pt",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.mcr.pt/uploads/MCR/homepage/Newsletters/EmCaldasOque/eventos/2026/natal2026caldasmini.jpg?file=BxGgFXMewOThl7yNeyGaji0Ge2dd0AWbeVCHBwHIB0m_gJbChiDc7vgkbJAIYvZS",
+"id": "cal-natal-2026-387443",
+"src": "Câmara Municipal das Caldas da Rainha",
+"cc": "Caldas da Rainha",
+"f": "2026-12-26"
 },
 {
 "t": "Soneca e os amigos do Beco 53, de David Humberto Antunes",
@@ -793,6 +962,78 @@
 "id": "arc-magia-de-natal-f54423",
 "src": "Câmara Municipal de Arcos de Valdevez",
 "cc": "Arcos de Valdevez",
+"f": "2026-12-26"
+},
+{
+"t": "Leiria Natal 2026",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/leiria-natal-2026",
+"m": "",
+"s": "2026-11-27T12:00:00Z",
+"e": "2027-01-03T12:00:00Z",
+"h": "",
+"v": "Centro Histórico",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "Todas as idades",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Leiria celebra o espírito natalício com animação, espetáculos e diversões. Estão todos convidados a conhecer este lugar único e especial para toda a família. No coração da cidade foi criado um lugar mágico, de sonhos, de alegria e de fantasia. Aqui o Pai Natal, o Duende Lis e os seus amigos vão guiar todos ao mundo encantado do Leiria Natal. Envolto num ambiente mágico e fantástico, visita a Aldeia do Pai Natal, brinca e patina no Recreio dos Duendes, assiste a espetáculos originais no Palco, viaja no comboio e carrossel, descobre as iluminações deslumbrantes da cidade e vive todas as emoções do Natal em Leiria. A inauguração do evento está marcada para dia 27 de novembro às 21h na Fonte Luminosa, com a ligação da iluminação. De 27 de novembro de 2026 a 3 de janeiro de 2027, prepare-se para viver momentos inesquecíveis em mais uma edição do Leiria Natal, onde a magia do Natal ganha vida! Tudo o que cabe nos sonhos de uma criança está no Leiria Natal! Natal e magia é em Leiria! Toda a informação em: leirianatal.pt 27 nov. 2026 19h00 ALDEIA DO PAI NATAL Jardim Luís Camões Leiria Leiria Natal Adicionar ao calendário Sinopse Casa do Pai Natal e Rena Renauto Na Aldeia do Pai Natal, podes divertir-te em todas as casinhas dos residentes desta aldeia encantada, escrever a Carta ao Pai Natal com todos os presentes que queres receber, assistir ao Conto da Rena Renauto e visitar a Casa onde vive o São Nicolau! Horário 27 de novembro - das 19h às 24h Segunda a Quinta-Feira - das 14h às 20h Sextas-feiras e Vésperas de Feriados - das 14h às 20h Sábados - das 11h às 20h Domingos e Feriados - das 11h às 20h 24 e 31 de dezembro - das 11h às 17h 25 de dezembro e 1 de janeiro - das 16h às 20h Os horários apresentados correspondem ao funcionamento geral do recinto. A Casa do Pai Natal encerra diariamente das 12h30 às 14h, sempre que estes períodos coincidam com o horário de funcionamento. Acesso Gratuito* *períodos de maior afluência serão implementadas sessões de acesso. Solicitar o bilhete ao nosso Duende. 27 nov. 2026 19h00 RECREIO DOS DUENDES Largo do Papa Paulo VI Leiria Leiria Natal Adicionar ao calendário Sinopse Neste recreio gigante, a diversão está garantida! O pinguim já está na Pista de Gelo à tua espera, e desta vez podes patinar até no jardim... O Duende Lis já escorrega no slide, trepa no arborismo, pula na floresta elástica e dá cambalhotas nos insufláveis! Vai ser inesquecível…. Horário 28 de novembro - das 19h às 24h Segunda e Quinta-feira - das 14h às 20h Sextas-feiras e Vésperas de Feriados - das 14h às 24h Domingos e Feriados - das 11h às 20h 24 e 31 de dezembro - das 11h às 17h 25 de dezembro e 1 de janeiro - das 16h às 20h Os horários apresentados correspondem ao funcionamento geral do recinto. Algumas atrações poderão realizar pausas para almoço e jantar, durante as quais estarão temporariamente encerradas. Acesso Gratuito* *períodos de maior afluência serão implementadas sessões de acesso ao espaço. Solicitar o bilhete ao nosso Duende. 27 no",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/3a23f828e9d7c2c029f6058a4feca16f/1_leiria_natal_leiriagenda-02.png",
+"id": "lei-leiria-natal-2026-f5fac0",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
+"t": "Óbidos Vila Natal",
+"st": "",
+"u": "https://agenda.obidos.pt/evento/obidos-vila-natal/",
+"m": "",
+"s": "2026-11-27T12:00:00Z",
+"e": "2027-01-03T12:00:00Z",
+"h": "10:00",
+"v": "Cerca do Castelo",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Óbidos Vila Natal convida a viver o espírito da época com um programa pensado para famílias, onde a vila se transforma num cenário de luz, fantasia e celebração. Com animação, atividades infantis, experiências temáticas e momentos de convívio, o evento cria uma atmosfera acolhedora que une tradição e imaginação, tornando Óbidos um destino especial no calendário de inverno.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://agenda.obidos.pt/wp-content/uploads/2026/01/ovn-1.jpg",
+"id": "obi-obidos-vila-natal-8c50f6",
+"src": "Agenda Cultural de Óbidos",
+"cc": "Óbidos",
 "f": "2026-12-26"
 },
 {
@@ -2649,6 +2890,42 @@
 "f": "2026-12-26"
 },
 {
+"t": "Natal Encantado 2026 - 10ª edição",
+"st": "",
+"u": "https://www.municipio-portodemos.pt/pages/1290?event_id=4573",
+"m": "",
+"s": "2026-12-05T12:00:00Z",
+"e": "2027-01-06T12:00:00Z",
+"h": "",
+"v": "",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "Todas as idades",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Natal Encantado, 10 anos de encontros! O Natal Encantado volta a encher de luz e cor a vila de Porto de Mós! Luzes quentes, música alegre, atividades para as famílias, espetáculos que aquecem o coração, encontros felizes e prendas que valorizam o artesão e o produtor que vive ao nosso lado! De tudo isto se faz o Natal Encantado! De 5 de dezembro a 6 de janeiro! Descubra um programa de encantar! PROGRAMA Para toda a família! ATIVIDADES PERMANENTES 11h00 - 18h00 Expositores da Aldeia de Natal | Praça Arménio Marques e envolvente Exposição A Arte da Natividade - A Criatividade em 300 Presépios | Central das Artes 36a Edição Exposição de Trabalhos do Concurso de Presépios | Central das Artes 19a Edição Exposição de Trabalhos do Concurso de Postais de Natal | Central das Artes 6a Edição Festival Gastronómico do Bacalhau, Azeite e Broa | Restaurantes Aderentes Animações diversas:insufláveis e pinturas faciais | Praça Arménio Marques Comboio | Praça Arménio Marques Casa do Pai Natal | Praça Arménio Marques 05 DEZ | SÁBADO 11H00 Animação de Rua com o Grupo de Música Popular Cantigas na Eira | Central das Artes - Abertura de Exposições 14H00 Animação de Rua com Animações Pimponeta Desfile Chegada do Pai Natal | Partida da Central das Artes e chegada ao Recinto Aldeia de Natal 14H30 Workshop Nós de Natal do Agrupamento 370 Escuteiros de Porto de Mos | Tenda Natal 15H00 Workshop D'arte Palco | Tenda Natal 15H00 Animação de Rua com Concertinas da Barrenta | Recinto Aldeia de Natal 16H30 Espetáculo DARTAGNAN com Companhia Rituais Dell Arte | Tenda Natal 17H00 Animação de Rua com Concertinas da Barrenta | Recinto Aldeia de Nata 06 DEZ | DOMINGO 11h00 Animação de Rua Pratos Bailarinos com Jorge Cardinali | Tenda Natal 12H00 Animação Improviso Christmas Team com Fernando Espanhol e António Alves | Recinto Aldeia de Natal 14H00 Animação de Rua com o Grupo de Cavaquinhos do Rancho Folclórico das Pedreiras | Recinto Aldeia de Natal 15H00 Espetáculo \"O Mágico Palhaço\" com Immersive Axiom | Tenda Natal 16H30 Teatro \"Os Três Porquinhos” com Trupêgo - Grupo de Teatro de Porto de Mós | Tenda Natal 11 DEZ | SEXTA-FEIRA 15H00 Comédia Musical de Natal \"Está proibido o Natal!\" | direcionado ao público sénior | Tenda Natal 12 DEZ | SÁBADO 11H00 Animação de Improviso \"Palhaços\" com Jorge Cardinali | Tenda Natal 12H00 Animação de Improviso \"Monastery Quartet\" com Immersive Axiom | Recinto Aldeia de Natal 13H30 Animação de Rua com o Grupo de Cavaquinhos do Rancho Folclórico das Pedreiras | Recinto Aldeia de Natal 14H30 Workshop \"Nós de Natal\" com o Agrupamento 370 Escuteiros de Porto de Mós | Tenda de Natal 16H00 Teatro Infantil Interativo \" Zespantalho Encontra a Aldeia Vestida de Natal\" com30PorUmaLInha | Tenda Natal 13 DEZ | DOMINGO 11h00 Animação de Improviso \"Magia\" com Jorge Cardinali | Tenda Natal 14H00 Animação de Rua com o Grupo de Cavaquinhos Entre Serras da Associação Rancho Folclórico de Mira de Aire | Recinto Aldeia de Natal 16H00 Concerto de Natal com a Banda Recr",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.municipio-portodemos.pt/cmportomos/uploads/site_zone/logo/4/logo_fb.png",
+"id": "pmo-natal-encantado-2026-10a-edicao-626f70",
+"src": "Câmara Municipal de Porto de Mós",
+"cc": "Porto de Mós",
+"f": "2026-12-26"
+},
+{
 "t": "C.O.R.E.T.O. – Comissão Organizadora de Risadas, Entremeadas e Tretas Orquestradas",
 "st": "D’Orfeu",
 "u": "https://www.agenda-porto.pt/evento/0512-coreto-comissao-organizadora-de-risadas-entremeadas-e-tretas-orquestradas-1795019691212/",
@@ -3052,6 +3329,43 @@
 "cc": "Porto",
 "hx": "11h00–13h00+15h00–18h00",
 "f": "2026-12-01"
+},
+{
+"t": "Lagoa Natal 2026",
+"st": "",
+"u": "https://www.cm-lagoa.pt/conhecer/eventos/evento/lagoa-natal-2026",
+"m": "",
+"s": "2026-12-08T12:00:00Z",
+"e": "2027-01-08T12:00:00Z",
+"h": "",
+"v": "Largo do Auditório Carlos do Carmo",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Exterior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Com a chegada do Natal, Lagoa enche-se novamente de luz, cor e fantasia, com mais uma edição da 🎄 Lagoa Natal 🎅 convidando as crianças e as suas famílias a viverem momentos mágicos com muitas brincadeiras e animação de 8 de dezembro a 8 de janeiro no Largo do Auditório Carlos do Carmo . A entrada é livre ! A 🎄 Lagoa Natal 2026 🎅 vai proporcionar experiências divertidas a todos e a todas que visitarem a Feira de Natal, com a Casa do Pai Natal a merecer o maior destaque, entre outros equipamentos de diversão, como uma pista de gelo natural com 200m2; um trenó do Pai Natal; um comboio do Pai Natal, e um carrossel “lagartinha”, que criam um ambiente alegre e encantador nesta quadra natalícia, bem como os mercadinhos de Natal que ajudam a proporcionar um ambiente alegre e mágico nesta quadra natalícia. Os alunos e as alunas do Concelho de Lagoa terão ainda a oportunidade de assistir a um espetáculo de Natal, para celebrar esta época festiva repleta de sonhos e magia, logo após a participação no Desfile de Pais Natais, a realizar em cada sede de freguesia, na Praia do Carvoeiro e na Mexilhoeira da Carregação, em parceria com as Juntas de Freguesia e Uniões de Freguesias. 🎅 Desfiles e Espetáculos Escolares pelo Concelho Porches – 4 dezembro (Desfile 14h30 | Espetáculo 15h30) Mexilhoeira da Carregação – 14 dezembro (Desfile 10h00 | Espetáculo 11h00) Lagoa – 14 dezembro (Desfile 10h00 | Espetáculo 11h00) Estômbar – 15 dezembro (Desfile 10h00 | Espetáculo 11h00) Ferragudo – 16 dezembro (Desfile 10h00 | Espetáculo 11h00) Parchal – 17 dezembro (Desfile 10h00 | Espetáculo 11h00) Praia do Carvoeiro – 18 dezembro (Desfile 10h00 | Espetáculo 11h00) Poderá visitar a 🎄 Lagoa Natal 2026 🎅, gratuitamente , de segunda-feira a sexta-feira entre as 15h00 e as 20h00 e aos fins de semana e feriados entre as 10h00 e as 13h00 e/ou as 14h00 e as 20h00. ✨ Junte-se a nós e celebre a magia do Natal em Lagoa ! Um mês inteiro de encantamento, diversão e espírito natalício para toda a comunidade. 🤩🌠💙",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.cm-lagoa.pt/cmlagoaalgarve/uploads/event/image/1580/ln_evento_1920x1080px.jpg",
+"id": "lgo-lagoa-natal-2026-b2b9a4",
+"src": "Câmara Municipal de Lagoa",
+"cc": "Lagoa",
+"hx": "Segunda a Sexta: 15h00 - 20h00 Fim de semana e feriados: 10h00 - 20h00 | Pausa: 13h00 - 14h00",
+"f": "2026-12-26"
 },
 {
 "t": "Os Repórteres",
@@ -7235,6 +7549,42 @@
 "f": "2026-12-26"
 },
 {
+"t": "Teatro \"Em Busca da Magia de Natal\"",
+"st": "",
+"u": "https://www.municipio-portodemos.pt/pages/1290?event_id=4623",
+"m": "",
+"s": "2026-12-27T12:00:00Z",
+"e": "2026-12-27T12:00:00Z",
+"h": "15:30",
+"v": "Campo Militar São Jorge",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "No próximo dia 27 de Dezembro (domingo), o CIBA transforma-se num cenário de sonho, onde as personagens ganham vida, as luzes dançam e a imaginação se acende em cada olhar. Neste Natal, há uma história que nos ensina a ver o mundo com o coração. “Em Busca da Magia de Natal”, criação da Companhia QualquerCoisa&Cia, é um espectáculo onde o teatro, a emoção e a fantasia se encontram para celebrar o Natal em família - uma experiência onde crianças e adultos partilham o encanto de aprender e sentir juntos. Esta peça de teatro infantil celebra o poder das histórias, aborda a inclusão, reforça o sentido da amizade e a esperança - valores que tornam esta época verdadeiramente especial. Entre culturas, as crianças e as famílias descobrem que a magia acontece quando aprendemos a acolher o outro e a celebrar o que nos une. As famílias são convidadas a embarcar numa viagem que nos recorda o verdadeiro espírito desta época: a partilha, o respeito e o amor.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.municipio-portodemos.pt/cmportomos/uploads/event/image/4623/cartaz_1871.png",
+"id": "pmo-teatro-em-busca-da-magia-de-natal-538dab",
+"src": "Câmara Municipal de Porto de Mós",
+"cc": "Porto de Mós",
+"f": "2026-12-26"
+},
+{
 "t": "Entre o Sol e a Lua",
 "st": "Academia de Artes do Palco",
 "u": "https://www.agenda-porto.pt/evento/2712-entre-o-sol-e-a-lua/",
@@ -7410,6 +7760,43 @@
 "f": "2026-12-23"
 },
 {
+"t": "Open Days",
+"st": "",
+"u": "https://www.cm-lagoa.pt/conhecer/eventos/evento/open-days",
+"m": "",
+"s": "2026-12-28T12:00:00Z",
+"e": "2026-12-30T12:00:00Z",
+"h": "08:00",
+"v": "Piscinas Municipais de Lagoa | Piscina Municipal da Mexilhoeira da Carregação",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Férias escolares"
+],
+"d": "O Município de Lagoa volta a abrir as portas das suas piscinas municipais à população, com entradas gratuitas nos dias 28, 29 e 30 de dezembro. Uma oportunidade para sair da rotina, desfrutar de momentos divertidos em família e aproveitar as férias de Natal de forma ativa e saudável. Porque as melhores memórias também se fazem dentro de água! Reúna a família, convide os amigos e venha aproveitar esta iniciativa. Entre mergulhos, brincadeiras e muita diversão, há muitas razões para terminar o ano em movimento! Data: 28, 29 e 30 de dezembro Piscinas Municipais de Lagoa Horário: 08h00 às 19h00 Piscina Municipal da Mexilhoeira da Carregação Horário: 08h30 às 19h00 O Natal também se celebra dentro de água!",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.cm-lagoa.pt/cmlagoaalgarve/uploads/event/image/1584/opdy_evento_1920x1080px.jpg",
+"id": "lgo-open-days-8a0c1a",
+"src": "Câmara Municipal de Lagoa",
+"cc": "Lagoa",
+"hx": "08h00 às 19h00",
+"f": "2026-12-26"
+},
+{
 "t": "O meu Pai é de Plasticina",
 "st": "Espetáculo participativo com Takatum",
 "u": "https://www.agenda-porto.pt/evento/2812-o-meu-pai-e-de-plasticina/",
@@ -7550,6 +7937,79 @@
 "id": "val-sessao-de-conto-o-coracao-procura-amizade-f53f35",
 "src": "Câmara Municipal de Valença",
 "cc": "Valença",
+"f": "2026-12-26"
+},
+{
+"t": "Oficinas Criativas de Natal",
+"st": "",
+"u": "https://www.municipio-portodemos.pt/pages/1290?event_id=4625",
+"m": "",
+"s": "2026-12-29T12:00:00Z",
+"e": "2026-12-29T12:00:00Z",
+"h": "16:00",
+"v": "Biblioteca Municipal de Porto de Mós",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.municipio-portodemos.pt/cmportomos/uploads/event/image/4625/cartaz_1872.png",
+"id": "pmo-oficinas-criativas-de-natal-4a80e5",
+"src": "Câmara Municipal de Porto de Mós",
+"cc": "Porto de Mós",
+"f": "2026-12-26"
+},
+{
+"t": "Oficinas “Férias de Natal” | Desenha no Ar!",
+"st": "",
+"u": "https://cm-tavira.pt/site/evento/oficinas-ferias-de-natal-desenha-no-ar/",
+"m": "",
+"s": "2026-12-29T12:00:00Z",
+"e": "2026-12-29T12:00:00Z",
+"h": "14:30",
+"v": "Centro Ciência Viva de Tavira",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina",
+"Férias escolares"
+],
+"d": "",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://cm-tavira.pt/site/wp-content/uploads/2026/12/933119611_1832283508898580_6677793430890950676_n.jpg",
+"id": "tvr-oficinas-ferias-de-natal-desenha-no-ar-a474bf",
+"src": "Câmara Municipal de Tavira",
+"cc": "Tavira",
 "f": "2026-12-26"
 },
 {
@@ -7729,6 +8189,79 @@
 "id": "pov-cinema-coyote-vs-acme-fb964a",
 "src": "Câmara Municipal da Póvoa de Varzim",
 "cc": "Póvoa de Varzim",
+"f": "2026-12-26"
+},
+{
+"t": "Férias com ciência | Oficinas de natal",
+"st": "",
+"u": "https://www.cm-lagos.pt/municipio/eventos/16344-f%C3%A9rias-com-ci%C3%AAncia-oficinas-de-natal",
+"m": "",
+"s": "2026-12-30T12:00:00Z",
+"e": "2026-12-30T12:00:00Z",
+"h": "09:30",
+"v": "Centro Ciência Viva de Lagos",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6–12 anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina",
+"Férias escolares"
+],
+"d": "18 a 23 e 28 a 30 de dezembro | 9h30-13h00 e 14h00-17h30 Local: Centro Ciência Viva de Lagos Org.: CCVL Class. etária: 6-12 anos + INFO info@lagos.cienciaviva.pt Durante o período de férias, a ciência mantém-se em plena atividade, proporcionando às crianças oportunidades contínuas de aprendizagem e descoberta. Nas Manhãs Tecnológicas, os participantes, acompanhados por monitores especializados, desenvolvem projetos próprios nas áreas da engenharia, eletrónica e robótica, promovendo o pensamento criativo, a inovação e a aplicação prática do conhecimento científico. Nas Tardes Científicas, as crianças são convidadas a explorar áreas fundamentais do saber científico, como a Biologia, Geologia, Química, Astronomia e Física, através de atividades experimentais que estimulam a curiosidade e o interesse pelo conhecimento. Local do Evento: Centro Ciência Viva de Lagos",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://www.cm-lagos.pt/images/stories/flexicontent/l_18_frias-com-cincia.jpg",
+"id": "lag-ferias-com-ciencia-oficinas-de-natal-271fb4",
+"src": "Câmara Municipal de Lagos",
+"cc": "Lagos",
+"f": "2026-12-26"
+},
+{
+"t": "Oficinas “Férias de Natal” | A Magia do Sr. Sal",
+"st": "",
+"u": "https://cm-tavira.pt/site/evento/oficinas-ferias-de-natal-a-magia-do-sr-sal/",
+"m": "",
+"s": "2026-12-30T12:00:00Z",
+"e": "2026-12-30T12:00:00Z",
+"h": "14:30",
+"v": "Centro Ciência Viva de Tavira",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco",
+"Oficina",
+"Férias escolares"
+],
+"d": "",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://cm-tavira.pt/site/wp-content/uploads/2026/12/933119611_1832283508898580_6677793430890950676_n.jpg",
+"id": "tvr-oficinas-ferias-de-natal-a-magia-do-sr-sal-001008",
+"src": "Câmara Municipal de Tavira",
+"cc": "Tavira",
 "f": "2026-12-26"
 },
 {
@@ -8808,6 +9341,39 @@
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"
+},
+{
+"t": "Clube Maternah - Mães e Bebés",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/clube-maternah--maes-e-bebes-8",
+"m": "",
+"s": "2027-01-06T12:00:00Z",
+"e": "2027-01-06T12:00:00Z",
+"h": "15:00",
+"v": "Ludoteca Municipal de Leiria",
+"a": "",
+"ag": [
+"0-3"
+],
+"ags": "indicado",
+"agl": "0–3 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "O Clube Maternah nasce com o propósito de criar um espaço acolhedor, seguro e descontraído onde grávidas, mães e os seus bebés podem encontrar-se, conviver e partilhar experiências, dúvidas e desafios da maternidade. Pensado especialmente para acompanhar as mães durante a licença de maternidade, o clube pretende proporcionar momentos de proximidade, partilha de experiências e criação de laços entre mães que estão a viver fases semelhantes dentro da maternidade. Através de encontros informais e momentos de interação entre mães e bebés, o clube procura promover o bem-estar materno, combater o isolamento e fortalecer redes de apoio e amizade. Porque cuidar de um bebé também é cuidar de quem cuida. Ficha técnica Organização Maternah Apoio Biblioteca Municipal Afonso Lopes Vieira Outras Informações Atividades previstas: Rodas de conversa, momentos de interação entre mães e bebés e pontualmente, sessões temáticas com profissionais convidados. Participação gratuita, mas com inscrição obrigatória, através do instagram @ser.maternah , onde as interessadas poderão obter o acesso ao grupo de WhatsApp e acompanhar por lá as informações sobre os encontros. Público-alvo: Grávidas e mães com bebés, com especial enfoque nas mães em licença de maternidade.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/f3515ebf5313f88b14ae375d3539cfe2/maternah_2026_v5.png",
+"id": "lei-clube-maternah-maes-e-bebes-d82446",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
 },
 {
 "t": "Ranchos pela Cidade",
@@ -9950,6 +10516,163 @@
 "f": "2026-12-26"
 },
 {
+"t": "Projeto \"Vamos Andando\" regressa com a Caminhada de Reis na Raposa",
+"st": "",
+"u": "https://www.cm-almeirim.pt/informacoes/eventos/almeirim/projeto-vamos-andando-regressa-com-a-caminhada-de-reis-na-raposa",
+"m": "",
+"s": "2027-01-09T12:00:00Z",
+"e": "2027-01-09T12:00:00Z",
+"h": "",
+"v": "",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "Todas as idades",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Exterior",
+"sps": "indicado",
+"k": [
+"Ar livre e desporto"
+],
+"d": "Depois da primeira iniciativa, realizada em Marianos, o projeto \"Vamos Andando\" está de regresso com a segunda caminhada da temporada, desta vez na freguesia da Raposa, no dia 9 de janeiro de 2027. A Caminhada de Reis convida a população a começar o novo ano de forma ativa, através de um percurso que permite descobrir a freguesia e promover a atividade física e o convívio, numa iniciativa aberta à participação de toda a família. A concentração, partida e chegada terão lugar junto à Junta de Freguesia da Raposa, estando prevista a saída às 09h00. O percurso terá aproximadamente 5,5 quilómetros e apresenta um grau de dificuldade médio. Recomenda-se a utilização de roupa e calçado confortáveis, bem como levar água. A participação é gratuita, mas requer inscrição prévia, que poderá ser efetuada através do formulário online , nas Piscinas Municipais ou nas Juntas de Freguesia. Informações: Data: 9 de janeiro de 2027 (sábado) Horário: 09h00 Local: Junta de Freguesia da Raposa (concentração, partida e chegada) Distância: 5,5 km Dificuldade: Média Participação: Gratuita, mediante inscrição prévia O projeto \"Vamos Andando\" é uma iniciativa que promove a atividade física, o convívio e a descoberta das diferentes freguesias do concelho de Almeirim. Artigo anterior: Sábados na Biblioteca | Programação de janeiro a março de 2027 Anterior Artigo seguinte: Canil Municipal promove Passeio de Ano Novo com os animais Seguinte",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://www.cm-almeirim.pt/images/thumbs/2026/Vamos_Andando_Banner_2048.png",
+"id": "almr-projeto-vamos-andando-regressa-com-a-caminhada-de-reis-na-ra-3d99d9",
+"src": "Câmara Municipal de Almeirim",
+"cc": "Almeirim",
+"f": "2026-12-26"
+},
+{
+"t": "Sábados na Biblioteca",
+"st": "",
+"u": "https://www.cm-almeirim.pt/informacoes/eventos/almeirim/sabados-na-biblioteca-programacao-de-janeiro-a-marco-de-2027",
+"m": "",
+"s": "2027-01-09T12:00:00Z",
+"e": "2027-03-20T12:00:00Z",
+"h": "",
+"v": "Biblioteca Municipal Marquesa de Cadaval",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "0–12 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "A Biblioteca Municipal Marquesa de Cadaval apresenta a programação trimestral dos Sábados na Biblioteca, com um conjunto de atividades dirigidas aos mais pequenos e às famílias, entre janeiro e março de 2027. Ao longo destes três meses, a iniciativa propõe sessões de contos, teatro de papel, música para bebés e atividades criativas, como oficinas de origami e pintura. Uma programação que convida à descoberta de histórias, ao contacto com os livros e à expressão artística, proporcionando momentos de aprendizagem e partilha em família. As atividades decorrem aos sábados, de acordo com o calendário divulgado, e incluem propostas para diferentes idades, desde bebés até crianças dos 12 anos. A participação é gratuita, mediante marcação prévia. As sessões de Contos ao Colo têm entradas limitadas e requerem o acompanhamento de um adulto. Para mais informações e inscrições: Email: Este endereço de email está protegido contra piratas. Necessita ter o JavaScript autorizado para o visualizar. Telefone: 243 594 122 Consulte o calendário trimestral e conheça todas as atividades, datas e horários. A Biblioteca Municipal Marquesa de Cadaval espera por si!",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://www.cm-almeirim.pt/images/thumbs/2026/Biblioteca_2027_1.Trimestre_Banner2_2048.png",
+"id": "almr-sabados-na-biblioteca-c23625",
+"src": "Câmara Municipal de Almeirim",
+"cc": "Almeirim",
+"o": [
+"2027-01-09",
+"2027-01-16",
+"2027-01-23",
+"2027-01-30",
+"2027-02-06",
+"2027-02-13",
+"2027-02-20",
+"2027-02-27",
+"2027-03-06",
+"2027-03-13",
+"2027-03-20"
+],
+"f": "2026-12-26"
+},
+{
+"t": "Tomar Conta dos Adereços",
+"st": "",
+"u": "https://cineteatro.cm-tomar.pt/tomar-conta-dos-aderecos-",
+"m": "",
+"s": "2027-01-09T12:00:00Z",
+"e": "2027-01-09T12:00:00Z",
+"h": "10:00",
+"v": "Complexo Cultural da Levada",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://cineteatro.cm-tomar.pt/images/tWhfLK6PyTkECJgu1amF.png",
+"id": "tom-tomar-conta-dos-aderecos-1464bf",
+"src": "Cine-Teatro Paraíso",
+"cc": "Tomar",
+"f": "2026-12-26"
+},
+{
+"t": "Nico e Sonhos de Papel, de Magnum Soares | Teatro Marionetas",
+"st": "",
+"u": "https://cineteatro.cm-tomar.pt/nico-e-sonhos-de-papel-de-magmum-soares--teatro-marionetas-",
+"m": "",
+"s": "2027-01-09T12:00:00Z",
+"e": "2027-01-09T12:00:00Z",
+"h": "17:00",
+"v": "Cine-Teatro Paraíso",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Quando tudo à volta desaba, ela brinca. Entre florestas e destroços, a criança descobre que basta fechar os olhos para viajar. Enquanto foguetes custam milhões, seus sonhos voam sem gastar nada. No escuro das pálpebras, acendem-se estrelas. Cada sombra vira planeta, cada gesto inventa uma galáxia. Em “Nico”, marionetas e dança conduzem uma travessia pelo espaço invisível da imaginação onde o universo não é destino, mas um refúgio de quem se permite sonhar. Um espetáculo para todos os corpos que ainda sabem brincar, e para aqueles que, talvez, tenham esquecido como se faz.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://cineteatro.cm-tomar.pt/images/kKy28tYWaR83CVXg09hD.jpg",
+"id": "tom-nico-e-sonhos-de-papel-de-magnum-soares-teatro-marionetas-d89926",
+"src": "Cine-Teatro Paraíso",
+"cc": "Tomar",
+"f": "2026-12-26"
+},
+{
 "t": "Treetop Walk",
 "st": "Visita guiada",
 "u": "https://www.agenda-porto.pt/evento/0901-visita-guiada-ao-treetop-walk/",
@@ -10768,6 +11491,39 @@
 "f": "2026-12-23"
 },
 {
+"t": "Clube Maternah - Mães e Bebés",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/clube-maternah--maes-e-bebes-9",
+"m": "",
+"s": "2027-01-13T12:00:00Z",
+"e": "2027-01-13T12:00:00Z",
+"h": "15:00",
+"v": "Ludoteca Municipal de Leiria",
+"a": "",
+"ag": [
+"0-3"
+],
+"ags": "indicado",
+"agl": "0–3 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "O Clube Maternah nasce com o propósito de criar um espaço acolhedor, seguro e descontraído onde grávidas, mães e os seus bebés podem encontrar-se, conviver e partilhar experiências, dúvidas e desafios da maternidade. Pensado especialmente para acompanhar as mães durante a licença de maternidade, o clube pretende proporcionar momentos de proximidade, partilha de experiências e criação de laços entre mães que estão a viver fases semelhantes dentro da maternidade. Através de encontros informais e momentos de interação entre mães e bebés, o clube procura promover o bem-estar materno, combater o isolamento e fortalecer redes de apoio e amizade. Porque cuidar de um bebé também é cuidar de quem cuida. Ficha técnica Organização Maternah Apoio Biblioteca Municipal Afonso Lopes Vieira Outras Informações Atividades previstas: Rodas de conversa, momentos de interação entre mães e bebés e pontualmente, sessões temáticas com profissionais convidados. Participação gratuita, mas com inscrição obrigatória, através do instagram @ser.maternah , onde as interessadas poderão obter o acesso ao grupo de WhatsApp e acompanhar por lá as informações sobre os encontros. Público-alvo: Grávidas e mães com bebés, com especial enfoque nas mães em licença de maternidade.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/d0c1202078cbfd27fedc87c263a73a70/maternah_2026_v5.png",
+"id": "lei-clube-maternah-maes-e-bebes-7ef9f8",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
 "t": "Desenhar Depois de Crescer",
 "st": "Voltar a desenhar sem pressão",
 "u": "https://www.agenda-porto.pt/evento/db-desenhar-depois-de-crescer-1797164890488/",
@@ -11442,6 +12198,41 @@
 "f": "2026-12-26"
 },
 {
+"t": "Ideias e Brincadeiras - «PERDIDO OU ACHADO»",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/ideias-e-brincadeiras--perdido-ou-achado",
+"m": "",
+"s": "2027-01-16T12:00:00Z",
+"e": "2027-01-16T12:00:00Z",
+"h": "15:00",
+"v": "Ludoteca Municipal de Leiria",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "4–10 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Costuma-se ouvir que: ANO NOVO! VIDA NOVA! Mas será mesmo assim?... É janeiro estamos no inverno, há menos sol e por vezes andamos mais tristes. Não acham? E por vezes, até nos sentimos perdidos… E se nos perdêssemos, será que alguém nos ajudava a encontrar? E se fosse o contrário? Será que eram capazes de ajudar alguém perdido? Pois, não se sabe… Mas podem vir descobrir no IDEIAS E BRINCADEIRAS! Venham! Contamos convosco! Ficha técnica Organização Biblioteca Municipal Afonso Lopes Vieira Outras Informações As inscrições têm início a 04/01/2027 as 09h30. Inscrições gratuitas, mas obrigatórias: https://forms.cloud.microsoft/e/DcsbkW8Gc3 Público-alvo: Crianças dos 4 aos 10 anos",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/17a511db9276be7838d6b5b207928bd4/ideias_brincadeiras_leiriagenda_v2.jpg",
+"id": "lei-ideias-e-brincadeiras-perdido-ou-achado-2294b9",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
 "t": "Aromáticas à Flor da Pele",
 "st": "Ciência em Família",
 "u": "https://www.agenda-porto.pt/evento/1601-ciencia-em-familia-or-aromaticas-a-flor-da-pele/",
@@ -11932,6 +12723,41 @@
 "f": "2026-12-26"
 },
 {
+"t": "Domingar nos Museus - Oficina pedagógica “Stop-Motion”",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/domingar-nos-museus--oficina-pedagogica-stop-motion-3",
+"m": "",
+"s": "2027-01-17T12:00:00Z",
+"e": "2027-01-17T12:00:00Z",
+"h": "10:30",
+"v": "m|i|mo - museu da imagem em movimento",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina",
+"Cinema"
+],
+"d": "Nesta oficina prática e criativa, os participantes serão convidados a explorar a técnica de animação em stop-motion , criando pequenos filmes através da captação de fotografias sequenciais. A atividade inclui a construção de personagens e cenários, a realização das fotografias e a montagem das sequências, proporcionando uma experiência lúdica e educativa. Destinada ao público familiar, esta oficina pretende estimular a criatividade, a expressão artística e o trabalho colaborativo entre pais e filhos, ao mesmo tempo que introduz os participantes às noções básicas da animação e da produção audiovisual. Ficha técnica Dinamização C arolina Brites Organização m|i|mo – museu da imagem em movimento Outras Informações Informações e inscrições: mimo@cm-leiria.pt Público alvo: Famílias com crianças M/6 Telef.: (+351) 244 839 675 ( Chamada para rede fixa nacional )",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/bbfd39bde990b184730810fd53715a52/stop_motion_com_telemovel.png",
+"id": "lei-domingar-nos-museus-oficina-pedagogica-stop-motion-b189fc",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
 "t": "Exposição desenho – “As casas da vila em 2d - Onde mora a família e a memória”, pelos alunos da turma e4 da escola Básica Nº 1 da Moita",
 "st": "",
 "u": "https://www.cm-moita.pt/conhecer/agenda-de-eventos/evento/exposicao-desenho-as-casas-da-vila-em-2d-onde-mora-a-familia-e-a-memoria-pelos-alunos-da-turma-e4-da-escola-basica-n-1-da-moita",
@@ -12000,6 +12826,39 @@
 "src": "Acontece (Região de Setúbal)",
 "cc": "Montijo",
 "f": "2026-12-23"
+},
+{
+"t": "Clube Maternah - Mães e Bebés",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/clube-maternah--maes-e-bebes-10",
+"m": "",
+"s": "2027-01-20T12:00:00Z",
+"e": "2027-01-20T12:00:00Z",
+"h": "15:00",
+"v": "Ludoteca Municipal de Leiria",
+"a": "",
+"ag": [
+"0-3"
+],
+"ags": "indicado",
+"agl": "0–3 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "O Clube Maternah nasce com o propósito de criar um espaço acolhedor, seguro e descontraído onde grávidas, mães e os seus bebés podem encontrar-se, conviver e partilhar experiências, dúvidas e desafios da maternidade. Pensado especialmente para acompanhar as mães durante a licença de maternidade, o clube pretende proporcionar momentos de proximidade, partilha de experiências e criação de laços entre mães que estão a viver fases semelhantes dentro da maternidade. Através de encontros informais e momentos de interação entre mães e bebés, o clube procura promover o bem-estar materno, combater o isolamento e fortalecer redes de apoio e amizade. Porque cuidar de um bebé também é cuidar de quem cuida. Ficha técnica Organização Maternah Apoio Biblioteca Municipal Afonso Lopes Vieira Outras Informações Atividades previstas: Rodas de conversa, momentos de interação entre mães e bebés e pontualmente, sessões temáticas com profissionais convidados. Participação gratuita, mas com inscrição obrigatória, através do instagram @ser.maternah , onde as interessadas poderão obter o acesso ao grupo de WhatsApp e acompanhar por lá as informações sobre os encontros. Público-alvo: Grávidas e mães com bebés, com especial enfoque nas mães em licença de maternidade.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/2d604c2e9368be7e05454715a311a0c3/maternah_2026_v5.png",
+"id": "lei-clube-maternah-maes-e-bebes-3e99ee",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
 },
 {
 "t": "Quero um Piano",
@@ -12153,6 +13012,39 @@
 ],
 "q": 1,
 "f": "2026-12-23"
+},
+{
+"t": "Bebeteca Extra na Ludoteca - «Senhor Neves»",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/bebeteca-extra-na-ludoteca--senhor-neves",
+"m": "",
+"s": "2027-01-22T12:00:00Z",
+"e": "2027-01-22T12:00:00Z",
+"h": "18:30",
+"v": "Ludoteca Municipal de Leiria",
+"a": "",
+"ag": [
+"0-3"
+],
+"ags": "indicado",
+"agl": "0–3 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "A neve é branca e fresquinha, melhor, gelada geladinha. Dá para construir um boneco de neve o que é bem divertido. E se o boneco derreter? O que terá acontecido? É o que vamos descobrir na história do Senhor Neves, na Bebeteca Extra na Ludoteca! Até breve! Ficha técnica Organização Biblioteca Municipal Afonso Lopes Vieira Outras Informações As inscrições abrem dia 4 de janeiro, após preencher o link fica automaticamente inscrito. Inscrições gratuitas, mas obrigatórias: https://forms.cloud.microsoft/e/2DudLzDMTw Público-alvo: Bebés dos 6 aos 36 meses",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/6d4902d0d49bcb036e94c4847c0f31d3/bebeteca_leiriagenda.jpg",
+"id": "lei-bebeteca-extra-na-ludoteca-senhor-neves-4b4309",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
 },
 {
 "t": "Tecelagem: dos fios fazemos tecidos",
@@ -12872,6 +13764,143 @@
 "f": "2026-12-26"
 },
 {
+"t": "Hora do Conto nas Freguesias",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/hora-do-conto-nas-freguesias-24",
+"m": "",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "10:30",
+"v": "Biblioteca Comunitária de Monte Real",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3–10 anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Ano Novo, Nova História! Voltamos à biblioteca comunitária de Monte Real para mais um momento de partilha de contos e histórias, já sabes o que tens de fazer? É só pedir ao pai e à mãe que te levem à biblioteca da tua freguesia porque estaremos à tua espera para mais um momento mágico no mundo das histórias Esperamos por ti! Ficha técnica Organização Biblioteca Municipal Afonso Lopes Vieira Biblioteca Comunitária de Monte Real Outras Informações Público alvo: Crianças dos 3 aos 10 anos",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/eb09d1ff8e5c30ae80be49304be627fe/hora_conto_freguesias.jpg",
+"id": "lei-hora-do-conto-nas-freguesias-3a8b2c",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
+"t": "Hora do Conto - «Brrr que frio!?»",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/hora-do-conto--brrr-que-frio",
+"m": "",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "15:00",
+"v": "Biblioteca Municipal Afonso Lopes Vieira",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "4–10 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Ui, que frio! Brrr estou mesmo gelado, talvez um agasalho? Um chá quentinho? Mas quem é que está com frio? Vem descobrir na Hora do Conto da tua biblioteca! Ficha técnica Organização Biblioteca Municipal Afonso Lopes Vieira Outras Informações As inscrições abrem dia 4 de janeiro, após preencher o link fica automaticamente inscrito. Inscrições gratuitas, mas obrigatórias: https://forms.cloud.microsoft/e/t8GZcmkGbi Público-alvo: Crianças dos 4 aos 10 anos",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/8568a560529f18e011c93b25e6da540c/hc_2025.jpg",
+"id": "lei-hora-do-conto-brrr-que-frio-913748",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
+"t": "Bebeteca - «Senhor Neves»",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/bebeteca--senhor-neves",
+"m": "",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "16:30",
+"v": "Biblioteca Municipal Afonso Lopes Vieira",
+"a": "",
+"ag": [
+"0-3"
+],
+"ags": "indicado",
+"agl": "0–3 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "A neve é branca e fresquinha, melhor, gelada geladinha. Dá para construir um boneco de neve o que é bem divertido. E se o boneco derreter? O que terá acontecido? É o que vamos descobrir na história do Senhor Neves! Até breve! Ficha técnica Organização Biblioteca Municipal Afonso Lopes Vieira Outras Informações As inscrições abrem dia 4 de janeiro, após preencher o link fica automaticamente inscrito. Inscrições gratuitas, mas obrigatórias: https://forms.cloud.microsoft/e/Qfd79VYeUn Público-alvo: Bebés dos 6 aos 36 meses",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/64ea65e35e667af60ac328b5a5c26171/bebeteca_leiriagenda.jpg",
+"id": "lei-bebeteca-senhor-neves-effc6d",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
+"t": "Pocahontas",
+"st": "",
+"u": "https://teatrodasfiguras.pt/agenda/pocahontas",
+"m": "",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "16:00",
+"v": "Teatro das Figuras",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": 16.0,
+"pl": "18€ (1.ª plateia ) | 16€ (2.ª plateia) |  Descontos para grupos",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/6. Pocahontas é uma jovem indígena da tribo dos Powhatans, na Virgínia, conhecida pela sua doçura e espírito independente. Em tempos de conflito, os colonos ingleses invadem as terras da tribo e alguns são capturados, sendo condenados pelo Chefe Powhatan. No momento da execução, Pocahontas intervém e convence o pai a poupar os prisioneiros, defendendo a paz em vez da violência. Entre eles está John Smith, que desenvolve com Pocahontas uma forte amizade que se transforma em amor, desafiando o preconceito racial entre dois povos com motivações distintas. Ficha técnica: Produção - Yellow Star Company Direção artística - Paulo Sousa Costa Texto - Paulo Sousa Costa Encenação - João Didelet Assistência de encenação - João Redondo Direção Musical - Carolina Puntel Coreografia - Mariana Luís e Pedro Borralho Cenário e Figurinos - Fred Klaus Confeção de Figurinos - Sofia Lima e Ana Cristina Santos Adereços - Carolina Almeida Designer Gráfico - Vasco Lopes Gestão de Redes Sociais - Pedro Cabacinha Equipa de Vendas - Cristina Marques, André Susano e Bárbara do Carmo Sessões escolares Dias 21 e 22 de janeiro | 9h30, 11h30 e 14h30 As reservas de bilhetes para as sessões escolares podem ser efetuadas para o email mediacao@teatrodasfiguras.pt",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://teatrodasfiguras.pt/uploads/Eventos/2027/01_JAN/Pocahontas_EVENTO.jpg?file=OJHCE6G7Psw9s1iF_f3BvueY4TYKKus_VPHxxXa2SYWIoSHAvJxb4lcZbbSk8Jjf",
+"id": "fig-pocahontas-6706c2",
+"src": "Teatro das Figuras",
+"cc": "Faro",
+"f": "2026-12-26"
+},
+{
 "t": "Água e Cor",
 "st": "Deixa o processo fluir",
 "u": "https://www.agenda-porto.pt/evento/db-agua-e-cor-1797164691554/",
@@ -13229,6 +14258,41 @@
 "f": "2026-12-26"
 },
 {
+"t": "Ciência em família | Segredos vivos",
+"st": "",
+"u": "https://www.cm-lagos.pt/municipio/eventos/16446-ci%C3%AAncia-em-fam%C3%ADlia-segredos-vivos",
+"m": "",
+"s": "2027-01-24T12:00:00Z",
+"e": "2027-01-24T12:00:00Z",
+"h": "10:30",
+"v": "Centro Ciência Viva de Lagos",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "5–14 anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "24 de janeiro | 10h30 Local: Centro Ciência Viva de Lagos Org.: CCVL Duração: 60 min Class. etária: 5-14 anos Inscrições aqui A natureza está cheia de mistérios, segredos e pequenas maravilhas à espera de serem descobertos! Nesta aventura em família, vamos despertar a curiosidade pelo mundo natural e explorar a incrível diversidade de vida que nos rodeia. Porque cada espécie tem uma história e cada descoberta revela um pouco mais sobre o fascinante equilíbrio da natureza.",
+"ins": true,
+"dur": "60 min",
+"cap": null,
+"i": "https://www.cm-lagos.pt/images/stories/flexicontent/l_24_ciencia-em-familia.jpg",
+"id": "lag-ciencia-em-familia-segredos-vivos-a67830",
+"src": "Câmara Municipal de Lagos",
+"cc": "Lagos",
+"f": "2026-12-26"
+},
+{
 "t": "Visita guiada ao Parque",
 "st": "Conhecer e contemplar o património natural e paisagístico",
 "u": "https://www.agenda-porto.pt/evento/2401-visita-guiada-ao-parque/",
@@ -13373,6 +14437,39 @@
 "f": "2026-12-21"
 },
 {
+"t": "Clube Maternah - Mães e Bebés",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/clube-maternah--maes-e-bebes-11",
+"m": "",
+"s": "2027-01-27T12:00:00Z",
+"e": "2027-01-27T12:00:00Z",
+"h": "15:00",
+"v": "Ludoteca Municipal de Leiria",
+"a": "",
+"ag": [
+"0-3"
+],
+"ags": "indicado",
+"agl": "0–3 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "O Clube Maternah nasce com o propósito de criar um espaço acolhedor, seguro e descontraído onde grávidas, mães e os seus bebés podem encontrar-se, conviver e partilhar experiências, dúvidas e desafios da maternidade. Pensado especialmente para acompanhar as mães durante a licença de maternidade, o clube pretende proporcionar momentos de proximidade, partilha de experiências e criação de laços entre mães que estão a viver fases semelhantes dentro da maternidade. Através de encontros informais e momentos de interação entre mães e bebés, o clube procura promover o bem-estar materno, combater o isolamento e fortalecer redes de apoio e amizade. Porque cuidar de um bebé também é cuidar de quem cuida. Ficha técnica Organização Maternah Apoio Biblioteca Municipal Afonso Lopes Vieira Outras Informações Atividades previstas: Rodas de conversa, momentos de interação entre mães e bebés e pontualmente, sessões temáticas com profissionais convidados. Participação gratuita, mas com inscrição obrigatória, através do instagram @ser.maternah , onde as interessadas poderão obter o acesso ao grupo de WhatsApp e acompanhar por lá as informações sobre os encontros. Público-alvo: Grávidas e mães com bebés, com especial enfoque nas mães em licença de maternidade.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/a808ad23cff65fb7900cd2407160432b/maternah_2026_v5.png",
+"id": "lei-clube-maternah-maes-e-bebes-cfa623",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
+},
+{
 "t": "Uma Ideia de Justiça",
 "st": "",
 "u": "https://lucateatroluisdecamoes.pt/event/uma-ideia-de-justica-2/",
@@ -13405,6 +14502,41 @@
 "src": "LU.CA",
 "cc": "Lisboa",
 "f": "2026-12-23"
+},
+{
+"t": "Hora do Conto Especial com Celina Lopes",
+"st": "",
+"u": "https://leiriagenda.cm-leiria.pt/pt/agenda/hora-do-conto-especial-com-celina-lopes",
+"m": "",
+"s": "2027-01-28T12:00:00Z",
+"e": "2027-01-28T12:00:00Z",
+"h": "18:00",
+"v": "Biblioteca Municipal Afonso Lopes Vieira",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "4–10 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Hora do Conto Especial sobre o livro «E depois?» com a Escritora Celina Lopes e a presença de Andreia Salgueiro (Alfarroba Editora). Primeiro, a tempestade. E depois? Não sei. Não sei o que vem depois. Preparo-me. Visto o impermeável e calço as galochas. Estou pronto para descobrir. Ficha técnica Organização Biblioteca Municipal Afonso Lopes Vieira Outras Informações Entrada gratuita Público-alvo: Crianças dos 4 aos 10 anos Biografia Sou a Celina, vivo em Leiria e sou mãe do Francisco, do Afonso e do Miguel. Tenho 43 anos, sou enfermeira de profissão, mas apaixonada por livros e histórias. Entrei no mundo da escrita pelos romances: \"Vieste ver-me antes da morte\" e \"Tudo pela minha mãe\". Depois do nascimento dos meus filhos, aventurei-me na literatura infantil. Tenho 10 livros infantis publicados, dos quais 3 pertencem à coleção bebé Alfarroba. E tenho a cabeça cheia de histórias!",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://leiriagenda.cm-leiria.pt/uploads/agenda/71b4fc7692b74566bf68029095b33478/celina_lopes_2027.jpg",
+"id": "lei-hora-do-conto-especial-com-celina-lopes-f4efd9",
+"src": "Leiriagenda",
+"cc": "Leiria",
+"f": "2026-12-26"
 },
 {
 "t": "10º Festival de Dança",

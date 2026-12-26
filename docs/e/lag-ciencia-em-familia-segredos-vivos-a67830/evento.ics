@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lag-ciencia-em-familia-segredos-vivos-a67830@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270124T103000
+DTEND;TZID=Europe/Lisbon:20270124T120000
+SUMMARY:Ciência em família | Segredos vivos
+LOCATION:Centro Ciência Viva de Lagos
+DESCRIPTION:24 de janeiro | 10h30 Local: Centro Ciência Viva de Lagos Org
+ .: CCVL Duração: 60 min Class. etária: 5-14 anos Inscrições aqui A n
+ atureza está cheia de mistérios\, segredos e pequenas maravilhas à esp
+ era de serem descobertos! Nesta aventura em família\, vamos despertar a 
+ curiosidade pelo mundo natural e explorar a incrível diversidade de vida
+  que nos rodeia. Porque cada espécie tem uma história e cada descoberta
+  revela um pouco mais sobre o fascinante equilíbrio da natureza.\n\nhttp
+ s://agendadasfamilias.github.io/e/lag-ciencia-em-familia-segredos-vivos-a
+ 67830/
+URL:https://agendadasfamilias.github.io/e/lag-ciencia-em-familia-segredos-
+ vivos-a67830/
+END:VEVENT
+END:VCALENDAR

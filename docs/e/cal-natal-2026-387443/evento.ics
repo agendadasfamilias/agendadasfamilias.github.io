@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cal-natal-2026-387443@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270101
+SUMMARY:Natal 2026
+LOCATION:
+DESCRIPTION:Idade: Todos. 14 de Novembro - Caldas acende a magia do Natal 
+ - Grande espectáculo de inauguração da iluminação de Natal | Praça 
+ 25 de Abril | 17h00 1 de Dezembro - Chegada do Pai Natal | Praça 25 de A
+ bril | 10h00 4 a 6 de Dezembro - Caldas Food Festival | Avenida 1º de Ma
+ io 30 e 31 de Dezembro - Passagem de Ano | Expoeste | 22h30 Organização
+  e informações: Município de Caldas da Rainha - Unidade de Eventos e F
+ eiras Telefone: 262 240 000 Email: eventos@mcr.pt Este site utiliza cooki
+ es para lhe fornecer a melhor experiência de navegação. Ao clicar em 
+ “ Aceitar todos”\, permitirá que sejam…\n\nhttps://agendadasfamili
+ as.github.io/e/cal-natal-2026-387443/
+URL:https://agendadasfamilias.github.io/e/cal-natal-2026-387443/
+END:VEVENT
+END:VCALENDAR

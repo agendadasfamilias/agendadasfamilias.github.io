@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-bebeteca-senhor-neves-effc6d@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20270123T163000
+DTEND;TZID=Europe/Lisbon:20270123T180000
+SUMMARY:Bebeteca - «Senhor Neves»
+LOCATION:Biblioteca Municipal Afonso Lopes Vieira
+DESCRIPTION:A neve é branca e fresquinha\, melhor\, gelada geladinha. Dá
+  para construir um boneco de neve o que é bem divertido. E se o boneco d
+ erreter? O que terá acontecido? É o que vamos descobrir na história do
+  Senhor Neves! Até breve! Ficha técnica Organização Biblioteca Munici
+ pal Afonso Lopes Vieira Outras Informações As inscrições abrem dia 4 
+ de janeiro\, após preencher o link fica automaticamente inscrito. Inscri
+ ções gratuitas\, mas obrigatórias: https://forms.cloud.microsoft/e/Qfd
+ 79VYeUn Público-alvo: Bebés dos 6 aos 36 meses\n\nhttps://agendadasfami
+ lias.github.io/e/lei-bebeteca-senhor-neves-effc6d/
+URL:https://agendadasfamilias.github.io/e/lei-bebeteca-senhor-neves-effc6d
+ /
+END:VEVENT
+END:VCALENDAR

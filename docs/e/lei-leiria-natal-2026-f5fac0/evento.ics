@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:lei-leiria-natal-2026-f5fac0@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+SUMMARY:Leiria Natal 2026
+LOCATION:Centro Histórico
+DESCRIPTION:Leiria celebra o espírito natalício com animação\, espetá
+ culos e diversões. Estão todos convidados a conhecer este lugar único 
+ e especial para toda a família. No coração da cidade foi criado um lug
+ ar mágico\, de sonhos\, de alegria e de fantasia. Aqui o Pai Natal\, o D
+ uende Lis e os seus amigos vão guiar todos ao mundo encantado do Leiria 
+ Natal. Envolto num ambiente mágico e fantástico\, visita a Aldeia do Pa
+ i Natal\, brinca e patina no Recreio dos Duendes\, assiste a espetáculos
+  originais no Palco\, viaja no comboio e carrossel\, descobre as ilumina
+ ções deslumbrantes da cidade e vive todas as emoções…\n\nhttps://ag
+ endadasfamilias.github.io/e/lei-leiria-natal-2026-f5fac0/
+URL:https://agendadasfamilias.github.io/e/lei-leiria-natal-2026-f5fac0/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvr-oficinas-ferias-de-natal-desenha-no-ar-a474bf@agenda-familias-port
+ o
+DTSTAMP:20261226T164533Z
+DTSTART;TZID=Europe/Lisbon:20261229T143000
+DTEND;TZID=Europe/Lisbon:20261229T160000
+SUMMARY:Oficinas “Férias de Natal” | Desenha no Ar!
+LOCATION:Centro Ciência Viva de Tavira
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/tvr-oficinas-ferias-
+ de-natal-desenha-no-ar-a474bf/
+URL:https://agendadasfamilias.github.io/e/tvr-oficinas-ferias-de-natal-des
+ enha-no-ar-a474bf/
+END:VEVENT
+END:VCALENDAR

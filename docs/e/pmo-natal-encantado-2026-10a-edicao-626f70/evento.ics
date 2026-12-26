@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pmo-natal-encantado-2026-10a-edicao-626f70@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270107
+SUMMARY:Natal Encantado 2026 - 10ª edição
+LOCATION:
+DESCRIPTION:Natal Encantado\, 10 anos de encontros! O Natal Encantado volt
+ a a encher de luz e cor a vila de Porto de Mós! Luzes quentes\, música 
+ alegre\, atividades para as famílias\, espetáculos que aquecem o coraç
+ ão\, encontros felizes e prendas que valorizam o artesão e o produtor q
+ ue vive ao nosso lado! De tudo isto se faz o Natal Encantado! De 5 de dez
+ embro a 6 de janeiro! Descubra um programa de encantar! PROGRAMA Para tod
+ a a família! ATIVIDADES PERMANENTES 11h00 - 18h00 Expositores da Aldeia 
+ de Natal | Praça Arménio Marques e envolvente Exposição A Arte da Nat
+ ividade - A Criatividade em 300 Presépios |…\n\nhttps://agendadasfamil
+ ias.github.io/e/pmo-natal-encantado-2026-10a-edicao-626f70/
+URL:https://agendadasfamilias.github.io/e/pmo-natal-encantado-2026-10a-edi
+ cao-626f70/
+END:VEVENT
+END:VCALENDAR

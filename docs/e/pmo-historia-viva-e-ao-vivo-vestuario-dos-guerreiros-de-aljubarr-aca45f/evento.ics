@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pmo-historia-viva-e-ao-vivo-vestuario-dos-guerreiros-de-aljubarr-aca45
+ f@agenda-familias-porto
+DTSTAMP:20261226T164533Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20270101
+SUMMARY:História Viva e ao Vivo - Vestuário dos Guerreiros de Aljubarrot
+ a
+LOCATION:Campo Militar São Jorge
+DESCRIPTION:Nos meses de Novembro e Dezembro\, o CIBA volta a ser palco vi
+ vo da Idade Média! Descubra a exposição “Vestuário dos Guerreiros d
+ e Aljubarrota” e conheça a indumentária e as armas dos homens que\, e
+ m 1385\, defenderam Portugal: soldados\, arqueiros e cavaleiros vistos de
+  perto\, peça a peça. Uma experiência para toda a família\, onde a Hi
+ stória ganha vida diante dos seus olhos. De 4 de Novembro a 31 de Dezemb
+ ro\, de terça a domingo\, das 10h00 às 17h30. A exposição está inclu
+ ída no bilhete de visita ao CIBA. Venha visitar-nos!\n\nhttps://agendada
+ sfamilias.github.io/e/pmo-historia-viva-e-ao-vivo-vestuario-dos-guerreiro
+ s-de-aljubarr-aca45f/
+URL:https://agendadasfamilias.github.io/e/pmo-historia-viva-e-ao-vivo-vest
+ uario-dos-guerreiros-de-aljubarr-aca45f/
+END:VEVENT
+END:VCALENDAR
