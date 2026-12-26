@@ -125,7 +125,7 @@ def kind(ev):
             break
     # School-holiday programmes (camps, multi-day workshops) are a type parents look for on their own.
     # A film may only have holidays in its story.
-    where = [ev['title'], ev['subtitle']] + ([] if ev['id'].startswith('bat-') else [ev['desc']])
+    where = [ev['title'], ev['subtitle']] + ([] if (ev.get('id') or '').startswith('bat-') else [ev['desc']])
     if re.search(HOLIDAY_RX, norm(' '.join(where))):
         out.append('Férias escolares')
     return out or ['Outro']
