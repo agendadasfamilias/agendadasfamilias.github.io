@@ -6031,6 +6031,143 @@
 "f": "2026-12-21"
 },
 {
+"t": "O Dia Mais Curto: Amiguinhos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "16:00",
+"v": "Galeria da Biodiversidade – Centro Ciência Viva",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação para crianças a partir dos 3 anos (41 min), no dia mais curto do ano. Em parceria com a Short Circuit, apresenta às crianças as melhores curtas-metragens da Europa e convida a criar músicas mágicas com O Homem das Pernas Altas, tocar piano com Mora Mora ou dançar ao som do acordeão em Antonio.",
+"ins": false,
+"dur": "41 min",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-amiguinhos-cf36b9",
+"src": "página do festival",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
+"t": "O Dia Mais Curto: Curtinhas para Todos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "17:00",
+"v": "Auditório do Planetário do Porto – Centro Ciência Viva",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-curtinhas-para-todos-f3fb45",
+"src": "página do festival",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
+"t": "O Dia Mais Curto: Curtinhas para Todos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "15:30",
+"v": "Auditório do Centro Ciência Viva de Vila do Conde",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-curtinhas-para-todos-20511b",
+"src": "página do festival",
+"cc": "Vila do Conde",
+"f": "2026-12-21"
+},
+{
+"t": "A Caixa que Guardava o Natal",
+"st": "",
+"u": "https://pportodosmuseus.pt/2026/12/06/a-caixa-que-guardava-o-natal-oficina-de-natal-no-museu-dos-transportes-e-comunicacoes-porto/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-22T12:00:00Z",
+"h": "",
+"v": "Biblioteca da Alfândega do Porto",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "7+ anos",
+"p": 5.25,
+"pl": "5,25 €",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Oficina de Natal do Museu dos Transportes e Comunicações, às 10h00 ou às 14h00. Os participantes descobrem uma misteriosa caixa de mercadorias que esconde um antigo estúdio fotográfico e, com adereços, cenários e muita imaginação, criam histórias, dão vida às personagens através da fotografia e constroem um álbum fotográfico original. Para crianças a partir dos 7 anos, famílias e grupos (mínimo 10, máximo 20 participantes). Inscrição obrigatória pelo telefone 223 403 000. Idade: a partir dos 7 anos.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-a-caixa-que-guardava-o-natal-f24691",
+"src": "PPorto dos Museus",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
 "t": "Campo de férias: Zoo de Santo Inácio",
 "st": "",
 "u": "https://estrelaseouricos.sapo.pt/atividade/escolher-campo-de-ferias-para-criancas/",
@@ -6201,143 +6338,6 @@
 "src": "revista Estrelas & Ouriços",
 "cc": "Lisboa",
 "f": "2026-12-23"
-},
-{
-"t": "O Dia Mais Curto: Amiguinhos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "16:00",
-"v": "Galeria da Biodiversidade – Centro Ciência Viva",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação para crianças a partir dos 3 anos (41 min), no dia mais curto do ano. Em parceria com a Short Circuit, apresenta às crianças as melhores curtas-metragens da Europa e convida a criar músicas mágicas com O Homem das Pernas Altas, tocar piano com Mora Mora ou dançar ao som do acordeão em Antonio.",
-"ins": false,
-"dur": "41 min",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-amiguinhos-cf36b9",
-"src": "página do festival",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
-"t": "O Dia Mais Curto: Curtinhas para Todos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "17:00",
-"v": "Auditório do Planetário do Porto – Centro Ciência Viva",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-curtinhas-para-todos-f3fb45",
-"src": "página do festival",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
-"t": "O Dia Mais Curto: Curtinhas para Todos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "15:30",
-"v": "Auditório do Centro Ciência Viva de Vila do Conde",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-curtinhas-para-todos-20511b",
-"src": "página do festival",
-"cc": "Vila do Conde",
-"f": "2026-12-21"
-},
-{
-"t": "A Caixa que Guardava o Natal",
-"st": "",
-"u": "https://pportodosmuseus.pt/2026/12/06/a-caixa-que-guardava-o-natal-oficina-de-natal-no-museu-dos-transportes-e-comunicacoes-porto/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-22T12:00:00Z",
-"h": "",
-"v": "Biblioteca da Alfândega do Porto",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "7+ anos",
-"p": 5.25,
-"pl": "5,25 €",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Oficina"
-],
-"d": "Oficina de Natal do Museu dos Transportes e Comunicações, às 10h00 ou às 14h00. Os participantes descobrem uma misteriosa caixa de mercadorias que esconde um antigo estúdio fotográfico e, com adereços, cenários e muita imaginação, criam histórias, dão vida às personagens através da fotografia e constroem um álbum fotográfico original. Para crianças a partir dos 7 anos, famílias e grupos (mínimo 10, máximo 20 participantes). Inscrição obrigatória pelo telefone 223 403 000. Idade: a partir dos 7 anos.",
-"ins": true,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-a-caixa-que-guardava-o-natal-f24691",
-"src": "PPorto dos Museus",
-"cc": "Porto",
-"f": "2026-12-21"
 },
 {
 "t": "Histórias Cantadas com a Rute",
@@ -8479,41 +8479,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "O Pai Natal está nesta hora do conto",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
-"m": "",
-"s": "2026-12-27T12:00:00Z",
-"e": "2026-12-27T12:00:00Z",
-"h": "11:00",
-"v": "MAR Shopping Matosinhos",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 0,
-"pl": "0€",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Histórias"
-],
-"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
-"src": "revista Estrelas & Ouriços",
-"cc": "Matosinhos",
-"f": "2026-12-23"
-},
-{
 "t": "Clara e o seu Quebra-Nozes",
 "st": "",
 "u": "https://www.teatrojlsilva.pt/evento/clara-e-seu-quebra-nozes",
@@ -8616,6 +8581,78 @@
 "src": "agenda de Santarém",
 "cc": "Santarém",
 "f": "2026-12-26"
+},
+{
+"t": "Explorastórias - Não é nada difícil",
+"st": "",
+"u": "https://agenda.coimbra.pt/event/92fg0loxkcekjpxk",
+"m": "",
+"s": "2026-12-27T12:00:00Z",
+"e": "2026-12-27T12:00:00Z",
+"h": "11:00",
+"v": "UC Exploratório",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "O programa Explorastórias regressa logo a seguir ao Natal, nos dias 26 e 27 de dezembro. Traga os seus jovens exploradores e juntos vamos explorar a ciência que se esconde nas páginas do livro Não é nada difícil Os labirintos (uns mais fáceis, outros mais difíceis) vão estar no centro destas sessões Explorastórias! Já todos ouvimos a expressão: \"Isso é mais difícil do que encontrar uma agulha num palheiro!\". Mas quem disse que encontrar uma agulha num palheiro é assim tão difícil? O livro Não é nada difícil vem provar que muitas coisas aparentemente difíceis (e há tantas!) podem ser, afinal, bem mais fáceis do que pensávamos... Em família, começamos pela leitura do livro Não é nada difícil , depois exploramos a ciência que se esconde nas suas páginas. Vamos explorar histórias e ciência!",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://storage-x.fw.uc.pt/p/sofviw5ptkgtszty1pub1qp3kky2rjjr/max2k/fb_explorastorias_nov_dez2026.1200x0.jpg?dl=0",
+"id": "agc-explorastorias-nao-e-nada-dificil-6db78b",
+"src": "Agenda Coimbra",
+"cc": "Coimbra",
+"hx": "11h00 + 16h00",
+"f": "2026-12-26"
+},
+{
+"t": "O Pai Natal está nesta hora do conto",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
+"m": "",
+"s": "2026-12-27T12:00:00Z",
+"e": "2026-12-27T12:00:00Z",
+"h": "11:00",
+"v": "MAR Shopping Matosinhos",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 0,
+"pl": "0€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
+"src": "revista Estrelas & Ouriços",
+"cc": "Matosinhos",
+"f": "2026-12-23"
 },
 {
 "t": "Entre o Sol e a Lua",
@@ -10961,7 +10998,7 @@
 "0-3"
 ],
 "ags": "indicado",
-"agl": "0–3 anos",
+"agl": "12–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -11248,7 +11285,7 @@
 "0-3"
 ],
 "ags": "indicado",
-"agl": "0–3 anos",
+"agl": "12–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -11422,7 +11459,7 @@
 "0-3"
 ],
 "ags": "indicado",
-"agl": "0–3 anos",
+"agl": "6–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -11684,7 +11721,7 @@
 "ins": true,
 "dur": "",
 "cap": null,
-"i": "https://www.cm-almeirim.pt/images/thumbs/2026/Biblioteca_2027_1.Trimestre_Banner2_2048.png",
+"i": "https://cm-almeirim.pt/images/thumbs/2026/Biblioteca_2027_1.Trimestre_Banner2_2048.png",
 "id": "almr-sabados-na-biblioteca-c23625",
 "src": "Câmara Municipal de Almeirim",
 "cc": "Almeirim",
@@ -11811,40 +11848,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "História Interminável",
-"st": "Sessões para Famílias · Wolfgang Petersen",
-"u": "https://www.batalhacentrodecinema.pt/program/the-neverending-story-1764258365047/",
-"m": "",
-"s": "2027-01-09T12:00:00Z",
-"e": "2027-01-09T12:00:00Z",
-"h": "15:15",
-"v": "Batalha Centro de Cinema",
-"a": "Praça da Batalha, 47",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "8+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Bastian, um rapaz solitário perseguido na escola por bullies, descobre um misterioso livro que o transporta para Fantasia — um reino ameaçado pelo Nada. Imerso na leitura, acompanha Atreyu, um jovem guerreiro que, com o dragão Falkor, luta para salvar o seu universo. Entre realidade e imaginação, Bastian descobre o poder transformador das histórias. Um clássico dos anos 80 que marcou uma geração, História Interminável regressa ao grande ecrã numa cópia restaurada em 4K, convidando-nos a redescobrir a magia de sonhar. Classificação: M/8.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/the-neverending-story-batalha.jpg?fit=fill&w=800",
-"id": "bat-historia-interminavel-2a2241",
-"src": "Batalha Centro de Cinema",
-"cc": "Porto",
-"f": "2026-12-26"
-},
-{
 "t": "Por cima das sombras",
 "st": "Visita e oficina de expressão plástica",
 "u": "https://www.cm-tvedras.pt/agenda/detalhes/262258",
@@ -11911,6 +11914,40 @@
 "id": "tvd-onda-299d75",
 "src": "Câmara Municipal de Torres Vedras",
 "cc": "Torres Vedras",
+"f": "2026-12-26"
+},
+{
+"t": "História Interminável",
+"st": "Sessões para Famílias · Wolfgang Petersen",
+"u": "https://www.batalhacentrodecinema.pt/program/the-neverending-story-1764258365047/",
+"m": "",
+"s": "2027-01-09T12:00:00Z",
+"e": "2027-01-09T12:00:00Z",
+"h": "15:15",
+"v": "Batalha Centro de Cinema",
+"a": "Praça da Batalha, 47",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "8+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Bastian, um rapaz solitário perseguido na escola por bullies, descobre um misterioso livro que o transporta para Fantasia — um reino ameaçado pelo Nada. Imerso na leitura, acompanha Atreyu, um jovem guerreiro que, com o dragão Falkor, luta para salvar o seu universo. Entre realidade e imaginação, Bastian descobre o poder transformador das histórias. Um clássico dos anos 80 que marcou uma geração, História Interminável regressa ao grande ecrã numa cópia restaurada em 4K, convidando-nos a redescobrir a magia de sonhar. Classificação: M/8.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/the-neverending-story-batalha.jpg?fit=fill&w=800",
+"id": "bat-historia-interminavel-2a2241",
+"src": "Batalha Centro de Cinema",
+"cc": "Porto",
 "f": "2026-12-26"
 },
 {
@@ -14376,7 +14413,7 @@
 "0-3"
 ],
 "ags": "indicado",
-"agl": "0–3 anos",
+"agl": "6–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -15128,7 +15165,7 @@
 "0-3"
 ],
 "ags": "indicado",
-"agl": "0–3 anos",
+"agl": "6–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -15182,40 +15219,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "Kátia e o Crocodilo",
-"st": "Sessões para Famílias · Věra Plívová-Šimková",
-"u": "https://www.batalhacentrodecinema.pt/program/p-katia-e-o-crocodilo/",
-"m": "",
-"s": "2027-01-23T12:00:00Z",
-"e": "2027-01-23T12:00:00Z",
-"h": "15:15",
-"v": "Batalha Centro de Cinema",
-"a": "Praça da Batalha, 47",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Um amigo da escola pede a Kátia que cuide dos animais da sua turma durante as férias de verão: dois coelhos, um macaco, ratos, uma tartaruga, um estorninho falante e até um filhote de crocodilo. Porém, quando os animais escapam acidentalmente da sua casa, o caos instala-se e a cidade mergulha numa busca delirante. Através da perspetiva de uma criança, observamos o contexto político, social e cultural que antecedeu a Primavera de Praga — e que também serviu de pano de fundo à comédia satírica The Firemen’s Ball, de Miloš Forman, realizado na mesma época. Classificação: M/6 (Recomendado a partir dos 8 anos).",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/katia-e-o-crocodilo-vera-plivova-simkova-batalha.jpg?fit=fill&w=800",
-"id": "bat-katia-e-o-crocodilo-dda218",
-"src": "Batalha Centro de Cinema",
-"cc": "Porto",
-"f": "2026-12-26"
-},
-{
 "t": "Circuito em Ação: Desafio do Labirinto",
 "st": "",
 "u": "https://www.cm-tvedras.pt/agenda/detalhes/262337",
@@ -15247,6 +15250,40 @@
 "id": "tvd-circuito-em-acao-desafio-do-labirinto-7340a9",
 "src": "Câmara Municipal de Torres Vedras",
 "cc": "Torres Vedras",
+"f": "2026-12-26"
+},
+{
+"t": "Kátia e o Crocodilo",
+"st": "Sessões para Famílias · Věra Plívová-Šimková",
+"u": "https://www.batalhacentrodecinema.pt/program/p-katia-e-o-crocodilo/",
+"m": "",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "15:15",
+"v": "Batalha Centro de Cinema",
+"a": "Praça da Batalha, 47",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Um amigo da escola pede a Kátia que cuide dos animais da sua turma durante as férias de verão: dois coelhos, um macaco, ratos, uma tartaruga, um estorninho falante e até um filhote de crocodilo. Porém, quando os animais escapam acidentalmente da sua casa, o caos instala-se e a cidade mergulha numa busca delirante. Através da perspetiva de uma criança, observamos o contexto político, social e cultural que antecedeu a Primavera de Praga — e que também serviu de pano de fundo à comédia satírica The Firemen’s Ball, de Miloš Forman, realizado na mesma época. Classificação: M/6 (Recomendado a partir dos 8 anos).",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/katia-e-o-crocodilo-vera-plivova-simkova-batalha.jpg?fit=fill&w=800",
+"id": "bat-katia-e-o-crocodilo-dda218",
+"src": "Batalha Centro de Cinema",
+"cc": "Porto",
 "f": "2026-12-26"
 },
 {
@@ -16217,7 +16254,7 @@
 "0-3"
 ],
 "ags": "indicado",
-"agl": "0–3 anos",
+"agl": "12–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -16390,13 +16427,10 @@
 "v": "ATLAS Aveiro – Biblioteca Municipal",
 "a": "",
 "ag": [
-"0-3",
-"3-6",
-"6-10",
-"10+"
+"0-3"
 ],
-"ags": "estimado",
-"agl": "Idade não indicada",
+"ags": "indicado",
+"agl": "3–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -17808,7 +17842,7 @@
 "0-3"
 ],
 "ags": "indicado",
-"agl": "0–3 anos",
+"agl": "12–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -18337,7 +18371,7 @@
 "0-3"
 ],
 "ags": "indicado",
-"agl": "0–3 anos",
+"agl": "3–36 meses",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -18428,39 +18462,6 @@
 "src": "Teatro Aveirense",
 "cc": "Aveiro",
 "f": "2026-12-23"
-},
-{
-"t": "Nanook do Norte",
-"st": "Sessões para Famílias · Robert Flaherty",
-"u": "https://www.batalhacentrodecinema.pt/program/nanook-do-norte/",
-"m": "",
-"s": "2027-02-20T12:00:00Z",
-"e": "2027-02-20T12:00:00Z",
-"h": "15:15",
-"v": "Batalha Centro de Cinema",
-"a": "Praça da Batalha, 47",
-"ag": [
-"10+"
-],
-"ags": "indicado",
-"agl": "12+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Na sua primeira longa-metragem, Robert Flaherty, pioneiro no género do documentário, leva-nos numa viagem até ao Ártico canadiano para conhecer o quotidiano do povo inuíte e a sua luta pela sobrevivência num ambiente extremo. Entre a observação e a encenação, Flaherty regista e dramatiza a vida de Nanook e a sua família enquanto enfrentam o frio, caçam, pescam e constroem um iglu, com coragem e engenho. Nanook tem fascinado Paula Gaitán — e Luz Nos Trópicos ecoa alguma das suas ideias e imagens. Cem anos depois, revisitamo-lo em conjunto com Maribel Mendes Sobreira, filósofa, professora e cofundadora do Colectivo FACA, que fará uma contextualização crítica da obra e das suas contradições. Sessão apresentada por Maribel Mendes Sobreira (filósofa e professora) Classificação: M/12.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/nanook-of-the-north-batalha.jpg?fit=fill&w=800",
-"id": "bat-nanook-do-norte-f8b503",
-"src": "Batalha Centro de Cinema",
-"cc": "Porto",
-"f": "2026-12-26"
 },
 {
 "t": "Não é uma caixa",
@@ -18561,6 +18562,39 @@
 "id": "tvd-teatro-de-objetos-que-historias-guardam-os-objetos-840316",
 "src": "Câmara Municipal de Torres Vedras",
 "cc": "Torres Vedras",
+"f": "2026-12-26"
+},
+{
+"t": "Nanook do Norte",
+"st": "Sessões para Famílias · Robert Flaherty",
+"u": "https://www.batalhacentrodecinema.pt/program/nanook-do-norte/",
+"m": "",
+"s": "2027-02-20T12:00:00Z",
+"e": "2027-02-20T12:00:00Z",
+"h": "15:15",
+"v": "Batalha Centro de Cinema",
+"a": "Praça da Batalha, 47",
+"ag": [
+"10+"
+],
+"ags": "indicado",
+"agl": "12+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Na sua primeira longa-metragem, Robert Flaherty, pioneiro no género do documentário, leva-nos numa viagem até ao Ártico canadiano para conhecer o quotidiano do povo inuíte e a sua luta pela sobrevivência num ambiente extremo. Entre a observação e a encenação, Flaherty regista e dramatiza a vida de Nanook e a sua família enquanto enfrentam o frio, caçam, pescam e constroem um iglu, com coragem e engenho. Nanook tem fascinado Paula Gaitán — e Luz Nos Trópicos ecoa alguma das suas ideias e imagens. Cem anos depois, revisitamo-lo em conjunto com Maribel Mendes Sobreira, filósofa, professora e cofundadora do Colectivo FACA, que fará uma contextualização crítica da obra e das suas contradições. Sessão apresentada por Maribel Mendes Sobreira (filósofa e professora) Classificação: M/12.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/nanook-of-the-north-batalha.jpg?fit=fill&w=800",
+"id": "bat-nanook-do-norte-f8b503",
+"src": "Batalha Centro de Cinema",
+"cc": "Porto",
 "f": "2026-12-26"
 },
 {
@@ -18849,40 +18883,6 @@
 "f": "2026-12-23"
 },
 {
-"t": "Viagem: à Lua e não só!",
-"st": "",
-"u": "https://casadamusica.com/event/viagem-a-lua-e-nao-so-2/?selected_session=57418",
-"m": "",
-"s": "2027-02-27T12:00:00Z",
-"e": "2027-02-27T12:00:00Z",
-"h": "15:00",
-"v": "Casa da Música",
-"a": "Av. da Boavista, 604-610",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": 9.0,
-"pl": "9,00 €",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Oficina"
-],
-"d": "Público: Famílias e público geral (>6 anos). Descrição e bilhetes na página da Casa da Música.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://casadamusica.com/wp-content/uploads/2026/09/20270226-viagem-a-lua-e-nao-so-cartao.jpg",
-"id": "csm-viagem-a-lua-e-nao-so-2598c5",
-"src": "Casa da Música",
-"cc": "Porto",
-"f": "2026-12-26"
-},
-{
 "t": "Ser ponto ser linha ser plano",
 "st": "Visita e oficina de expressão plástica orientada por Magali Marinho",
 "u": "https://www.cm-tvedras.pt/agenda/detalhes/262265",
@@ -19023,6 +19023,40 @@
 "id": "ptm-contos-na-toca-ba120c",
 "src": "Biblioteca Municipal de Portimão",
 "cc": "Portimão",
+"f": "2026-12-26"
+},
+{
+"t": "Viagem: à Lua e não só!",
+"st": "",
+"u": "https://casadamusica.com/event/viagem-a-lua-e-nao-so-2/?selected_session=57418",
+"m": "",
+"s": "2027-02-27T12:00:00Z",
+"e": "2027-02-27T12:00:00Z",
+"h": "15:00",
+"v": "Casa da Música",
+"a": "Av. da Boavista, 604-610",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": 9.0,
+"pl": "9,00 €",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Público: Famílias e público geral (>6 anos). Descrição e bilhetes na página da Casa da Música.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://casadamusica.com/wp-content/uploads/2026/09/20270226-viagem-a-lua-e-nao-so-cartao.jpg",
+"id": "csm-viagem-a-lua-e-nao-so-2598c5",
+"src": "Casa da Música",
+"cc": "Porto",
 "f": "2026-12-26"
 },
 {

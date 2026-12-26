@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ang-aventuras-fantasticas-8f7cac@agenda-familias-porto
-DTSTAMP:20261226T182202Z
+DTSTAMP:20261226T192102Z
 DTSTART;TZID=Atlantic/Azores:20261230T150000
 DTEND;TZID=Atlantic/Azores:20261230T163000
 SUMMARY:Aventuras Fantásticas
