@@ -1,6 +1,8 @@
-import sys, glob, json, re
+import sys, glob, json, os, re
 from bs4 import BeautifulSoup
 
+# run.py starts this file with -I, which leaves its folder out of the search path.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import horarios
 
 
