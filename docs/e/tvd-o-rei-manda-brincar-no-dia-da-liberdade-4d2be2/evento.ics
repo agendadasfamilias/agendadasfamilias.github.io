@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-o-rei-manda-brincar-no-dia-da-liberdade-4d2be2@agenda-familias-por
+ to
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270425T100000
+DTEND;TZID=Europe/Lisbon:20270425T113000
+SUMMARY:O Rei Manda…Brincar no dia da Liberdade
+LOCATION:Avenida 5 de Outubro\, Torres Vedras
+DESCRIPTION:Brincar é o comportamento ancestral\, que nos ensina a ser hu
+ manos. É através do brincar que construímos conhecimento e fortalecemo
+ s laços. Por isso\, lançamos um desafio: vamos devolver a cidade às cr
+ ianças? Propomos um dia de liberdade total ao ar livre. Uma ocupação d
+ o espaço público por quem melhor o sabe usar: os brincadores de todas a
+ s idades! Contaremos com o apoio dos orientadores do projeto "Um Dó Li T
+ á"\, prontos para facilitar momentos mágicos de convívio entre amigos 
+ e famílias. Ajude as suas crianças a ter mais tempo\, mais espaço e ma
+ is memórias. O ponto de encontro é no centro da…\n\nhttps://agendadas
+ familias.github.io/e/tvd-o-rei-manda-brincar-no-dia-da-liberdade-4d2be2/
+URL:https://agendadasfamilias.github.io/e/tvd-o-rei-manda-brincar-no-dia-d
+ a-liberdade-4d2be2/
+END:VEVENT
+END:VCALENDAR

@@ -27,9 +27,9 @@ TPL = os.path.join(ROOT, 'site')
 REGIONS = {
     'porto': dict(name='Porto e arredores', at='latitude=41.15&longitude=-8.61', inside='no Porto e arredores',
                   towns=['Porto', 'Gaia', 'Matosinhos', 'Maia', 'Gondomar', 'Valongo', 'Vila do Conde', 'Póvoa de Varzim', 'Espinho',
-                         'Santa Maria da Feira', 'Santo Tirso', 'Trofa', 'Paredes', 'São João da Madeira', 'Oliveira de Azeméis', 'Arouca', 'Vale de Cambra']),
+                         'Santa Maria da Feira', 'Santo Tirso', 'Trofa', 'Paredes', 'São João da Madeira', 'Oliveira de Azeméis', 'Arouca', 'Vale de Cambra', 'Penafiel']),
     'lisboa': dict(name='Lisboa e arredores', at='latitude=38.72&longitude=-9.14', inside='em Lisboa e arredores',
-                   towns=['Lisboa', 'Oeiras', 'Cascais', 'Sintra', 'Amadora', 'Odivelas', 'Loures', 'Mafra', 'Vila Franca de Xira', 'Azambuja']),
+                   towns=['Lisboa', 'Oeiras', 'Cascais', 'Sintra', 'Amadora', 'Odivelas', 'Loures', 'Mafra', 'Vila Franca de Xira', 'Azambuja', 'Torres Vedras']),
     'setubal': dict(name='Setúbal e Margem Sul', at='latitude=38.52&longitude=-8.89', inside='em Setúbal e na Margem Sul',
                     towns=['Setúbal', 'Almada', 'Seixal', 'Barreiro', 'Moita', 'Montijo', 'Alcochete', 'Palmela', 'Sesimbra', 'Grândola', 'Alcácer do Sal', 'Santiago do Cacém', 'Sines']),
     'braga': dict(name='Braga e arredores', at='latitude=41.55&longitude=-8.42', inside='em Braga e arredores',
@@ -105,7 +105,7 @@ def L(text, lang):
         return text
     if text in EN:
         return EN[text]
-    return re.sub(r'\banos\b', 'years', text) if re.fullmatch(r'[\d–+ ]+anos', text) else text
+    return re.sub(r'\banos\b', 'years', text) if re.fullmatch(r'[\d–+ ]+anos', text) else re.sub('meses$', 'months', text) if re.fullmatch(r'[\d–]+ meses', text) else text
 
 
 def words(tpl, lang):

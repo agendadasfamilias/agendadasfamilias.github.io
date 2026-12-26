@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:sti-aqui-e-natal-42a97e@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270101
+SUMMARY:Aqui é Natal
+LOCATION:
+DESCRIPTION:A magia do Natal está de regresso a Santo Tirso\, de 28 de no
+ vembro a 31 de dezembro\, com um programa repleto de iniciativas e ativid
+ ades para toda a família. A Praça 25 de Abril e o Parque Dona Maria II 
+ serão os principais pontos de encontro desta época festiva\, com divers
+ as animações e propostas que prometem envolver miúdos e graúdos. Dest
+ aque para o "Parque Encantado"\, um espaço onde todos são convidados a 
+ viver e descobrir a magia do Natal. Um mês de celebração\, alegria e e
+ spírito natalício\, com muito para descobrir em Santo Tirso!\n\nhttps:/
+ /agendadasfamilias.github.io/e/sti-aqui-e-natal-42a97e/
+URL:https://agendadasfamilias.github.io/e/sti-aqui-e-natal-42a97e/
+END:VEVENT
+END:VCALENDAR

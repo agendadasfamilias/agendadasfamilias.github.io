@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-o-dinheiro-nao-cai-do-ceu-abordagem-a-literacia-financeira-1b99c1@
+ agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270213T153000
+DTEND;TZID=Europe/Lisbon:20270213T170000
+SUMMARY:O dinheiro não cai do céu - Abordagem à literacia financeira
+LOCATION:Biblioteca Municipal de Torres Vedras
+DESCRIPTION:“Ensinar finanças pessoais desde cedo oferece à criança u
+ ma base sólida para a sua vida adulta. Ao aprender a fazer escolhas fina
+ nceiras responsáveis\, a criança desenvolve competências valiosas que 
+ vão além do dinheiro\, incluindo disciplina\, paciência e capacidade d
+ e tomar decisões informadas. Este tipo de educação ajuda a prevenir pr
+ oblemas financeiros futuros e ensina a criança a ser mais autossuficient
+ e e confiante.” in Ana Viegas\, Literacia Financeira para crianças e j
+ ovens Nesta atividade abordaremos a temática da educação financeira\, 
+ com recurso a histórias e atividades práticas iremos…\n\nhttps://agen
+ dadasfamilias.github.io/e/tvd-o-dinheiro-nao-cai-do-ceu-abordagem-a-liter
+ acia-financeira-1b99c1/
+URL:https://agendadasfamilias.github.io/e/tvd-o-dinheiro-nao-cai-do-ceu-ab
+ ordagem-a-literacia-financeira-1b99c1/
+END:VEVENT
+END:VCALENDAR

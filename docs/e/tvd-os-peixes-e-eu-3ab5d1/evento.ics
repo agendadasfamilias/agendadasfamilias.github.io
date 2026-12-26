@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-os-peixes-e-eu-3ab5d1@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270220T143000
+DTEND;TZID=Europe/Lisbon:20270220T160000
+SUMMARY:Os peixes e eu!
+LOCATION:Centro Municipal Ambiental
+DESCRIPTION:Será que o teu corpo tem semelhanças ou diferenças com o co
+ rpo de um peixe? Junta-te ao Quero ser Cientista\, calça as luvas e\, em
+  família\, vamos dissecar um carapau para descobrir! Para: M/7 (família
+ s). Horário: 14h30 às 16h00. É preciso fazer inscrição.\n\nhttps://a
+ gendadasfamilias.github.io/e/tvd-os-peixes-e-eu-3ab5d1/
+URL:https://agendadasfamilias.github.io/e/tvd-os-peixes-e-eu-3ab5d1/
+END:VEVENT
+END:VCALENDAR

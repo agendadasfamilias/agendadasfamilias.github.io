@@ -321,6 +321,9 @@ def matosinhos_event(url, src, today, cc='Matosinhos', prefix='mat', cats=None):
     if box and not start:        # some councils show the dates but leave out the calendar button
         when = pt_range(re.sub(r"'(\d\d)\b", r'20\1', text(box.find(class_='dates'))))
         start, end = (d.isoformat() for d in when) if when else ('', '')
+        ds = re.findall(r'(\d{4})/(\d\d)/(\d\d)', text(box.find(class_='dates')))       # «2026/11/28 a 2027/01/06»
+        if ds:
+            start, end = '-'.join(ds[0]), '-'.join(ds[-1])
     if box and cats is not None:
         cats += [text(x) for x in box.select('.categories span')]
     if not (box and title and re.fullmatch(r'\d{4}-\d\d-\d\d', start)):
@@ -969,7 +972,7 @@ def sintra():
 
 # ---------------------------------------------------------------- Setúbal, Braga and Aveiro
 # Councils on the same CMS as Matosinhos. None reserves its contents from automatic reading (robots.txt checked on 23 Dec 2026).
-CMS_NOT = MAT_NOT + r'|municipio em agenda|temporada do cineteatro|passagem de ano|reveillon|dadivas de sangue|^agenda (?:municipal|cultural)|^programacao |boas festas e bom ano|^social \||esgotad'
+CMS_NOT = MAT_NOT + r'|municipio em agenda|temporada do cineteatro|passagem de ano|reveillon|dadivas de sangue|^agenda (?:municipal|cultural)|^programacao |boas festas e bom ano|^social \||esgotad|^candidaturas'
 CMS_KIDS = r'crianc|infant|famil'
 # Library and museum sessions for classes, not for families.
 SCHOOLS = (r'\b(?:1|uma) turma\b|(?:para|a) (?:as )?(?:escolas|jardins de infancia|instituicoes de ensino)|publico escolar|grupos escolares|'
@@ -2065,7 +2068,90 @@ def pombal():
     return out
 
 
-NEW = [('Pombal', pombal), ('Madeira', madeira), ('Angra do Heroísmo', angra), ('Teatro Micaelense', micaelense), ('Ponta Delgada', ponta_delgada), ('Ribeira Grande', ribeira_grande),
+# ---------------------------------------------------------------- Public libraries, December 2026
+# Councils where children's activities are mostly in the library. robots.txt checked on 26 Dec 2026. Left out: the sites of Loulé, Faro,
+# Silves, Albufeira, Oeiras, Loures, Mafra, Ovar and Évora refuse automatic visits; Guarda and Portimão's general agenda ask robots to stay out;
+# the libraries of Guimarães, Viseu, Setúbal and Águeda have no dated events on their pages.
+def cms_upcoming(base, path, cc, src, prefix, pages=4):
+    return cms(base, [f'{path}_page=%d&start_date={datetime.date.today()}'], cc, src, prefix, pages=pages)
+
+
+def santo_tirso():
+    return cms_upcoming('https://www.cm-stirso.pt', '/conhecer/comunicacao/eventos?events_list_3', 'Santo Tirso', 'Câmara Municipal de Santo Tirso', 'sti')
+
+
+def penafiel():
+    return cms_upcoming('https://www.cm-penafiel.pt', '/areas-de-intervencao/comunicacao/agenda-de-eventos?events_list_83', 'Penafiel', 'Câmara Municipal de Penafiel', 'pnf')
+
+
+def valongo():
+    return cms_upcoming('https://www.cm-valongo.pt', '/descobrir/eventos?events_list_43', 'Valongo', 'Câmara Municipal de Valongo', 'vlg')
+
+
+def braganca():
+    return cms_upcoming('https://www.cm-braganca.pt', '/transparencia/comunicacao/agenda-e-eventos/todos-os-eventos?events_list_43', 'Bragança', 'Câmara Municipal de Bragança', 'brg')
+
+
+def vila_franca():
+    return cms('https://agenda.cm-vfxira.pt', ['/calendario'], 'Vila Franca de Xira', 'Agenda de Vila Franca de Xira', 'vfx')
+
+
+def marinha_grande():
+    return cms('https://www.cm-mgrande.pt', ['/comunicar/eventos'], 'Marinha Grande', 'Câmara Municipal da Marinha Grande', 'mgr')
+
+
+# Torres Vedras: the list for children has one card per day. The same title on several days is one event. Football leagues are left out.
+def torres_vedras():
+    base, today, groups, out = 'https://www.cm-tvedras.pt', datetime.date.today(), {}, []
+    for c in soup(get(base + '/agenda/categoria/juvenil')).select('.articles-list-item'):
+        a, kind = c.select_one('article a[href*="/agenda/detalhes/"]'), text(c.select_one('.label'))
+        title, when = text(a), pt_range(text(c.select_one('.articles-list-item__date')))
+        if not a or not in_window(when, today) or kind.startswith('Desporto') or re.search(CMS_NOT, norm(title)):
+            continue
+        g = groups.setdefault((title, when[0] if when[0] < when[1] else None), dict(url=base + a['href'], kind=kind, when=when, days=set()))
+        g['days'].add(when[0])
+    for (title, long), g in groups.items():
+        s = soup(get(g['url']))
+        box = s.select_one('.content-container')
+        if not box:
+            continue
+        t = text(box)
+        who = re.search(r'Destinatários: (.*?)(?= Esta atividade integra| Classificação|$)', text(box.select_one('.agenda-detalhe-def')))
+        who = re.sub(r'^(\d+ aos \d+ anos)', r'dos \1', who.group(1).strip()) if who else ''
+        body = text(box.select_one('.sinopse'))
+        if for_schools(f'{who} {body}') or re.search(ADULT, norm(who)):
+            continue
+        clock_ = re.sub(r'.*\|', '', text(box.select_one('.articles-date')))
+        venue = re.search(r'Local: (.*?)(?= Destinatários:|$)', text(box.select_one('.agenda-detalhe-def')))
+        paid = re.search(r'Preço: ([\d,.]+ ?€)', t)
+        when = on_days({d: {hhmm(clock_)} for d in g['days']}, today) if not long else dict(span(g['when']), time=hhmm(clock_))
+        out.append(raw(url=g['url'], title=title, subtitle=text(box.select_one('h3')), venue=venue.group(1).strip() if venue else '', price='Gratuito' if 'Atividade Gratuita' in t else paid.group(1) if paid else '',
+                       desc=' '.join(x for x in (body, f'Para: {who}.' if who else '', f'Horário: {clock_.strip()}.' if ' às ' in clock_ else '', 'É preciso fazer inscrição.' if 'nscrições' in t else '') if x)[:3000],
+                       img=meta(s, 'og:image') if '/assets/' in meta(s, 'og:image') else '', tags=[g['kind'].split(' ')[0]], cc='Torres Vedras', src='Câmara Municipal de Torres Vedras', id=slug_id('tvd', title, title), family=True, **when))
+    return out
+
+
+# Portimão (no pictures: they are in /agenda/, which robots.txt closes): the library's page has a few articles; the one of the family workshops lists its dates («30 janeiro: “Brrr! O Inverno já chegou”»).
+def portimao():
+    base, today, out = 'https://www.cm-portimao.pt', datetime.date.today(), []
+    page = '/menus/servicos/biblioteca/agenda-biblioteca'
+    for u in dict.fromkeys(re.findall(re.escape(page) + r'/biblioteca-artigo\?articleID=\d+', get(base + page))):
+        s = soup(get(base + u))
+        title, box = text(s.select_one('#tituloSpan')), s.select_one('#conteudo')
+        if not box or re.search(CMS_NOT, norm(title)) or not is_family(title, text(box)) and not re.search(CMS_KIDS, norm(title)):
+            continue
+        for p in box.select('p, li'):
+            m = re.match(r'(\d{1,2} (?:de )?[a-zç]+)\s*[:–-]\s*[“”"« ]*(.+?)[“”"» ]*$', text(p))
+            when = no_year(m.group(1), today) if m else None
+            if in_window(when, today):
+                out.append(raw(url=base + u, title=m.group(2), subtitle=title, venue='Biblioteca Municipal Manuel Teixeira Gomes', desc=f'{title}. A página da biblioteca não diz a hora.',
+                               tags=['Oficina', 'Histórias'], cc='Portimão', src='Biblioteca Municipal de Portimão', id=slug_id('ptm', u + m.group(1), m.group(2)), family=True, **span(when)))
+    return out
+
+
+NEW = [('Santo Tirso', santo_tirso), ('Penafiel', penafiel), ('Valongo', valongo), ('Bragança', braganca), ('Vila Franca de Xira', vila_franca),
+       ('Marinha Grande', marinha_grande), ('Torres Vedras', torres_vedras), ('Portimão', portimao),
+       ('Pombal', pombal), ('Madeira', madeira), ('Angra do Heroísmo', angra), ('Teatro Micaelense', micaelense), ('Ponta Delgada', ponta_delgada), ('Ribeira Grande', ribeira_grande),
        ('Leiria', leiria), ('Caldas da Rainha', caldas), ('Óbidos', obidos), ('Porto de Mós', porto_de_mos), ('Peniche', peniche),
        ('Tomar', tomar), ('Almeirim', almeirim), ('Benavente', benavente), ('Ourém', ourem),
        ('Teatro das Figuras', figuras), ('Lagos', lagos), ('Lagoa', lagoa), ('Tavira', tavira),

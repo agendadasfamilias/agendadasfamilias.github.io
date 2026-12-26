@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-animacao-de-natal-na-marinha-grande-5e8ecc@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270107
+SUMMARY:Animação de Natal na Marinha Grande
+LOCATION:Parque da Cerca
+DESCRIPTION:Natal no Parque da Cerca\, com pista de gelo\, pista de arbori
+ smo\, mercadinho\, Casa do Pai Natal e ateliês para crianças.\n\nhttps:
+ //agendadasfamilias.github.io/e/m-animacao-de-natal-na-marinha-grande-5e8
+ ecc/
+URL:https://agendadasfamilias.github.io/e/m-animacao-de-natal-na-marinha-g
+ rande-5e8ecc/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-o-anjo-e-a-sereia-9b15d3@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270227T150000
+DTEND;TZID=Europe/Lisbon:20270227T163000
+SUMMARY:O Anjo e a Sereia
+LOCATION:Biblioteca Municipal de Santa Cruz
+DESCRIPTION:Autor: Becky Cameron Editora: Jacarandá O Gabriel é doce e t
+ ranquilo como o sopro de uma brisa. A Mira é rebelde e agitada como uma 
+ onda a quebrar-se na praia. No entanto\, apesar de serem muito diferentes
+ \, os dois irmãos sempre se tiveram um ao outro. Quando uma brincadeira 
+ os separa\, será que vão compreender que são mais fortes juntos? Para:
+  dos 4 aos 10 anos (famílias). Horário: 15h00 às 16h00. É preciso faz
+ er inscrição.\n\nhttps://agendadasfamilias.github.io/e/tvd-o-anjo-e-a-s
+ ereia-9b15d3/
+URL:https://agendadasfamilias.github.io/e/tvd-o-anjo-e-a-sereia-9b15d3/
+END:VEVENT
+END:VCALENDAR

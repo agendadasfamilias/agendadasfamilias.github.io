@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-nao-toquem-neste-botao-b499ac@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270116T153000
+DTEND;TZID=Europe/Lisbon:20270116T170000
+SUMMARY:Não toquem neste botão
+LOCATION:Biblioteca Municipal de Torres Vedras
+DESCRIPTION:Autor:Matilde Tacchini Editora: Livros Horizonte E se tocarmos
+  neste botão…? Um grupo de amigos reúne-se em redor de um botão\, qu
+ e ninguém sabe para o que serve. Enquanto uns estão curiosos e querem t
+ ocar nele\, os outros são totalmente contra! E se causar uma destruiçã
+ o…? Ou será que traz coisas boas? Afinal\, é só um botão… Mas dev
+ emos tocar nele ou não? Para: dos 3 aos 10 anos (famílias). Horário: 1
+ 5h30 às 16h30. É preciso fazer inscrição.\n\nhttps://agendadasfamilia
+ s.github.io/e/tvd-nao-toquem-neste-botao-b499ac/
+URL:https://agendadasfamilias.github.io/e/tvd-nao-toquem-neste-botao-b499a
+ c/
+END:VEVENT
+END:VCALENDAR

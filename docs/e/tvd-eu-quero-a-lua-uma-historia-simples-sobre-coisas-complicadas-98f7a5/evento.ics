@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-eu-quero-a-lua-uma-historia-simples-sobre-coisas-complicadas-98f7a
+ 5@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270221T150000
+DTEND;TZID=Europe/Lisbon:20270221T163000
+SUMMARY:Eu Quero a Lua! - Uma história simples sobre coisas complicadas
+LOCATION:Centro de Artes e Criatividade de Torres Vedras
+DESCRIPTION:Era uma vez uma menina chamada Alice. Certo dia\, a Alice fico
+ u doente e diz que só há uma maneira de se sentir melhor... Ter a Lua. 
+ Poderá o seu pai satisfazer a sua vontade? Ele acha que sim\, até porqu
+ e o pai da Alice é o Presidente. E um Presidente consegue sempre tudo. M
+ as... a Lua?! Uma história simples sobre coisas complicadas. Ficha Técn
+ ica: Concepção: Partículas Elementares Interpretação: Carlos Silva E
+ ncenação: Leonor Bandeira Cenografia e Marionetas: Planeta Zorg Banda S
+ onora: Accordéon Melancolique Fotografia e Vídeo: Natacha Sampaio Produ
+ ção: Partículas Elementares Para: M/3.\n\nhttps://agendadasfamilias.gi
+ thub.io/e/tvd-eu-quero-a-lua-uma-historia-simples-sobre-coisas-complicada
+ s-98f7a5/
+URL:https://agendadasfamilias.github.io/e/tvd-eu-quero-a-lua-uma-historia-
+ simples-sobre-coisas-complicadas-98f7a5/
+END:VEVENT
+END:VCALENDAR

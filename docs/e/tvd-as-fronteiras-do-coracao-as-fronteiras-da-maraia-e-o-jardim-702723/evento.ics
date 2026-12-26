@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-as-fronteiras-do-coracao-as-fronteiras-da-maraia-e-o-jardim-702723
+ @agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270130T103000
+DTEND;TZID=Europe/Lisbon:20270130T120000
+SUMMARY:As Fronteiras do coração: As Fronteiras da Maraia e o Jardim do 
+ Coração
+LOCATION:Fábrica das Histórias - Casa Jaime Umbelino
+DESCRIPTION:“As Fronteiras do coração”\, inserem-se no Projeto "Mara
+ ia e o Jardim do coração" e propõem uma viagem pelo universo emocional
+  das crianças\, através das histórias da Maraia e de experiências par
+ ticipativas que promove\, o autoconhecimento\, a empatia e a comunicaçã
+ o saudável. Esta sessão é baseada na história Maraia e o Jardim do Co
+ ração \, onde é apresentada a Maraia\, as suas emoções e vivências.
+  Ainda\, integra várias temáticas como o contacto com a natureza\, alim
+ entação saudável\, os laços familiares\, por entre práticas de respi
+ ração consciente\, relaxamento e expressão plástica\, permitindo às
+ …\n\nhttps://agendadasfamilias.github.io/e/tvd-as-fronteiras-do-coracao
+ -as-fronteiras-da-maraia-e-o-jardim-702723/
+URL:https://agendadasfamilias.github.io/e/tvd-as-fronteiras-do-coracao-as-
+ fronteiras-da-maraia-e-o-jardim-702723/
+END:VEVENT
+END:VCALENDAR

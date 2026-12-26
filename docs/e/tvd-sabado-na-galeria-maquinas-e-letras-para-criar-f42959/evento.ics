@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-sabado-na-galeria-maquinas-e-letras-para-criar-f42959@agenda-famil
+ ias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270213T103000
+DTEND;TZID=Europe/Lisbon:20270213T120000
+SUMMARY:Sábado Na Galeria | Máquinas e Letras Para Criar
+LOCATION:Paços - Galeria Municipal de Torres Vedras
+DESCRIPTION:E se\, por um dia\, as máquinas antigas voltassem a ganhar vi
+ da? Vamos descobrir as possibilidades criativas escondidas nas máquinas 
+ de escrever\, explorando o som\, o ritmo e a estética das suas letras e 
+ caracteres. Entre teclas\, palavras e diferentes materiais\, cada famíli
+ a será convidada a experimentar\, compor e transformar a escrita em imag
+ em\, criando pequenas obras através de técnicas mistas. Uma oficina par
+ a tocar\, experimentar e criar\, onde as máquinas do passado se tornam f
+ erramentas\, para dar forma à imaginação. Para: dos 6 aos 12 anos (fam
+ ílias). Horário: 10h30 às 12h30. É preciso fazer…\n\nhttps://agenda
+ dasfamilias.github.io/e/tvd-sabado-na-galeria-maquinas-e-letras-para-cria
+ r-f42959/
+URL:https://agendadasfamilias.github.io/e/tvd-sabado-na-galeria-maquinas-e
+ -letras-para-criar-f42959/
+END:VEVENT
+END:VCALENDAR

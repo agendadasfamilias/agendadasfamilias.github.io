@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vfx-comboios-de-natal-reforcam-a-magia-da-quadra-festiva-nas-nos-74428
+ a@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261231
+SUMMARY:Comboios de Natal reforçam a magia da quadra festiva nas nossas r
+ uas
+LOCATION:Vila Franca de Xira\, Póvoa de Santa Iria e Forte da Casa
+DESCRIPTION:Horário: 10h00 - 13h00 e 15h00 - 19h00. 24 de dezembro: circu
+ lação apenas durante o período da manhã\; 25 de Dezembro (Natal): sem
+  funcionamento.\n\nDe 1 a 30 de dezembro\, os Comboios de Natal voltam\, 
+ também\, a animar as ruas de Vila Franca de Xira\, de Póvoa de Santa Ir
+ ia e do Forte da Casa! Vila Franca de Xira - 1 a 30 de dezembro (com para
+ gens junto aos CTT\, na R. Serpa Pinto - Estação da CP e junto ao edif
+ ício Alves Redol)\; Póvoa de Santa Iria - 1 a 13 de dezembro (Av. Dom V
+ icente Afonso Valente\, junto ao C.C. Serra Nova\, na esquina com a Rua A
+ lmirante Gago Coutinho\, junto ao Centro de Saúde\, junto ao Aldi e depo
+ is da Dan Cake)\; Forte da Casa - 14 a 30 de dezembro: Início na Rua Fer
+ nando Pessoa com paragem junto à paragem do autocarro\;…\n\nhttps://ag
+ endadasfamilias.github.io/e/vfx-comboios-de-natal-reforcam-a-magia-da-qua
+ dra-festiva-nas-nos-74428a/
+URL:https://agendadasfamilias.github.io/e/vfx-comboios-de-natal-reforcam-a
+ -magia-da-quadra-festiva-nas-nos-74428a/
+END:VEVENT
+END:VCALENDAR

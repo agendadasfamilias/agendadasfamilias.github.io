@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ptm-contos-na-toca-ba120c@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Contos na Toca
+LOCATION:Biblioteca Municipal Manuel Teixeira Gomes
+DESCRIPTION:Ateliês Grandes e Pequenos – Famílias na Biblioteca. A pá
+ gina da biblioteca não diz a hora.\n\nhttps://agendadasfamilias.github.i
+ o/e/ptm-contos-na-toca-ba120c/
+URL:https://agendadasfamilias.github.io/e/ptm-contos-na-toca-ba120c/
+END:VEVENT
+END:VCALENDAR

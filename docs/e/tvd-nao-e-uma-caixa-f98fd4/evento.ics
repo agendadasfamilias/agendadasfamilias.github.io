@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-nao-e-uma-caixa-f98fd4@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270220T163000
+DTEND;TZID=Europe/Lisbon:20270220T180000
+SUMMARY:Não é uma caixa
+LOCATION:Biblioteca Municipal de Torres Vedras
+DESCRIPTION:Nesta sessão vamos descobrir com que objeto brinca o coelho e
+  que o diverte tanto. Ele tem apenas uma caixa para brincar\, mas… ser
+ á só uma caixa? Autor: Antoinette Portis Editora: Presença “Uma caix
+ a pode ser mil e uma coisas\, se usarmos a imaginação! Uma caixa pode f
+ azer-nos voar\, levar-nos à lua e às estrelas\, basta abrirmos este peq
+ ueno livro\, viajarmos pelas suas páginas e abrirmos as asas do sonho…
+ ” Para: Bebés dos 9 aos 36 meses (famílias). Horário: 16h30 às 17h0
+ 0. É preciso fazer inscrição.\n\nhttps://agendadasfamilias.github.io/e
+ /tvd-nao-e-uma-caixa-f98fd4/
+URL:https://agendadasfamilias.github.io/e/tvd-nao-e-uma-caixa-f98fd4/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-uma-visita-para-emoldurar-6e30f6@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+SUMMARY:Uma visita para emoldurar
+LOCATION:Centro de Artes e Criatividade de Torres Vedras
+DESCRIPTION:Nesta atividade\, os participantes são convidados a dar asas 
+ à imaginação\, decorando de forma livre e criativa a sua própria mold
+ ura\, construída em massa de modelar. Depois\, na exposição permanente
+  “Ritos\, arte e criatividade”\, cada um poderá escolher um local qu
+ e considere especial ou interessante para realizar o seu registo fotográ
+ fico. A fotografia será posteriormente colocada na moldura criada\, dand
+ o origem a uma recordação única e personalizada da visita ao museu. Pa
+ ra: dos 5 aos 12 anos. Horário: 15h00 às 17h00. É preciso fazer inscri
+ ção.\n\nhttps://agendadasfamilias.github.io/e/tvd-uma-visita-para-emold
+ urar-6e30f6/
+URL:https://agendadasfamilias.github.io/e/tvd-uma-visita-para-emoldurar-6e
+ 30f6/
+END:VEVENT
+END:VCALENDAR

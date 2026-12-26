@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-ser-ponto-ser-linha-ser-plano-8b4054@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270227T103000
+DTEND;TZID=Europe/Lisbon:20270227T120000
+SUMMARY:Ser ponto ser linha ser plano
+LOCATION:Fábrica das Histórias - Casa Jaime Umbelino
+DESCRIPTION:A partir dos elementos gráficos PONTO\, LINHA e PLANO serão 
+ feitos propostas e convites de exploração livre às crianças\, com ins
+ piração na abordagem Reggio Emilia\, e do “ Learning through Play ”
+ . O contexto-instalação será de pintura em grande escala precisando pa
+ ra isso de um espaço com esse propósito específico. Para: 2 e os 8 ano
+ s (famílias). Horário: 10h30 às 12h00. É preciso fazer inscrição.\n
+ \nhttps://agendadasfamilias.github.io/e/tvd-ser-ponto-ser-linha-ser-plano
+ -8b4054/
+URL:https://agendadasfamilias.github.io/e/tvd-ser-ponto-ser-linha-ser-plan
+ o-8b4054/
+END:VEVENT
+END:VCALENDAR

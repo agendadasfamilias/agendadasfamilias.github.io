@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-o-rei-manda-brincar-no-dia-mundial-da-crianca-67a8df@agenda-famili
+ as-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270601T173000
+DTEND;TZID=Europe/Lisbon:20270601T190000
+SUMMARY:O Rei Manda...Brincar no Dia Mundial da Criança
+LOCATION:Parque Verde da Várzea (Junto ao Centro de Educação Ambiental)
+ \, Torres Vedras
+DESCRIPTION:O Dia Mundial da Criança \, celebrado a 1 de junho \, é assi
+ nalado com um convite a todas as crianças e famílias para desfrutarem d
+ e um fim de tarde especial\, dedicado ao brincar livre ao ar livre\, prom
+ ovendo momentos lúdicos e a oportunidade de usufruir e vivenciar os espa
+ ços públicos. Neste dia\, ao final da tarde\, no Parque Verde da Várze
+ a\, em Torres Vedras\, estarão presentes professores da atividade de enr
+ iquecimento curricular Um Dó Li Tá\, que facilitarão estas brincadeira
+ s\, assumindo um papel de orientadores e promotores do brincar. É import
+ ante recordar que brincar é um comportamento…\n\nhttps://agendadasfami
+ lias.github.io/e/tvd-o-rei-manda-brincar-no-dia-mundial-da-crianca-67a8df
+ /
+URL:https://agendadasfamilias.github.io/e/tvd-o-rei-manda-brincar-no-dia-m
+ undial-da-crianca-67a8df/
+END:VEVENT
+END:VCALENDAR

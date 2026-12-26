@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-circuito-em-acao-desafio-do-labirinto-7340a9@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270123T150000
+DTEND;TZID=Europe/Lisbon:20270123T163000
+SUMMARY:Circuito em Ação: Desafio do Labirinto
+LOCATION:Torres Vedras LabCenter
+DESCRIPTION:Será que consegues percorrer um labirinto sem tocar no arame?
+  Nesta oficina o desafio consiste na construção de um circuito de arame
+  e na exploração\, de forma divertida e prática\, de alguns conceitos 
+ básicos de eletricidade e circuitos elétricos. Entre fios\, pilhas\, lu
+ zes e muita criatividade\, o objetivo é criar um labirinto elétrico. Um
+ a oficina para aprender\, experimentar e descobrir que a ciência e a tec
+ nologia também são muito divertidas! Para: dos 7 aos 14 anos (famílias
+ ). Horário: 15h00 às 18h00. É preciso fazer inscrição.\n\nhttps://ag
+ endadasfamilias.github.io/e/tvd-circuito-em-acao-desafio-do-labirinto-734
+ 0a9/
+URL:https://agendadasfamilias.github.io/e/tvd-circuito-em-acao-desafio-do-
+ labirinto-7340a9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-grisela-4478b6@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270130T153000
+DTEND;TZID=Europe/Lisbon:20270130T170000
+SUMMARY:Grisela
+LOCATION:Biblioteca Municipal de Torres Vedras
+DESCRIPTION:Nesta sessão\, acompanhada por momentos de interação\, sons
+  e gestos\, vamos conhecer a Grisela e com ela aprender as cores e falar 
+ de emoções. Autor: Anke de Vries Ilustrador: Willemien Min Editora: Kal
+ andraka “Grisela não gosta da cor cinzenta da sua pele e decide mudar\
+ , mas também não se identifica com as outras cores que vai experimentan
+ do. Ao longo da história encontra outros animais com quem se vai cruzand
+ o\, à medida que vai mudando de cor de pele\, até que um repentino cont
+ ratempo a faz atirar-se à água.” Para: 9 aos 36 meses (famílias). Ho
+ rário: 15h30 às 16h30. É preciso fazer inscrição.\n\nhttps://agendad
+ asfamilias.github.io/e/tvd-grisela-4478b6/
+URL:https://agendadasfamilias.github.io/e/tvd-grisela-4478b6/
+END:VEVENT
+END:VCALENDAR

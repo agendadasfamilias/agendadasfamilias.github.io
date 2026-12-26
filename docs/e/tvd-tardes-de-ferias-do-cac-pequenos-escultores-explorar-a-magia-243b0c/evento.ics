@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-tardes-de-ferias-do-cac-pequenos-escultores-explorar-a-magia-243b0
+ c@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270403
+SUMMARY:Tardes de férias do CAC - Pequenos escultores: explorar a magia d
+ o barro numa semana de Páscoa Criativa!
+LOCATION:Centro de Artes e Criatividade de Torres Vedras
+DESCRIPTION:Nestas férias da Páscoa\, convidamos os mais novos a sujar a
+ s mãos\, transformarem-se em pequenos escultores e explorar a magia do b
+ arro! Será uma semana dedicada à descoberta desta matéria de forma liv
+ re\, artística e divertida. Entre amassar\, riscar texturas e misturar c
+ ores\, as crianças vão reinterpretar os símbolos da Páscoa e dar form
+ a às suas ideias mais originais\, transformando um simples pedaço de te
+ rra em pequenas obras de arte. Uma experiência sensorial única que esti
+ mula a motricidade fina\, e a expressão artística\, num espírito desco
+ ntraído. No final da semana\, todos levam para casa…\n\nhttps://agenda
+ dasfamilias.github.io/e/tvd-tardes-de-ferias-do-cac-pequenos-escultores-e
+ xplorar-a-magia-243b0c/
+URL:https://agendadasfamilias.github.io/e/tvd-tardes-de-ferias-do-cac-pequ
+ enos-escultores-explorar-a-magia-243b0c/
+END:VEVENT
+END:VCALENDAR

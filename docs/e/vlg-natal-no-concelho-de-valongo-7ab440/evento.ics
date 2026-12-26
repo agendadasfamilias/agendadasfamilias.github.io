@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vlg-natal-no-concelho-de-valongo-7ab440@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270107
+SUMMARY:Natal no concelho de Valongo
+LOCATION:
+DESCRIPTION:Cartaz Ciclo de Concertos de Natal Cartaz - Exposição / Vend
+ a Presépios de Natal Horário Aldeias Natal Ermesinde e Valongo Programa
+ ção Aldeia de Natal - Ermesinde Programação Aldeia de Natal - Valongo
+  Valongo prepara-se para brilhar! Nos dias 27 e 28 de novembro\, acendem-
+ se as luzes \, despertam os sorrisos e chega ao concelho a magia de uma d
+ as épocas mais bonitas do ano. 27 novembro Alfena | 18h00 | Parque Vale 
+ do Leça Ermesinde | 19h00 | Parque Urbano 28 novembro Campo | 17h30 | Ce
+ ntro Cívico Sobrado | 18h30 | Largo do Passal Valongo | 19h30 | Praça M
+ achado dos Santos Ainda integrado nesta…\n\nhttps://agendadasfamilias.g
+ ithub.io/e/vlg-natal-no-concelho-de-valongo-7ab440/
+URL:https://agendadasfamilias.github.io/e/vlg-natal-no-concelho-de-valongo
+ -7ab440/
+END:VEVENT
+END:VCALENDAR

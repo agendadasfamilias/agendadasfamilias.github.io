@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-teatro-de-objetos-que-historias-guardam-os-objetos-840316@agenda-f
+ amilias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270220T103000
+DTEND;TZID=Europe/Lisbon:20270220T120000
+SUMMARY:Teatro de Objetos: Que histórias guardam os objetos
+LOCATION:Fábrica das Histórias - Casa Jaime Umbelino
+DESCRIPTION:Vamos descobrir as histórias guardadas nos objetos — uma co
+ lher\, um sapato\, uma pedra\, um candeeiro. Através da manipulação\, 
+ do jogo\, da composição visual e do improviso\, criam-se micro-históri
+ as visuais e pequenas cenas onde os objetos falam por si\, ganhando voz n
+ as mãos de quem os descobre. Uma oficina para escutar o que os objetos t
+ êm para contar. Para: dos 6 aos 11 anos (famílias). Horário: 10h30 às
+  12h00. É preciso fazer inscrição.\n\nhttps://agendadasfamilias.github
+ .io/e/tvd-teatro-de-objetos-que-historias-guardam-os-objetos-840316/
+URL:https://agendadasfamilias.github.io/e/tvd-teatro-de-objetos-que-histor
+ ias-guardam-os-objetos-840316/
+END:VEVENT
+END:VCALENDAR

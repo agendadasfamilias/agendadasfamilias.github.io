@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-a-descoberta-do-livro-aqui-na-lagoa-de-luisa-dutra-b7e4b9@agenda-f
+ amilias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270227T153000
+DTEND;TZID=Europe/Lisbon:20270227T170000
+SUMMARY:À descoberta do livro Aqui na Lagoa\, de Luísa Dutra
+LOCATION:Biblioteca Municipal de Torres Vedras
+DESCRIPTION:Convidamos a participar nesta sessão de apresentação do liv
+ ro Aqui na Lagoa\, que tem como cenário a lagoa de Óbidos\, e como pers
+ onagens os seres que nela habitam. Num cenário natural\, as várias esp
+ écies dialogam sobre o que as rodeia. Pela sabedoria do pinheiro Ludovic
+ o\, pela ingenuidade do eucalipto Timóteo\, pelos valores da gaivota Bil
+ u e da garça Ester e pela jovialidade do corvo-marinho Félix aprendemos
+  a conhecer a fauna e a flora da lagoa (de Óbidos) e a importância da s
+ ua preservação. Com sentido de humor\, mas de forma séria e rigorosa\,
+  Aqui na Lagoa fala-nos da necessidade de respeito…\n\nhttps://agendada
+ sfamilias.github.io/e/tvd-a-descoberta-do-livro-aqui-na-lagoa-de-luisa-du
+ tra-b7e4b9/
+URL:https://agendadasfamilias.github.io/e/tvd-a-descoberta-do-livro-aqui-n
+ a-lagoa-de-luisa-dutra-b7e4b9/
+END:VEVENT
+END:VCALENDAR

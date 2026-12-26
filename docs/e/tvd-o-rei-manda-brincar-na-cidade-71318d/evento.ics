@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-o-rei-manda-brincar-na-cidade-71318d@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270108T173000
+DTEND;TZID=Europe/Lisbon:20270108T190000
+RDATE;TZID=Europe/Lisbon:20270115T173000,20270122T173000,20270129T173000,2
+ 0270205T173000,20270219T173000,20270226T173000,20270305T173000,20270312T1
+ 73000,20270319T173000,20270409T173000,20270416T173000,20270423T173000,202
+ 70430T173000,20270507T173000,20270514T173000,20270521T173000,20270528T173
+ 000,20270604T173000,20270611T173000,20270618T173000,20270625T173000
+SUMMARY:O Rei Manda...Brincar na Cidade
+LOCATION:Praça 25 de Abril
+DESCRIPTION:Todas as semanas “O Rei manda… Brincar na Cidade” propor
+ cionará um espaço e um tempo de encontro para a brincadeira livre sem a
+ tividades orientadas\, existindo apenas materiais soltos que possibilitam
+  às crianças criar as suas próprias brincadeiras sem imposições ou b
+ arreiras\, com outras crianças e as suas famílias\, com as quais podem 
+ brincar. Os brincadores responsáveis por esta atividade são professores
+  da atividade de enriquecimento Um Dó Li Tá e estão presentes no local
+  para promover este brincar livre e autónomo. Esta é uma atividade com 
+ inscrição obrigatória\, podendo a mesma ser…\n\nhttps://agendadasfam
+ ilias.github.io/e/tvd-o-rei-manda-brincar-na-cidade-71318d/
+URL:https://agendadasfamilias.github.io/e/tvd-o-rei-manda-brincar-na-cidad
+ e-71318d/
+END:VEVENT
+END:VCALENDAR

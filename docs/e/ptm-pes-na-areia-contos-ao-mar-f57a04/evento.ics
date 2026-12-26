@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ptm-pes-na-areia-contos-ao-mar-f57a04@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Pés na areia\, contos ao mar
+LOCATION:Biblioteca Municipal Manuel Teixeira Gomes
+DESCRIPTION:Ateliês Grandes e Pequenos – Famílias na Biblioteca. A pá
+ gina da biblioteca não diz a hora.\n\nhttps://agendadasfamilias.github.i
+ o/e/ptm-pes-na-areia-contos-ao-mar-f57a04/
+URL:https://agendadasfamilias.github.io/e/ptm-pes-na-areia-contos-ao-mar-f
+ 57a04/
+END:VEVENT
+END:VCALENDAR

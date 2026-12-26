@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-onda-299d75@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
+SUMMARY:Onda
+LOCATION:Biblioteca Municipal de Santa Cruz
+DESCRIPTION:Autor: Suzy Lee Editora: Gatafunho Um dia cheio de sol. Uma me
+ nina curiosa. Uma onda brincalhona. Apenas com estes três elementos\, Su
+ zy Lee criou este belíssimo livro em que as imagens puxam pelas palavras
+ . E o texto surge espontaneamente na cabeça de cada leitor. Tudo tão si
+ mples\, tudo tão belo! Sem palavras. Assim é contada a história em Ond
+ a\, livro-imagem da jovem coreana Suzy Lee. Livro dos verões (e invernos
+ ) em diversos países\, publicado originalmente nos Estados Unidos\, já 
+ foi publicado em vários países pelo mundo. Ao todo\, são 100 mil exemp
+ lares vendidos\, em apenas um ano. Universal…\n\nhttps://agendadasfamil
+ ias.github.io/e/tvd-onda-299d75/
+URL:https://agendadasfamilias.github.io/e/tvd-onda-299d75/
+END:VEVENT
+END:VCALENDAR

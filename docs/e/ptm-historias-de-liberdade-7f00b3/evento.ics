@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ptm-historias-de-liberdade-7f00b3@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Histórias de Liberdade
+LOCATION:Biblioteca Municipal Manuel Teixeira Gomes
+DESCRIPTION:Ateliês Grandes e Pequenos – Famílias na Biblioteca. A pá
+ gina da biblioteca não diz a hora.\n\nhttps://agendadasfamilias.github.i
+ o/e/ptm-historias-de-liberdade-7f00b3/
+URL:https://agendadasfamilias.github.io/e/ptm-historias-de-liberdade-7f00b
+ 3/
+END:VEVENT
+END:VCALENDAR

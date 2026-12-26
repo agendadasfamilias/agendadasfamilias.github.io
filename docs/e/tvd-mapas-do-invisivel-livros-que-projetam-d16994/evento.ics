@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-mapas-do-invisivel-livros-que-projetam-d16994@agenda-familias-port
+ o
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270116T103000
+DTEND;TZID=Europe/Lisbon:20270116T120000
+SUMMARY:Mapas do invisível\, livros que projetam
+LOCATION:Fábrica das Histórias - Casa Jaime Umbelino
+DESCRIPTION:A partir da reflexão sobre o lado invisível da vida\, partim
+ os à procura daquilo que realmente importa para nós — memórias\, afe
+ tos\, lugares\, gestos\, palavras ou pequenas coisas do quotidiano. Cada 
+ participante cria o seu mapa pessoal\, sob a forma de uma pequena fanzine
+  ou livro de artista. Através da colagem\, do desenho\, da palavra\, de 
+ recortes\, transparências e sobreposições\, cria-se uma coleção de p
+ equenos fragmentos\, texturas\, marcas\, folhas e restos quase impercetí
+ veis\, que podem ser iluminados e projetados. Um mapa feito de coisas fr
+ ágeis\, minúsculas ou aparentemente sem importância.…\n\nhttps://age
+ ndadasfamilias.github.io/e/tvd-mapas-do-invisivel-livros-que-projetam-d16
+ 994/
+URL:https://agendadasfamilias.github.io/e/tvd-mapas-do-invisivel-livros-qu
+ e-projetam-d16994/
+END:VEVENT
+END:VCALENDAR

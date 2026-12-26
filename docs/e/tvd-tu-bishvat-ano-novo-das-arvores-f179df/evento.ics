@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-tu-bishvat-ano-novo-das-arvores-f179df@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270124T103000
+DTEND;TZID=Europe/Lisbon:20270124T120000
+SUMMARY:Tu Bishvat – Ano Novo das Árvores
+LOCATION:Centro de Interpretação da Comunidade Judaica
+DESCRIPTION:O Tu Bishvat \, conhecido como o “Ano Novo das Árvores”\,
+  é uma importante efeméride da tradição judaica que celebra a naturez
+ a\, a renovação e a ligação entre o ser humano e a terra. Nesta ativi
+ dade educativa\, as crianças serão convidadas a descobrir um pouco mais
+  sobre a cultura e a herança judaica presente em Torres Vedras\, atravé
+ s de uma visita ao Centro de Interpretação da Comunidade Judaica. Ao lo
+ ngo da visita\, os participantes irão conhecer aspetos da presença juda
+ ica no Concelho\, os seus costumes\, tradições e contributos histórico
+ s\, explorando um património cultural de grande relevância.…\n\nhttps
+ ://agendadasfamilias.github.io/e/tvd-tu-bishvat-ano-novo-das-arvores-f179
+ df/
+URL:https://agendadasfamilias.github.io/e/tvd-tu-bishvat-ano-novo-das-arvo
+ res-f179df/
+END:VEVENT
+END:VCALENDAR

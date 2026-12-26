@@ -46,6 +46,9 @@ def age(ev):
             lo = 0
         if lo <= hi <= 18:
             return buckets_for(lo, hi + 1), 'indicado', f'{lo}–{hi} anos'
+    m = re.search(r'\b(\d{1,2}) aos (\d{1,2}) meses', t)
+    if m and int(m.group(2)) <= 48:
+        return buckets_for(0, 3 if int(m.group(2)) <= 36 else 4), 'indicado', f'{m.group(1)}–{m.group(2)} meses'
     m = re.search(r'\bbebes ate (?:as? )?criancas (?:d[oe]s?|ate) (?:os )?(\d{1,2}) anos', t)
     if m:
         return buckets_for(0, int(m.group(1)) + 1), 'indicado', f'0–{m.group(1)} anos'
@@ -86,7 +89,7 @@ def price(ev):
 
 
 OUT_VENUE = r'\b(largo|praca|parque|jardim|alameda|avenida|rua|cais|ribeira|praia|quinta|mata|horto|queimodromo|marginal|miradouro|rotunda|passeio)\b'
-IN_VENUE = r'\b(teatro|museu|biblioteca|casa da musica|auditorio|cinema|shopping|arena|pavilhao|coliseu|galeria|centro|ccbombarda|bombarda|espaco|junta|mercado|escola|livraria|fundacao|palacio|igreja|sala|estudio|atelier|hotel|hospital|universidade|faculdade|loja|clube|associacao|ginasio|aquario|sea life|planetario|alfandega|batalha|rivoli|teca|cine)\b'
+IN_VENUE = r'\b(teatro|museu|biblioteca|casa da musica|auditorio|cinema|shopping|arena|pavilhao|coliseu|galeria|centro|ccbombarda|bombarda|espaco|junta|mercado|escola|livraria|fundacao|palacio|igreja|sala|estudio|atelier|hotel|hospital|universidade|faculdade|loja|clube|associacao|ginasio|aquario|sea life|planetario|alfandega|batalha|rivoli|teca|cine|fabrica das historias)\b'
 
 
 def space(ev):

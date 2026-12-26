@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-por-cima-das-sombras-32cac0@agenda-familias-porto
+DTSTAMP:20261226T182016Z
+DTSTART;TZID=Europe/Lisbon:20270109T103000
+DTEND;TZID=Europe/Lisbon:20270109T120000
+SUMMARY:Por cima das sombras
+LOCATION:Fábrica das Histórias - Casa Jaime Umbelino
+DESCRIPTION:A partir do universo das Sombronautas\, onde luz\, sombra e ob
+ jeto se transformam em narrativa\, esta atividade propõe uma abordagem m
+ ais abstrata ao tema da sombra: através da projeção de imagens de dife
+ rentes objetos\, ampliadas e distorcidas\, criam-se sombras sobre um teci
+ do esticado. Essas silhuetas projetadas são depois contornadas pelos par
+ ticipantes\, recorrendo ao bordado ou à pintura têxtil\, e a estrutura 
+ inicial\, mera projeção efémera de luz\, ganha assim uma nova vida\, f
+ ixada e permanente sobre o tecido. Para: M/8 (famílias). Horário: 10h30
+  às 13h00. É preciso fazer inscrição.\n\nhttps://agendadasfamilias.gi
+ thub.io/e/tvd-por-cima-das-sombras-32cac0/
+URL:https://agendadasfamilias.github.io/e/tvd-por-cima-das-sombras-32cac0/
+END:VEVENT
+END:VCALENDAR

@@ -285,5 +285,18 @@
   "fonte": "página do Turismo de Lisboa",
   "data_fim": "2027-01-03",
   "espaco": "Exterior"
+ },
+ {
+  "titulo": "Animação de Natal na Marinha Grande",
+  "data": "2026-11-28",
+  "data_fim": "2027-01-06",
+  "local": "Parque da Cerca",
+  "concelho": "Marinha Grande",
+  "preco": "",
+  "tipo": "Festa",
+  "espaco": "Exterior",
+  "descricao": "Natal no Parque da Cerca, com pista de gelo, pista de arborismo, mercadinho, Casa do Pai Natal e ateliês para crianças.",
+  "link": "https://www.cm-mgrande.pt/comunicar/eventos/evento/animacao-de-natal-na-marinha-grande-37",
+  "fonte": "Câmara Municipal da Marinha Grande"
  }
 ]
