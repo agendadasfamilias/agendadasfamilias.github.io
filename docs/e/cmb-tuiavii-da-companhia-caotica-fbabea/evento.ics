@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cmb-tuiavii-da-companhia-caotica-fbabea@agenda-familias-porto
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Tuiavii\, da Companhia Caótica
+LOCATION:Convento São Francisco
+DESCRIPTION:Horário: 19 fevereiro\, às 10h00 e 14h30 (escolas) 20 fevere
+ iro\, às 16h00 (público em geral)\n\nInventámos uma sociedade criada p
+ or crianças que\, por conta de um naufrágio\, foram parar a uma ilha on
+ de tiveram de aprender a sobreviver sem os adultos. Lá\, criaram uma for
+ ma de governo a que chamaram "Grande Conselho”\, cujas primeiras decis
+ ões\, tomadas em 1891\, foram: brincar\, estar juntos e procurar joie de
+  vida. É desta sociedade inventada que nasce Tuiavii\, descendente daque
+ las crianças sobreviventes\, e que agora chega ao mundo dos Papalaguis 
+ — os "estranhos”\, na língua da ilha — com uma missão: atualizar 
+ a "Enciclopédia do People”. Criação livremente inspirada no livro "O
+  Papalagui”\, de…\n\nhttps://agendadasfamilias.github.io/e/cmb-tuiavi
+ i-da-companhia-caotica-fbabea/
+URL:https://agendadasfamilias.github.io/e/cmb-tuiavii-da-companhia-caotica
+ -fbabea/
+END:VEVENT
+END:VCALENDAR

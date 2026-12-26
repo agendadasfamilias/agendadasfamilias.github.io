@@ -3,24 +3,24 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:teca-oficina-verao-no-teatro@agenda-familias-porto
-DTSTAMP:20261226T160013Z
-DTSTART;TZID=Europe/Lisbon:20270705T100000
-DTEND;TZID=Europe/Lisbon:20270705T113000
-RDATE;TZID=Europe/Lisbon:20270706T100000,20270707T100000,20270708T100000,2
- 0270709T100000,20270712T100000,20270713T100000,20270714T100000,20270715T1
- 00000,20270716T100000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+RDATE;VALUE=DATE:20270706,20270707,20270708,20270709,20270712,20270713,202
+ 70714,20270715,20270716
 SUMMARY:Oficina Verão no Teatro — Laboratório de Criaturas
 LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
-DESCRIPTION:Neste espaço de experimentação\, a criação de máscaras e
-  a exploração do movimento cruzam-se para dar origem a novas criaturas.
-  Inspirados pelos imaginários do fantástico\, pelos híbridos e pelas r
- elações entre humano\, animal\, vegetal e mineral\, os participantes s
- ão convidados a criar uma entidade singular\, descobrindo a sua fisionom
- ia\, a sua forma de habitar o espaço e a sua linguagem corporal. Ao long
- o da oficina\, a máscara deixa de ser um objeto para se tornar um dispos
- itivo de transformação\, capaz de revelar outras identidades e expandir
-  as possibilidades do corpo. Entre a prática plástica…\n\nhttps://age
- ndadasfamilias.github.io/e/teca-oficina-verao-no-teatro/
+DESCRIPTION:Horário: seg a sex 10h00–13h00 + 14h30–17h30\n\nNeste esp
+ aço de experimentação\, a criação de máscaras e a exploração do m
+ ovimento cruzam-se para dar origem a novas criaturas. Inspirados pelos im
+ aginários do fantástico\, pelos híbridos e pelas relações entre huma
+ no\, animal\, vegetal e mineral\, os participantes são convidados a cria
+ r uma entidade singular\, descobrindo a sua fisionomia\, a sua forma de h
+ abitar o espaço e a sua linguagem corporal. Ao longo da oficina\, a más
+ cara deixa de ser um objeto para se tornar um dispositivo de transformaç
+ ão\, capaz de revelar outras identidades e expandir as possibilidades do
+  corpo. Entre a prática plástica…\n\nhttps://agendadasfamilias.github
+ .io/e/teca-oficina-verao-no-teatro/
 URL:https://agendadasfamilias.github.io/e/teca-oficina-verao-no-teatro/
 END:VEVENT
 END:VCALENDAR

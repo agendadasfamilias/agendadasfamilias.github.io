@@ -3,20 +3,22 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2612-charanga-sem-do@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261226T110000
-DTEND;TZID=Europe/Lisbon:20261226T123000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 SUMMARY:Charanga Sem Dó
 LOCATION:Vários locais
-DESCRIPTION:Com origem na Zona Oeste\, no final de 2022\, a Charanga sem D
- ó é formada por cinco músicos que se encontram na música e na vontade
-  de levar animação por onde passam. Este Natal\, preparam-se para uma m
- issão muito especial: levar a magia da quadra a todos os cantos\, ao som
-  da Charanga dos Soldadinhos! Com muita energia\, melodias natalícias e 
- uma boa dose de irreverência\, estes soldadinhos prometem marchar ao rit
- mo da diversão\, conquistar sorrisos e espalhar o verdadeiro espírito d
- e Natal por onde passam.\n\nhttps://agendadasfamilias.github.io/e/2612-ch
- aranga-sem-do/
+DESCRIPTION:Horário: 11h00: Mercadinho da Ribeira · 15h00: Mercado Porto
+  Belo\, Praça de Carlos Alberto · 17h00: Haven Creative Market\, Jardim
+  de Marques de Oliveira (São Lázaro)\n\nCom origem na Zona Oeste\, no f
+ inal de 2022\, a Charanga sem Dó é formada por cinco músicos que se en
+ contram na música e na vontade de levar animação por onde passam. Este
+  Natal\, preparam-se para uma missão muito especial: levar a magia da qu
+ adra a todos os cantos\, ao som da Charanga dos Soldadinhos! Com muita en
+ ergia\, melodias natalícias e uma boa dose de irreverência\, estes sold
+ adinhos prometem marchar ao ritmo da diversão\, conquistar sorrisos e es
+ palhar o verdadeiro espírito de Natal por onde passam.\n\nhttps://agenda
+ dasfamilias.github.io/e/2612-charanga-sem-do/
 URL:https://agendadasfamilias.github.io/e/2612-charanga-sem-do/
 END:VEVENT
 END:VCALENDAR

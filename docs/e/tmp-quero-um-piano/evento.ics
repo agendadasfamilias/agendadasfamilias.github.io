@@ -3,21 +3,22 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tmp-quero-um-piano@agenda-familias-porto
-DTSTAMP:20261226T160013Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270124
 SUMMARY:Quero um Piano
 LOCATION:TMP — Rivoli\, Praça de D. João I
-DESCRIPTION:Arménia não é arménia\, nunca foi à Arménia e tem um pia
- no. O arménio não se chama Arménio e traz uma romã do Império Otoman
- o. O cabeleireiro corta o cabelo\, corta a conversa e vice-versa. E agora
- \, será que todos cabem nesta história? Ou fica uma língua de fora? Mi
- crotons orientais\, meios-tons ocidentais e meias-palavras em paredes-mei
- as convidam-nos a cuidar das tonalidades que temos em nós e a saber ver 
- e ouvir as dos outros. Uma peça inspirada na história familiar do Vahan
-  e nas coincidências que aproximam realidades longínquas.— Ana Madure
- ira & Vahan Kerovpyan Este espetáculo envolve…\n\nhttps://agendadasfam
- ilias.github.io/e/tmp-quero-um-piano/
+DESCRIPTION:Horário: qui\, 10h30 + 14:30 sex\, 10h30 + 14:30 sáb\, 16h00
+ \n\nArménia não é arménia\, nunca foi à Arménia e tem um piano. O a
+ rménio não se chama Arménio e traz uma romã do Império Otomano. O ca
+ beleireiro corta o cabelo\, corta a conversa e vice-versa. E agora\, ser
+ á que todos cabem nesta história? Ou fica uma língua de fora? Microton
+ s orientais\, meios-tons ocidentais e meias-palavras em paredes-meias con
+ vidam-nos a cuidar das tonalidades que temos em nós e a saber ver e ouvi
+ r as dos outros. Uma peça inspirada na história familiar do Vahan e nas
+  coincidências que aproximam realidades longínquas.— Ana Madureira & 
+ Vahan Kerovpyan Este espetáculo envolve…\n\nhttps://agendadasfamilias.
+ github.io/e/tmp-quero-um-piano/
 URL:https://agendadasfamilias.github.io/e/tmp-quero-um-piano/
 END:VEVENT
 END:VCALENDAR

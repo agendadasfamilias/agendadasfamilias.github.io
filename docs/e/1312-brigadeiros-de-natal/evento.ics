@@ -3,22 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:1312-brigadeiros-de-natal@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261213T110000
-DTEND;TZID=Europe/Lisbon:20261213T123000
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 SUMMARY:Brigadeiros de Natal
 LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
  17
-DESCRIPTION:Nesta oficina vamos elaborar brigadeiros de Natal\, tendo como
-  base o brigadeiro de coco. Cada participante terá acesso a todo o mater
- ial necessário para preparar dois brigadeiros\, que poderá decorar com 
- confeitos natalícios e/ou carimbos de Natal. No final\, cada participant
- e poderá levar consigo as suas criações\, acondicionadas em sacos de p
- apel simples\, que poderá personalizar com marcadores. Faixa Etária: + 
- 5 anos (menores desta idade necessitam apoio dos pais\, mas também podem
-  e devem participar em família) Lotação: 10 a 12 pessoas a cada 30 min
- utos A programação de Natal do Porto conta…\n\nhttps://agendadasfamil
- ias.github.io/e/1312-brigadeiros-de-natal/
+DESCRIPTION:Horário: 11h00-13h00 + 15h00-18h00\n\nNesta oficina vamos ela
+ borar brigadeiros de Natal\, tendo como base o brigadeiro de coco. Cada p
+ articipante terá acesso a todo o material necessário para preparar dois
+  brigadeiros\, que poderá decorar com confeitos natalícios e/ou carimbo
+ s de Natal. No final\, cada participante poderá levar consigo as suas cr
+ iações\, acondicionadas em sacos de papel simples\, que poderá persona
+ lizar com marcadores. Faixa Etária: + 5 anos (menores desta idade necess
+ itam apoio dos pais\, mas também podem e devem participar em família) L
+ otação: 10 a 12 pessoas a cada 30 minutos A programação de Natal do P
+ orto conta…\n\nhttps://agendadasfamilias.github.io/e/1312-brigadeiros-d
+ e-natal/
 URL:https://agendadasfamilias.github.io/e/1312-brigadeiros-de-natal/
 END:VEVENT
 END:VCALENDAR

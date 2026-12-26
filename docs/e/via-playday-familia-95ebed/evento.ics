@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:via-playday-familia-95ebed@agenda-familias-porto
+DTSTAMP:20261226T162224Z
+DTSTART;TZID=Europe/Lisbon:20261227T100000
+DTEND;TZID=Europe/Lisbon:20261227T113000
+SUMMARY:PlayDay Família
+LOCATION:Jardim da Marina
+DESCRIPTION:PLAYDAY FAMÍLIA ESPECIAL NATAL O direito de brincar é muito 
+ importante para as crianças\, e é garantido pela Convenção dos Direit
+ os da Criança. O Playday Família ajuda a lembrar que brincar ao ar livr
+ e\, sem tecnologia\, é muito bom para as crianças\, ao brincar com mate
+ riais simples\, elas podem explorar\, criar e fazer novos amigos. Brincar
+  ajuda no crescimento do corpo e da mente\, tornando a aprendizagem mais 
+ divertida e ajuda as crianças a serem mais felizes e saudáveis. Uma man
+ hã repleta de brincadeira para as crianças e as suas famílias. A parti
+ cipação é totalmente gratuita e não requer…\n\nhttps://agendadasfam
+ ilias.github.io/e/via-playday-familia-95ebed/
+URL:https://agendadasfamilias.github.io/e/via-playday-familia-95ebed/
+END:VEVENT
+END:VCALENDAR

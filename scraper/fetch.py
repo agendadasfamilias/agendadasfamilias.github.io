@@ -14,7 +14,7 @@ BASE = 'https://www.agenda-porto.pt/'
 UA = 'Mozilla/5.0 (agenda-familias-porto; uso pessoal, sem fins comerciais)'
 SEEDS = ['seccao/familias/', 'calendario/', 'seccao/ao-fresco/']
 LIMIT = int(os.environ.get('CRAWL_LIMIT', '900'))
-DELAY = float(os.environ.get('CRAWL_DELAY', '0.5'))
+DELAY = float(os.environ.get('CRAWL_DELAY', '1.5'))
 EVENT_RE = re.compile(r'href="(?:https://www\.agenda-porto\.pt/)?(evento/[^"#?]+)"')
 CICLO_RE = re.compile(r'href="(?:https://www\.agenda-porto\.pt/)?(ciclo/[^"#?]+)"')
 

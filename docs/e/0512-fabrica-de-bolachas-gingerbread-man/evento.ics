@@ -3,22 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0512-fabrica-de-bolachas-gingerbread-man@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261205T110000
-DTEND;TZID=Europe/Lisbon:20261205T123000
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Fábrica de Bolachas Gingerbread Man
 LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
  17
-DESCRIPTION:Neste Natal\, os mais pequenos são convidados a transformar-s
- e em verdadeiros pasteleiros! Nesta oficina criativa e divertida\, cada p
- articipante terá a oportunidade de decorar bolachas de gengibre (gingerb
- read)\, utilizando glacés coloridos e diferentes decorações comestíve
- is. Entre cores\, formas e muita imaginação\, as crianças poderão dar
-  vida às suas próprias criações natalícias e descobrir um pouco da m
- agia da pastelaria artesanal. No final\, cada pequeno pasteleiro levará 
- para casa as suas bolachas decoradas\, prontas para saborear ou partilhar
-  com a família. A oficina acontece na Tenda Natal…\n\nhttps://agendada
- sfamilias.github.io/e/0512-fabrica-de-bolachas-gingerbread-man/
+DESCRIPTION:Horário: 11h00-13h00 + 15h00-18h00\n\nNeste Natal\, os mais p
+ equenos são convidados a transformar-se em verdadeiros pasteleiros! Nest
+ a oficina criativa e divertida\, cada participante terá a oportunidade d
+ e decorar bolachas de gengibre (gingerbread)\, utilizando glacés colorid
+ os e diferentes decorações comestíveis. Entre cores\, formas e muita i
+ maginação\, as crianças poderão dar vida às suas próprias criaçõe
+ s natalícias e descobrir um pouco da magia da pastelaria artesanal. No f
+ inal\, cada pequeno pasteleiro levará para casa as suas bolachas decorad
+ as\, prontas para saborear ou partilhar com a família. A oficina acontec
+ e na Tenda Natal…\n\nhttps://agendadasfamilias.github.io/e/0512-fabrica
+ -de-bolachas-gingerbread-man/
 URL:https://agendadasfamilias.github.io/e/0512-fabrica-de-bolachas-gingerb
  read-man/
 END:VEVENT

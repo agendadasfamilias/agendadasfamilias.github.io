@@ -4,23 +4,24 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2712-oficina-de-construcao-de-brinquedos-sonoros-conversa-concerto-sob
  re-os-instrumentos-populares-do-alto-minho@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261227T110000
-DTEND;TZID=Europe/Lisbon:20261227T123000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 SUMMARY:Oficina de construção de brinquedos sonoros + Conversa-concerto 
  sobre os instrumentos populares do Alto Minho
 LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
-DESCRIPTION:A oficina é dedicada a todas as idades. Montamos uma mesa com
-  os vários materiais naturais\, ferramentas e instrumentos necessários 
- e ensinamos a construir de forma contínua durante esse tempo. Nesta ativ
- idade explicamos como se construíam alguns brinquedos sonoros do passado
-  como apitos de bugalhos\, tocar folhas\, chamarizes de loureiro\, flauta
- s de cana\, gaitas de palha.... entre outros. Na conversa-concerto que vi
- aja por milénios de música popular minhota\, revelamos o lado menos con
- hecido dos sons e dos instrumentos que guardamos na nossa memória coleti
- va. Fazemos a ligação dos brinquedos…\n\nhttps://agendadasfamilias.gi
- thub.io/e/2712-oficina-de-construcao-de-brinquedos-sonoros-conversa-conce
- rto-sobre-os-instrumentos-populares-do-alto-minho/
+DESCRIPTION:Horário: Oficina: 11h00-13h00 / 15h00-16h00 Conversa-concerto
+ : 17h00-18h00\n\nA oficina é dedicada a todas as idades. Montamos uma me
+ sa com os vários materiais naturais\, ferramentas e instrumentos necess
+ ários e ensinamos a construir de forma contínua durante esse tempo. Nes
+ ta atividade explicamos como se construíam alguns brinquedos sonoros do 
+ passado como apitos de bugalhos\, tocar folhas\, chamarizes de loureiro\,
+  flautas de cana\, gaitas de palha.... entre outros. Na conversa-concerto
+  que viaja por milénios de música popular minhota\, revelamos o lado me
+ nos conhecido dos sons e dos instrumentos que guardamos na nossa memória
+  coletiva. Fazemos a ligação dos brinquedos…\n\nhttps://agendadasfami
+ lias.github.io/e/2712-oficina-de-construcao-de-brinquedos-sonoros-convers
+ a-concerto-sobre-os-instrumentos-populares-do-alto-minho/
 URL:https://agendadasfamilias.github.io/e/2712-oficina-de-construcao-de-br
  inquedos-sonoros-conversa-concerto-sobre-os-instrumentos-populares-do-alt
  o-minho/

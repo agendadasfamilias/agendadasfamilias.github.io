@@ -3,21 +3,22 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2612-marionetas-da-sombra@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261226T110000
-DTEND;TZID=Europe/Lisbon:20261226T123000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 SUMMARY:Marionetas de Sombra
 LOCATION:Largo Amor de Perdição
-DESCRIPTION:As crianças recortam silhuetas natalícias em cartão — Pai
-  Natal\, renas\, bonecos de neve e pinheiros — e constroem as suas mari
- onetas de sombra\, que ganham vida num ecrã iluminado por trás. Cada cr
- iança leva a sua marioneta para casa. A programação de Natal do Porto 
- conta com uma Sala de Regulação Sensorial\, destinada a pessoas neurodi
- vergentes ou mais sensíveis ao ruído. No mesmo local haverá um espaço
-  de brincadeira para crianças de diferentes idades. O Playground SIRCULO
- S terá um circuito preparado por uma equipa de terapeutas que trabalham 
- o desenvolvimento motor e sensorial. Todas as…\n\nhttps://agendadasfami
- lias.github.io/e/2612-marionetas-da-sombra/
+DESCRIPTION:Horário: 11h00-13h00 + 15h00-18h00\n\nAs crianças recortam s
+ ilhuetas natalícias em cartão — Pai Natal\, renas\, bonecos de neve e
+  pinheiros — e constroem as suas marionetas de sombra\, que ganham vida
+  num ecrã iluminado por trás. Cada criança leva a sua marioneta para c
+ asa. A programação de Natal do Porto conta com uma Sala de Regulação 
+ Sensorial\, destinada a pessoas neurodivergentes ou mais sensíveis ao ru
+ ído. No mesmo local haverá um espaço de brincadeira para crianças de 
+ diferentes idades. O Playground SIRCULOS terá um circuito preparado por 
+ uma equipa de terapeutas que trabalham o desenvolvimento motor e sensoria
+ l. Todas as…\n\nhttps://agendadasfamilias.github.io/e/2612-marionetas-d
+ a-sombra/
 URL:https://agendadasfamilias.github.io/e/2612-marionetas-da-sombra/
 END:VEVENT
 END:VCALENDAR

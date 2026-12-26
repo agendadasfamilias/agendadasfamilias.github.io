@@ -3,21 +3,22 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tmp-ballroom@agenda-familias-porto
-DTSTAMP:20261226T160013Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270508
 SUMMARY:Ballroom [Baile das Bolas]\, de Post Uit Hessdalen
 LOCATION:TMP — Campo Alegre\, R. das Estrelas
-DESCRIPTION:Dia após dia\, Alguém tem de colocar as mesmas bolas na mesm
- a caixa\, e ninguém sabe porquê. Para não deixar que as paredes lhe ca
- iam em cima\, Alguém começa a atirar as bolas contra elas. Fazendo-as p
- ercorrer distâncias cada vez maiores pelo espaço\, Alguém tenta escapa
- r à monotonia sem cor. E\, enquanto isso\, acontece algo que só pode se
- r descrito como pura magia. Em Ballroom [ Baile das Bolas ]\, o público 
- ocupa um camião transformado em sala de espetáculo. No interior\, o mal
- abarista Stijn Grupping\, graças a muito treino e a um pouco de magia\, 
- envolve o público numa dança de bolas em movimento.…\n\nhttps://agend
- adasfamilias.github.io/e/tmp-ballroom/
+DESCRIPTION:Horário: qui e sex\, 10h00 + 11h00 + 14h30 sáb\, 11h00 + 15h
+ 00 + 16h00\n\nDia após dia\, Alguém tem de colocar as mesmas bolas na m
+ esma caixa\, e ninguém sabe porquê. Para não deixar que as paredes lhe
+  caiam em cima\, Alguém começa a atirar as bolas contra elas. Fazendo-a
+ s percorrer distâncias cada vez maiores pelo espaço\, Alguém tenta esc
+ apar à monotonia sem cor. E\, enquanto isso\, acontece algo que só pode
+  ser descrito como pura magia. Em Ballroom [ Baile das Bolas ]\, o públi
+ co ocupa um camião transformado em sala de espetáculo. No interior\, o 
+ malabarista Stijn Grupping\, graças a muito treino e a um pouco de magia
+ \, envolve o público numa dança de bolas em movimento.…\n\nhttps://ag
+ endadasfamilias.github.io/e/tmp-ballroom/
 URL:https://agendadasfamilias.github.io/e/tmp-ballroom/
 END:VEVENT
 END:VCALENDAR

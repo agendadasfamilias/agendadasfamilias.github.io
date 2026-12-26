@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:via-runmission-ebccac@agenda-familias-porto
+DTSTAMP:20261226T162224Z
+DTSTART;TZID=Europe/Lisbon:20261226T100000
+DTEND;TZID=Europe/Lisbon:20261226T113000
+SUMMARY:RunMission
+LOCATION:Centro Cultural de Viana do Castelo\, Praça Marques Júnior | 49
+ 00-040 Viana do Castelo
+DESCRIPTION:A RUNMISSION combina corrida\, desafios físicos e enigmas num
+  só percurso. As equipas\, constituídas por pais e filhos\, avançam de
+  estação em estação e recolhem pistas para resolver a Missão Final. 
+ O resultado depende do esforço de todos e da forma como a equipa pensa e
+ m conjunto.\n\nhttps://agendadasfamilias.github.io/e/via-runmission-ebcca
+ c/
+URL:https://agendadasfamilias.github.io/e/via-runmission-ebccac/
+END:VEVENT
+END:VCALENDAR

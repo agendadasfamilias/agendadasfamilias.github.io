@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cmb-aldeia-de-natal-489cfa@agenda-familias-porto
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270104
+SUMMARY:Aldeia de Natal
+LOCATION:Portugal dos Pequenitos
+DESCRIPTION:O Portugal dos Pequenitos apresenta a Aldeia Natal\, de 27 de 
+ novembro a 3 de janeiro\, com atividades\, teatro\, concertos e história
+ s inspiradas nas tradições natalícias portuguesas. A Aldeia Natal est
+ á aberta de segunda a quinta-feira\, das 10h00 às 19h00\, e de sexta-fe
+ ira a domingo\, das 11h00 às 20h00. Nos dias 24 e 31 de dezembro\, o hor
+ ário de funcionamento é das 10h00 às 16h00. Os bilhetes podem ser adqu
+ iridos no Portugal dos Pequenitos. ALDEIA NATAL 2026* 2ª a 5ª feira | 1
+ 0h00 – 19h00 6ª a Domingos | 11h00 – 20h00 24 e 31 dez | 10h00 – 1
+ 6H00 | Portugal dos Pequenitos *BILHETES | Portugal…\n\nhttps://agendad
+ asfamilias.github.io/e/cmb-aldeia-de-natal-489cfa/
+URL:https://agendadasfamilias.github.io/e/cmb-aldeia-de-natal-489cfa/
+END:VEVENT
+END:VCALENDAR

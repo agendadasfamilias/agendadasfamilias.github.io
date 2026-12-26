@@ -3,19 +3,18 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:cdm-haiku@agenda-familias-porto
-DTSTAMP:20261226T160013Z
-DTSTART;TZID=Europe/Lisbon:20270131T100000
-DTEND;TZID=Europe/Lisbon:20270131T113000
-RDATE;TZID=Europe/Lisbon:20270207T100000,20270221T100000,20270228T100000,2
- 0270307T100000,20270321T100000,20270404T100000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+RDATE;VALUE=DATE:20270207,20270221,20270228,20270307,20270321,20270404
 SUMMARY:Haiku
 LOCATION:Casa da Música\, Av. da Boavista\, 604-610
-DESCRIPTION:Um haiku não explica. Apenas aponta. Uma rã salta para a ág
- ua. Uma folha atravessa o vento. Uma nuvem passa. A lua aparece entre os 
- ramos. E\, de repente\, alguma coisa acontece. Nesta oficina\, crianças 
- e famílias são convidadas a entrar em pequenos acontecimentos e habitá
- -los através do som\, da voz\, do movimento e da escuta.\n\nhttps://agen
- dadasfamilias.github.io/e/cdm-haiku/
+DESCRIPTION:Horário: 10h00 + 11h30\n\nUm haiku não explica. Apenas apont
+ a. Uma rã salta para a água. Uma folha atravessa o vento. Uma nuvem pas
+ sa. A lua aparece entre os ramos. E\, de repente\, alguma coisa acontece.
+  Nesta oficina\, crianças e famílias são convidadas a entrar em pequen
+ os acontecimentos e habitá-los através do som\, da voz\, do movimento e
+  da escuta.\n\nhttps://agendadasfamilias.github.io/e/cdm-haiku/
 URL:https://agendadasfamilias.github.io/e/cdm-haiku/
 END:VEVENT
 END:VCALENDAR

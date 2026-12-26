@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:via-sabado-com-historias-paulo-o-pavao-ce89bd@agenda-familias-porto
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Sábado com Histórias - “Paulo\, o pavão”
+LOCATION:Biblioteca Municipal de Viana do Castelo\, Alameda 5 de Outubro\,
+  4900-515 Viana do Castelo
+DESCRIPTION:Horário: Hora: 10h30 | 15h00\n\nNarração de uma história d
+ estinada a crianças até aos 12 anos Nota: inscrição prévia através 
+ do email: sedbiblioteca@cm-viana–castelo.pt ou através do telefone 258
+  809 340.\n\nhttps://agendadasfamilias.github.io/e/via-sabado-com-histori
+ as-paulo-o-pavao-ce89bd/
+URL:https://agendadasfamilias.github.io/e/via-sabado-com-historias-paulo-o
+ -pavao-ce89bd/
+END:VEVENT
+END:VCALENDAR

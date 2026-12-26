@@ -459,12 +459,15 @@ const evs = DATA.map(e => {
   const o = e.o ? e.o.filter(d => d >= today) : null;
   const sd = o ? o[0] || '' : dayOf(e.s);
   let ed = o ? o[o.length - 1] || '' : dayOf(e.e) || sd; if (ed < sd) ed = sd;
-  const hh = parseInt((e.h || '').slice(0,2), 10);
-  const part = isNaN(hh) ? '' : hh < 13 ? 'm' : hh < 19 ? 't' : 'n';
-  return {...e, o, cc: e.cc || 'Porto', sd, ed, part, multi: sd !== ed, plain: norm([e.t, e.tt, e.st, e.v, e.a, e.cc, e.k.join(' '), e.k.map(L).join(' '), e.agl, e.d].join(' '))};
+  return {...e, o, cc: e.cc || 'Porto', sd, ed, multi: sd !== ed, plain: norm([e.t, e.tt, e.st, e.v, e.a, e.cc, e.k.join(' '), e.k.map(L).join(' '), e.agl, e.d].join(' '))};
 }).filter(e => e.sd && e.ed >= today);
 // Is it on, some day from a to b?
 const during = (e, a, b) => e.o ? e.o.some(d => d >= a && d <= b) : e.sd <= b && e.ed >= a;
+// The times of an event on a day. hs = several on every day; hd = they change with the day.
+const timesOn = (e, d) => e.hd ? e.hd[d] || [] : e.hs || (e.h ? [e.h] : []);
+const partOf = h => +h.slice(0, 2) < 13 ? 'm' : +h.slice(0, 2) < 19 ? 't' : 'n';
+// All its times from a to b (without dates: from today on).
+const timesIn = (e, r) => e.hd ? Object.keys(e.hd).filter(d => d >= (r ? r[0] : today) && (!r || d <= r[1])).flatMap(d => e.hd[d]) : timesOn(e);
 const byId = new Map(evs.map(e => [e.id, e]));
 const lastDay = evs.reduce((m, e) => e.ed > m ? e.ed : m, today);
 
@@ -614,7 +617,7 @@ function tests(s, text){
     e => !r || during(e, r[0], r[1]),
     e => passPrice(e, s.price),
     e => !spaces.length || spaces.includes(e.sp),
-    e => !s.part.length || (e.part ? s.part.includes(e.part) : e.multi),
+    e => { if (!s.part.length) return true; const t = timesIn(e, r); return t.length ? t.some(h => s.part.includes(partOf(h))) : e.multi; },
     e => !s.kind.length || s.kind.some(k => e.k.includes(k)),
     e => s.near ? nearOk(e, s) : inWhere(e, s.cc),
     e => !s.hl.length || s.hl.some(h => h === 'new' ? isNew(e) : endsSoon(e)),
@@ -806,15 +809,22 @@ function shownDay(e, r){
   if (r && d < r[0]) d = r[0];
   return e.o ? e.o.find(x => x >= d) || d : d;
 }
+const firstTime = (e, d) => timesOn(e, d)[0] || '99';
 const showKm = () => pos && (st.near || st.sort === 'near');
 function whenLine(e){
   // Without the day as a heading, the card has to say it.
   const day = st.sort === 'date' || (e.multi && !e.o && e.sd <= today) ? '' : fmtDay(shownDay(e, rangeOf(effective()))) + ' · ';
   return day + whenHour(e);
 }
-function whenHour(e){
-  if (e.multi) return (e.h ? esc(e.h) + ' · ' : '') + '{~até~} ' + fmtDay(e.ed);
-  return esc(e.h || '{~Hora por confirmar~}');
+// «11:00», «11:00, 15:00, 17:00» (short, to fit in one line of the card), «9 sessões a partir das 10:30». In pages: times_text() in build.py.
+function timesText(t){
+  if (t.length > 4) return `${t.length} {~sessões a partir das~} ${t[0]}`;
+  return t.join(', ');
+}
+function whenHour(e, d = shownDay(e, rangeOf(effective()))){
+  const t = timesText(timesOn(e, d)) || (e.hd || e.hv ? '{~Vários horários~}' : '');
+  if (e.multi) return (t ? esc(t) + ' · ' : '') + '{~até~} ' + fmtDay(e.ed);
+  return esc(t || '{~Hora por confirmar~}');
 }
 function badges(e){
   const b = [];
@@ -851,20 +861,23 @@ const KINDS = Object.keys(LOOK);
 const BANDS = {
   near: e => { const k = kmTo(e), m = k === null ? 0 : KMS.find(x => x && k <= x) || 0; return [m || 1e9, m ? cap(kmLabel(m)) : '{~Mais de 50 km~}', k ?? 1e9]; },
   price: e => e.p === null ? [2, '{~Preço por confirmar~}', 0] : e.p === 0 ? [0, '{~Grátis~}', 0] : [1, '{~Pagos~}', e.p],
-  hour: e => e.part ? ['mtn'.indexOf(e.part), LABEL.part[e.part], +e.h.replace(/\D/g, '')] : [9, '{~Sem hora indicada~}', 0],
+  hour: (e, s, r) => {
+    const all = timesOn(e, shownDay(e, r)), h = all.find(x => !s.part.length || s.part.includes(partOf(x))) || all[0];
+    return h ? ['mtn'.indexOf(partOf(h)), LABEL.part[partOf(h)], +h.replace(/\D/g, '')] : [9, '{~Sem hora indicada~}', 0];
+  },
   age: e => { const m = minAge(e); return [m, m === 99 ? '{~Idade não indicada~}' : m === 0 ? '{~Desde bebé~}' : m === 1 ? '{~A partir de 1 ano~}' : '{~A partir dos 9 anos~}'.replace('9', m), 0]; },
   kind: e => { const k = kindOf(e); return [k ? KINDS.indexOf(k) : 99, L(k || 'Outro'), 0]; },
 };
 function bands(list, s, r){
   const by = new Map();
   for (const e of list){
-    const [at, name, val] = BANDS[s.sort](e);
+    const [at, name, val] = BANDS[s.sort](e, s, r);
     if (!by.has(at)) by.set(at, {name, items: []});
     by.get(at).items.push({e, val, d: shownDay(e, r)});
   }
   return [...by.keys()].sort((a, b) => a - b).map(at => {
     const {name, items} = by.get(at);
-    items.sort((a, b) => a.val - b.val || a.d.localeCompare(b.d) || (a.e.multi - b.e.multi) || (a.e.h||'99').localeCompare(b.e.h||'99'));
+    items.sort((a, b) => a.val - b.val || a.d.localeCompare(b.d) || (a.e.multi - b.e.multi) || firstTime(a.e, a.d).localeCompare(firstTime(b.e, b.d)));
     return `<section><h2 class="dayhead">${esc(name)} <small>${items.length} ${items.length === 1 ? '{~evento~}' : '{~eventos~}'}</small></h2><ul class="cards">${items.map(x => card(x.e)).join('')}</ul></section>`;
   }).join('');
 }
@@ -880,7 +893,7 @@ function groups(list, s){
   return [...days.keys()].sort().map(d => {
     const x = parseDay(d);
     const name = d === today ? '{~Hoje~}' : d === tomorrow ? '{~Amanhã~}' : DOWL[x.getDay()];
-    const items = days.get(d).sort((a,b) => (s.near && pos ? kmTo(a) - kmTo(b) : 0) || (a.multi - b.multi) || (a.h||'99').localeCompare(b.h||'99'));
+    const items = days.get(d).sort((a,b) => (s.near && pos ? kmTo(a) - kmTo(b) : 0) || (a.multi - b.multi) || firstTime(a, d).localeCompare(firstTime(b, d)));
     return `<section><h2 class="dayhead">${name} <small>${x.getDate()} ${MON[x.getMonth()]} · ${items.length} ${items.length === 1 ? '{~evento~}' : '{~eventos~}'}</small></h2><ul class="cards">${items.map(card).join('')}</ul></section>`;
   }).join('');
 }
@@ -1158,7 +1171,7 @@ const ICON = {
 };
 const VENUES = [...new Set(evs.map(e => e.v).filter(Boolean))];
 const THEMES = (() => {
-  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa','setubal','braga','aveiro']);
+  const GENERIC = new Set(['oficina','teatro','espetaculo','familia','familias','criancas','para','com','uma','dos','das','pelo','pela','sobre','edicao','largo','amor','perdicao','porto','lisboa','setubal','braga','aveiro','coimbra','viana','castelo']);
   const n = new Map();
   for (const e of evs) for (const w of new Set(norm(e.t + ' ' + e.st).split(/[^a-z]+/))) if (w.length > 3 && !GENERIC.has(w) && !STOP.has(w)) n.set(w, (n.get(w) || 0) + 1);
   return [...n].filter(([, c]) => c >= 3).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w]) => w);
@@ -1188,7 +1201,7 @@ function suggest(){
     const rr = run(s, text);
     let hits = [...rr.main, ...rr.unk];
     if (text && mini) hits.sort((a, b) => (text.ids.get(a.id) ?? 1e9) - (text.ids.get(b.id) ?? 1e9));
-    for (const e of hits.slice(0, 5)) opts.push({type:'event', label: e.t, sub: `${e.multi ? '{~até~} ' + fmtDay(e.ed) : rangeLabel(e.sd, e.sd) + (e.h ? ', ' + e.h : '')} · ${e.v || ''}`, id: e.id, words});
+    for (const e of hits.slice(0, 5)) opts.push({type:'event', label: e.t, sub: `${e.multi ? '{~até~} ' + fmtDay(e.ed) : rangeLabel(e.sd, e.sd) + (timesOn(e, e.sd).length ? ', ' + timesText(timesOn(e, e.sd)) : '')} · ${e.v || ''}`, id: e.id, words});
     const nq = norm(toPt(it.rest));
     if (nq.length > 1){
       for (const v of VENUES.filter(v => norm(v).includes(nq)).slice(0, 3)) opts.push({type:'place', label: v, value: v});
@@ -1313,7 +1326,7 @@ addEventListener('pagehide', keepY);
 document.addEventListener('click', ev => { if (ev.target.closest('a.hit')) keepY(); }, true);
 
 addEventListener('claude:export', e => e.detail.setRows('#list', shown.map(x => ({
-  Evento: x.t, Início: x.sd, Fim: x.ed, Hora: x.h, Local: x.v, Preço: x.pl,
+  Evento: x.t, Início: x.sd, Fim: x.ed, Hora: x.hx || x.h, Local: x.v, Preço: x.pl,
   Idade: x.agl, Espaço: x.sp, Tipo: x.k.join(', '), Inscrição: x.ins ? 'sim' : '', Link: x.u
 }))));
 

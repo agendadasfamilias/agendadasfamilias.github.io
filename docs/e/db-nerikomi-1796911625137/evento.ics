@@ -3,22 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:db-nerikomi-1796911625137@agenda-familias-porto
-DTSTAMP:20261226T160013Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 RDATE;VALUE=DATE:20270111,20270128
 SUMMARY:Nerikomi
 LOCATION:doBarro\, R. da Alegria\, 246
-DESCRIPTION:Nesta oficina mergulhamos na técnica japonesa de Nerikomi\, o
- nde o barro é tingido e combinado em camadas para criar padrões diretam
- ente no material. Ao longo da sessão\, vais dominar a preparação de ba
- rro colorido com óxidos e aprender a estruturar padrões únicos\, com c
- omposições gráficas e orgânicas. Depois\, transformamos esses padrõe
- s em peças como pequenos pratos\, chávenas ou objetos decorativos. Cada
-  peça nasce do processo\, tornando-se única e irrepetível. A oficina t
- em a duração de 3 horas e é ideal para quem tem curiosidade por cor\, 
- padrão e experimentação. Não é necessária experiência…\n\nhttps:
- //agendadasfamilias.github.io/e/db-nerikomi-1796911625137/
+DESCRIPTION:Horário: 09 e 11 jan\, 11h00–14h00 28 jan\, 15h00–18h00\n
+ \nNesta oficina mergulhamos na técnica japonesa de Nerikomi\, onde o bar
+ ro é tingido e combinado em camadas para criar padrões diretamente no m
+ aterial. Ao longo da sessão\, vais dominar a preparação de barro color
+ ido com óxidos e aprender a estruturar padrões únicos\, com composiç
+ ões gráficas e orgânicas. Depois\, transformamos esses padrões em pe
+ ças como pequenos pratos\, chávenas ou objetos decorativos. Cada peça 
+ nasce do processo\, tornando-se única e irrepetível. A oficina tem a du
+ ração de 3 horas e é ideal para quem tem curiosidade por cor\, padrão
+  e experimentação. Não é necessária experiência…\n\nhttps://agend
+ adasfamilias.github.io/e/db-nerikomi-1796911625137/
 URL:https://agendadasfamilias.github.io/e/db-nerikomi-1796911625137/
 END:VEVENT
 END:VCALENDAR

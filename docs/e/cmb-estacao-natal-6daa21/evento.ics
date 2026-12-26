@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cmb-estacao-natal-6daa21@agenda-familias-porto
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270104
+SUMMARY:Estação Natal
+LOCATION:Estação Nova
+DESCRIPTION:A principal novidade do Coimbra Natal' 26 é a Estação Natal
+ \, que\, de 4 de dezembro a 3 de janeiro de 2027\, transforma a antiga Es
+ tação Nova num dos principais espaços da programação natalícia de C
+ oimbra. A iniciativa\, de entrada livre\, propõe um conjunto diversifica
+ do de experiências\, que inclui videomapping no hall de entrada\, a Casa
+  do Pai Natal\, oficinas para crianças e famílias\, cenários temático
+ s e instalações de luz e movimento. O programa integra ainda uma pista 
+ de gelo sintética\, um parque temático com carrossel parisiense e combo
+ io infantil e uma Praça de Natal com área de…\n\nhttps://agendadasfam
+ ilias.github.io/e/cmb-estacao-natal-6daa21/
+URL:https://agendadasfamilias.github.io/e/cmb-estacao-natal-6daa21/
+END:VEVENT
+END:VCALENDAR

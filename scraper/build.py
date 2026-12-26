@@ -13,6 +13,9 @@ Each event page has its own title, description and image in the link preview
 import collections, datetime, html, json, os, re, shutil, sys
 from urllib.parse import quote
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import horarios
+
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.environ.get('SITE_URL', 'https://agendadasfamilias.github.io').rstrip('/')
 DATA = os.path.join(ROOT, 'data', 'events.json')
@@ -34,6 +37,11 @@ REGIONS = {
                          'Póvoa de Lanhoso', 'Terras de Bouro', 'Vieira do Minho', 'Cabeceiras de Basto', 'Celorico de Basto']),
     'aveiro': dict(name='Aveiro e arredores', at='latitude=40.64&longitude=-8.65', inside='em Aveiro e arredores',
                    towns=['Aveiro', 'Ílhavo', 'Vagos', 'Ovar', 'Murtosa', 'Estarreja', 'Águeda', 'Albergaria-a-Velha', 'Oliveira do Bairro', 'Anadia', 'Mealhada', 'Sever do Vouga']),
+    'coimbra': dict(name='Coimbra e arredores', at='latitude=40.21&longitude=-8.43', inside='em Coimbra e arredores',
+                    towns=['Coimbra', 'Figueira da Foz', 'Cantanhede', 'Montemor-o-Velho', 'Condeixa-a-Nova', 'Lousã', 'Miranda do Corvo', 'Penacova', 'Penela', 'Soure', 'Mira',
+                           'Oliveira do Hospital', 'Arganil', 'Góis', 'Tábua', 'Pampilhosa da Serra', 'Vila Nova de Poiares']),
+    'viana': dict(name='Viana do Castelo e arredores', at='latitude=41.69&longitude=-8.83', inside='em Viana do Castelo e arredores',
+                  towns=['Viana do Castelo', 'Ponte de Lima', 'Ponte da Barca', 'Arcos de Valdevez', 'Caminha', 'Vila Nova de Cerveira', 'Valença', 'Monção', 'Melgaço', 'Paredes de Coura']),
     'outras': dict(name='Outras zonas', at='', inside='noutras zonas', towns=[]),
 }
 LANGS = {'pt': '', 'en': 'en/'}
@@ -141,11 +149,45 @@ def day_list(days, lang, most=8):
     return out
 
 
+def sessions(e):
+    """Reads the source's timetable into the event: hs = the times, when there are several on every day; hd = {day: times},
+    when they change with the day; hv = it has several, but the text does not say it clearly enough."""
+    if not e.get('hx'):
+        return
+    got = horarios.slots(e['hx'], e['s'], e.get('e'), e.get('o') or [])
+    if got and '*' in got:
+        if e.get('h') and e['h'] not in got['*']:
+            return
+        e['h'] = got['*'][0]
+        if len(got['*']) > 1:
+            e['hs'] = got['*']
+    elif got:
+        e['hd'], e['h'] = got, ''
+        if re.search(r'escolas', horarios.norm(e['hx'])):       # the other days are only for schools
+            e['o'] = list(got)
+    elif not e.get('h') and len(re.findall(horarios.TIME, horarios.norm(e['hx']))) > 2:
+        e['hv'] = 1
+
+
+def times_text(times, lang):
+    """«11:00», «11:00, 15:00 e 17:00», «9 sessões a partir das 10:30»."""
+    if len(times) > 4:
+        return f'{len(times)} sessions from {times[0]}' if lang == 'en' else f'{len(times)} sessões a partir das {times[0]}'
+    return ', '.join(times[:-1]) + (' and ' if lang == 'en' else ' e ') + times[-1] if len(times) > 1 else ''.join(times)
+
+
+def hours_text(e, lang):
+    return times_text(e.get('hs') or ([e['h']] if e.get('h') else []), lang)
+
+
 def when_text(e, lang='pt'):
     s, en = day(e['s']), day(e.get('e')) or day(e['s'])
     if en and s and en < s:
         en = s
-    t = f' · {e["h"]}' if e.get('h') else ''
+    hours = hours_text(e, lang)
+    if e.get('hd') and (en == s or len(next_days(e)) == 1):
+        hours = times_text(e['hd'].get((next_days(e) or [e['s'][:10]])[0], []), lang)
+    t = f' · {hours}' if hours else ''
     if not s:
         return ''
     days = next_days(e)
@@ -171,7 +213,9 @@ def ics(e, url):
         s = en = days[0]        # an entry for the next day, repeated on the others
     if en < s:
         en = s
-    m = re.match(r'(\d{1,2})[:h](\d{2})', e.get('h') or '')
+    # With several sessions the entry takes the whole day and lists them: this does not know which one you chose.
+    several = e.get('hs') or e.get('hd') or e.get('hv')
+    m = None if several else re.match(r'(\d{1,2})[:h](\d{2})', e.get('h') or '')
     clean = lambda t: re.sub(r'([,;\\])', r'\\\1', re.sub(r'\s+', ' ', t or '')).strip()
     lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//agenda-familias-porto//PT', 'BEGIN:VEVENT',
              f'UID:{e["id"]}@agenda-familias-porto',
@@ -186,7 +230,7 @@ def ics(e, url):
         lines.append('RDATE;TZID=Europe/Lisbon:' + ','.join(f'{d:%Y%m%d}T{start:%H%M%S}' for d in days[1:]) if m else
                      'RDATE;VALUE=DATE:' + ','.join(f'{d:%Y%m%d}' for d in days[1:]))
     lines += [f'SUMMARY:{clean(e["t"])}', f'LOCATION:{clean(", ".join(x for x in [e.get("v"), e.get("a")] if x))}',
-              f'DESCRIPTION:{clean(short(e.get("d"), 600))}\\n\\n{url}', f'URL:{url}', 'END:VEVENT', 'END:VCALENDAR']
+              f'DESCRIPTION:{clean("Horário: " + e["hx"]) + chr(92) + "n" + chr(92) + "n" if several else ""}{clean(short(e.get("d"), 600))}\\n\\n{url}', f'URL:{url}', 'END:VEVENT', 'END:VCALENDAR']
     out = []
     for line in lines:  # fold at 74 octets as the iCalendar format asks
         b = line.encode('utf-8')
@@ -219,7 +263,8 @@ def tags(e, lang):
 
 def extra_rows(e, lang):
     rows = []
-    if e.get('hx'):
+    # Not when it only repeats what «Quando» already says.
+    if e.get('hx') and not (e.get('hs') and len(e['hs']) < 5 and not re.sub(horarios.TIME + r'|[\s+·,/]|\be\b', '', horarios.norm(e['hx']))):
         rows.append(('Horário', e['hx']))
     if e.get('ags') == 'indicado':
         rows.append(('Idade', L(e['agl'], lang)))
@@ -229,7 +274,7 @@ def extra_rows(e, lang):
         rows.append(('Inscrição', L('Necessária — vê a página original', lang)))
     if e.get('cap'):
         rows.append(('Lotação', f'{e["cap"]}' if lang == 'en' else f'{e["cap"]} pessoas'))
-    return ''.join(f'<div><dt>{esc(L(a, lang))}</dt><dd>{esc(b)}</dd></div>' for a, b in rows)
+    return ''.join(f'<div><dt>{esc(L(a, lang))}</dt><dd>{"<br>".join(esc(x) for x in b.split(" · ")) if a == "Horário" else esc(b)}</dd></div>' for a, b in rows)
 
 
 def mini(e, lang):
@@ -251,7 +296,7 @@ def short_when(e, lang):
         s = en = day(days[0])
     if en and en > s:
         return f'{L("até", lang)} {en.day} {mon[en.month - 1][:3]}'
-    return f'{s.day} {mon[s.month - 1][:3]}' + (f', {e["h"]}' if e.get('h') else '')
+    return f'{s.day} {mon[s.month - 1][:3]}' + (f', {hours_text(e, lang)}' if e.get('h') else '')
 
 
 def during(e, a, b):
@@ -320,12 +365,17 @@ def share_image(e, lang):
     return {'SHAREIMG': esc(url), 'SHAREW': str(w), 'SHAREH': str(h)}
 
 
+def norm_place(v):
+    """False for «Vários locais», which no map can find."""
+    return not re.match(r'(?i)v[áa]rios\b|online\b', v or '')
+
+
 def event_page(tpl, e, upcoming, lang):
     path = f'e/{e["id"]}/'
     url = f'{SITE}/{LANGS[lang]}{path}'
     cc = e.get('cc') or 'Porto'
     where = ', '.join(x for x in [e.get('v'), e.get('a')] if x)
-    maps = 'https://www.google.com/maps/search/?api=1&query=' + quote(where + ', ' + cc) if where else ''
+    maps = 'https://www.google.com/maps/search/?api=1&query=' + quote(where + ', ' + cc) if where and norm_place(e.get('v')) else ''
     wtext = when_text(e, lang)
     tr = english(e) if lang == 'en' else {'t': '', 'st': '', 'd': ''}
     desc_meta = short(f'{wtext} · {e.get("v", "")}. {tr["d"] or e.get("d", "")}', 190)
@@ -365,10 +415,10 @@ def event_page(tpl, e, upcoming, lang):
 
 
 def tagline(lst, lang):
-    """E.g. '252 programas para miúdos no Porto, em Lisboa, Setúbal, Braga, Aveiro e arredores. Atualizado à segunda e à quinta.'"""
+    """E.g. '252 programas para miúdos no Porto, em Lisboa, Setúbal, Braga, Aveiro, Coimbra, Viana do Castelo e arredores. Atualizado à segunda e à quinta.'"""
     if lang == 'en':
-        return f'{len(lst)} things to do with kids in and around Porto, Lisbon, Setúbal, Braga and Aveiro. Updated on Mondays and Thursdays.'
-    return f'{len(lst)} programas para miúdos no Porto, em Lisboa, Setúbal, Braga, Aveiro e arredores. Atualizado à segunda e à quinta.'
+        return f'{len(lst)} things to do with kids in and around Porto, Lisbon, Setúbal, Braga, Aveiro, Coimbra and Viana do Castelo. Updated on Mondays and Thursdays.'
+    return f'{len(lst)} programas para miúdos no Porto, em Lisboa, Setúbal, Braga, Aveiro, Coimbra, Viana do Castelo e arredores. Atualizado à segunda e à quinta.'
 
 
 # Start page only: opens in the language chosen last time. Links with something after the address
@@ -412,13 +462,13 @@ def agenda_page(tpl, lst, lang, stamp):
     name = 'Agenda das famílias'
     if lang == 'en':
         title = f'{name} · Things to do with kids in Portugal'
-        desc = 'Family events in and around Porto, Lisbon, Setúbal, Braga and Aveiro by day, with filters for place, age, price, rainy days and type of activity.'
+        desc = 'Family events in and around Porto, Lisbon, Setúbal, Braga, Aveiro, Coimbra and Viana do Castelo by day, with filters for place, age, price, rainy days and type of activity.'
         for e in lst:
             tr = english(e)
             e.update(d=short(tr['d'] or e.get('d'), 1500), **({'tt': tr['t']} if tr['t'] else {}))
     else:
         title = f'{name} · O que fazer com os miúdos'
-        desc = 'Eventos para famílias no Porto, em Lisboa, Setúbal, Braga, Aveiro e arredores, por dia, com filtros de zona, idade, preço, dia de chuva e tipo de atividade.'
+        desc = 'Eventos para famílias no Porto, em Lisboa, Setúbal, Braga, Aveiro, Coimbra, Viana do Castelo e arredores, por dia, com filtros de zona, idade, preço, dia de chuva e tipo de atividade.'
     show = {t for e in lst for t in [e.get('cc') or 'Porto', e.get('agl'), e.get('sp'), *e.get('k', [])] if t} | {'Outro', 'Férias escolares'}
     tr = {t: L(t, lang) for t in sorted(show) if L(t, lang) != t}
     t = fill(tpl, {
@@ -437,6 +487,8 @@ def write(path, text, newline=None):
 
 def main():
     events = [e for e in json.load(open(DATA, encoding='utf-8')) if ID_RE.match(e.get('id', '')) and day(e.get('s'))]
+    for e in events:
+        sessions(e)
     today = datetime.date.today().isoformat()
     upcoming = [e for e in events if ((e.get('e') or e['s'])[:10]) >= today]
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')

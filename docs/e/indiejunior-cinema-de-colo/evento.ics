@@ -3,21 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:indiejunior-cinema-de-colo@agenda-familias-porto
-DTSTAMP:20261226T160013Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Cinema de Colo
 LOCATION:Coliseu Porto Ageas
-DESCRIPTION:O Cinema de Colo é talvez o lugar mais ternurento do IndieJú
- nior: um primeiro encontro com a magia do cinema\, pensado especialmente 
- para os mais pequeninos e para quem os acompanha. Um espaço de descobert
- a e partilha\, onde o cinema começa com muito mimo e sem pressas. A ceno
- grafia foi especialmente criada por Mariana Natário em 2026\, aluna da E
- SMAE\, para estimular os sentidos e revelar toda a magia do cinema. Uma s
- essão onde a música\, a imaginação e a experimentação dão vida a u
- niversos inesperados: "Em Sem Pio"\; "Como o Urso Compôs uma Canção"\;
-  "Canção da Floresta"\; "Ao Som de Bizet"\; "Dois…\n\nhttps://agendad
- asfamilias.github.io/e/indiejunior-cinema-de-colo/
+DESCRIPTION:Horário: sábado: 10h30\, 11h15\, 12h00\, 14h00\, 14h45\, 15h
+ 30\, 16h15\, 17h00\, 17h45 · domingo: 10h30\, 11h15\, 12h00\, 14h00\, 14
+ h45\, 15h30\, 16h15\n\nO Cinema de Colo é talvez o lugar mais ternurento
+  do IndieJúnior: um primeiro encontro com a magia do cinema\, pensado es
+ pecialmente para os mais pequeninos e para quem os acompanha. Um espaço 
+ de descoberta e partilha\, onde o cinema começa com muito mimo e sem pre
+ ssas. A cenografia foi especialmente criada por Mariana Natário em 2026\
+ , aluna da ESMAE\, para estimular os sentidos e revelar toda a magia do c
+ inema. Uma sessão onde a música\, a imaginação e a experimentação d
+ ão vida a universos inesperados: "Em Sem Pio"\; "Como o Urso Compôs uma
+  Canção"\; "Canção da Floresta"\; "Ao Som de Bizet"\; "Dois…\n\nhtt
+ ps://agendadasfamilias.github.io/e/indiejunior-cinema-de-colo/
 URL:https://agendadasfamilias.github.io/e/indiejunior-cinema-de-colo/
 END:VEVENT
 END:VCALENDAR

@@ -3,21 +3,21 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:teca-porque-sim@agenda-familias-porto
-DTSTAMP:20261226T160013Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270412
 SUMMARY:Porque Sim\, de Inês Sincero e Tomé Nunes Pinto
 LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
-DESCRIPTION:A nossa produção pensada para a infância e juventude vai le
- vantar um sem-número de interrogações. E a resposta a todos esses porq
- uês será Porque Sim . Inês Sincero e Tomé Nunes Pinto transportam-nos
-  até uma escola imersa numa inesperada revolta. Tudo começa com uma mac
- ieira de que as crianças cuidam e que querem manter\, apesar da oposiç
- ão dos adultos. O questionamento recai sobre várias coisas\, o tempo cu
- rto do recreio\, os brócolos servidos na cantina. Antónia\, uma aluna d
- e 10 anos\, jornalista do Jornal da Escola\, quer dar conta dessa insubor
- dinação. A dada altura\, as crianças assumem mesmo…\n\nhttps://agend
- adasfamilias.github.io/e/teca-porque-sim/
+DESCRIPTION:Horário: 11h00 + 15h00\n\nA nossa produção pensada para a i
+ nfância e juventude vai levantar um sem-número de interrogações. E a 
+ resposta a todos esses porquês será Porque Sim . Inês Sincero e Tomé 
+ Nunes Pinto transportam-nos até uma escola imersa numa inesperada revolt
+ a. Tudo começa com uma macieira de que as crianças cuidam e que querem 
+ manter\, apesar da oposição dos adultos. O questionamento recai sobre v
+ árias coisas\, o tempo curto do recreio\, os brócolos servidos na canti
+ na. Antónia\, uma aluna de 10 anos\, jornalista do Jornal da Escola\, qu
+ er dar conta dessa insubordinação. A dada altura\, as crianças assumem
+  mesmo…\n\nhttps://agendadasfamilias.github.io/e/teca-porque-sim/
 URL:https://agendadasfamilias.github.io/e/teca-porque-sim/
 END:VEVENT
 END:VCALENDAR

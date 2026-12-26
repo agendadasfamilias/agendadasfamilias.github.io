@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:via-13a-corrida-de-s-silvestre-viana-do-castelo-10a-sao-silvestr-15013
+ e@agenda-familias-porto
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:13ª Corrida de S. Silvestre Viana do Castelo – 10ª São Silves
+ tre KIDS
+LOCATION:Centro Cultural\, Avenida dos Combatentes da Grande Guerra
+DESCRIPTION:Organização conjunta da Escola Desportiva de Viana\, XLife E
+ vents vão promover a tradicional S. Silvestre de Viana do Castelo\, uma 
+ corrida de 10km \, designada por e em complemento haverá também uma cam
+ inhada na extensão de 5 km com início e final na Avenida dos Combatente
+ s da Grande Guerra de Viana do Castelo.\n\nhttps://agendadasfamilias.gith
+ ub.io/e/via-13a-corrida-de-s-silvestre-viana-do-castelo-10a-sao-silvestr-
+ 15013e/
+URL:https://agendadasfamilias.github.io/e/via-13a-corrida-de-s-silvestre-v
+ iana-do-castelo-10a-sao-silvestr-15013e/
+END:VEVENT
+END:VCALENDAR

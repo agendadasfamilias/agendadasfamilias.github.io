@@ -3,22 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:1212-pinheiros-de-natal@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261212T110000
-DTEND;TZID=Europe/Lisbon:20261212T123000
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:Pinheiros de Natal
 LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
  17
-DESCRIPTION:Nesta oficina vamos elaborar pinheirinhos de Natal\, tendo com
- o base o brigadeiro tradicional. Cada participante terá acesso a todo o 
- material necessário para colocar as mãos na massa e preparar dois pinhe
- irinhos de Natal\, que poderá levar consigo no final da atividade. Os pi
- nheirinhos serão acondicionados em sacos de papel simples\, que cada par
- ticipante poderá personalizar com marcadores\, tornando a sua criação 
- ainda mais especial. Faixa Etária: + 5 anos (menores desta idade necessi
- tam apoio dos pais\, mas também podem e devem participar em família) Lo
- tação: 10 a 12 pessoas a cada 30 minutos A…\n\nhttps://agendadasfamil
- ias.github.io/e/1212-pinheiros-de-natal/
+DESCRIPTION:Horário: 11h00-13h00 + 15h00-18h00\n\nNesta oficina vamos ela
+ borar pinheirinhos de Natal\, tendo como base o brigadeiro tradicional. C
+ ada participante terá acesso a todo o material necessário para colocar 
+ as mãos na massa e preparar dois pinheirinhos de Natal\, que poderá lev
+ ar consigo no final da atividade. Os pinheirinhos serão acondicionados e
+ m sacos de papel simples\, que cada participante poderá personalizar com
+  marcadores\, tornando a sua criação ainda mais especial. Faixa Etária
+ : + 5 anos (menores desta idade necessitam apoio dos pais\, mas também p
+ odem e devem participar em família) Lotação: 10 a 12 pessoas a cada 30
+  minutos A…\n\nhttps://agendadasfamilias.github.io/e/1212-pinheiros-de-
+ natal/
 URL:https://agendadasfamilias.github.io/e/1212-pinheiros-de-natal/
 END:VEVENT
 END:VCALENDAR

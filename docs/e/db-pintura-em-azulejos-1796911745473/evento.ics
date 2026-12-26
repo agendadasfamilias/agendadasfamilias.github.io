@@ -3,22 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:db-pintura-em-azulejos-1796911745473@agenda-familias-porto
-DTSTAMP:20261226T160013Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 RDATE;VALUE=DATE:20270127
 SUMMARY:Pintura em Azulejos
 LOCATION:doBarro\, R. da Alegria\, 246
-DESCRIPTION:Nesta oficina\, cada participante cria um pequeno mural compos
- to por quatro azulejos. Partimos do desenho das ideias e da sua transfer
- ência para os azulejos. Podes trazer referências dos teus passeios pelo
-  Porto\, padrões\, fachadas ou detalhes que te tenham ficado na memória
- \, e usá-las como ponto de partida para o teu projeto. Ao longo da sess
- ão\, podes optar por desenhar diretamente\, usar papel vegetal\, trabalh
- ar com moldes e stencils ou uma mistura de todos. A oficina é pensada pa
- ra tornar o processo criativo acessível\, mesmo para quem não se sente 
- confortável a desenhar à mão livre. Inspirado…\n\nhttps://agendadasf
- amilias.github.io/e/db-pintura-em-azulejos-1796911745473/
+DESCRIPTION:Horário: 12 jan\, 15h00–17h00 27 jan\, 11h00–13h00\n\nNes
+ ta oficina\, cada participante cria um pequeno mural composto por quatro 
+ azulejos. Partimos do desenho das ideias e da sua transferência para os 
+ azulejos. Podes trazer referências dos teus passeios pelo Porto\, padrõ
+ es\, fachadas ou detalhes que te tenham ficado na memória\, e usá-las c
+ omo ponto de partida para o teu projeto. Ao longo da sessão\, podes opta
+ r por desenhar diretamente\, usar papel vegetal\, trabalhar com moldes e 
+ stencils ou uma mistura de todos. A oficina é pensada para tornar o proc
+ esso criativo acessível\, mesmo para quem não se sente confortável a d
+ esenhar à mão livre. Inspirado…\n\nhttps://agendadasfamilias.github.i
+ o/e/db-pintura-em-azulejos-1796911745473/
 URL:https://agendadasfamilias.github.io/e/db-pintura-em-azulejos-179691174
  5473/
 END:VEVENT

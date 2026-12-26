@@ -3,20 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:teca-elefante-na-sala@agenda-familias-porto
-DTSTAMP:20261226T160013Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270602
+RDATE;VALUE=DATE:20270602,20270603,20270605
 SUMMARY:Elefante na Sala
 LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
-DESCRIPTION:Neste espetáculo para a infância\, procura-se o elefante na 
- sala. Aquele assunto incómodo que todos sabem que está mesmo ali\, mas 
- que ninguém vê ou quer ver. Sentimos a sua presença\, a sua existênci
- a pesa-nos\, mas\, sem sabermos bem porquê\, não somos capazes de falar
-  sobre ele. E o elefante vai-se instalando confortavelmente no silêncio.
-  Com criação e interpretação de Raimundo Cosme\, Elefante na Sala con
- vida crianças e famílias a refletir sobre emoções\, pensamentos difí
- ceis de nomear ou temas que nos causam desconforto\, mesmo na infância.\
- n\nhttps://agendadasfamilias.github.io/e/teca-elefante-na-sala/
+DESCRIPTION:Horário: ter\, qua\, qui 11h00+15h00 sex 11h00 (sessões esco
+ las) sáb 11h00+15h00\n\nNeste espetáculo para a infância\, procura-se 
+ o elefante na sala. Aquele assunto incómodo que todos sabem que está me
+ smo ali\, mas que ninguém vê ou quer ver. Sentimos a sua presença\, a 
+ sua existência pesa-nos\, mas\, sem sabermos bem porquê\, não somos ca
+ pazes de falar sobre ele. E o elefante vai-se instalando confortavelmente
+  no silêncio. Com criação e interpretação de Raimundo Cosme\, Elefan
+ te na Sala convida crianças e famílias a refletir sobre emoções\, pen
+ samentos difíceis de nomear ou temas que nos causam desconforto\, mesmo 
+ na infância.\n\nhttps://agendadasfamilias.github.io/e/teca-elefante-na-s
+ ala/
 URL:https://agendadasfamilias.github.io/e/teca-elefante-na-sala/
 END:VEVENT
 END:VCALENDAR

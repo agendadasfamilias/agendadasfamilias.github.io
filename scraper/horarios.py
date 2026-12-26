@@ -71,3 +71,64 @@ def read(text, start, end):
     # After midnight it belongs to the next day: the text says it better.
     ok = 6 <= int(h) <= 23
     return f'{int(h):02d}:{mm or "00"}' if ok else '', [d.isoformat() for d in days]
+
+
+NO_SLOTS = r'inaugura|portas|encerrad|cada mes|exceto|feriad'
+
+
+def slots(text, start, end, only=()):
+    """The times of an event with several sessions, for the cards and the page.
+    → None when the text does not say it clearly, or:
+      {'*': ['11:00', '15:00']}                 the same on every day
+      {'2026-12-26': ['11:00', '15:00'], …}     when it changes with the day; days with sessions only for schools are left out."""
+    t = re.sub(r'(:\d\d) ?h\b', r'\1', norm(text))        # «09:30H às 12:00H»
+    try:
+        first, last = datetime.date.fromisoformat(start[:10]), datetime.date.fromisoformat((end or start)[:10])
+    except ValueError:
+        return None
+    if re.search(NO_SLOTS, t):
+        return None
+    parts, at = [], 0
+    for g in re.finditer(SPAN + r'(?:\s*(?:\+|ou|,|/|e)\s*' + SPAN + r')*', t):
+        times = []
+        for x in re.finditer(SPAN, g.group(0)):
+            h, mm = re.match(r'(\d{1,2})\s*[h:]?\s*(\d{2})?', x.group(0)).groups()
+            if not 6 <= int(h) <= 23:
+                return None
+            times.append(f'{int(h):02d}:{mm or "00"}')
+        parts.append([t[at:g.start()], times, False])
+        at = g.end()
+    if not parts:
+        return None
+    # «(sessões escolas)» comes after the times it speaks of.
+    for i, p in enumerate(parts):
+        after = parts[i + 1][0] if i + 1 < len(parts) else t[at:]
+        p[2] = bool(re.match(r'\W{0,3}(?:sess(?:ao|oes) )?(?:para )?(?:as )?escolas', after))
+    every = lambda ps: sorted({x for p in ps for x in p[1]})
+    public = [p for p in parts if not p[2]]
+    if first == last:
+        return {'*': every(public)} if public else None
+    out, days, found = {}, None, 0
+    for label, times, school in parts:
+        label = re.sub(r'\([^)]*\)', ' ', label)
+        d = re.search(r'(\d{1,2})/(\d{1,2}):?\s*$', label)
+        got = [x for x in (first + datetime.timedelta(i) for i in range(min((last - first).days + 1, 400))) if (x.day, x.month) == (int(d.group(1)), int(d.group(2)))] if d else (
+            dates(label, first, last) or weekdays(label, first, last))
+        if got:
+            days, found = got, found + 1
+        elif days is None and (len(parts) > 1 and re.search(r'\d|' + WD, label)):
+            return None                                 # it names days, but not in a way this understands
+        elif re.search(WD + r'|\d ', label) and days is not None:
+            return None
+        if not school:
+            for x in days or ['*']:
+                out.setdefault(x if x == '*' else x.isoformat(), set()).update(times)
+    if not out:
+        return None
+    if found == 0 or (found == 1 and not any(p[2] for p in parts)):
+        return {'*': every(public)}
+    if '*' in out:
+        return None
+    if only and not set(out) <= set(only):
+        return None
+    return {k: sorted(v) for k, v in sorted(out.items())}

@@ -3,21 +3,22 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tmp-quebra-cabecas@agenda-familias-porto
-DTSTAMP:20261226T160013Z
-DTSTART;TZID=Europe/Lisbon:20270305T103000
-DTEND;TZID=Europe/Lisbon:20270305T120000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
 SUMMARY:Quebra-Cabeças\, de Cláudia Nóvoa / Hipótese Contínua
 LOCATION:TMP — Campo Alegre\, R. das Estrelas
-DESCRIPTION:A cabeça é um lugar único. Por exemplo: podemos estar num s
- ítio\, numa rua\, onde se encontram quatro cabeças. E estas quatro cabe
- ças são\, objetivamente\, quatro lugares distintos. Andam\, correm\, pe
- nsam\, cismam\, projetam\, imaginam coisas. Talvez despropositadas. O mun
- do exterior é bastante complexo. Está cheio de quebra-cabeças por reso
- lver. Este espetáculo é feito de cabeças com quebra-cabeças dentro. Q
- uebra-Cabeças é um espetáculo que une o circo à música e ao desenho.
-  Um espetáculo que é um livro e também uma exposição\, no qual as cr
- ianças poderão experimentar e guardar para sempre o que…\n\nhttps://a
- gendadasfamilias.github.io/e/tmp-quebra-cabecas/
+DESCRIPTION:Horário: 10h30 + 14h30\n\nA cabeça é um lugar único. Por e
+ xemplo: podemos estar num sítio\, numa rua\, onde se encontram quatro ca
+ beças. E estas quatro cabeças são\, objetivamente\, quatro lugares dis
+ tintos. Andam\, correm\, pensam\, cismam\, projetam\, imaginam coisas. Ta
+ lvez despropositadas. O mundo exterior é bastante complexo. Está cheio 
+ de quebra-cabeças por resolver. Este espetáculo é feito de cabeças co
+ m quebra-cabeças dentro. Quebra-Cabeças é um espetáculo que une o cir
+ co à música e ao desenho. Um espetáculo que é um livro e também uma 
+ exposição\, no qual as crianças poderão experimentar e guardar para s
+ empre o que…\n\nhttps://agendadasfamilias.github.io/e/tmp-quebra-cabeca
+ s/
 URL:https://agendadasfamilias.github.io/e/tmp-quebra-cabecas/
 END:VEVENT
 END:VCALENDAR

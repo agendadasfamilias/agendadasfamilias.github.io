@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:val-valenca-atl-natal-em-movimento-2e765d@agenda-familias-porto
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261231
+SUMMARY:Valença ATL Natal em Movimento
+LOCATION:
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/val-valenca-atl-nata
+ l-em-movimento-2e765d/
+URL:https://agendadasfamilias.github.io/e/val-valenca-atl-natal-em-movimen
+ to-2e765d/
+END:VEVENT
+END:VCALENDAR

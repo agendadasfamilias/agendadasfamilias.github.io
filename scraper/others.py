@@ -338,12 +338,13 @@ def matosinhos_event(url, src, today, cc='Matosinhos', prefix='mat', cats=None):
         price = m.group(0) if m else 'Gratuito' if re.search(r'(?:entrada|acesso|participacao) (?:e )?(?:livre|gratuita|gratuito)', info) else ''
     # Hours that change with the day of the week go to the description, not to the card.
     varies = re.search(r'segunda|terca|quarta|quinta|sexta|sabado|domingo|fim.de.semana', norm(hours))
-    desc = ' '.join(x for x in (summary if summary and summary not in body else '', body, f'Horário: {hours}' if varies else '') if x)
+    several = len(hours) <= 300 and len(set(re.findall(r'\d{1,2}(?:h\d{0,2}|:\d\d)', hours))) > 1
+    desc = ' '.join(x for x in (summary if summary and summary not in body else '', body, f'Horário: {hours}' if varies and not several else '') if x)
     venue = field('location') or text(s.find('var', class_='atc_location'))
     return raw(
         url=url, title=title, start=start + 'T12:00:00Z', end=end + 'T12:00:00Z',
         venue='' if venue == 'Evento' else venue,  # «Evento» is the CMS's filler for "no place given"
-        time='' if varies else hhmm(hours),
+        time='' if varies else hhmm(hours), hours=hours if several else '',
         price=price, desc=desc[:3000], img=meta(s, 'og:image'), cc=cc, src=src,
         id=slug_id(prefix, url, title),
         family=bool((is_family(title, summary, body) or re.search(MAT_FAMILY, info)) and not re.search(MAT_NOT + '|' + ADULT, info))), end < today
@@ -726,7 +727,9 @@ def on_days(slots, today):
         return None
     times = set().union(*(slots[d] for d in ds)) - {''}
     every = (ds[-1] - ds[0]).days + 1
-    return dict(start=f'{ds[0]}T12:00:00Z', end=f'{ds[-1]}T12:00:00Z', time=times.pop() if len(times) == 1 else '',
+    more = {d: slots[d] - {''} for d in ds}
+    several = sessions(more) if len(times) > 1 and all(more.values()) and (len(ds) <= 12 or len({tuple(sorted(t)) for t in more.values()}) == 1) else {}
+    return dict(start=f'{ds[0]}T12:00:00Z', end=f'{ds[-1]}T12:00:00Z', time=times.pop() if len(times) == 1 else several.get('time', ''), hours=several.get('hours', ''),
                 days=[d.isoformat() for d in ds[:80]] if len(ds) < every else [])
 
 
@@ -1017,7 +1020,7 @@ def cms(base, lists, cc, src, prefix, pages=12, kids=False, towns=None):
                     if len(set(town)) != 1:
                         continue
                     e['cc'] = town[0]
-                if re.match(r'exposicao', norm(e['title'])) and not re.search(r'crianc|infant', info):
+                if re.match(r'exposicao|exibicao do filme|cinema', norm(e['title'])) and not re.search(r'crianc|infant', info):
                     continue
                 e['title'] = nice(htmllib.unescape(e['title']).replace(' amp; ', ' & '), e['desc'])
                 if not e['time'] and e['start'] == e['end']:
@@ -1519,7 +1522,157 @@ def balleteatro():
     return out
 
 
-NEW = [('Póvoa de Varzim', povoa), ('Gondomar', gondomar), ('Paredes', paredes), ('Espinho', espinho), ('São João da Madeira', sao_joao_da_madeira),
+# ---------------------------------------------------------------- Viana do Castelo and Coimbra
+def viana():
+    out, seen = [], set()
+    for e in cms('https://www.cm-viana-castelo.pt', ['/areas-de-atividade/comunicacao/agenda-de-eventos?events_list_84_page=%d&paginating=true'],
+                 'Viana do Castelo', 'Câmara Municipal de Viana do Castelo', 'via'):
+        # The library's story time does not say that it is for children.
+        e['family'] = e['family'] or bool(re.search(r'sabado com historias|\bkids\b', norm(e['title'])))
+        # «Biblioteca Municipal … - Alameda 5 de Outubro, 4900-515 Viana do Castelo»
+        e['venue'], _, e['address'] = (x.strip() for x in re.sub(r'\s*(?:\||\s[-–]|,)\s*(?=(?:Rua|R\.|Praça|Largo|Alameda|Av\.|Avenida|Estr\.|\d{4}-\d{3})(?:\s|$))', '\0', e['venue'], count=1).partition('\0'))
+        if not re.search(r'\d|gratuit|livre', norm(e['price'])):    # «Bilhetes à venda: …»
+            e['price'] = ''
+        key = (e['title'], e['start'], e['venue'])
+        if key not in seen:                                 # some are published twice
+            seen.add(key)
+            out.append(e)
+    return out
+
+
+def arcos():
+    return cms('https://www.cmav.pt', ['/informar/agenda-de-eventos/agenda-cultural?events_list_38_page=%d&paginating=true'],
+               'Arcos de Valdevez', 'Câmara Municipal de Arcos de Valdevez', 'arc')
+
+
+# Valença: its list of events has no dates, so this opens the recent ones whose address sounds like children, families or the holidays.
+def valenca():
+    today, out = datetime.date.today(), []
+    found = re.findall(r'<loc><!\[CDATA\[(.*?)\]\].*?<lastmod><!\[CDATA\[(.{10})', get('https://cm-valenca.pt/event-sitemap.xml'), re.S)
+    since = (today - datetime.timedelta(days=150)).isoformat()
+    for u in [u for u, day in found if day >= since and re.search(r'cont[oa]|historia|crianc|infant|famil|natal|carnaval|pascoa|brinc|ferias|teatro|magia|duende|atl-', u.rsplit('/', 2)[1])][:30]:
+        s = soup(get(u))
+        box = s.select_one('.event-single_content')
+        cells = [text(c) for c in box.select('tr:nth-of-type(2) td')] if box else []
+        if len(cells) < 3:
+            continue
+        title, body = text(box.select_one('h2')), text(box).split('Info Adicional', 1)[-1].strip()
+        when = span_of(cells[0])
+        if not in_window(when, today) or re.search(CMS_NOT, norm(title)) or not (is_family(title, body) or re.search(CMS_KIDS + r'|sessao de conto|hora do conto|duende|\batl\b', norm(title))) or for_schools(body):
+            continue
+        out.append(raw(url=u, title=title, venue=cells[2], time=hhmm(cells[1]), desc=body[:3000], img=meta(s, 'og:image'), cc='Valença',
+                       src='Câmara Municipal de Valença', id=slug_id('val', u, title), family=True, **span(when)))
+    return out
+
+
+def span_of(t):
+    """«16 de Dezembro, 2026 - 30 de Dezembro, 2026»."""
+    ds = [w[0] for w in map(pt_range, re.findall(r'\d{1,2} de [^\W\d]+,? \d{4}', (t or '').replace(',', ''))) if w]
+    return (min(ds), max(ds)) if ds else None
+
+
+def cantanhede():
+    base, today, out = 'https://www.cm-cantanhede.pt/mcsite/', datetime.date.today(), []
+    for c in soup(get(base + 'eventos')).select('.event-block-two'):
+        a = c.select_one('h3 a')
+        when = pt_range(text(c.select_one('[id$=lblDtEvento]')))
+        if not a or not in_window(when, today):
+            continue
+        s = soup(get(base + a['href']))
+        body, kind, title = text(s.select_one('[id$=lblDetalhe]')), text(s.select_one('.cat-info')), text(a)
+        body = body.replace('bens essenciais para famílias', 'bens essenciais')
+        if re.search(CMS_NOT, norm(title)) or not (is_family(kind, title, body) or re.search(CMS_KIDS, norm(kind + ' ' + title))) or for_schools(body):
+            continue
+        img = c.select_one('img')
+        out.append(raw(url=base + a['href'], title=title, venue=text(c.select_one('[id$=lblLocal]')).replace(' ,', ','), time=hhmm(text(c.select_one('[id$=lblHora]'))),
+                       price='Gratuito' if re.search(r'(?:entrada|acesso|participacao) (?:e )?(?:livre|gratuit[ao])', norm(body)) else '',
+                       desc=body[:3000], img=base + img['src'] if img else '', tags=[kind] if kind else [], cc='Cantanhede', src='Câmara Municipal de Cantanhede',
+                       id=slug_id('can', a['href'], title), family=True, **span(when)))
+    return out
+
+
+# Coimbra has two agendas. «Coimbragenda», of the council: one request with every event.
+COIMBRA_NOT = r"^coimbra natal|^animacao estende|^musica no natal|^concertos no patrimonio|^programacao"
+
+
+def coimbragenda():
+    base, today, out = 'https://www.coimbragenda.pt', datetime.date.today(), []
+    for e in json.loads(get(base + '/api/public/events') or '[]'):
+        o = next(iter(e.get('langObj') or []), {})
+        try:
+            when = [datetime.date.fromisoformat(e[k][:10]) for k in ('startDate', 'endDate')]
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not e.get('active') or e.get('isDeleted') or not in_window(when, today):
+            continue
+        title, body, who, cost = (re.sub(r'\s+', ' ', text(soup(o.get(k) or ''))).strip() for k in ('title', 'description', 'ageInfo', 'priceInfo'))
+        kinds = [c['codename'] for c in e.get('categories') or []]
+        kids = 'Infantil' in kinds or re.search(CMS_KIDS, norm(who))
+        # «Crianças do pré-escolar e grupos de ATL»: visits for classes.
+        classes = re.search(r'pre.escolar|1.? ?.? ?ciclo|\batl\b|escolar|so grupos|apenas grupos', norm(who + ' ' + cost + ' ' + body[:300])) and 'famil' not in norm(who + ' ' + body)
+        if re.search(COIMBRA_NOT + '|' + CMS_NOT, norm(title)) or re.search(ADULT, norm(who + ' ' + title)) or not (kids or is_family(title, body)) or classes or for_schools(body):
+            continue
+        # The sessions sometimes come where the price should be.
+        hours = cost if re.search(r'sess(?:ao|oes)', norm(cost)) and re.search(r'\d ?h', cost) else ''
+        clock_ = f"{e['startTime'] // 3600000:02d}:{e['startTime'] // 60000 % 60:02d}" if e.get('startTime') and when[0] == when[1] else ''
+        pic = e.get('image') or {}
+        out.append(raw(url=f"{base}/event/{e['slug']}", title=title, venue=e.get('location') or ('Convento São Francisco' if 'Convento São Francisco' in kinds else ''),
+                       time='' if hours else clock_, hours=re.sub(r'^Sess\S+ ', '', hours), price='' if hours else cost[:120], desc=' '.join(x for x in (body[:2800], who) if x),
+                       tags=[k for k in kinds if k != 'Convento São Francisco'], img=f"{base}/data/{pic['fileName']}" if pic.get('fileName') and pic.get('size', 9e9) < 1500000 else '',
+                       cc='Coimbra', src='Coimbragenda', id=slug_id('cmb', e['slug'], title), family=True, **span(when)))
+    return out
+
+
+# «Agenda Coimbra», of the council and the university: the events its first page brings along, in the page's data.
+# The complete list comes from another server, whose robots.txt does not allow it.
+def nuxt(h):
+    """The data in a page made with Nuxt: a flat list where each number is the place of another value."""
+    m = re.search(r'__NUXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+    flat = json.loads(m.group(1)) if m else []
+
+    def value(i):
+        v = flat[i] if isinstance(i, int) and i >= 0 else None
+        if isinstance(v, dict):
+            return {k: value(x) for k, x in v.items()}
+        if isinstance(v, list):
+            return [value(x) for x in v if isinstance(x, int)]
+        return v
+    return [value(i) for i, v in enumerate(flat) if isinstance(v, dict) and 'sessions' in v and 'title' in v]
+
+
+def agenda_coimbra():
+    base, today, groups = 'https://agenda.coimbra.pt', datetime.date.today(), {}
+    for e in nuxt(get(base + '/')):
+        if 'children' in e['categories'] or re.search(CMS_KIDS, norm(e['title'])):
+            # «Explorastórias - Não é nada difícil» and «… - tarde» are the same, at another time.
+            groups.setdefault(re.sub(r'\s*[-–]\s*(?:manhã|tarde)$', '', e['title'], flags=re.I), {})[e['key']] = e
+    out = []
+    for title, es in groups.items():
+        slots, longer = {}, None
+        for e in es.values():
+            for x in e['sessions']:
+                a, b = (datetime.date.fromisoformat(x[k]['date']) for k in ('start', 'end'))
+                if a == b:
+                    slots.setdefault(a, set()).add('' if x['start']['time'][:5] == '00:00' else x['start']['time'][:5])
+                else:
+                    longer = (a, b)
+        when = on_days(slots, today) if slots else span(longer) if in_window(longer, today) else None
+        if not when or re.search(COIMBRA_NOT + '|' + CMS_NOT, norm(title)):
+            continue
+        e = next(iter(es.values()))
+        s = soup(get(f"{base}/event/{e['key']}"))
+        body = max((text(d) for d in s.select('[class*=whitespace-pre], .prose, p')), key=len, default='') or meta(s, 'og:description')
+        info = norm(title + ' ' + body)
+        if (re.search(r'pre.escolar|1.? ?.? ?ciclo|\batl\b', info) and 'famil' not in info) or for_schools(body) or re.search(ADULT, info):
+            continue
+        about = e['metadata']
+        out.append(raw(url=f"{base}/event/{e['key']}", title=title, venue=re.split(r'\s*\n|, Parque', (about.get('location') or '').strip())[0], price=(about.get('price') or '')[:120],
+                       desc=body[:2800], img=meta(s, 'og:image'), cc='Coimbra', src='Agenda Coimbra', id=slug_id('agc', e['key'], title), family=True, **when))
+    return out
+
+
+NEW = [('Viana do Castelo', viana), ('Arcos de Valdevez', arcos), ('Valença', valenca), ('Coimbragenda', coimbragenda), ('Agenda Coimbra', agenda_coimbra),
+       ('Cantanhede', cantanhede), ('Póvoa de Varzim', povoa), ('Gondomar', gondomar), ('Paredes', paredes), ('Espinho', espinho), ('São João da Madeira', sao_joao_da_madeira),
        ('Santa Maria da Feira', feira), ('Balleteatro', balleteatro), ('Casa da Música', casa_da_musica), ('Batalha', batalha), ('Moita', moita), ('Palmela', palmela), ('Montijo', montijo), ('Sesimbra', sesimbra), ('Acontece', acontece), ('Fórum Luísa Todi', luisa_todi),
        ('Aveiro', aveiro), ('Ílhavo', ilhavo), ('Vagos', vagos), ('Famalicão', famalicao), ('Biblioteca de Braga', blcs), ('Theatro Circo', theatro_circo), ('Barcelos', barcelos),
        ('gnration', gnration), ('Teatro Aveirense', teatro_aveirense), ('Águeda', agueda)]
@@ -1550,6 +1703,9 @@ def main(dst):
     # The agenda of Aveiro includes the plays of Teatro Aveirense.
     stage = [e for e in out if e['id'].startswith('tav-')]
     out = [e for e in out if not e['id'].startswith('ave-') or not any(same_event(e, o) for o in stage)]
+    # The two agendas of Coimbra share events; the council's says more.
+    council = [e for e in out if e['id'].startswith('cmb-')]
+    out = [e for e in out if not e['id'].startswith('agc-') or not any(same_event(e, o) for o in council)]
     # «Acontece» repeats what some councils and theatres publish themselves, with more detail.
     own = [e for e in out if not e['id'].startswith(('aco-', 'eo-'))]
     out = [e for e in out if not e['id'].startswith('aco-') or not any(same_event(e, o) for o in own)]

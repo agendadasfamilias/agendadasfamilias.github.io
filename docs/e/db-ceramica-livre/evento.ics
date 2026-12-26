@@ -3,22 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:db-ceramica-livre@agenda-familias-porto
-DTSTAMP:20261226T160013Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 RDATE;VALUE=DATE:20270130
 SUMMARY:Cerâmica Livre
 LOCATION:doBarro\, R. da Alegria\, 246
-DESCRIPTION:Nesta oficina\, o ponto de partida és tu. Durante 3 horas\, p
- odes explorar o barro livremente\, sem projeto pré-definido\, desenvolve
- ndo as tuas próprias ideias ao teu ritmo\, com o nosso acompanhamento. V
- ais poder experimentar diferentes formas\, volumes e abordagens\, seja at
- ravés de peças mais funcionais ou mais intuitivas. Há também espaço 
- para trabalhar a superfície com engobes\, explorando cor\, textura e ges
- to. É um tempo para testar\, arriscar e descobrir o que acontece quando 
- dás espaço ao processo. ​​A oficina tem a duração de 3 horas e é
-  aberta a todos os níveis de experiência\, perfeita…\n\nhttps://agend
- adasfamilias.github.io/e/db-ceramica-livre/
+DESCRIPTION:Horário: 26 jan\, 15h00–18h00 · 30 jan\, 11h00–14h00\n\n
+ Nesta oficina\, o ponto de partida és tu. Durante 3 horas\, podes explor
+ ar o barro livremente\, sem projeto pré-definido\, desenvolvendo as tuas
+  próprias ideias ao teu ritmo\, com o nosso acompanhamento. Vais poder e
+ xperimentar diferentes formas\, volumes e abordagens\, seja através de p
+ eças mais funcionais ou mais intuitivas. Há também espaço para trabal
+ har a superfície com engobes\, explorando cor\, textura e gesto. É um t
+ empo para testar\, arriscar e descobrir o que acontece quando dás espaç
+ o ao processo. ​​A oficina tem a duração de 3 horas e é aberta a t
+ odos os níveis de experiência\, perfeita…\n\nhttps://agendadasfamilia
+ s.github.io/e/db-ceramica-livre/
 URL:https://agendadasfamilias.github.io/e/db-ceramica-livre/
 END:VEVENT
 END:VCALENDAR

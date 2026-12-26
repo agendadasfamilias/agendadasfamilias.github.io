@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:via-10o-festival-de-danca-f9b3eb@agenda-familias-porto
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:10º Festival de Dança
+LOCATION:Centro Cultural de Viana do Castelo\, Praça Marques Júnior | 49
+ 00-040 Viana do Castelo
+DESCRIPTION:O 10.o Festival de Dança de Viana do Castelo celebra uma déc
+ ada deste evento anual dedicado à arte do movimento\, à formação e ao
+  espetáculo\, reunindo centenas de bailarinos e escolas de dança do con
+ celho no Centro Cultural de Viana do Castelo. 29 janeiro Masterclasses 20
+ h30 Urbanas 21h45 Latinas Noite Social 23h00 "Festa Dançante" 30 janeiro
+  Gala Infantil 16h00 " Movimentos de Futuro" Gala 21h30 "Dança pela Noit
+ e Dentro" 31 janeiro Viana Battle 10h00 "Viana Battle"\n\nhttps://agendad
+ asfamilias.github.io/e/via-10o-festival-de-danca-f9b3eb/
+URL:https://agendadasfamilias.github.io/e/via-10o-festival-de-danca-f9b3eb
+ /
+END:VEVENT
+END:VCALENDAR

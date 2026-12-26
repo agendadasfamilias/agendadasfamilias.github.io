@@ -3,18 +3,19 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0112-les-grands-chefs@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261201T150000
-DTEND;TZID=Europe/Lisbon:20261201T163000
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
 SUMMARY:Les Grands Chefs
 LOCATION:Vários locais
-DESCRIPTION:Tudo estava pronto para a grande ceia de Natal\, mas os chefs 
- esqueceram-se da receita. Para salvar a festa\, transformam tachos\, pane
- las e formas em instrumentos\, e os ingredientes em malabares e truques d
- e magia cómica. O resultado é uma explosão de acrobacias\, música ao 
- vivo e ideias criativas. É comédia do princípio ao fim\, para miúdos 
- e graúdos.\n\nhttps://agendadasfamilias.github.io/e/0112-les-grands-chef
- s/
+DESCRIPTION:Horário: 15h00: Porto Love Market\, Praça de Carlos Alberto 
+ · 17h00: Natal no Largo\, Largo do Amor de Perdição\n\nTudo estava pro
+ nto para a grande ceia de Natal\, mas os chefs esqueceram-se da receita. 
+ Para salvar a festa\, transformam tachos\, panelas e formas em instrument
+ os\, e os ingredientes em malabares e truques de magia cómica. O resulta
+ do é uma explosão de acrobacias\, música ao vivo e ideias criativas. 
+ É comédia do princípio ao fim\, para miúdos e graúdos.\n\nhttps://ag
+ endadasfamilias.github.io/e/0112-les-grands-chefs/
 URL:https://agendadasfamilias.github.io/e/0112-les-grands-chefs/
 END:VEVENT
 END:VCALENDAR

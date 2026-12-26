@@ -3,21 +3,25 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:um-sonho-de-natal@agenda-familias-porto
-DTSTAMP:20261226T160012Z
+DTSTAMP:20261226T162223Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270111
 SUMMARY:Um Sonho de Natal
 LOCATION:Edifício da Alfândega
-DESCRIPTION:Um Sonho de Natal chega à Alfândega do Porto para transforma
- r sonhos em aventuras. Afinal\, quem nunca sonhou andar de trenó com o P
- ai Natal? Ao longo de cerca de 45 minutos\, os participantes poderão par
- ticipar em instalações interativas\, transformar-se em tempo real numa 
- personagem natalícia e entrar num universo paralelo com realidade virtua
- l em movimento. Nesta aventura\, os visitantes são parte ativa da histó
- ria: cada passo no mundo real permite descobrir novos cenários\, encontr
- ar pistas e interagir com as personagens deste metaverso encantado. A exp
- eriência está disponível a partir de 14…\n\nhttps://agendadasfamilia
- s.github.io/e/um-sonho-de-natal/
+DESCRIPTION:Horário: De 14 de novembro a 18 de dezembro: - de terça a se
+ xta — sessões das 11h às 12h30 e das 15h às 16h30\; - fim de semana 
+ — sessões das 10h às 12h30 e das 15h às 16h30. De 19 de dezembro a 1
+ 0 de janeiro - de terça a sexta — sessões das 11h às 16h30\; - fim d
+ e semana — sessões das 10h às 16h30.\n\nUm Sonho de Natal chega à Al
+ fândega do Porto para transformar sonhos em aventuras. Afinal\, quem nun
+ ca sonhou andar de trenó com o Pai Natal? Ao longo de cerca de 45 minuto
+ s\, os participantes poderão participar em instalações interativas\, t
+ ransformar-se em tempo real numa personagem natalícia e entrar num unive
+ rso paralelo com realidade virtual em movimento. Nesta aventura\, os visi
+ tantes são parte ativa da história: cada passo no mundo real permite de
+ scobrir novos cenários\, encontrar pistas e interagir com as personagens
+  deste metaverso encantado. A experiência está disponível a partir de 
+ 14…\n\nhttps://agendadasfamilias.github.io/e/um-sonho-de-natal/
 URL:https://agendadasfamilias.github.io/e/um-sonho-de-natal/
 END:VEVENT
 END:VCALENDAR

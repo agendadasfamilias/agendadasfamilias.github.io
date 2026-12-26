@@ -3,22 +3,23 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:sba-panda-e-os-caricas-mundo-da-magia@agenda-familias-porto
-DTSTAMP:20261226T160012Z
+DTSTAMP:20261226T162224Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
 SUMMARY:Panda e os Caricas – Mundo da Magia
 LOCATION:Super Bock Arena — Pavilhão Rosa Mota\, Jardins do Palácio de
   Cristal\, R. de Dom Manuel II
-DESCRIPTION:O Panda e os Caricas chegam à Escola de Magia para se tornare
- m Mágicos de verdade. Porém a Escola está assombrada! Uma “Varinha d
- e Condão” com poderes sobrenaturais está prestes a cair nas mãos de 
- alguém que a quer dominar! Os nossos heróis com todo o seu talento e bo
- a disposição vão lembrar-nos que para haver magia só é preciso imagi
- nação! E imaginação é o que não vai faltar\, com truques mirabolant
- es e efeitos especiais. Da Biblioteca Mágica\, à Sala dos Espelhos ou a
- o Labirinto Mágico\, espera por ti a maior aventura deste ano com o Pand
- a e os Caricas na Escola de Magia!\n\nhttps://agendadasfamilias.github.io
- /e/sba-panda-e-os-caricas-mundo-da-magia/
+DESCRIPTION:Horário: 26 dez\, 11h00 + 15h00 · 27 dez\, 15h00\n\nO Panda 
+ e os Caricas chegam à Escola de Magia para se tornarem Mágicos de verda
+ de. Porém a Escola está assombrada! Uma “Varinha de Condão” com po
+ deres sobrenaturais está prestes a cair nas mãos de alguém que a quer 
+ dominar! Os nossos heróis com todo o seu talento e boa disposição vão
+  lembrar-nos que para haver magia só é preciso imaginação! E imagina
+ ção é o que não vai faltar\, com truques mirabolantes e efeitos espec
+ iais. Da Biblioteca Mágica\, à Sala dos Espelhos ou ao Labirinto Mágic
+ o\, espera por ti a maior aventura deste ano com o Panda e os Caricas na 
+ Escola de Magia!\n\nhttps://agendadasfamilias.github.io/e/sba-panda-e-os-
+ caricas-mundo-da-magia/
 URL:https://agendadasfamilias.github.io/e/sba-panda-e-os-caricas-mundo-da-
  magia/
 END:VEVENT

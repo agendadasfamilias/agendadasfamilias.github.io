@@ -3,21 +3,22 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0612-teleduendes-praca-carlos-alberto@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261206T150000
-DTEND;TZID=Europe/Lisbon:20261206T163000
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 SUMMARY:Teleduendes
 LOCATION:Praça de Carlos Alberto\, Praça de Carlos Alberto
-DESCRIPTION:Três duendes traquinas e hiperativos\, membros da equipa de e
- lite de entregas do Pai Natal\, decidiram fazer-se à estrada para agiliz
- ar a noite mais mágica do ano. Estas criaturas transformam as ruas num a
- utêntico centro logístico da Lapónia em movimento. Entre manobras dive
- rtidas\, interações diretas com o público e muitas traquinices\, os tr
- ês ajudantes tentam garantir que nenhum presente fica para trás. Uma pe
- rformance itinerante sobre rodas cheia de ritmo\, humor e espírito natal
- ício\, que promete espalhar sorrisos e a urgência festiva do Natal por 
- onde quer que passe. Horários: 15H00 - FAMÍLIA…\n\nhttps://agendadasf
- amilias.github.io/e/0612-teleduendes-praca-carlos-alberto/
+DESCRIPTION:Horário: 15h00 + 17h00\n\nTrês duendes traquinas e hiperativ
+ os\, membros da equipa de elite de entregas do Pai Natal\, decidiram faze
+ r-se à estrada para agilizar a noite mais mágica do ano. Estas criatura
+ s transformam as ruas num autêntico centro logístico da Lapónia em mov
+ imento. Entre manobras divertidas\, interações diretas com o público e
+  muitas traquinices\, os três ajudantes tentam garantir que nenhum prese
+ nte fica para trás. Uma performance itinerante sobre rodas cheia de ritm
+ o\, humor e espírito natalício\, que promete espalhar sorrisos e a urg
+ ência festiva do Natal por onde quer que passe. Horários: 15H00 - FAMÍ
+ LIA…\n\nhttps://agendadasfamilias.github.io/e/0612-teleduendes-praca-ca
+ rlos-alberto/
 URL:https://agendadasfamilias.github.io/e/0612-teleduendes-praca-carlos-al
  berto/
 END:VEVENT

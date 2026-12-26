@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:csm-ha-fisica-no-som-8fe5b6@agenda-familias-porto
-DTSTAMP:20261226T160013Z
-DTSTART;TZID=Europe/Lisbon:20270508T103000
-DTEND;TZID=Europe/Lisbon:20270508T120000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
 SUMMARY:Há Física no Som
 LOCATION:Casa da Música\, Av. da Boavista\, 604-610
-DESCRIPTION:Público: Famílias e público geral (>6 anos). Descrição e 
- bilhetes na página da Casa da Música.\n\nhttps://agendadasfamilias.gith
- ub.io/e/csm-ha-fisica-no-som-8fe5b6/
+DESCRIPTION:Horário: 10h30 + 14h30\n\nPúblico: Famílias e público gera
+ l (>6 anos). Descrição e bilhetes na página da Casa da Música.\n\nhtt
+ ps://agendadasfamilias.github.io/e/csm-ha-fisica-no-som-8fe5b6/
 URL:https://agendadasfamilias.github.io/e/csm-ha-fisica-no-som-8fe5b6/
 END:VEVENT
 END:VCALENDAR

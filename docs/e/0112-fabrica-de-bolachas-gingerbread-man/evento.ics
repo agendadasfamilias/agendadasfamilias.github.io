@@ -3,21 +3,22 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0112-fabrica-de-bolachas-gingerbread-man@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261201T110000
-DTEND;TZID=Europe/Lisbon:20261201T123000
+DTSTAMP:20261226T162223Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
 SUMMARY:Fábrica de Bolachas Gingerbread Man
 LOCATION:Largo do Amor de Perdição
-DESCRIPTION:Neste Natal\, os mais pequenos são convidados a transformar-s
- e em verdadeiros pasteleiros! Nesta oficina criativa e divertida\, cada p
- articipante terá a oportunidade de decorar bolachas de gengibre (gingerb
- read)\, utilizando glacés coloridos e diferentes decorações comestíve
- is. Entre cores\, formas e muita imaginação\, as crianças poderão dar
-  vida às suas próprias criações natalícias e descobrir um pouco da m
- agia da pastelaria artesanal. No final\, cada pequeno pasteleiro levará 
- para casa as suas bolachas decoradas\, prontas para saborear ou partilhar
-  com a família. A oficina acontece na Tenda Natal…\n\nhttps://agendada
- sfamilias.github.io/e/0112-fabrica-de-bolachas-gingerbread-man/
+DESCRIPTION:Horário: 11h00–13h00+15h00–18h00\n\nNeste Natal\, os mais
+  pequenos são convidados a transformar-se em verdadeiros pasteleiros! Ne
+ sta oficina criativa e divertida\, cada participante terá a oportunidade
+  de decorar bolachas de gengibre (gingerbread)\, utilizando glacés color
+ idos e diferentes decorações comestíveis. Entre cores\, formas e muita
+  imaginação\, as crianças poderão dar vida às suas próprias criaç
+ ões natalícias e descobrir um pouco da magia da pastelaria artesanal. N
+ o final\, cada pequeno pasteleiro levará para casa as suas bolachas deco
+ radas\, prontas para saborear ou partilhar com a família. A oficina acon
+ tece na Tenda Natal…\n\nhttps://agendadasfamilias.github.io/e/0112-fabr
+ ica-de-bolachas-gingerbread-man/
 URL:https://agendadasfamilias.github.io/e/0112-fabrica-de-bolachas-gingerb
  read-man/
 END:VEVENT

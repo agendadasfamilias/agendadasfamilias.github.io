@@ -3,16 +3,15 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:csm-bom-dia-beethoven-760018@agenda-familias-porto
-DTSTAMP:20261226T160013Z
-DTSTART;TZID=Europe/Lisbon:20270411T100000
-DTEND;TZID=Europe/Lisbon:20270411T113000
-RDATE;TZID=Europe/Lisbon:20270502T100000,20270509T100000,20270516T100000,2
- 0270523T100000,20270627T100000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+RDATE;VALUE=DATE:20270502,20270509,20270516,20270523,20270627
 SUMMARY:Bom dia\, Beethoven
 LOCATION:Casa da Música\, Av. da Boavista\, 604-610
-DESCRIPTION:Público: Famílias (crianças dos 3 meses aos 6 anos). Descri
- ção e bilhetes na página da Casa da Música.\n\nhttps://agendadasfamil
- ias.github.io/e/csm-bom-dia-beethoven-760018/
+DESCRIPTION:Horário: 10h00 + 11h30\n\nPúblico: Famílias (crianças dos 
+ 3 meses aos 6 anos). Descrição e bilhetes na página da Casa da Música
+ .\n\nhttps://agendadasfamilias.github.io/e/csm-bom-dia-beethoven-760018/
 URL:https://agendadasfamilias.github.io/e/csm-bom-dia-beethoven-760018/
 END:VEVENT
 END:VCALENDAR

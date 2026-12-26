@@ -3,21 +3,25 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:praca-da-fantasia@agenda-familias-porto
-DTSTAMP:20261226T160012Z
+DTSTAMP:20261226T162223Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270111
 SUMMARY:Praça da Fantasia
 LOCATION:Praça de Mouzinho de Albuquerque
-DESCRIPTION:Este icónico espaço no coração da cidade ganha nova vida c
- om luzes\, cores e experiências que celebram a magia da época. Realiza-
- se na Praça de Mouzinho de Albuquerque\, popularmente conhecida como Rot
- unda da Boavista na cidade do Porto. Atrações principais: pista de gelo
-  natural\, rampa de gelo ecológica\, casa do Pai Natal\, carrosséis\, c
- omboio de Natal e cadeirinhas voadoras entre muitos outros. Aqui também 
- estão disponíveis vários espaços de comércio e gastronomia: dezenas 
- de bancas e quiosques com artesanato\, moda\, produtos regionais\, doçar
- ia de Natal\, licores\, farturas e churros. A admissão…\n\nhttps://age
- ndadasfamilias.github.io/e/praca-da-fantasia/
+DESCRIPTION:Horário: 28 de novembro 2026 a 10 de janeiro 2027 · Segunda 
+ a quinta-feira: 11h00 – 22h00 · Sextas-feiras e sábados: 11h00 – 23
+ h30 · Domingos – 11h00 – 22h00 · Dias 24 e 31 de dezembro – 10h 
+ – 16h · Dias 25 dezembro e 1 janeiro – 15h-19h\n\nEste icónico espa
+ ço no coração da cidade ganha nova vida com luzes\, cores e experiênc
+ ias que celebram a magia da época. Realiza-se na Praça de Mouzinho de A
+ lbuquerque\, popularmente conhecida como Rotunda da Boavista na cidade do
+  Porto. Atrações principais: pista de gelo natural\, rampa de gelo ecol
+ ógica\, casa do Pai Natal\, carrosséis\, comboio de Natal e cadeirinhas
+  voadoras entre muitos outros. Aqui também estão disponíveis vários e
+ spaços de comércio e gastronomia: dezenas de bancas e quiosques com art
+ esanato\, moda\, produtos regionais\, doçaria de Natal\, licores\, fartu
+ ras e churros. A admissão…\n\nhttps://agendadasfamilias.github.io/e/pr
+ aca-da-fantasia/
 URL:https://agendadasfamilias.github.io/e/praca-da-fantasia/
 END:VEVENT
 END:VCALENDAR

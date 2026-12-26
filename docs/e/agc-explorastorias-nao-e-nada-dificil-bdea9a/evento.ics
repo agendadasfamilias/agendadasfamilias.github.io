@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:agc-explorastorias-nao-e-nada-dificil-bdea9a@agenda-familias-porto
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY:Explorastórias - Não é nada difícil
+LOCATION:UC Exploratório
+DESCRIPTION:Horário: 26/12: 16h00 · 27/12: 11h00 + 16h00\n\nO programa E
+ xplorastórias regressa logo a seguir ao Natal\, nos dias 26 e 27 de deze
+ mbro. Traga os seus jovens exploradores e juntos vamos explorar a ciênci
+ a que se esconde nas páginas do livro Não é nada difícil Os labirinto
+ s (uns mais fáceis\, outros mais difíceis) vão estar no centro destas 
+ sessões Explorastórias! Já todos ouvimos a expressão: "Isso é mais d
+ ifícil do que encontrar uma agulha num palheiro!". Mas quem disse que en
+ contrar uma agulha num palheiro é assim tão difícil? O livro Não é n
+ ada difícil vem provar que muitas coisas aparentemente difíceis (e há 
+ tantas!) podem ser\, afinal\,…\n\nhttps://agendadasfamilias.github.io/e
+ /agc-explorastorias-nao-e-nada-dificil-bdea9a/
+URL:https://agendadasfamilias.github.io/e/agc-explorastorias-nao-e-nada-di
+ ficil-bdea9a/
+END:VEVENT
+END:VCALENDAR

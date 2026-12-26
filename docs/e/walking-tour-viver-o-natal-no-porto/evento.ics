@@ -3,21 +3,22 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:walking-tour-viver-o-natal-no-porto@agenda-familias-porto
-DTSTAMP:20261226T160012Z
-DTSTART;TZID=Europe/Lisbon:20261227T100000
-DTEND;TZID=Europe/Lisbon:20261227T113000
+DTSTAMP:20261226T162224Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 SUMMARY:Walking Tour: Viver o Natal no Porto
 LOCATION:Campo dos Mártires da Pátria
-DESCRIPTION:Descobre a magia do Natal no Porto com este walking tour\, uma
-  experiência especial para famílias e para todos os que gostam de viver
-  esta quadra de forma genuína. Visitaremos alguns dos locais mais emblem
- áticos da cidade\, associados às tradições\, histórias e costumes de
- sta época tão especial. Este passeio dá-te a conhecer o lado mais cult
- ural e mágico do Natal portuense\, com curiosidades e memórias de outro
- s tempos que\, de uma forma ou de outra\, perduram no tempo. Cada passo 
- é uma oportunidade para sentir o espírito natalício\, descobrir tradi
- ções locais e apreciar as decorações que…\n\nhttps://agendadasfamil
- ias.github.io/e/walking-tour-viver-o-natal-no-porto/
+DESCRIPTION:Horário: 27 dez\, 10h00 + 16h45\n\nDescobre a magia do Natal 
+ no Porto com este walking tour\, uma experiência especial para famílias
+  e para todos os que gostam de viver esta quadra de forma genuína. Visit
+ aremos alguns dos locais mais emblemáticos da cidade\, associados às tr
+ adições\, histórias e costumes desta época tão especial. Este passei
+ o dá-te a conhecer o lado mais cultural e mágico do Natal portuense\, c
+ om curiosidades e memórias de outros tempos que\, de uma forma ou de out
+ ra\, perduram no tempo. Cada passo é uma oportunidade para sentir o esp
+ írito natalício\, descobrir tradições locais e apreciar as decoraçõ
+ es que…\n\nhttps://agendadasfamilias.github.io/e/walking-tour-viver-o-n
+ atal-no-porto/
 URL:https://agendadasfamilias.github.io/e/walking-tour-viver-o-natal-no-po
  rto/
 END:VEVENT
