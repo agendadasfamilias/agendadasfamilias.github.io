@@ -1,6 +1,8 @@
 import sys, glob, json, re
 from bs4 import BeautifulSoup
 
+import horarios
+
 
 def blk(s, name):
     return s.find(attrs={'data-bl-name': name})
@@ -37,6 +39,13 @@ for f in sorted(glob.glob(sys.argv[1] + '/evento_*.html')):
     ev['venue'] = txt(lr)
     ev['address'] = txt(blk(s, 'Morada Organizacao'))
     ev['time'] = txt(blk(s, 'Hora de inicio')).replace('+Cal', '').strip()
+    # Most events with several sessions have no start time, only a text with days and times.
+    dt = blk(s, 'Datas em texto')
+    ev['hours'] = ' · '.join(x for x in (txt(p) for p in dt.find_all('p')) if x)[:600] if dt else ''
+    h, days = horarios.read(ev['hours'], ev['start'], ev['end']) if ev['hours'] else ('', [])
+    ev['time'] = ev['time'] or h
+    if days:
+        ev['days'] = days
     ev['price'] = txt(blk(s, 'Preco e classificacao'))
     ev['tags'] = [txt(x) for x in s.find_all(attrs={'data-bl-name': 'Tag2'}) if txt(x)]
     ev['desc'] = txt(blk(s, 'Sinopse desk'))

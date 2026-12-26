@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:teca-contra-regras-figurinos@agenda-familias-porto
-DTSTAMP:20261226T130025Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20270612T103000
+DTEND;TZID=Europe/Lisbon:20270612T120000
 SUMMARY:Adereços de Figurinos\, com Elisabete Leão e Isabel Pereira
 LOCATION:TeCA — Teatro Carlos Alberto\, R. das Oliveiras\, 43
 DESCRIPTION:Vamos descobrir o teatro a partir das muitas (p)artes que lhe 

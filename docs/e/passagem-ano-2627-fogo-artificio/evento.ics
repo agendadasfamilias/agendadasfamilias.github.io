@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:passagem-ano-2627-fogo-artificio@agenda-familias-porto
-DTSTAMP:20261226T130024Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20261231T235000
+DTEND;TZID=Europe/Lisbon:20270101T012000
 SUMMARY:Fogo de artifício e espetáculo multimédia
 LOCATION:Avenida dos Aliados\, Avenida dos Aliados
 DESCRIPTION:A Avenida dos Aliados volta a ser o ponto de encontro de milha

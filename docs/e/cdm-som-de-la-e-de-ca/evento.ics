@@ -3,9 +3,10 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:cdm-som-de-la-e-de-ca@agenda-familias-porto
-DTSTAMP:20261226T130025Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270125
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20270110T100000
+DTEND;TZID=Europe/Lisbon:20270110T113000
+RDATE;TZID=Europe/Lisbon:20270124T100000
 SUMMARY:Som de Lá e de Cá
 LOCATION:Casa da Música\, Av. da Boavista\, 604-610
 DESCRIPTION:Som de Lá e de Cá é um convite à escuta atenta e à descob

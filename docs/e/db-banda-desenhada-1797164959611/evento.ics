@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:db-banda-desenhada-1797164959611@agenda-familias-porto
-DTSTAMP:20261226T130025Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
 SUMMARY:Banda Desenhada
 LOCATION:doBarro\, R. da Alegria\, 246
 DESCRIPTION:Nesta oficina vais criar personagens e desenvolver uma narrati

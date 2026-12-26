@@ -219,6 +219,8 @@ def tags(e, lang):
 
 def extra_rows(e, lang):
     rows = []
+    if e.get('hx'):
+        rows.append(('Horário', e['hx']))
     if e.get('ags') == 'indicado':
         rows.append(('Idade', L(e['agl'], lang)))
     if e.get('dur'):

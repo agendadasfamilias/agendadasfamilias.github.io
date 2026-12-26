@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:db-impressao-em-tetrapack-1797164437901@agenda-familias-porto
-DTSTAMP:20261226T130025Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20270112T110000
+DTEND;TZID=Europe/Lisbon:20270112T123000
 SUMMARY:Impressão em Tetrapack
 LOCATION:doBarro\, R. da Alegria\, 246
 DESCRIPTION:Nesta oficina\, exploramos a impressão artesanal a partir de 

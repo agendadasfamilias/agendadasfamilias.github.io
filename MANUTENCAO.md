@@ -40,6 +40,7 @@ Se a Agenda Porto mudar o desenho do site, a recolha pára (os outros concelhos 
 |---|---|
 | `scraper/fetch.py` | Descarrega as páginas de eventos: a secção Famílias e os eventos de outras secções com a etiqueta «Famílias» (exceto os de 13+ anos) |
 | `scraper/parse.py` | Extrai título, datas, local, preço, tipo |
+| `scraper/horarios.py` | Lê os horários que a Agenda Porto escreve em texto («10 e 24 jan, 10h00 + 11h30») |
 | `scraper/images.py` | Testa a imagem de cada evento. Se não servir para a pré-visualização dos links, usa-se uma imagem dos azulejos. Resultado em `data/imagens.json` |
 | `scraper/partilha.js` | Desenha as imagens que aparecem quando partilhas um link (`site/partilha/`). Só é preciso correr se mudarem os azulejos ou os nomes dos tipos |
 | `scraper/places.py` | Procura no OpenStreetMap as coordenadas dos locais novos e guarda-as em `data/locais.json`. Para corrigir um local, muda lá os números e escreve `"mao"` no fim: nunca mais é alterado |

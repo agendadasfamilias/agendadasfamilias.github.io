@@ -361,7 +361,8 @@
 "id": "um-sonho-de-natal",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "De 14 de novembro a 18 de dezembro: - de terça a sexta — sessões das 11h às 12h30 e das 15h às 16h30; - fim de semana — sessões das 10h às 12h30 e das 15h às 16h30. De 19 de dezembro a 10 de janeiro - de terça a sexta — sessões das 11h às 16h30; - fim de semana — sessões das 10h às 16h30."
 },
 {
 "t": "Mercado de Natal do Mercado Ferreira Borges",
@@ -788,7 +789,8 @@
 "id": "2812-a-1001-uma-instalacao-para-brincar-criar-descobrir-e-estar",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-01"
+"f": "2026-12-01",
+"hx": "De 28 nov a 10 jan: 11h00-20h00 · 24 e 31 dez: 11h00-16h00 · Encerrado: 25 dez e 1 de jan"
 },
 {
 "t": "Praça da Fantasia",
@@ -824,7 +826,8 @@
 "id": "praca-da-fantasia",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "28 de novembro 2026 a 10 de janeiro 2027 · Segunda a quinta-feira: 11h00 – 22h00 · Sextas-feiras e sábados: 11h00 – 23h30 · Domingos – 11h00 – 22h00 · Dias 24 e 31 de dezembro – 10h – 16h · Dias 25 dezembro e 1 janeiro – 15h-19h"
 },
 {
 "t": "Aldeia Natal do Seixal 2026",
@@ -932,7 +935,8 @@
 "id": "lendas-das-ruas-do-porto",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "Inauguração: 19h30 – 22h30"
 },
 {
 "t": "Histórias Cantadas com a Rute",
@@ -1512,7 +1516,7 @@
 "m": "",
 "s": "2026-12-02T10:00:00Z",
 "e": "2026-12-26T09:39:56Z",
-"h": "",
+"h": "10:00",
 "v": "Praça da Batalha",
 "a": "Praça da Batalha",
 "ag": [
@@ -1539,7 +1543,26 @@
 "id": "mercado-da-alegria-batalha-dez26",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2026-12-02",
+"2026-12-03",
+"2026-12-04",
+"2026-12-05",
+"2026-12-09",
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-16",
+"2026-12-17",
+"2026-12-18",
+"2026-12-19",
+"2026-12-23",
+"2026-12-24",
+"2026-12-25",
+"2026-12-26"
+],
+"hx": "de quarta a sábado | 10h00 – 18h00"
 },
 {
 "t": "Exposição | Mariup - Personagens literárias que cativam gerações",
@@ -2337,7 +2360,7 @@
 "m": "",
 "s": "2026-12-06T09:00:00Z",
 "e": "2026-12-27T09:39:56Z",
-"h": "",
+"h": "09:00",
 "v": "Jardim do Passeio Alegre",
 "a": "R. do Passeio Alegre, 828",
 "ag": [
@@ -2364,7 +2387,14 @@
 "id": "mercado-alegria-passeio-alegre-dez26",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2026-12-06",
+"2026-12-13",
+"2026-12-20",
+"2026-12-27"
+],
+"hx": "Passeio Alegre: Domingos | 09h00-18h00"
 },
 {
 "t": "Enfeites de Natal em Barro",
@@ -3411,7 +3441,7 @@
 "m": "https://forms.gle/Gjvji3mznDGj6jUAA",
 "s": "2026-12-16T08:30:00Z",
 "e": "2026-12-30T17:30:00Z",
-"h": "",
+"h": "08:30",
 "v": "Escola de Arte Utopia",
 "a": "R. de Santos Pousada, 1020",
 "ag": [
@@ -3437,7 +3467,8 @@
 "id": "utopia-de-ano-novo",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "de 16 a 23 e de 28 a 30 dez: 08h30 – 17h30"
 },
 {
 "t": "À Barca, à Barca, Houlá, Crianças!",
@@ -5539,7 +5570,7 @@
 "m": "",
 "s": "2026-12-26T11:00:00Z",
 "e": "2026-12-26T17:05:35Z",
-"h": "",
+"h": "11:00",
 "v": "Largo Amor de Perdição",
 "a": "",
 "ag": [
@@ -5565,7 +5596,8 @@
 "id": "2612-marionetas-da-sombra",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-01"
+"f": "2026-12-01",
+"hx": "11h00-13h00 + 15h00-18h00"
 },
 {
 "t": "Oficina de Brinquedos Sonoros",
@@ -5636,7 +5668,8 @@
 "id": "sba-panda-e-os-caricas-mundo-da-magia",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "26 dez, 11h00 + 15h00 · 27 dez, 15h00"
 },
 {
 "t": "Cinderela",
@@ -6073,7 +6106,7 @@
 "m": "https://www.vidra.pt/workshops/workshop-roda?utm_source=fungi-ceramica",
 "s": "2026-12-26T15:00:00Z",
 "e": "2026-12-26T18:00:00Z",
-"h": "",
+"h": "15:00",
 "v": "Oficina Vidra",
 "a": "R. Pinheiro de Campanhã, 548",
 "ag": [
@@ -6098,7 +6131,8 @@
 "id": "roda-de-oleiro-2612",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "15h – 18h"
 },
 {
 "t": "Buddy, Um Elfo Fora do Sítio",
@@ -6142,7 +6176,7 @@
 "m": "",
 "s": "2026-12-26T17:12:15Z",
 "e": "2026-12-26T17:12:19Z",
-"h": "",
+"h": "11:00",
 "v": "Vários locais",
 "a": "",
 "ag": [
@@ -6169,7 +6203,8 @@
 "id": "2612-charanga-sem-do",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-01"
+"f": "2026-12-01",
+"hx": "11h00: Mercadinho da Ribeira · 15h00: Mercado Porto Belo, Praça de Carlos Alberto · 17h00: Haven Creative Market, Jardim de Marques de Oliveira (São Lázaro)"
 },
 {
 "t": "Walking Tour: Viver o Natal no Porto",
@@ -6178,7 +6213,7 @@
 "m": "https://cross-plan.com/to_book/viveronatalnoporto/",
 "s": "2026-12-27T10:00:00Z",
 "e": "2026-12-27T16:45:00Z",
-"h": "",
+"h": "10:00",
 "v": "Campo dos Mártires da Pátria",
 "a": "",
 "ag": [
@@ -6203,7 +6238,8 @@
 "id": "walking-tour-viver-o-natal-no-porto",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "27 dez, 10h00 + 16h45"
 },
 {
 "t": "Oficina de construção de brinquedos sonoros + Conversa-concerto sobre os instrumentos populares do Alto Minho",
@@ -6212,7 +6248,7 @@
 "m": "",
 "s": "2026-12-27T11:00:00Z",
 "e": "2026-12-27T17:08:51Z",
-"h": "",
+"h": "11:00",
 "v": "Largo Amor de Perdição",
 "a": "Campo dos Mártires da Pátria, 2117",
 "ag": [
@@ -6239,7 +6275,8 @@
 "id": "2712-oficina-de-construcao-de-brinquedos-sonoros-conversa-concerto-sobre-os-instrumentos-populares-do-alto-minho",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-01"
+"f": "2026-12-01",
+"hx": "Oficina: 11h00-13h00 / 15h00-16h00 Conversa-concerto: 17h00-18h00"
 },
 {
 "t": "OP. 0_ORUKAMI",
@@ -7171,7 +7208,7 @@
 "m": "",
 "s": "2026-12-31T23:30:00Z",
 "e": "2026-12-31T12:09:53Z",
-"h": "",
+"h": "23:30",
 "v": "Avenida dos Aliados",
 "a": "Avenida dos Aliados",
 "ag": [
@@ -7198,7 +7235,8 @@
 "id": "passagem-ano-2627-supertronik-bootleg",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "23h30 - 23h50 + 00h10 - 00h30 + 01h50 - 02h30"
 },
 {
 "t": "Fogo de artifício e espetáculo multimédia",
@@ -7207,7 +7245,7 @@
 "m": "",
 "s": "2026-12-31T23:50:00Z",
 "e": "2026-12-31T12:09:53Z",
-"h": "",
+"h": "23:50",
 "v": "Avenida dos Aliados",
 "a": "Avenida dos Aliados",
 "ag": [
@@ -7234,7 +7272,8 @@
 "id": "passagem-ano-2627-fogo-artificio",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "23h50"
 },
 {
 "t": "Insert Coin",
@@ -7270,7 +7309,8 @@
 "id": "passagem-ano-2627-insert-coin",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "02h30 - 04h00"
 },
 {
 "t": "Os Quatro e Meia",
@@ -7306,7 +7346,8 @@
 "id": "passagem-ano-2627-os-quatro-e-meia",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "00h30 - 01h50"
 },
 {
 "t": "Concerto de Ano Novo no CCB",
@@ -7385,7 +7426,7 @@
 "m": "",
 "s": "2027-01-02T10:00:00Z",
 "e": "2027-01-30T09:39:56Z",
-"h": "",
+"h": "10:00",
 "v": "Praça da Batalha",
 "a": "Praça da Batalha",
 "ag": [
@@ -7412,7 +7453,27 @@
 "id": "mercado-da-alegria-batalha-jan27",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-02",
+"2027-01-06",
+"2027-01-07",
+"2027-01-08",
+"2027-01-09",
+"2027-01-13",
+"2027-01-14",
+"2027-01-15",
+"2027-01-16",
+"2027-01-20",
+"2027-01-21",
+"2027-01-22",
+"2027-01-23",
+"2027-01-27",
+"2027-01-28",
+"2027-01-29",
+"2027-01-30"
+],
+"hx": "de quarta a sábado | 10h00 – 18h00"
 },
 {
 "t": "Hora do Conto",
@@ -7681,7 +7742,7 @@
 "m": "",
 "s": "2027-01-03T09:00:00Z",
 "e": "2027-01-31T09:39:56Z",
-"h": "",
+"h": "09:00",
 "v": "Jardim do Passeio Alegre",
 "a": "R. do Passeio Alegre, 828",
 "ag": [
@@ -7708,7 +7769,15 @@
 "id": "mercado-alegria-passeio-alegre-jan27",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-03",
+"2027-01-10",
+"2027-01-17",
+"2027-01-24",
+"2027-01-31"
+],
+"hx": "Passeio Alegre: Domingos | 09h00-18h00"
 },
 {
 "t": "O Natal Dentro da Caixa",
@@ -8024,7 +8093,14 @@
 "id": "bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-07",
+"2027-01-14",
+"2027-01-21",
+"2027-01-28"
+],
+"hx": "7, 14, 21 e 28 jan"
 },
 {
 "t": "The House of the Future",
@@ -8033,7 +8109,7 @@
 "m": "https://aschool.by/porto",
 "s": "2027-01-09T00:00:00Z",
 "e": "2027-03-13T00:00:00Z",
-"h": "",
+"h": "11:00",
 "v": "Bōn Coworking",
 "a": "R. de Joaquim António de Aguiar, 150",
 "ag": [
@@ -8058,7 +8134,20 @@
 "id": "the-house-of-the-future",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-09",
+"2027-01-16",
+"2027-01-23",
+"2027-01-30",
+"2027-02-06",
+"2027-02-13",
+"2027-02-20",
+"2027-02-27",
+"2027-03-06",
+"2027-03-13"
+],
+"hx": "sáb, 11h00–14h00 ou 15h00–18h00"
 },
 {
 "t": "Sim, Vamos outra vez!",
@@ -8067,7 +8156,7 @@
 "m": "https://forms.gle/J9qQqLqLmxe89j3J8",
 "s": "2027-01-09T11:00:00Z",
 "e": "2027-07-10T12:00:00Z",
-"h": "",
+"h": "11:00",
 "v": "Bamu Zunta Mon",
 "a": "R. do Bonjardim, 432 - 2 andar A",
 "ag": [
@@ -8092,7 +8181,17 @@
 "id": "sim-vamos-outra-vez-2027",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-09",
+"2027-02-13",
+"2027-03-13",
+"2027-04-10",
+"2027-05-08",
+"2027-06-12",
+"2027-07-10"
+],
+"hx": "Segundo sábado de cada mês (exceto em outubro, que será no quarto) | 11h00 – 13h00 Sessões: 2026 – 12 setembro / 24 outubro / 14 novembro / 12 dezembro 2027 – 9 janeiro / 13 fevereiro / 13 março / 10 abril / 8 maio / 12 junho / 10 julho"
 },
 {
 "t": "Nerikomi",
@@ -8126,7 +8225,13 @@
 "id": "db-nerikomi-1796911625137",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-09",
+"2027-01-11",
+"2027-01-28"
+],
+"hx": "09 e 11 jan, 11h00–14h00 28 jan, 15h00–18h00"
 },
 {
 "t": "XXXVII Regata Internacional de Natal",
@@ -8928,7 +9033,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-09T15:00:00Z",
 "e": "2027-01-09T17:00:00Z",
-"h": "",
+"h": "15:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -8953,7 +9058,8 @@
 "id": "db-banda-desenhada-1797164959611",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "15h00–17h00"
 },
 {
 "t": "Raízes no Pano #2",
@@ -8998,7 +9104,7 @@
 "m": "https://casadamusica.com/event/som-de-la-e-de-ca-2/?selected_session=57394",
 "s": "2027-01-10T10:10:00Z",
 "e": "2027-01-24T10:12:35Z",
-"h": "",
+"h": "10:00",
 "v": "Casa da Música",
 "a": "Av. da Boavista, 604-610",
 "ag": [
@@ -9008,8 +9114,8 @@
 ],
 "ags": "indicado",
 "agl": "0–6 anos",
-"p": 3.0,
-"pl": "12,50€ 3 meses+",
+"p": 12.5,
+"pl": "12,50€",
 "ps": "indicado",
 "sp": "Interior",
 "sps": "estimado",
@@ -9024,7 +9130,12 @@
 "id": "cdm-som-de-la-e-de-ca",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-10",
+"2027-01-24"
+],
+"hx": "10 e 24 jan · 10h00 + 11h30"
 },
 {
 "t": "Paisagens que Saltam da Pintura",
@@ -9068,7 +9179,7 @@
 "m": "https://aschool.org/porto",
 "s": "2027-01-10T11:00:00Z",
 "e": "2027-02-07T00:00:00Z",
-"h": "",
+"h": "11:00",
 "v": "Bōn Coworking",
 "a": "R. de Joaquim António de Aguiar, 150",
 "ag": [
@@ -9092,7 +9203,15 @@
 "id": "from-idea-to-project",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-10",
+"2027-01-17",
+"2027-01-24",
+"2027-01-31",
+"2027-02-07"
+],
+"hx": "dom, 11h00–14h00 ou 15h00–18h00"
 },
 {
 "t": "Bicholé",
@@ -9519,7 +9638,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-12T11:00:00Z",
 "e": "2027-01-12T13:00:00Z",
-"h": "",
+"h": "11:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -9544,7 +9663,8 @@
 "id": "db-impressao-em-tetrapack-1797164437901",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "11h00–13h00"
 },
 {
 "t": "Atenção, há obras no teatro!",
@@ -9613,7 +9733,12 @@
 "id": "db-pintura-em-azulejos-1796911745473",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-12",
+"2027-01-27"
+],
+"hx": "12 jan, 15h00–17h00 27 jan, 11h00–13h00"
 },
 {
 "t": "Um Poeta em Forma de Assim: visita guiada à cabeça de Alexandre O’Neill",
@@ -9690,7 +9815,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-15T18:00:00Z",
 "e": "2027-01-15T20:00:00Z",
-"h": "",
+"h": "18:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -9715,7 +9840,8 @@
 "id": "db-desenhar-depois-de-crescer-1797164890488",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "18h00–20h00"
 },
 {
 "t": "Bicircular",
@@ -10395,7 +10521,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-16T15:00:00Z",
 "e": "2027-01-16T17:00:00Z",
-"h": "",
+"h": "15:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -10420,7 +10546,8 @@
 "id": "db-zine-1797164621829",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "15h00–17h00"
 },
 {
 "t": "Lisbon Film Orchestra",
@@ -10463,7 +10590,7 @@
 "m": "https://casadamusica.com/event/a-flauta-magica-do-mozart-5/?selected_session=57119",
 "s": "2027-01-17T10:00:00Z",
 "e": "2027-01-17T10:27:46Z",
-"h": "",
+"h": "10:00",
 "v": "Casa da Música",
 "a": "Av. da Boavista, 604-610",
 "ag": [
@@ -10474,7 +10601,7 @@
 "ags": "indicado",
 "agl": "0–6 anos",
 "p": null,
-"pl": "3 meses+",
+"pl": "Preço não indicado",
 "ps": "estimado",
 "sp": "Interior",
 "sps": "estimado",
@@ -10489,7 +10616,8 @@
 "id": "cdm-a-flauta-magica-do-mozart-1797244030528",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h00 + 11h30 + 16h00"
 },
 {
 "t": "Fórum Serpentina",
@@ -10507,10 +10635,10 @@
 "6-10",
 "10+"
 ],
-"ags": "estimado",
-"agl": "Idade não indicada",
+"ags": "indicado",
+"agl": "Bebés e crianças",
 "p": null,
-"pl": "3 meses+",
+"pl": "Preço não indicado",
 "ps": "estimado",
 "sp": "Exterior",
 "sps": "estimado",
@@ -10568,7 +10696,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-17T11:00:00Z",
 "e": "2027-01-17T13:00:00Z",
-"h": "",
+"h": "11:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -10593,7 +10721,8 @@
 "id": "db-ceramica-ao-domingo-1796911839912",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "11h00–13h00"
 },
 {
 "t": "Uma cidade com 2000 anos",
@@ -10800,7 +10929,8 @@
 "id": "tmp-quero-um-piano",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "qui, 10h30 + 14:30 sex, 10h30 + 14:30 sáb, 16h00"
 },
 {
 "t": "Impressões com LEGO",
@@ -10809,7 +10939,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-21T11:00:00Z",
 "e": "2027-01-28T13:00:00Z",
-"h": "",
+"h": "11:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -10834,7 +10964,12 @@
 "id": "db-impressoes-com-lego-1796912020350",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-21",
+"2027-01-28"
+],
+"hx": "21 e 28 jan, 11h00–13h00"
 },
 {
 "t": "Ensemble I&D",
@@ -10993,7 +11128,7 @@
 "m": "https://www.instagram.com/fleamarket.spot?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==",
 "s": "2027-01-23T12:00:00Z",
 "e": "2027-01-23T17:00:00Z",
-"h": "",
+"h": "12:00",
 "v": "Silo Auto",
 "a": "",
 "ag": [
@@ -11002,8 +11137,8 @@
 "6-10",
 "10+"
 ],
-"ags": "estimado",
-"agl": "Idade não indicada",
+"ags": "indicado",
+"agl": "Bebés e crianças",
 "p": 0,
 "pl": "Gratuito",
 "ps": "indicado",
@@ -11020,7 +11155,8 @@
 "id": "flea-market-porto-1796659147829",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "12h00 – 17h00"
 },
 {
 "t": "Ouvir duas vezes - O Carnaval dos Animais",
@@ -11425,7 +11561,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-23T15:00:00Z",
 "e": "2027-01-23T17:00:00Z",
-"h": "",
+"h": "15:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -11450,7 +11586,8 @@
 "id": "db-agua-e-cor-1797164691554",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "15h00–17h00"
 },
 {
 "t": "Aguarelar entre Cheios e Vazios",
@@ -11781,7 +11918,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-25T11:00:00Z",
 "e": "2027-01-25T14:00:00Z",
-"h": "",
+"h": "11:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -11806,7 +11943,8 @@
 "id": "db-impressao-em-ceramica-1796911896994",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "11h00–14h00"
 },
 {
 "t": "Criança de Ferro, de Louis Clichy",
@@ -11874,7 +12012,12 @@
 "id": "db-ceramica-livre",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-01-26",
+"2027-01-30"
+],
+"hx": "26 jan, 15h00–18h00 · 30 jan, 11h00–14h00"
 },
 {
 "t": "Uma Ideia de Justiça",
@@ -11944,7 +12087,8 @@
 "id": "indiejunior-cinema-de-colo",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "sábado: 10h30, 11h15, 12h00, 14h00, 14h45, 15h30, 16h15, 17h00, 17h45 · domingo: 10h30, 11h15, 12h00, 14h00, 14h45, 15h30, 16h15"
 },
 {
 "t": "Frio e Aconchego: Histórias de Inverno",
@@ -12440,7 +12584,7 @@
 "m": "https://dobarro.art/",
 "s": "2027-01-30T15:00:00Z",
 "e": "2027-01-30T17:00:00Z",
-"h": "",
+"h": "15:00",
 "v": "doBarro",
 "a": "R. da Alegria, 246",
 "ag": [
@@ -12465,7 +12609,8 @@
 "id": "db-acrilico-livre-1797164744717",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "15h00–17h00"
 },
 {
 "t": "Frio e Aconchego: Histórias de Inverno",
@@ -12547,15 +12692,13 @@
 "v": "Casa da Música",
 "a": "Av. da Boavista, 604-610",
 "ag": [
-"0-3",
-"3-6",
 "6-10",
 "10+"
 ],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": 3.0,
-"pl": "9€ 3 meses+",
+"ags": "indicado",
+"agl": "6+ anos",
+"p": 9.0,
+"pl": "9€",
 "ps": "indicado",
 "sp": "Interior",
 "sps": "estimado",
@@ -12579,7 +12722,7 @@
 "m": "https://casadamusica.com/event/haiku/?selected_session=57299",
 "s": "2027-01-31T10:10:00Z",
 "e": "2027-01-31T10:12:35Z",
-"h": "",
+"h": "10:00",
 "v": "Casa da Música",
 "a": "Av. da Boavista, 604-610",
 "ag": [
@@ -12588,10 +12731,10 @@
 "6-10",
 "10+"
 ],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": 3.0,
-"pl": "12,50€ 3 meses+",
+"ags": "indicado",
+"agl": "Bebés e crianças",
+"p": 12.5,
+"pl": "12,50€",
 "ps": "indicado",
 "sp": "Interior",
 "sps": "estimado",
@@ -12606,7 +12749,8 @@
 "id": "cdm-haiku",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h00 + 11h30"
 },
 {
 "t": "Contar a floresta",
@@ -13561,7 +13705,7 @@
 "m": "https://www.tnsj.pt/pt/espetaculos/7284/contra-regras-fazer-teatro-a-brincar/",
 "s": "2027-02-20T10:30:00Z",
 "e": "2027-02-20T00:00:00Z",
-"h": "",
+"h": "10:30",
 "v": "TeCA — Teatro Carlos Alberto",
 "a": "R. das Oliveiras, 43",
 "ag": [
@@ -13586,7 +13730,8 @@
 "id": "teca-contra-regras-luz",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h30–13h00"
 },
 {
 "t": "Guerra & Paz",
@@ -13941,7 +14086,8 @@
 "id": "tnsj-chao-de-meninos",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "qua, qui, sex 10h30+15h00 (sessões escolas) sáb 11h00+15h00"
 },
 {
 "t": "Biblioteca da Democracia",
@@ -14161,7 +14307,7 @@
 "m": "https://www.teatromunicipaldoporto.pt/pt/programa/cl-udia-n-voa-hip-tese-cont-nua-quebra-cabe-as/",
 "s": "2027-03-05T10:30:00Z",
 "e": "2027-03-05T15:30:00Z",
-"h": "",
+"h": "10:30",
 "v": "TMP — Campo Alegre",
 "a": "R. das Estrelas",
 "ag": [
@@ -14187,7 +14333,8 @@
 "id": "tmp-quebra-cabecas",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h30 + 14h30"
 },
 {
 "t": "Artes da Teia, com Filipe Silva",
@@ -14196,7 +14343,7 @@
 "m": "https://www.tnsj.pt/pt/espetaculos/7284/contra-regras-fazer-teatro-a-brincar/",
 "s": "2027-03-06T10:30:00Z",
 "e": "2027-03-06T00:00:00Z",
-"h": "",
+"h": "10:30",
 "v": "TeCA — Teatro Carlos Alberto",
 "a": "R. das Oliveiras, 43",
 "ag": [
@@ -14221,7 +14368,8 @@
 "id": "teca-contra-regras-artes-da-teia",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h30–13h00"
 },
 {
 "t": "A árvore dos sons",
@@ -14336,7 +14484,7 @@
 "m": "https://www.tnsj.pt/pt/espetaculos/7287/a-semana-dos-porques-titulo-provisorio/",
 "s": "2027-03-09T11:00:00Z",
 "e": "2027-04-11T15:00:00Z",
-"h": "",
+"h": "11:00",
 "v": "TeCA — Teatro Carlos Alberto",
 "a": "R. das Oliveiras, 43",
 "ag": [
@@ -14361,7 +14509,8 @@
 "id": "teca-porque-sim",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "11h00 + 15h00"
 },
 {
 "t": "Oficina Preparação d’O Coro – Missão: Democracia",
@@ -14586,7 +14735,7 @@
 "m": "https://www.tnsj.pt/pt/espetaculos/7296/oficina-pascoa-no-teatro-bem-vindo-ao-teatro-carlos-alberto/",
 "s": "2027-03-29T10:00:00Z",
 "e": "2027-04-02T17:30:00Z",
-"h": "",
+"h": "10:00",
 "v": "TeCA — Teatro Carlos Alberto",
 "a": "R. das Oliveiras, 43",
 "ag": [
@@ -14610,7 +14759,8 @@
 "id": "teca-pascoa-no-teatro",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h00–13h00 + 14h30–17h30"
 },
 {
 "t": "Cenografia, com Nuno Lucena",
@@ -14619,7 +14769,7 @@
 "m": "https://www.tnsj.pt/pt/espetaculos/7284/contra-regras-fazer-teatro-a-brincar/",
 "s": "2027-04-04T10:30:00Z",
 "e": "2027-04-04T00:00:00Z",
-"h": "",
+"h": "10:30",
 "v": "TeCA — Teatro Carlos Alberto",
 "a": "R. das Oliveiras, 43",
 "ag": [
@@ -14644,7 +14794,8 @@
 "id": "teca-contra-regras-cenografia",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h30–13h00"
 },
 {
 "t": "A liberdade a passar por aqui",
@@ -14784,7 +14935,8 @@
 "id": "tmp-ballroom",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "qui e sex, 10h00 + 11h00 + 14h30 sáb, 11h00 + 15h00 + 16h00"
 },
 {
 "t": "Oficina Marionetas e Democracia",
@@ -14829,7 +14981,7 @@
 "m": "https://www.tnsj.pt/pt/espetaculos/7284/contra-regras-fazer-teatro-a-brincar/",
 "s": "2027-05-15T10:30:00Z",
 "e": "2027-05-15T00:00:00Z",
-"h": "",
+"h": "10:30",
 "v": "TeCA — Teatro Carlos Alberto",
 "a": "R. das Oliveiras, 43",
 "ag": [
@@ -14854,7 +15006,8 @@
 "id": "teca-contra-regras-voz",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h30–13h00"
 },
 {
 "t": "Elefante na Sala",
@@ -14889,7 +15042,8 @@
 "id": "teca-elefante-na-sala",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "ter, qua, qui 11h00+15h00 sex 11h00 (sessões escolas) sáb 11h00+15h00"
 },
 {
 "t": "O bugalho: fabrico de tinta de escrever",
@@ -14932,7 +15086,7 @@
 "m": "https://www.tnsj.pt/pt/espetaculos/7284/contra-regras-fazer-teatro-a-brincar/",
 "s": "2027-06-12T10:30:00Z",
 "e": "2027-06-12T00:00:00Z",
-"h": "",
+"h": "10:30",
 "v": "TeCA — Teatro Carlos Alberto",
 "a": "R. das Oliveiras, 43",
 "ag": [
@@ -14957,7 +15111,8 @@
 "id": "teca-contra-regras-figurinos",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"hx": "10h30–13h00"
 },
 {
 "t": "Oficina Verão no Teatro — Laboratório de Criaturas",
@@ -14966,7 +15121,7 @@
 "m": "https://www.tnsj.pt/pt/espetaculos/7297/oficina-verao-no-teatro/",
 "s": "2027-07-05T10:00:00Z",
 "e": "2027-07-16T17:30:00Z",
-"h": "",
+"h": "10:00",
 "v": "TeCA — Teatro Carlos Alberto",
 "a": "R. das Oliveiras, 43",
 "ag": [
@@ -14991,7 +15146,20 @@
 "id": "teca-oficina-verao-no-teatro",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"o": [
+"2027-07-05",
+"2027-07-06",
+"2027-07-07",
+"2027-07-08",
+"2027-07-09",
+"2027-07-12",
+"2027-07-13",
+"2027-07-14",
+"2027-07-15",
+"2027-07-16"
+],
+"hx": "seg a sex 10h00–13h00 + 14h30–17h30"
 },
 {
 "t": "Artes nas Férias de Verão",

@@ -32,7 +32,8 @@ def audience(aud):
 def age(ev):
     if audience(ev.get('aud') or []):
         return audience(ev['aud'])
-    r = re.search(r'(\d{1,2})\s*\+', ev['price'])
+    m = re.search(r'\(>\s*(\d{1,2}) anos\)', ev['desc'])          # «Famílias e público geral (>6 anos)»
+    r = m or re.search(r'(\d{1,2})\s*\+', ev['price'])
     if r:
         lo = int(r.group(1))
         return buckets_for(lo, 99), 'indicado', f'{lo}+ anos' if lo else 'Todas as idades'
@@ -49,6 +50,8 @@ def age(ev):
     if m:
         lo = int(m.group(1))
         return buckets_for(lo, 99), 'indicado', f'{lo}+ anos' if lo else 'Todas as idades'
+    if re.search(r'\d+ ?meses ?\+', ev['price'].lower()):
+        return [b for b, _, _ in BUCKETS], 'indicado', 'Bebés e crianças'
     if re.search(r'\bbebes?\b|primeira infancia|0 aos 3', t):
         return ['0-3'], 'indicado', '0–3 anos'
     if re.search(r'todos os publicos|todas as idades|toda a familia|maiores de 0|m/0', t):
@@ -56,8 +59,12 @@ def age(ev):
     return [b for b, _, _ in BUCKETS], 'estimado', 'Idade não indicada'
 
 
+# «6+» or «3 meses+», written next to the price.
+AGE_TAG = re.compile(r'\b\d{1,2}\s*(?:meses\s*)?\+')
+
+
 def price(ev):
-    t = norm(re.sub(r'\d{1,2}\s*\+', '', ev['price']))
+    t = norm(AGE_TAG.sub('', ev['price']))
     if not t.strip():
         d = norm(ev['desc'])
         if re.search(r'entrada (livre|gratuita)|gratuit|acesso livre', d):
@@ -153,7 +160,7 @@ def main(src, dst):
         if e.get('section') != 'Famílias' and asrc == 'indicado' and mlo and int(mlo.group(1)) >= 13:
             continue
         pmin, plabel, psrc = price(e)
-        plabel = re.sub(r'\s*\b\d{1,2}\s*\+\s*$', '', plabel).strip() or ('Gratuito' if pmin == 0 else 'Preço não indicado')
+        plabel = re.sub(r'\s*' + AGE_TAG.pattern + r'\s*$', '', plabel).strip() or ('Gratuito' if pmin == 0 else 'Preço não indicado')
         sp, ssrc = space(e)
         ex = extras(e)
         out.append({
@@ -169,6 +176,7 @@ def main(src, dst):
             'id': e.get('id') or e['url'].rstrip('/').rsplit('/', 1)[-1],
             'src': e.get('src') or 'Agenda Porto',
             'cc': e.get('cc') or 'Porto',
+            **({'hx': e['hours']} if e.get('hours') else {}),  # the timetable as the source writes it
             **({'o': e['days']} if e.get('days') else {}),   # the exact days, when it is not on every day
             **({'q': 1} if e.get('pick') else {}),           # chosen by hand: the source does not say «families»
         })

@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tmp-quebra-cabecas@agenda-familias-porto
-DTSTAMP:20261226T130025Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20270305T103000
+DTEND;TZID=Europe/Lisbon:20270305T120000
 SUMMARY:Quebra-Cabeças\, de Cláudia Nóvoa / Hipótese Contínua
 LOCATION:TMP — Campo Alegre\, R. das Estrelas
 DESCRIPTION:A cabeça é um lugar único. Por exemplo: podemos estar num s

@@ -3,9 +3,10 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:db-pintura-em-azulejos-1796911745473@agenda-familias-porto
-DTSTAMP:20261226T130025Z
+DTSTAMP:20261226T141351Z
 DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270113
+RDATE;VALUE=DATE:20270127
 SUMMARY:Pintura em Azulejos
 LOCATION:doBarro\, R. da Alegria\, 246
 DESCRIPTION:Nesta oficina\, cada participante cria um pequeno mural compos

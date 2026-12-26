@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:cdm-haiku@agenda-familias-porto
-DTSTAMP:20261226T130025Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20270131T100000
+DTEND;TZID=Europe/Lisbon:20270131T113000
 SUMMARY:Haiku
 LOCATION:Casa da Música\, Av. da Boavista\, 604-610
 DESCRIPTION:Um haiku não explica. Apenas aponta. Uma rã salta para a ág

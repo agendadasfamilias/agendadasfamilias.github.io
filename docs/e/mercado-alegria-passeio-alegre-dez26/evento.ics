@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:mercado-alegria-passeio-alegre-dez26@agenda-familias-porto
-DTSTAMP:20261226T130024Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261228
+DTSTAMP:20261226T141350Z
+DTSTART;TZID=Europe/Lisbon:20261227T090000
+DTEND;TZID=Europe/Lisbon:20261227T103000
 SUMMARY:Mercado da Alegria (Passeio Alegre)
 LOCATION:Jardim do Passeio Alegre\, R. do Passeio Alegre\, 828
 DESCRIPTION:O Mercado da Alegria é um mercado urbano com atividades de ve

@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:db-agua-e-cor-1797164691554@agenda-familias-porto
-DTSTAMP:20261226T130025Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20270123T150000
+DTEND;TZID=Europe/Lisbon:20270123T163000
 SUMMARY:Água e Cor
 LOCATION:doBarro\, R. da Alegria\, 246
 DESCRIPTION:Nesta oficina exploramos a água como principal ferramenta de 

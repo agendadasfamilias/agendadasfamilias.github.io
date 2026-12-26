@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2612-marionetas-da-sombra@agenda-familias-porto
-DTSTAMP:20261226T130024Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20261226T110000
+DTEND;TZID=Europe/Lisbon:20261226T123000
 SUMMARY:Marionetas de Sombra
 LOCATION:Largo Amor de Perdição
 DESCRIPTION:As crianças recortam silhuetas natalícias em cartão — Pai

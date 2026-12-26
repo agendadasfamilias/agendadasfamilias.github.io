@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:flea-market-porto-1796659147829@agenda-familias-porto
-DTSTAMP:20261226T130025Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+DTSTAMP:20261226T141351Z
+DTSTART;TZID=Europe/Lisbon:20270123T120000
+DTEND;TZID=Europe/Lisbon:20270123T133000
 SUMMARY:Flea Market Porto
 LOCATION:Silo Auto
 DESCRIPTION:Feira de compra\, venda e troca de segunda mão.\n\nhttps://ag
