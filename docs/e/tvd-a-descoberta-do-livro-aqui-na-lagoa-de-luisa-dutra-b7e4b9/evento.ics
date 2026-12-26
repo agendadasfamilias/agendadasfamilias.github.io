@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tvd-a-descoberta-do-livro-aqui-na-lagoa-de-luisa-dutra-b7e4b9@agenda-f
  amilias-porto
-DTSTAMP:20261226T182016Z
+DTSTAMP:20261226T182204Z
 DTSTART;TZID=Europe/Lisbon:20270227T153000
 DTEND;TZID=Europe/Lisbon:20270227T170000
 SUMMARY:À descoberta do livro Aqui na Lagoa\, de Luísa Dutra
