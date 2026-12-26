@@ -8,13 +8,15 @@ knew, and follow each event's "Relacionados" links until no new events turn up.
 Events in other sections (music, cinema...) can carry the tag «Famílias»; the
 same service, asked for every section, tells us which ones (FAMILY_TAG).
 """
-import json, os, re, sys, time, urllib.request, urllib.error
+import json, os, random, re, sys, time, urllib.request, urllib.error
 
 BASE = 'https://www.agenda-porto.pt/'
 UA = 'Mozilla/5.0 (agenda-familias-porto; uso pessoal, sem fins comerciais)'
 SEEDS = ['seccao/familias/', 'calendario/', 'seccao/ao-fresco/']
 LIMIT = int(os.environ.get('CRAWL_LIMIT', '900'))
 DELAY = float(os.environ.get('CRAWL_DELAY', '1.5'))
+# Some days the site answers very slowly. After this many seconds we stop: events not read again keep the data we had (run.py).
+BUDGET = float(os.environ.get('CRAWL_BUDGET', '840'))
 EVENT_RE = re.compile(r'href="(?:https://www\.agenda-porto\.pt/)?(evento/[^"#?]+)"')
 CICLO_RE = re.compile(r'href="(?:https://www\.agenda-porto\.pt/)?(ciclo/[^"#?]+)"')
 
@@ -94,10 +96,14 @@ def more_family(section_html, tagged=False):
 
 def main(out_dir, previous_json):
     os.makedirs(out_dir, exist_ok=True)
+    began = time.monotonic()
     queue = []
     ciclos = set()
     for s in SEEDS:
         h = get(s)
+        if not h:                                            # the lists bring the new events: worth a second try
+            time.sleep(20)
+            h = get(s)
         queue += EVENT_RE.findall(h)
         if s == 'seccao/familias/':
             queue += more_family(h)
@@ -110,15 +116,18 @@ def main(out_dir, previous_json):
         queue += EVENT_RE.findall(get(c))
         time.sleep(DELAY)
     if os.path.exists(previous_json):
-        for e in json.load(open(previous_json, encoding='utf-8')):
-            if e['u'].startswith(BASE):
-                queue.append(e['u'].replace(BASE, ''))
+        known = [e['u'].replace(BASE, '') for e in json.load(open(previous_json, encoding='utf-8')) if e['u'].startswith(BASE)]
+        random.shuffle(known)                                # so that a run cut short does not always miss the same ones
+        queue += known
 
     seen, ok = set(), 0
     while queue and len(seen) < LIMIT:
         p = queue.pop(0)
         if p in seen:
             continue
+        if time.monotonic() - began > BUDGET:
+            print(f'out of time: {len(set(queue) - seen) + 1} pages not read, their events stay as they were')
+            break
         seen.add(p)
         h = get(p)
         time.sleep(DELAY)
