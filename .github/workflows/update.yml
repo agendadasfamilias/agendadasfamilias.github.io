@@ -24,6 +24,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # «Re-run jobs» on an old run must use today's code and events, not the ones of that day.
+          ref: main
           fetch-depth: 2
 
       - uses: actions/setup-python@v5
