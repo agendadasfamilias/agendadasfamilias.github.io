@@ -85,10 +85,14 @@ def get(url):
                 b = r.read()
                 h = (gzip.decompress(b) if r.headers.get('Content-Encoding') == 'gzip' else b).decode('utf-8', 'replace')
             fails[host] = 0
+            # A refusal can come as a tiny page with no error; say so, to tell it from an agenda with no events.
+            if len(h) < 1500 and h.lstrip()[:1] == '<':
+                print(f'tiny answer: {url} ({len(h)} characters): {re.sub(chr(10), " ", h)[:160]}', flush=True)
             time.sleep(DELAY)
             return h
         except urllib.error.HTTPError as e:
             if e.code == 404:
+                print(f'not found: {url}', flush=True)
                 return ''
             why = f'HTTP {e.code}'
         except Exception as e:
