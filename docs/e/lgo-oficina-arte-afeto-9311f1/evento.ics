@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:lgo-oficina-arte-afeto-9311f1@agenda-familias-porto
-DTSTAMP:20261226T234505Z
-DTSTART;TZID=Europe/Lisbon:20261226T100000
-DTEND;TZID=Europe/Lisbon:20261226T113000
+DTSTAMP:20261227T170857Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261227
 SUMMARY:Oficina Arte & Afeto
 LOCATION:Escola de Artes de Lagoa - Mestre Fernando Rodrigues
 DESCRIPTION:Entre os dias 10 de outubro e 26 de dezembro\, aos sábados\, 

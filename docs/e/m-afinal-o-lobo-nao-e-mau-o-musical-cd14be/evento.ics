@@ -3,10 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:m-afinal-o-lobo-nao-e-mau-o-musical-cd14be@agenda-familias-porto
-DTSTAMP:20261226T234506Z
-DTSTART;TZID=Europe/Lisbon:20261226T113000
-DTEND;TZID=Europe/Lisbon:20261226T130000
-RDATE;TZID=Europe/Lisbon:20261227T113000
+DTSTAMP:20261227T170857Z
+DTSTART;TZID=Europe/Lisbon:20261227T113000
+DTEND;TZID=Europe/Lisbon:20261227T130000
 SUMMARY:Afinal… o Lobo não é mau – O musical
 LOCATION:Cinema UCI Arrábida\, Arrábida Shopping\, Vila Nova de Gaia
 DESCRIPTION:Teatro musical ao vivo numa sala de cinema: os atores contrace

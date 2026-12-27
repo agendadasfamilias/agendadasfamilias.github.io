@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:mdr-vila-natal-da-ponta-do-sol-5b395c@agenda-familias-porto
-DTSTAMP:20261226T234505Z
+DTSTAMP:20261227T170857Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270106
 SUMMARY:Vila Natal da Ponta do Sol
