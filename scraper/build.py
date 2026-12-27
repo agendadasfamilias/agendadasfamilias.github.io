@@ -474,13 +474,13 @@ def agenda_page(tpl, lst, lang, stamp):
     root = '../' * LANGS[lang].count('/')               # from this page to the top of the site
     name = 'Agenda das famílias'
     if lang == 'en':
-        title = f'{name} · Things to do with kids in Portugal'
+        title = f'{name} · Kids’ events in Portugal, by day, age and price'
         desc = f'Family events in {len(REGIONS) - 1} regions of Portugal by day, with filters for place, age, price, rainy days and type of activity.'
         for e in lst:
             tr = english(e)
             e.update(d=short(tr['d'] or e.get('d'), 1500), **({'tt': tr['t']} if tr['t'] else {}))
     else:
-        title = f'{name} · O que fazer com os miúdos'
+        title = f'{name} · Eventos para miúdos, por dia, idade e preço'
         desc = f'Eventos para famílias em {len(REGIONS) - 1} regiões de Portugal, por dia, com filtros de zona, idade, preço, dia de chuva e tipo de atividade.'
     show = {t for e in lst for t in [e.get('cc') or 'Porto', e.get('agl'), e.get('sp'), *e.get('k', [])] if t} | {'Outro', 'Férias escolares'}
     tr = {t: L(t, lang) for t in sorted(show) if L(t, lang) != t}

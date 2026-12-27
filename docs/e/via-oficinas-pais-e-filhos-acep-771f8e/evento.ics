@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:via-oficinas-pais-e-filhos-acep-771f8e@agenda-familias-porto
-DTSTAMP:20261227T171110Z
+DTSTAMP:20261227T194251Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270131
 SUMMARY:Oficinas Pais e Filhos - ACEP
