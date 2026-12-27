@@ -3,17 +3,17 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:m-super-circo-memoire-por-tras-da-cortina-e5152d@agenda-familias-porto
-DTSTAMP:20261227T194251Z
+DTSTAMP:20261227T195214Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 RDATE;VALUE=DATE:20261228,20261229,20261230,20270101,20270102,20270103
 SUMMARY:Super Circo: Mémoire – Por trás da cortina
 LOCATION:Parque Urbano de Fânzeres\, Avenida da Conduta\, Gondomar
-DESCRIPTION:Horário: 26/12: 16h00 · 27/12: 11h00 + 16h00 · 28/12: 16h00
-  · 29/12: 16h00 · 30/12: 16h00 · 1/1: 16h00 + 21h00 · 2/1: 16h00 + 21
- h00 · 3/1: 16h00\n\nCirco de Natal numa tenda\, com acrobacia\, magia e 
- humor.\n\nhttps://agendadasfamilias.github.io/e/m-super-circo-memoire-por
- -tras-da-cortina-e5152d/
+DESCRIPTION:Horário: 27/12: 11h00 + 16h00 · 28/12: 16h00 · 29/12: 16h00
+  · 30/12: 16h00 · 1/1: 16h00 + 21h00 · 2/1: 16h00 + 21h00 · 3/1: 16h0
+ 0\n\nCirco de Natal numa tenda\, com acrobacia\, magia e humor.\n\nhttps:
+ //agendadasfamilias.github.io/e/m-super-circo-memoire-por-tras-da-cortina
+ -e5152d/
 URL:https://agendadasfamilias.github.io/e/m-super-circo-memoire-por-tras-d
  a-cortina-e5152d/
 END:VEVENT

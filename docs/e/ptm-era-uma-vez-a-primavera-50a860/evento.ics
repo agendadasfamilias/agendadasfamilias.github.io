@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ptm-era-uma-vez-a-primavera-50a860@agenda-familias-porto
-DTSTAMP:20261227T194252Z
+DTSTAMP:20261227T195214Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Era uma vez… a Primavera
