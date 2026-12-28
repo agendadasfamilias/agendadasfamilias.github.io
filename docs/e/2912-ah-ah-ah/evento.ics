@@ -3,12 +3,11 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2912-ah-ah-ah@agenda-familias-porto
-DTSTAMP:20261227T195214Z
+DTSTAMP:20261228T143936Z
 DTSTART;TZID=Europe/Lisbon:20261229T150000
 DTEND;TZID=Europe/Lisbon:20261229T163000
 SUMMARY:AH AH AH
-LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
- 17
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
 DESCRIPTION:Curiosidade\, riso\, surpresa\, descobertas... Um espetáculo 
  para sonhar acordado com os mais novos na descoberta de pequenos momentos
   mágicos. Com instrumentos tão diversos como o berimbau\, violoncelo\, 

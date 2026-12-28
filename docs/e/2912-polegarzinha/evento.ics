@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:2912-polegarzinha@agenda-familias-porto
-DTSTAMP:20261227T195214Z
+DTSTAMP:20261228T143936Z
 DTSTART;TZID=Europe/Lisbon:20261229T183000
 DTEND;TZID=Europe/Lisbon:20261229T200000
 SUMMARY:Polegarzinha
-LOCATION:Largo do Amor de Perdição
+LOCATION:Largo Amor de Perdição
 DESCRIPTION:Baseado no conto de Hans Christian Andersen\, "Polegarzinha" c
  onta a história de uma menina do tamanho de um polegar\, que acredita qu
  e se seguir o seu coração\, o seu sonho irá concretizar-se. Entre gafa

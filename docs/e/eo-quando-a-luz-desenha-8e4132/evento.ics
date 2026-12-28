@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-quando-a-luz-desenha-8e4132@agenda-familias-porto
+DTSTAMP:20261228T143936Z
+DTSTART;TZID=Europe/Lisbon:20270220T103000
+DTEND;TZID=Europe/Lisbon:20270220T120000
+SUMMARY:Quando a luz desenha
+LOCATION:Biblioteca Municipal do Barreiro
+DESCRIPTION:Idade: dos 8 aos 14 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://agenda
+ dasfamilias.github.io/e/eo-quando-a-luz-desenha-8e4132/
+URL:https://agendadasfamilias.github.io/e/eo-quando-a-luz-desenha-8e4132/
+END:VEVENT
+END:VCALENDAR
