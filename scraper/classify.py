@@ -126,6 +126,15 @@ TYPE_RULES = [
 HOLIDAY_RX = r'\bferias\b|\bcolonias?\b|interrupcao letiva|pausa letiva|campo de ferias|colonia de ferias|\batl\b|tempos livres'
 
 
+def real_time(e):
+    """The time, or '' when it does not exist («24:00», «17:75»): one of those once stopped the whole update."""
+    t = e.get('time') or ''
+    if t and not re.fullmatch(r'([01]?\d|2[0-3])[:h][0-5]\d', t):
+        print(f'time ignored: «{t}» in {e["title"]} ({e["url"]})')
+        return ''
+    return t
+
+
 def kind(ev):
     tags = norm(' '.join(ev['tags']))
     text = norm(ev['title'] + ' ' + ev['subtitle']).strip()
@@ -179,7 +188,7 @@ def main(src, dst):
         ex = extras(e)
         out.append({
             't': e['title'], 'st': e['subtitle'], 'u': e['url'], 'm': e['more'],
-            's': e['start'], 'e': e['end'], 'h': e['time'],
+            's': e['start'], 'e': e['end'], 'h': real_time(e),
             'v': e['venue'], 'a': e['address'],
             'ag': ages, 'ags': asrc, 'agl': alabel,
             'p': pmin, 'pl': plabel, 'ps': psrc,

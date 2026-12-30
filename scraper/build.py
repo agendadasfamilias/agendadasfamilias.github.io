@@ -228,7 +228,7 @@ def ics(e, url):
     # With several sessions the entry takes the whole day and lists them: this does not know which one you chose.
     several = e.get('hs') or e.get('hd') or e.get('hv')
     zone = 'Atlantic/Azores' if region(e) == 'acores' else 'Europe/Lisbon'      # Madeira keeps Lisbon time
-    m = None if several else re.match(r'(\d{1,2})[:h](\d{2})', e.get('h') or '')
+    m = None if several else re.match(r'([01]?\d|2[0-3])[:h]([0-5]\d)', e.get('h') or '')
     clean = lambda t: re.sub(r'([,;\\])', r'\\\1', re.sub(r'\s+', ' ', t or '')).strip()
     lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//agenda-familias-porto//PT', 'BEGIN:VEVENT',
              f'UID:{e["id"]}@agenda-familias-porto',
