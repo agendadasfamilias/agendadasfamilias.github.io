@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vag-hora-do-conto-e-oficina-de-artes-estranhas-criaturas-446526@agenda
+ -familias-porto
+DTSTAMP:20261230T120254Z
+DTSTART;TZID=Europe/Lisbon:20270123T110000
+DTEND;TZID=Europe/Lisbon:20270123T123000
+SUMMARY:Hora do Conto e Oficina de Artes | Estranhas Criaturas
+LOCATION:
+DESCRIPTION:Uma aventura na floresta que nos convida a cuidar da natureza!
+  A Biblioteca Municipal João Grave apresenta mais uma sessão da Hora do
+  Conto e Oficina de Artes\, inspirada no livro Estranhas Criaturas\, de C
+ ristina Sitja Rubio. Tudo começa quando os animais da floresta descobrem
+  um cartaz a anunciar uma grande festa. Entre música\, dança e muita an
+ imação\, vivem momentos inesquecíveis. Mas\, quando regressam a casa\,
+  encontram a floresta transformada e percebem que o seu habitat está ame
+ açado pela ação humana. Através desta história\, as crianças são c
+ onvidadas a refletir sobre a importância da…\n\nhttps://agendadasfamil
+ ias.github.io/e/vag-hora-do-conto-e-oficina-de-artes-estranhas-criaturas-
+ 446526/
+URL:https://agendadasfamilias.github.io/e/vag-hora-do-conto-e-oficina-de-a
+ rtes-estranhas-criaturas-446526/
+END:VEVENT
+END:VCALENDAR

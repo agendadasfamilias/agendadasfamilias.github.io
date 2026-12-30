@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cmb-oficina-dedicada-a-miguel-torga-36faa5@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20261230T100000
+DTEND;TZID=Europe/Lisbon:20261230T113000
+SUMMARY:Oficina dedicada a Miguel Torga
+LOCATION:Biblioteca Infantil
+DESCRIPTION:A Biblioteca Infantil promove\, na quarta-feira\, dia 30\, ent
+ re as 10h00 e as 12h30\, uma “Oficina de Fim de Ano” intitulada “Co
+ nhece Miguel Torga”\, dirigida a crianças com mais de seis anos. A par
+ ticipação é gratuita\, mediante inscrição prévia através do telefo
+ ne 239 702 630 ou do endereço eletrónico biblioteca.infantil@cm-coimbra
+ .pt. Crianças com mais de seis anos\n\nhttps://agendadasfamilias.github.
+ io/e/cmb-oficina-dedicada-a-miguel-torga-36faa5/
+URL:https://agendadasfamilias.github.io/e/cmb-oficina-dedicada-a-miguel-to
+ rga-36faa5/
+END:VEVENT
+END:VCALENDAR

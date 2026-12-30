@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vag-hora-do-conto-e-oficina-de-artes-o-museu-cf2d37@agenda-familias-po
+ rto
+DTSTAMP:20261230T120254Z
+DTSTART;TZID=Europe/Lisbon:20270130T110000
+DTEND;TZID=Europe/Lisbon:20270130T123000
+SUMMARY:Hora do Conto e Oficina de Artes | O Museu
+LOCATION:
+DESCRIPTION:Uma viagem pelo mundo da arte e da imaginação! A Biblioteca 
+ Municipal João Grave convida os mais pequenos a descobrir o livro O Muse
+ u\, de Susan Verde\, com ilustrações de Peter H. Reynolds\, numa sessã
+ o da Hora do Conto e Oficina de Artes. A história acompanha uma menina q
+ ue percorre as salas de um museu e descobre como cada obra de arte pode d
+ espertar diferentes emoções\, desde a alegria e a curiosidade até à i
+ nspiração e à vontade de criar. Uma narrativa que celebra a criativida
+ de\, a liberdade de expressão e a capacidade que a arte tem de nos surpr
+ eender. Após a leitura\, as crianças poderão…\n\nhttps://agendadasfa
+ milias.github.io/e/vag-hora-do-conto-e-oficina-de-artes-o-museu-cf2d37/
+URL:https://agendadasfamilias.github.io/e/vag-hora-do-conto-e-oficina-de-a
+ rtes-o-museu-cf2d37/
+END:VEVENT
+END:VCALENDAR

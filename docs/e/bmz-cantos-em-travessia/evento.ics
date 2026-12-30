@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bmz-cantos-em-travessia@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270116T180000
+DTEND;TZID=Europe/Lisbon:20270116T193000
+SUMMARY:Cantos em Travessia — Jantar & Concerto
+LOCATION:Bamu Zunta Mon\, R. do Bonjardim\, 432 - 2 andar A
+DESCRIPTION:Cantos em Travessia é um ciclo de encontros mensais que convi
+ da a descobrir diferentes culturas através da música\, da gastronomia e
+  da partilha de histórias e saberes. Na primeira edição de 2027\, cruz
+ amos os sabores tradicionais de Cabo Verde com diferentes universos music
+ ais\, entre o samba\, o blues e outras sonoridades do mundo. Vargaz & OBa
+ ndu convidam Jacob Valadão\, dos Açores\, e Rafael Mariete\, da Bahia\,
+  Brasil\, para um concerto que privilegia a liberdade criativa\, a improv
+ isação e o diálogo com o público. A percussão ganha um lugar de dest
+ aque\, cruzando diferentes referências\, ritmos e…\n\nhttps://agendada
+ sfamilias.github.io/e/bmz-cantos-em-travessia/
+URL:https://agendadasfamilias.github.io/e/bmz-cantos-em-travessia/
+END:VEVENT
+END:VCALENDAR

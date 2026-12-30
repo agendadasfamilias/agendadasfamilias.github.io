@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-cinema-asterix-o-reino-da-nubia-fb64dd@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270110T160000
+DTEND;TZID=Europe/Lisbon:20270110T173000
+SUMMARY:Cinema | Astérix: O Reino da Núbia
+LOCATION:Cineteatro Municipal João Mota\, Sesimbra
+DESCRIPTION:dia 10 | dom | 16h DOMINGOS EM FAMÍLIA | CINEMA ASTÉRIX: O R
+ EINO DA NÚBIA de Alexandre Heboyan Aventura\, animação\; França e Bé
+ lgica\; 86 min\; 2026\; M/6\; VP Estamos no ano 50 antes de Cristo. Toda 
+ a Gália está ocupada pelos romanos... Toda? Não! Uma pequena aldeia ha
+ bitada por irredutíveis gauleses resiste\, ainda e sempre\, ao invasor. 
+ E a vida não é fácil para as guarnições de legionários romanos.” 
+ Assim começam todas as aventuras de Astérix e Obélix. Desta vez\, as c
+ oisas complicam-se de uma forma bastante inusitada. Um erro na poção m
+ ágica preparada por Panoramix transforma os habitantes da…\n\nhttps://
+ agendadasfamilias.github.io/e/ses-cinema-asterix-o-reino-da-nubia-fb64dd/
+URL:https://agendadasfamilias.github.io/e/ses-cinema-asterix-o-reino-da-nu
+ bia-fb64dd/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:stomp@agenda-familias-porto
+DTSTAMP:20261230T120254Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:STOMP
+LOCATION:Coliseu Porto Ageas\, R. de Passos Manuel\, 137
+DESCRIPTION:\n\nhttps://agendadasfamilias.github.io/e/stomp/
+URL:https://agendadasfamilias.github.io/e/stomp/
+END:VEVENT
+END:VCALENDAR

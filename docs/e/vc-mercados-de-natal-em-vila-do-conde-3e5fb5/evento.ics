@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:vc-mercados-de-natal-em-vila-do-conde-3e5fb5@agenda-familias-porto
-DTSTAMP:20261230T114935Z
-DTSTART;VALUE=DATE:20261223
+DTSTAMP:20261230T120253Z
+DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270104
 SUMMARY:Mercados de Natal em Vila do Conde
 LOCATION:Jardim Júlio Graça e Junto à Igreja de Nosso Senhor dos Navega

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-o-ciclismo-vai-ao-parque-87d0cf@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270109T130000
+DTEND;TZID=Europe/Lisbon:20270109T143000
+SUMMARY:O Ciclismo vai ao Parque
+LOCATION:Parque Augusto Pólvora\, Maçã
+DESCRIPTION:dia 9 | sáb | 9 às 13h DESPORTO O CICLISMO VAI AO PARQUE Apr
+ ender a andar de bicicleta\, praticar o equilíbrio\, ganhar confiança o
+ u simplesmente testar a destreza nas duas rodas são alguns dos objetivos
+  do projeto\, inspirado pela iniciação ao ciclismo\, dinamizada pela Fe
+ deração Portuguesa de Ciclismo. Para quem quer praticar e ficar mais co
+ nfiante é montada uma gincana\, com um percurso em ziguezague\, uma rotu
+ nda e uma rampa\, para controlar o equilíbrio\, a velocidade e a trajet
+ ória. Destinatários: dos 5 aos 12 anos Parque Augusto Pólvora (Ecotril
+ hos)\, Maçã\n\nhttps://agendadasfamilias.github.io/e/ses-o-ciclismo-vai
+ -ao-parque-87d0cf/
+URL:https://agendadasfamilias.github.io/e/ses-o-ciclismo-vai-ao-parque-87d
+ 0cf/
+END:VEVENT
+END:VCALENDAR

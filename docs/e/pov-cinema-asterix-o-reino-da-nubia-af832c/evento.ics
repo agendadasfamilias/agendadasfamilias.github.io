@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:pov-cinema-asterix-o-reino-da-nubia-af832c@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270110T153000
+DTEND;TZID=Europe/Lisbon:20270110T170000
+SUMMARY:Cinema “Astérix – O Reino da Núbia”
+LOCATION:Cine-Teatro Garrett
+DESCRIPTION:No dia 10 de janeiro\, às 15h30\, será exibido\, no Cine-Tea
+ tro Garrett\, o filme “Astérix – O Reino da Núbia” (versão portu
+ guesa). Sinopse: Estamos no ano 50 antes de Cristo. Toda a Gália está o
+ cupada pelos romanos… Toda? Não! Uma pequena aldeia habitada por irred
+ utíveis gauleses resiste\, ainda e sempre\, ao invasor. E a vida não é
+  fácil para as guarnições de legionários romanos.” Assim começam t
+ odas as aventuras de Astérix e Obélix. Desta vez\, as coisas complicam-
+ se de uma forma bastante inusitada. Um erro na poção mágica preparada 
+ por Panoramix transforma os habitantes da aldeia em crianças\,…\n\nhtt
+ ps://agendadasfamilias.github.io/e/pov-cinema-asterix-o-reino-da-nubia-af
+ 832c/
+URL:https://agendadasfamilias.github.io/e/pov-cinema-asterix-o-reino-da-nu
+ bia-af832c/
+END:VEVENT
+END:VCALENDAR

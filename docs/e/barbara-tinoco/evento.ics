@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:barbara-tinoco@agenda-familias-porto
-DTSTAMP:20261230T114936Z
-DTSTART;TZID=Europe/Lisbon:20270103T190000
-DTEND;TZID=Europe/Lisbon:20270103T203000
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270103T180000
+DTEND;TZID=Europe/Lisbon:20270103T193000
 SUMMARY:Bárbara Tinoco
 LOCATION:Avenida dos Aliados\, Avenida dos Aliados
 DESCRIPTION:A cantora Bárbara Tinoco irá interpretar alguns dos seus mai

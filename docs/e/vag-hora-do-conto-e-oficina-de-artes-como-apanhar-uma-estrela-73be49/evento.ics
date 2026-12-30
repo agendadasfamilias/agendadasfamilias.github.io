@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vag-hora-do-conto-e-oficina-de-artes-como-apanhar-uma-estrela-73be49@a
+ genda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270109T110000
+DTEND;TZID=Europe/Lisbon:20270109T123000
+SUMMARY:Hora do Conto e Oficina de Artes | Como apanhar uma estrela
+LOCATION:
+DESCRIPTION:A Biblioteca Municipal João Grave convida os mais pequenos a 
+ participar numa manhã dedicada à imaginação e à criatividade\, com a
+  Hora do Conto e Oficina de Artes inspirada no livro Como apanhar uma est
+ rela\, de Oliver Jeffers. A história acompanha um rapaz que sonha ter um
+ a estrela só para si. Determinado a realizar esse desejo\, tenta alcanç
+ á-la de várias formas\, numa aventura que nos recorda a importância do
+ s sonhos\, da imaginação e da perseverança. Após a leitura\, as crian
+ ças são convidadas a participar numa oficina de artes inspirada na tem
+ ática do conto. Informações: 📅 Data: 9 de janeiro…\n\nhttps://age
+ ndadasfamilias.github.io/e/vag-hora-do-conto-e-oficina-de-artes-como-apan
+ har-uma-estrela-73be49/
+URL:https://agendadasfamilias.github.io/e/vag-hora-do-conto-e-oficina-de-a
+ rtes-como-apanhar-uma-estrela-73be49/
+END:VEVENT
+END:VCALENDAR

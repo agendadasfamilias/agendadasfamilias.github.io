@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:mat-bebeteca-magica-yoga-de-encantar-a3683f@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bebeteca Mágica | Yoga de Encantar
+LOCATION:
+DESCRIPTION:O ano ainda agora começou e já o estamos a planear para cont
+ inuar a oferecer as melhores experiências aos nossos leitores. No sábad
+ o\, dia 9 de janeiro\, às 10h00\, a Biblioteca Municipal Florbela Espanc
+ a vai receber a primeira bebeteca do ano! Com o Yoga de Encantar\, os beb
+ és e as suas famílias vão viajar pelo universo mágico das histórias 
+ da primeira infância\, acompanhadas de movimentos suaves de yoga\, músi
+ ca\, relaxamento e momentos de ternura em família. Uma experiência sens
+ orial e afetiva que promove o contacto com os livros desde a primeira inf
+ ância\, estimulando a imaginação e a consciência…\n\nhttps://agenda
+ dasfamilias.github.io/e/mat-bebeteca-magica-yoga-de-encantar-a3683f/
+URL:https://agendadasfamilias.github.io/e/mat-bebeteca-magica-yoga-de-enca
+ ntar-a3683f/
+END:VEVENT
+END:VCALENDAR

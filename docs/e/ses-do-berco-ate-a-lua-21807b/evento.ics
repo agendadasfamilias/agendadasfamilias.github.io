@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-do-berco-ate-a-lua-21807b@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270107T110000
+DTEND;TZID=Europe/Lisbon:20270107T123000
+SUMMARY:Do Berço até à Lua ...
+LOCATION:Polo de Leitura da Quinta do Conde
+DESCRIPTION:Dia 7 | qui | 11h Espaço Bebeteca Do Berço até à Lua ... p
+ or Sofia Delfino Esta atividade estimula os sentidos dos bebés através 
+ de experiências que promovem o seu crescimento e desenvolvimento\, incen
+ tivando o contacto precoce com os livros e a descoberta do mundo. Destina
+ tários: bebés até aos 36 meses\, acompanhados por um adulto Polo de Le
+ itura da Quinta do Conde\n\nhttps://agendadasfamilias.github.io/e/ses-do-
+ berco-ate-a-lua-21807b/
+URL:https://agendadasfamilias.github.io/e/ses-do-berco-ate-a-lua-21807b/
+END:VEVENT
+END:VCALENDAR

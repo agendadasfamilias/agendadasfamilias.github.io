@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:odi-antes-que-o-son-h-o-chegue-d5975e@agenda-familias-porto
+DTSTAMP:20261230T120254Z
+DTSTART;TZID=Europe/Lisbon:20270122T204500
+DTEND;TZID=Europe/Lisbon:20270122T221500
+SUMMARY:Antes que o son(h)o chegue
+LOCATION:Biblioteca Municipal D. Dinis - Rua Guilherme Gomes Fernandes (Fi
+ m)\, Odivelas
+DESCRIPTION:Crianças dos 3 aos 10 anos\, acompanhadas de 1 adulto. Quando
+  a biblioteca fecha as portas... a magia desperta e somos convidados a em
+ barcar numa aventura noturna onde os livros ganham vida\, os sonhos se mi
+ sturam com a imaginação e personagens muito especiais conduzem uma viag
+ em repleta de histórias\, surpresas e momentos inesquecíveis. Mais do q
+ ue uma sessão de histórias\, será uma noite para criar memórias\, des
+ pertar novos leitores e descobrir que\, quando a noite cai... a bibliotec
+ a continua cheia de vida. Contacto: Biblioteca Municipal D. Dinis\n\nhttp
+ s://agendadasfamilias.github.io/e/odi-antes-que-o-son-h-o-chegue-d5975e/
+URL:https://agendadasfamilias.github.io/e/odi-antes-que-o-son-h-o-chegue-d
+ 5975e/
+END:VEVENT
+END:VCALENDAR

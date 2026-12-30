@@ -4,10 +4,10 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:moi-sabados-a-ler-em-familia-a-adivinha-do-rei-042e1f@agenda-familias-
  porto
-DTSTAMP:20261230T114936Z
+DTSTAMP:20261230T120253Z
 DTSTART;TZID=Europe/Lisbon:20270109T150000
 DTEND;TZID=Europe/Lisbon:20270109T163000
-SUMMARY:Sábados a ler em família - “A adivinha do rei”
+SUMMARY:Sábados a Ler em Família “A Adivinha do Rei”
 LOCATION:Biblioteca Municipal da Baixa da Banheira
 DESCRIPTION:Era uma vez um rei\, com todas as virtudes que um rei deve ter
  . Não havia outro que se lhe comparasse. Um dia\, um dos seus criados fo

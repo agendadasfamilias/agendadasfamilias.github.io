@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-aqui-ha-historia-a-joia-interior-aa5bef@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Aqui Há História - A Joia Interior
+LOCATION:Polo de Leitura da Quinta do Conde
+DESCRIPTION:dia 5 | ter | 15.30h AQUI HÁ ESTÓRIA ... A JOIA INTERIOR de 
+ Anna LLenas por Sofia Delfino A verdadeira beleza está dentro de cada um
+  de nós. É aquilo que somos\, que nos torna únicos e especiais. Quando
+  aprendemos a gostar de nós próprios e a valorizar a nossa essência\, 
+ descobrimos que a maior riqueza que podemos ter está no nosso interior. 
+ Afinal\, se encontrarmos essa joia dentro de nós\, será que alguma vez 
+ voltaremos a sentir-nos verdadeiramente sozinhos? Destinatários: crianç
+ as acompanhadas por um adulto Polo de Leitura da Quinta do Conde\n\nhttps
+ ://agendadasfamilias.github.io/e/ses-aqui-ha-historia-a-joia-interior-aa5
+ bef/
+URL:https://agendadasfamilias.github.io/e/ses-aqui-ha-historia-a-joia-inte
+ rior-aa5bef/
+END:VEVENT
+END:VCALENDAR

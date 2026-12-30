@@ -3,12 +3,11 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0301-que-palhacada-de-swing@agenda-familias-porto
-DTSTAMP:20261230T114936Z
+DTSTAMP:20261230T120253Z
 DTSTART;TZID=Europe/Lisbon:20270103T160000
 DTEND;TZID=Europe/Lisbon:20270103T173000
 SUMMARY:Que Palhaçada de Swing!
-LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
- 17
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
 DESCRIPTION:E se os pés se enganassem e inventassem um passo novo? E se u
  ma careta pusesse toda a família a dançar? Em Que Palhaçada de Swing! 
  \, a energia do Lindy Hop encontra a brincadeira do Clown. Ao som do swin

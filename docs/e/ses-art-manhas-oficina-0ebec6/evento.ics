@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-art-manhas-oficina-0ebec6@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270105T160000
+DTEND;TZID=Europe/Lisbon:20270105T173000
+SUMMARY:Art&Manhas - Oficina
+LOCATION:Polo de Leitura da Quinta do Conde
+DESCRIPTION:dia 5 | ter | 16h Art&Manhas Oficina A atividade é dinamizada
+  por Sofia Delfino e convida as crianças a explorar a expressão plásti
+ ca\, dramática\, musical e sensorial. Um espaço de criatividade\, desco
+ berta e imaginação\, onde comunicação acontece através de diferentes
+  formas de expressão. Destinatários: crianças acompanhadas por um adul
+ to Polo de Leitura da Quinta do Conde\n\nhttps://agendadasfamilias.github
+ .io/e/ses-art-manhas-oficina-0ebec6/
+URL:https://agendadasfamilias.github.io/e/ses-art-manhas-oficina-0ebec6/
+END:VEVENT
+END:VCALENDAR

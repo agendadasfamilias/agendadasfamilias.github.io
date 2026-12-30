@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:cmb-contos-de-ano-novo-ba368f@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20261230T180000
+DTEND;TZID=Europe/Lisbon:20261230T193000
+SUMMARY:Contos de Ano Novo
+LOCATION:Biblioteca Infantil
+DESCRIPTION:“Hora do Conto” na Biblioteca Infantil A Biblioteca Infant
+ il promove\, na quarta-feira\, dia 30\, às 18h00\, uma sessão de “Con
+ tos de Ano Novo”\, dirigida a crianças com mais de três anos. A parti
+ cipação é gratuita\, mediante inscrição prévia através do telefone
+  239 702 630 ou do endereço eletrónico biblioteca.infantil@cm-coimbra.p
+ t . Crianças com mais de três anos\n\nhttps://agendadasfamilias.github.
+ io/e/cmb-contos-de-ano-novo-ba368f/
+URL:https://agendadasfamilias.github.io/e/cmb-contos-de-ano-novo-ba368f/
+END:VEVENT
+END:VCALENDAR

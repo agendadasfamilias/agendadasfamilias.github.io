@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:bmz-sim-vamos-outra-vez@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270109T100000
+DTEND;TZID=Europe/Lisbon:20270109T113000
+SUMMARY:Sim\, Vamos! Outra Vez! — Oficina de Teatro
+LOCATION:Bamu Zunta Mon\, R. do Bonjardim\, 432 - 2 andar A
+DESCRIPTION:Sim\, Vamos! Outra Vez! é uma oficina mensal de teatro para c
+ rianças\, orientada por Marta Costa. Através de jogos teatrais\, improv
+ isação\, criação de personagens e pequenas histórias\, convidamos as
+  crianças a explorar o corpo\, a voz e a imaginação\, num ambiente de 
+ liberdade\, descoberta e criatividade. Cruzando o teatro\, o clown e a ex
+ pressão corporal\, esta oficina procura estimular a confiança\, a espon
+ taneidade\, a escuta e a capacidade de criar em conjunto\, valorizando a 
+ individualidade de cada criança. Mais do que aprender teatro\, queremos 
+ criar um espaço onde brincar\, experimentar\, errar e…\n\nhttps://agen
+ dadasfamilias.github.io/e/bmz-sim-vamos-outra-vez/
+URL:https://agendadasfamilias.github.io/e/bmz-sim-vamos-outra-vez/
+END:VEVENT
+END:VCALENDAR

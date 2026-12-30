@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:1001-oficina-de-familias-uma-casa-a-muitas-maos@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270110T110000
+DTEND;TZID=Europe/Lisbon:20270110T123000
+SUMMARY:Uma Casa a Muitas Mãos
+LOCATION:Serralves\, R. de D. João de Castro\, 210
+DESCRIPTION:E se numa casa pudesse caber todos os nossos desejos? Um convi
+ te às famílias para imaginar\, partilhar e dar forma a um espaço comum
+ \, onde diferentes vontades se cruzam\, as ideias se transformam e a cria
+ tividade ganha forma através da construção coletiva. Ninguém faz uma 
+ casa sozinho: desde o primeiro desenho até as últimas etapas de constru
+ ção\, são muitas as pessoas que contribuem com as suas ideias e o seu 
+ trabalho. A Casa de Serralves ilustra bem essa colaboração\, pois foi a
+  partir do encontro de diferentes profissionais\, entre arquitetos e deco
+ radores\, que chegamos a um dos mais…\n\nhttps://agendadasfamilias.gith
+ ub.io/e/1001-oficina-de-familias-uma-casa-a-muitas-maos/
+URL:https://agendadasfamilias.github.io/e/1001-oficina-de-familias-uma-cas
+ a-a-muitas-maos/
+END:VEVENT
+END:VCALENDAR

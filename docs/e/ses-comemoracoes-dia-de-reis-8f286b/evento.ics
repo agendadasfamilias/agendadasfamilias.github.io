@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-comemoracoes-dia-de-reis-8f286b@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:Comemorações Dia de Reis
+LOCATION:
+DESCRIPTION:dia 6 | qua Oferta de Bolo-Rei Junta de Freguesia do Castelo 1
+ 0.30 e 14.30h Sessão de Cinema nas Escolas Cineteatro Municipal João Mo
+ ta 11h Cantar as Janeiras pelo Grupo de Cantares Populares da Fonte Nova 
+ Largo do Município e em Frente à Junta de Freguesia de Santiago 11h Bol
+ o-Rei na Freguesia Em frente à sede da Junta de Freguesia 15h Cantar as 
+ Janeiras pelo Grupo de Cantares Populares da Fonte Nova Capela do Espíri
+ to Santo dos Mareantes\, Sesimbra Org.: Museu de Sesimbra/ JF de Santiago
+  dia 9 | sáb | 10.30h Workshop Mãos na Massa Bolo-Rei em Forno a Lenha 
+ Destinatários: famílias (1 adulto +…\n\nhttps://agendadasfamilias.git
+ hub.io/e/ses-comemoracoes-dia-de-reis-8f286b/
+URL:https://agendadasfamilias.github.io/e/ses-comemoracoes-dia-de-reis-8f2
+ 86b/
+END:VEVENT
+END:VCALENDAR

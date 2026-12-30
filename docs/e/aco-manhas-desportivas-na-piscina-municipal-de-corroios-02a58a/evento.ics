@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-manhas-desportivas-na-piscina-municipal-de-corroios-02a58a@agenda-
+ familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Manhãs Desportivas na Piscina Municipal de Corroios
+LOCATION:
+DESCRIPTION:Aulas abertas integradas nos Jogos do Seixal 2027. Os particip
+ antes devem trazer touca\, fato de banho e chinelos. 17 de janeiro\, domi
+ ngo | 11.50 horas Hidroginástica Natação para bebés 14 de fevereiro\,
+  domingo | 11.50 horas Hidroginástica HidroBike (Trazer sapatos de água
+  | Para participar é necessário realizar inscrição na piscina) 14 de 
+ março\, domingo | 11.50 horas Hidroginástica Natação para bebés 11 d
+ e abril\, domingo | 11.50 horas Hidroginástica Natação para bebés 23 
+ de maio\, domingo | 11.50 horas Hidroginástica HidroBike (Trazer sapatos
+  de água | Para participar é necessário realizar…\n\nhttps://agendad
+ asfamilias.github.io/e/aco-manhas-desportivas-na-piscina-municipal-de-cor
+ roios-02a58a/
+URL:https://agendadasfamilias.github.io/e/aco-manhas-desportivas-na-piscin
+ a-municipal-de-corroios-02a58a/
+END:VEVENT
+END:VCALENDAR

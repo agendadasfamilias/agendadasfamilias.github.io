@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-espaco-aqui-brincamos-todos-f5982d@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270128
+SUMMARY:Espaço Aqui Brincamos Todos
+LOCATION:Sala Infantojuvenil\, Biblioteca Municipal de Sesimbra
+DESCRIPTION:dias 6\, 13\, 20 e 27 | qua | 10.30h ESPAÇO AQUI BRINCAMOS TO
+ DOS por Biblioteca Municipal de Sesimbra (Vânia Cristão) e ELI/Cercizim
+ bra (Isabel Cruz) Com 19 anos de parceria\, a Biblioteca Municipal e a EL
+ I/Cercizimbra dinamizam semanalmente\, este projeto destinado a famílias
+  com crianças até aos seis anos que não frequentem equipamentos educat
+ ivos. Destinatários: famílias com crianças até aos 6 anos Sala de Lei
+ tura\, Piso 2\, Biblioteca Municipal de Sesimbra\n\nhttps://agendadasfami
+ lias.github.io/e/ses-espaco-aqui-brincamos-todos-f5982d/
+URL:https://agendadasfamilias.github.io/e/ses-espaco-aqui-brincamos-todos-
+ f5982d/
+END:VEVENT
+END:VCALENDAR

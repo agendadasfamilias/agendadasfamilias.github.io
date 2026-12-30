@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-estorias-que-o-coracao-conta-museu-das-emocoes-733e3d@agenda-famil
+ ias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270109T110000
+DTEND;TZID=Europe/Lisbon:20270109T123000
+SUMMARY:Estórias que o Coração Conta | Museu das Emoções
+LOCATION:Sala do Conto\, Biblioteca Municipal de Sesimbra
+DESCRIPTION:dia 9 | sáb | 11h ESTÓRIAS QUE O CORAÇÃO CONTA A TARTARUGA
+  QUE NÃO DESISTIU de Rachel Bright e Jim Field pela Associação Museu d
+ as Emoções Sessão de promoção da leitura e da literacia emocional at
+ ravés de estórias cuidadosamente selecionadas para despertar a reflexã
+ o sobre emoções\, relações e valores humanos. Após a narração da e
+ stória\, os participantes são convidados a construir um objeto simbóli
+ co relacionado com a experiência vivida\, que levam para casa como refor
+ ço da aprendizagem. A sessão de hoje diz-nos que há caminhos que se fa
+ zem ao ritmo do coração. A tartaruga parte em direção a um…\n\nhttp
+ s://agendadasfamilias.github.io/e/ses-estorias-que-o-coracao-conta-museu-
+ das-emocoes-733e3d/
+URL:https://agendadasfamilias.github.io/e/ses-estorias-que-o-coracao-conta
+ -museu-das-emocoes-733e3d/
+END:VEVENT
+END:VCALENDAR

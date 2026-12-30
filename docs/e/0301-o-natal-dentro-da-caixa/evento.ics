@@ -3,12 +3,11 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0301-o-natal-dentro-da-caixa@agenda-familias-porto
-DTSTAMP:20261230T114936Z
+DTSTAMP:20261230T120253Z
 DTSTART;TZID=Europe/Lisbon:20270103T110000
 DTEND;TZID=Europe/Lisbon:20270103T123000
 SUMMARY:O Natal Dentro da Caixa
-LOCATION:Largo do Amor de Perdição\, Campo dos Mártires da Pátria\, 21
- 17
+LOCATION:Largo Amor de Perdição\, Campo dos Mártires da Pátria\, 2117
 DESCRIPTION:Há muitas maneiras de dizer «gosto de ti». Há quem o diga 
  com palavras\, com abraços ou com presentes. E há quem o diga através 
  de caixas. Nesta história\, um pai e uma filha descobrem que uma simples

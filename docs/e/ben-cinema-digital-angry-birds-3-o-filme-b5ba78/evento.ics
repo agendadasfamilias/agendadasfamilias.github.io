@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ben-cinema-digital-angry-birds-3-o-filme-b5ba78@agenda-familias-porto
+DTSTAMP:20261230T120254Z
+DTSTART;TZID=Europe/Lisbon:20270123T153000
+DTEND;TZID=Europe/Lisbon:20270123T170000
+SUMMARY:Cinema Digital “Angry Birds 3: O Filme”
+LOCATION:Cineteatro de Benavente\, Praça da República\, Benavente
+DESCRIPTION:“Angry Birds 3: O Filme” M/06 – Animação – 95m Reali
+ zador: John Rice Cineteatro de Benavente Sábado – 23 de janeiro – 15
+ :30h e 21:30h – Bilhetes à venda no Cineteatro de Benavente e online e
+ m https://municipe.cm-benavente.pt/ Preço: Sessão infantil (tarde) – 
+ 2\,50€ adultos + crianças | 2\,00€ para reformados Sessão normal (n
+ oite) – 3\,00€ adultos | 2\,5€ para menores de 25 anos | 2\,00€ p
+ ara reformados Sinopse: Um angry bird vai enfrentar o maior desafio da su
+ a vida: a paternidade… enquanto salva o mundo!\n\nhttps://agendadasfami
+ lias.github.io/e/ben-cinema-digital-angry-birds-3-o-filme-b5ba78/
+URL:https://agendadasfamilias.github.io/e/ben-cinema-digital-angry-birds-3
+ -o-filme-b5ba78/
+END:VEVENT
+END:VCALENDAR

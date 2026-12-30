@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:ses-vamos-para-a-rua-brincar-copia-ce03bf@agenda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Vamos para a Rua Brincar! (Cópia)
+LOCATION:Praça da Califórnia\, Sesimbra
+DESCRIPTION:dia 12 | sáb | 9.30 às 12.30h NUNCA MAIS É SÁBADO VAMOS PA
+ RA A RUA BRINCAR! A promoção do brincar ao ar livre na rua é também p
+ romoção da atividade física. Facilita o desenvolvimento de coordenaç
+ ão global\, equilíbrio e lateralidade\, agilidade e velocidade de reaç
+ ão\, força e resistência natural e motricidade fina. Os benefícios v
+ ão além da saúde física e refletem bem-estar emocional\, assim como d
+ esenvolvimento cognitivo. O brincar é um direito fundamental da criança
+  e um fator essencial para a saúde\, pretendemos devolver a infância ao
+  ar livre! Destinatários: famílias (recomenda-se o uso de…\n\nhttps:/
+ /agendadasfamilias.github.io/e/ses-vamos-para-a-rua-brincar-copia-ce03bf/
+URL:https://agendadasfamilias.github.io/e/ses-vamos-para-a-rua-brincar-cop
+ ia-ce03bf/
+END:VEVENT
+END:VCALENDAR

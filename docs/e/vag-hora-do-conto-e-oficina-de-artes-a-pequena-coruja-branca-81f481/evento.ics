@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:vag-hora-do-conto-e-oficina-de-artes-a-pequena-coruja-branca-81f481@ag
+ enda-familias-porto
+DTSTAMP:20261230T120253Z
+DTSTART;TZID=Europe/Lisbon:20270116T110000
+DTEND;TZID=Europe/Lisbon:20270116T123000
+SUMMARY:Hora do Conto e Oficina de Artes | A pequena coruja branca
+LOCATION:
+DESCRIPTION:Uma história sobre amizade\, diferença e aceitação! A Bibl
+ ioteca Municipal João Grave promove mais uma sessão da Hora do Conto e 
+ Oficina de Artes\, desta vez dedicada ao livro A pequena coruja branca\, 
+ de Tracey Corderoy. Nesta história\, uma pequena coruja branca parte à 
+ descoberta do mundo e encontra outras corujas\, muito coloridas e diferen
+ tes de si. Entusiasmada por fazer novas amizades\, depressa percebe que n
+ em sempre é fácil ser aceite quando somos diferentes. Uma narrativa que
+  convida as crianças a refletir sobre a amizade\, o respeito e a import
+ ância de valorizar aquilo que torna cada um…\n\nhttps://agendadasfamil
+ ias.github.io/e/vag-hora-do-conto-e-oficina-de-artes-a-pequena-coruja-bra
+ nca-81f481/
+URL:https://agendadasfamilias.github.io/e/vag-hora-do-conto-e-oficina-de-a
+ rtes-a-pequena-coruja-branca-81f481/
+END:VEVENT
+END:VCALENDAR

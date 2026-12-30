@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:0201-hora-do-conto@agenda-familias-porto
-DTSTAMP:20261230T114936Z
+DTSTAMP:20261230T120253Z
 DTSTART;TZID=Europe/Lisbon:20270102T110000
 DTEND;TZID=Europe/Lisbon:20270102T123000
 SUMMARY:Hora do Conto
-LOCATION:Largo do Amor de Perdição
+LOCATION:Largo Amor de Perdição
 DESCRIPTION:No dia 2 de janeiro\, a Joana Teixeira conduz-nos nesta Hora d
  o Conto. Duração: 60 minutos Faixa Etária: M/3 A programação de Nata
  l do Porto conta com uma Sala de Regulação Sensorial\, destinada a pess
