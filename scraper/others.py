@@ -120,8 +120,13 @@ def iso(y, m, d):
     return f'{y:04d}-{m:02d}-{d:02d}T12:00:00Z'
 
 
+def dotted(t):
+    """«10.30h» and «11.50 horas» → «10h30»: the full stop was read as the end of a number, which gave times such as 30:00."""
+    return re.sub(r'\b([01]?\d|2[0-3])\.([0-5]\d)\s*h(?:oras?\b)?', r'\1h\2', t or '')
+
+
 def hhmm(t):
-    m = re.search(r'(\d{1,2})\s*[:h]\s*(\d{2})?', t or '')
+    m = re.search(r'(\d{1,2})\s*[:h]\s*(\d{2})?', dotted(t))
     return f'{int(m.group(1)):02d}:{m.group(2) or "00"}' if m else ''
 
 
@@ -430,6 +435,7 @@ def lx_price(e):
 
 def weekly_hours(t):
     """The one time in «dom: 11h» or «sáb: 15h; dom: 15h»; '' when there are several or none."""
+    t = dotted(t)
     times = {hhmm(x) for x in re.findall(r'\d{1,2}\s*h\s*\d{0,2}', t or '')}
     return times.pop() if len(times) == 1 else ''
 
