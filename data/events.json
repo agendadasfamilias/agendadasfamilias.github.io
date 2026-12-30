@@ -2280,8 +2280,6 @@
 "src": "página do Alegro Alfragide",
 "cc": "Oeiras",
 "o": [
-"2026-12-28",
-"2026-12-29",
 "2026-12-30",
 "2027-01-02",
 "2027-01-03",
@@ -2328,7 +2326,6 @@
 "cc": "Braga",
 "hx": "15h00 + 18h00",
 "o": [
-"2026-12-29",
 "2026-12-30",
 "2027-01-02",
 "2027-01-03",
@@ -7359,143 +7356,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "O Dia Mais Curto: Amiguinhos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "16:00",
-"v": "Galeria da Biodiversidade – Centro Ciência Viva",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação para crianças a partir dos 3 anos (41 min), no dia mais curto do ano. Em parceria com a Short Circuit, apresenta às crianças as melhores curtas-metragens da Europa e convida a criar músicas mágicas com O Homem das Pernas Altas, tocar piano com Mora Mora ou dançar ao som do acordeão em Antonio.",
-"ins": false,
-"dur": "41 min",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-amiguinhos-cf36b9",
-"src": "página do festival",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
-"t": "O Dia Mais Curto: Curtinhas para Todos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "17:00",
-"v": "Auditório do Planetário do Porto – Centro Ciência Viva",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-curtinhas-para-todos-f3fb45",
-"src": "página do festival",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
-"t": "O Dia Mais Curto: Curtinhas para Todos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "15:30",
-"v": "Auditório do Centro Ciência Viva de Vila do Conde",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-curtinhas-para-todos-20511b",
-"src": "página do festival",
-"cc": "Vila do Conde",
-"f": "2026-12-21"
-},
-{
-"t": "A Caixa que Guardava o Natal",
-"st": "",
-"u": "https://pportodosmuseus.pt/2026/12/06/a-caixa-que-guardava-o-natal-oficina-de-natal-no-museu-dos-transportes-e-comunicacoes-porto/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-22T12:00:00Z",
-"h": "",
-"v": "Biblioteca da Alfândega do Porto",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "7+ anos",
-"p": 5.25,
-"pl": "5,25 €",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Oficina"
-],
-"d": "Oficina de Natal do Museu dos Transportes e Comunicações, às 10h00 ou às 14h00. Os participantes descobrem uma misteriosa caixa de mercadorias que esconde um antigo estúdio fotográfico e, com adereços, cenários e muita imaginação, criam histórias, dão vida às personagens através da fotografia e constroem um álbum fotográfico original. Para crianças a partir dos 7 anos, famílias e grupos (mínimo 10, máximo 20 participantes). Inscrição obrigatória pelo telefone 223 403 000. Idade: a partir dos 7 anos.",
-"ins": true,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-a-caixa-que-guardava-o-natal-f24691",
-"src": "PPorto dos Museus",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
 "t": "Campo de férias: Zoo de Santo Inácio",
 "st": "",
 "u": "https://estrelaseouricos.sapo.pt/atividade/escolher-campo-de-ferias-para-criancas/",
@@ -7666,6 +7526,143 @@
 "src": "revista Estrelas & Ouriços",
 "cc": "Lisboa",
 "f": "2026-12-23"
+},
+{
+"t": "O Dia Mais Curto: Amiguinhos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "16:00",
+"v": "Galeria da Biodiversidade – Centro Ciência Viva",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação para crianças a partir dos 3 anos (41 min), no dia mais curto do ano. Em parceria com a Short Circuit, apresenta às crianças as melhores curtas-metragens da Europa e convida a criar músicas mágicas com O Homem das Pernas Altas, tocar piano com Mora Mora ou dançar ao som do acordeão em Antonio.",
+"ins": false,
+"dur": "41 min",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-amiguinhos-cf36b9",
+"src": "página do festival",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
+"t": "O Dia Mais Curto: Curtinhas para Todos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "17:00",
+"v": "Auditório do Planetário do Porto – Centro Ciência Viva",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-curtinhas-para-todos-f3fb45",
+"src": "página do festival",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
+"t": "O Dia Mais Curto: Curtinhas para Todos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "15:30",
+"v": "Auditório do Centro Ciência Viva de Vila do Conde",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-curtinhas-para-todos-20511b",
+"src": "página do festival",
+"cc": "Vila do Conde",
+"f": "2026-12-21"
+},
+{
+"t": "A Caixa que Guardava o Natal",
+"st": "",
+"u": "https://pportodosmuseus.pt/2026/12/06/a-caixa-que-guardava-o-natal-oficina-de-natal-no-museu-dos-transportes-e-comunicacoes-porto/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-22T12:00:00Z",
+"h": "",
+"v": "Biblioteca da Alfândega do Porto",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "7+ anos",
+"p": 5.25,
+"pl": "5,25 €",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Oficina de Natal do Museu dos Transportes e Comunicações, às 10h00 ou às 14h00. Os participantes descobrem uma misteriosa caixa de mercadorias que esconde um antigo estúdio fotográfico e, com adereços, cenários e muita imaginação, criam histórias, dão vida às personagens através da fotografia e constroem um álbum fotográfico original. Para crianças a partir dos 7 anos, famílias e grupos (mínimo 10, máximo 20 participantes). Inscrição obrigatória pelo telefone 223 403 000. Idade: a partir dos 7 anos.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-a-caixa-que-guardava-o-natal-f24691",
+"src": "PPorto dos Museus",
+"cc": "Porto",
+"f": "2026-12-21"
 },
 {
 "t": "Histórias Cantadas com a Rute",
@@ -8857,6 +8854,42 @@
 "f": "2026-12-26"
 },
 {
+"t": "Natal com Todos - Concertos pelo Concelho | Aquaeductus Ensemble",
+"st": "",
+"u": "https://agenda.cm-viladoconde.pt/evento/natal-com-todos-concertos-pelo-concelho-or-aquaeductus-ensemble/",
+"m": "",
+"s": "2026-12-26T12:00:00Z",
+"e": "2027-01-03T12:00:00Z",
+"h": "",
+"v": "",
+"a": "",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Não indicado",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "No âmbito da programação de Natal promovida pela Câmara Municipal, entre novembro e janeiro, as freguesias do concelho vão acolher os concertos de Natal pelo coletivo de músicos do Conservatório de Música de Vila do Conde, “Aquaeductus Ensemble”. 28 novembro 21h30 - Igreja Matriz de Árvore (Divino Salvador) 29 novembro 16h00 - Igreja Paroquial de Guilhabreu 19h00 - Igreja de S. Cristóvão de Rio Mau (Românica) 30 novembro 21h30 - Igreja de Santiago de Labruge 1 dezembro 16h00 - Igreja Paroquial da Junqueira 19h00 - Igreja Paroquial de Touguinhó (Divino Salvador) 4 dezembro 21h30 - Igreja de Macieira da Maia (Divino Salvador) 5 dezembro 19h00 - Igreja Paroquial de Tougues (S. Vicente) 21h30 - Igreja Paroquial de S. Martinho de Fornelo 6 dezembro Igreja Paroquial Vilar do Pinheiro (Sta. Marinha) 11 dezembro 21h30 - Igreja de S. Pedro de Formariz - Vila do Conde 12 dezembro 19h00 - Igreja de S. Pedro de Mindelo 21h30 - Salão da Junta de Freguesia de Bagunte 13 dezembro 19h00 - Igreja de Santa Maria Azurara 18 dezembro 21h30 - Igreja Matriz de Vila Chã 19 dezembro 19h00 - Igreja de S. Bento de Vairão 21h30 - Igreja Paroquial de Fajozes 26 dezembro 19h00 - Salão da Junta de Freguesia de Arcos 21h30 - Igreja Paroquial de Gião 27 dezembro 16h00 - Igreja Paroquial de Sta. Eulália de Aveleda 19h00 - Igreja Paroquial de Sta. Cristina de Malta 2 janeiro 19h00 - Igreja Matriz de S. Pedro de Canidelo 21h30 - Igreja Paroquial de S. Gonçalo de Mosteiró 3 janeiro 16h00 - Igreja Paroquial de Sta. Marinha de Retorta 19h00 - Igreja Paroquial de Modivas (Divino Salvador)",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sflunz0ml8bmfk2l/_assets/1796215436925-agenda_concertos-concelho_26.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
+"id": "vc-natal-com-todos-concertos-pelo-concelho-aquaeductus-ensemble-9ab35f",
+"src": "Agenda Vila do Conde",
+"cc": "Vila do Conde",
+"f": "2026-12-26"
+},
+{
 "t": "Afinal… o Lobo não é mau – O musical",
 "st": "",
 "u": "https://elencoproducoes.com/afinalolobonaoemau/",
@@ -8928,51 +8961,13 @@
 "id": "m-super-circo-memoire-por-tras-da-cortina-e5152d",
 "src": "página do Super Circo",
 "cc": "Gondomar",
-"hx": "28/12: 16h00 · 29/12: 16h00 · 30/12: 16h00 · 1/1: 16h00 + 21h00 · 2/1: 16h00 + 21h00 · 3/1: 16h00",
+"hx": "30/12: 16h00 · 1/1: 16h00 + 21h00 · 2/1: 16h00 + 21h00 · 3/1: 16h00",
 "o": [
-"2026-12-28",
-"2026-12-29",
 "2026-12-30",
 "2027-01-01",
 "2027-01-02",
 "2027-01-03"
 ],
-"f": "2026-12-26"
-},
-{
-"t": "Natal com Todos - Concertos pelo Concelho | Aquaeductus Ensemble",
-"st": "",
-"u": "https://agenda.cm-viladoconde.pt/evento/natal-com-todos-concertos-pelo-concelho-or-aquaeductus-ensemble/",
-"m": "",
-"s": "2026-12-26T12:00:00Z",
-"e": "2027-01-03T12:00:00Z",
-"h": "",
-"v": "",
-"a": "",
-"ag": [
-"0-3",
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Não indicado",
-"sps": "estimado",
-"k": [
-"Palco"
-],
-"d": "No âmbito da programação de Natal promovida pela Câmara Municipal, entre novembro e janeiro, as freguesias do concelho vão acolher os concertos de Natal pelo coletivo de músicos do Conservatório de Música de Vila do Conde, “Aquaeductus Ensemble”. 28 novembro 21h30 - Igreja Matriz de Árvore (Divino Salvador) 29 novembro 16h00 - Igreja Paroquial de Guilhabreu 19h00 - Igreja de S. Cristóvão de Rio Mau (Românica) 30 novembro 21h30 - Igreja de Santiago de Labruge 1 dezembro 16h00 - Igreja Paroquial da Junqueira 19h00 - Igreja Paroquial de Touguinhó (Divino Salvador) 4 dezembro 21h30 - Igreja de Macieira da Maia (Divino Salvador) 5 dezembro 19h00 - Igreja Paroquial de Tougues (S. Vicente) 21h30 - Igreja Paroquial de S. Martinho de Fornelo 6 dezembro Igreja Paroquial Vilar do Pinheiro (Sta. Marinha) 11 dezembro 21h30 - Igreja de S. Pedro de Formariz - Vila do Conde 12 dezembro 19h00 - Igreja de S. Pedro de Mindelo 21h30 - Salão da Junta de Freguesia de Bagunte 13 dezembro 19h00 - Igreja de Santa Maria Azurara 18 dezembro 21h30 - Igreja Matriz de Vila Chã 19 dezembro 19h00 - Igreja de S. Bento de Vairão 21h30 - Igreja Paroquial de Fajozes 26 dezembro 19h00 - Salão da Junta de Freguesia de Arcos 21h30 - Igreja Paroquial de Gião 27 dezembro 16h00 - Igreja Paroquial de Sta. Eulália de Aveleda 19h00 - Igreja Paroquial de Sta. Cristina de Malta 2 janeiro 19h00 - Igreja Matriz de S. Pedro de Canidelo 21h30 - Igreja Paroquial de S. Gonçalo de Mosteiró 3 janeiro 16h00 - Igreja Paroquial de Sta. Marinha de Retorta 19h00 - Igreja Paroquial de Modivas (Divino Salvador)",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/sflunz0ml8bmfk2l/_assets/1796215436925-agenda_concertos-concelho_26.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
-"id": "vc-natal-com-todos-concertos-pelo-concelho-aquaeductus-ensemble-9ab35f",
-"src": "Agenda Vila do Conde",
-"cc": "Vila do Conde",
 "f": "2026-12-26"
 },
 {
@@ -9619,6 +9614,41 @@
 "f": "2026-12-26"
 },
 {
+"t": "O Pai Natal está nesta hora do conto",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
+"m": "",
+"s": "2026-12-27T12:00:00Z",
+"e": "2026-12-27T12:00:00Z",
+"h": "11:00",
+"v": "MAR Shopping Matosinhos",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 0,
+"pl": "0€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
+"src": "revista Estrelas & Ouriços",
+"cc": "Matosinhos",
+"f": "2026-12-23"
+},
+{
 "t": "Clara e o seu Quebra-Nozes",
 "st": "",
 "u": "https://www.teatrojlsilva.pt/evento/clara-e-seu-quebra-nozes",
@@ -9721,41 +9751,6 @@
 "src": "agenda de Santarém",
 "cc": "Santarém",
 "f": "2026-12-26"
-},
-{
-"t": "O Pai Natal está nesta hora do conto",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
-"m": "",
-"s": "2026-12-27T12:00:00Z",
-"e": "2026-12-27T12:00:00Z",
-"h": "11:00",
-"v": "MAR Shopping Matosinhos",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 0,
-"pl": "0€",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Histórias"
-],
-"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
-"src": "revista Estrelas & Ouriços",
-"cc": "Matosinhos",
-"f": "2026-12-23"
 },
 {
 "t": "Entre o Sol e a Lua",
@@ -15500,6 +15495,46 @@
 "src": "Agenda Aveiro",
 "cc": "Aveiro",
 "f": "2026-12-27"
+},
+{
+"t": "Elementos da natureza",
+"st": "",
+"u": "https://docs.google.com/forms/d/e/1FAIpQLSeyqJL19fHcDcXABFL63V-IHapmmwvkBJVqGBn4EvVOu7Toag/viewform",
+"m": "",
+"s": "2027-01-16T12:00:00Z",
+"e": "2027-03-13T12:00:00Z",
+"h": "15:00",
+"v": "Parque do Covelo",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "5–12 anos",
+"p": 15.0,
+"pl": "15 € por sessão ou 40 € pelas três",
+"ps": "indicado",
+"sp": "Exterior",
+"sps": "indicado",
+"k": [
+"Oficina"
+],
+"d": "Três tardes de sábado no bosque do Covelo para explorar, brincar e criar com os quatro elementos: Terra a 16 de janeiro, Água a 20 de fevereiro, Ar e Fogo a 13 de março. As sessões inspiram-se na pedagogia Waldorf e na Forest School. O preço inclui lanche, materiais e seguro, e o segundo filho tem 20% de desconto. É preciso inscrição, no formulário do organizador. A sessão pode ser cancelada se o tempo for perigoso. Idade: dos 5 aos 12 anos.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-elementos-da-natureza-dfb728",
+"src": "página de inscrição",
+"cc": "Porto",
+"o": [
+"2027-01-16",
+"2027-02-20",
+"2027-03-13"
+],
+"f": "2026-12-30"
 },
 {
 "t": "Aromáticas à Flor da Pele",

@@ -298,5 +298,24 @@
   "descricao": "Natal no Parque da Cerca, com pista de gelo, pista de arborismo, mercadinho, Casa do Pai Natal e ateliês para crianças.",
   "link": "https://www.cm-mgrande.pt/comunicar/eventos/evento/animacao-de-natal-na-marinha-grande-37",
   "fonte": "Câmara Municipal da Marinha Grande"
+ },
+ {
+  "titulo": "Elementos da natureza",
+  "data": "2027-01-16",
+  "data_fim": "2027-03-13",
+  "sessoes": [
+   "2027-01-16 15:00",
+   "2027-02-20 15:00",
+   "2027-03-13 15:00"
+  ],
+  "local": "Parque do Covelo",
+  "concelho": "Porto",
+  "preco": "15 € por sessão ou 40 € pelas três",
+  "idade": "dos 5 aos 12 anos",
+  "tipo": "Oficina",
+  "espaco": "Exterior",
+  "descricao": "Três tardes de sábado no bosque do Covelo para explorar, brincar e criar com os quatro elementos: Terra a 16 de janeiro, Água a 20 de fevereiro, Ar e Fogo a 13 de março. As sessões inspiram-se na pedagogia Waldorf e na Forest School. O preço inclui lanche, materiais e seguro, e o segundo filho tem 20% de desconto. É preciso inscrição, no formulário do organizador. A sessão pode ser cancelada se o tempo for perigoso.",
+  "link": "https://docs.google.com/forms/d/e/1FAIpQLSeyqJL19fHcDcXABFL63V-IHapmmwvkBJVqGBn4EvVOu7Toag/viewform",
+  "fonte": "página de inscrição"
  }
 ]

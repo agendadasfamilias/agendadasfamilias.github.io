@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-elementos-da-natureza-dfb728@agenda-familias-porto
+DTSTAMP:20261230T113110Z
+DTSTART;TZID=Europe/Lisbon:20270116T150000
+DTEND;TZID=Europe/Lisbon:20270116T163000
+RDATE;TZID=Europe/Lisbon:20270220T150000,20270313T150000
+SUMMARY:Elementos da natureza
+LOCATION:Parque do Covelo
+DESCRIPTION:Três tardes de sábado no bosque do Covelo para explorar\, br
+ incar e criar com os quatro elementos: Terra a 16 de janeiro\, Água a 20
+  de fevereiro\, Ar e Fogo a 13 de março. As sessões inspiram-se na peda
+ gogia Waldorf e na Forest School. O preço inclui lanche\, materiais e se
+ guro\, e o segundo filho tem 20% de desconto. É preciso inscrição\, no
+  formulário do organizador. A sessão pode ser cancelada se o tempo for 
+ perigoso. Idade: dos 5 aos 12 anos.\n\nhttps://agendadasfamilias.github.i
+ o/e/m-elementos-da-natureza-dfb728/
+URL:https://agendadasfamilias.github.io/e/m-elementos-da-natureza-dfb728/
+END:VEVENT
+END:VCALENDAR
