@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ptm-brrr-o-inverno-ja-chegou-60f7a6@agenda-familias-porto
-DTSTAMP:20261230T114532Z
+DTSTAMP:20261230T114936Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Brrr! O Inverno já chegou

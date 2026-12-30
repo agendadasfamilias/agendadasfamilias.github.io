@@ -2191,7 +2191,44 @@ def portimao():
     return out
 
 
-NEW = [('Santo Tirso', santo_tirso), ('Penafiel', penafiel), ('Valongo', valongo), ('Bragança', braganca), ('Vila Franca de Xira', vila_franca),
+# Tribo do Covelo (Porto): one page with the current cycle of Saturday sessions in the wood, «Datas: 19 de setembro 24 de outubro … Horários: … Local: …».
+def saturdays_of(t, today):
+    """Days without a year → dates. All the sessions are on Saturdays, which tells the year and leaves out a cycle from years ago."""
+    found = [(int(d), MON[m]) for d, m in re.findall(r'(\d{1,2}) de ' + MONTHS, norm(t))]
+    for year in (today.year - 1, today.year, today.year + 1):
+        out, y = [], year
+        for n, (d, m) in enumerate(found):
+            y += n > 0 and m < found[n - 1][1]
+            try:
+                out.append(datetime.date(y, m, d))
+            except ValueError:
+                break
+        if out and len(out) == len(found) and all(x.weekday() == 5 for x in out) and out[-1] >= today:
+            return out
+    return []
+
+
+def tribo_covelo():
+    url, today = 'https://tribocovelo.wixsite.com/tribo-do-covelo/inscri%C3%A7%C3%A3o', datetime.date.today()
+    s = soup(get(url))
+    for x in s(['script', 'style']):
+        x.decompose()
+    t = text(s).split('menu items.', 1)[-1].split(' Contactos ')[0].replace('\u200b', ' ').strip()
+    m = re.search(r'Datas?:(.*?)Hor[áa]rios?:\s*(\S+)', t)
+    days = saturdays_of(m.group(1), today) if m else []
+    hand = {x[:10] for e in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'manuais.json'), encoding='utf-8'))
+            if 'Covelo' in e.get('local', '') for x in e.get('sessoes') or [e['data']]}
+    if not days or hand & {f'{d}' for d in days}:       # over, or already added by hand
+        return []
+    ahead = [d for d in days if d >= today]
+    name = re.search(r'Ciclo d[aoe] \w+', t)
+    title = 'Tribo do Covelo: ' + (name.group(0).lower() if name else 'sessões no bosque')
+    return [raw(url=url, title=title, venue='Parque do Covelo', time=hhmm(m.group(2)), space='Exterior', tags=['Oficina'], days=[f'{d}' for d in ahead],
+                desc=re.sub(r'\s+', ' ', t[:m.start()] + ' É preciso inscrição.').strip()[:3000], cc='Porto', src='Tribo do Covelo', id=slug_id('tdc', f'{days[0]}', title),
+                family=True, **span((ahead[0], ahead[-1])))]
+
+
+NEW = [('Tribo do Covelo', tribo_covelo), ('Santo Tirso', santo_tirso), ('Penafiel', penafiel), ('Valongo', valongo), ('Bragança', braganca), ('Vila Franca de Xira', vila_franca),
        ('Marinha Grande', marinha_grande), ('Torres Vedras', torres_vedras), ('Portimão', portimao),
        ('Pombal', pombal), ('Madeira', madeira), ('Angra do Heroísmo', angra), ('Teatro Micaelense', micaelense), ('Ponta Delgada', ponta_delgada), ('Ribeira Grande', ribeira_grande),
        ('Leiria', leiria), ('Caldas da Rainha', caldas), ('Óbidos', obidos), ('Porto de Mós', porto_de_mos), ('Peniche', peniche),
