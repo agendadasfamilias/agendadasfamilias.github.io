@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:pov-cinema-asterix-o-reino-da-nubia-af832c@agenda-familias-porto
-DTSTAMP:20261231T083615Z
+DTSTAMP:20261231T132534Z
 DTSTART;TZID=Europe/Lisbon:20270110T153000
 DTEND;TZID=Europe/Lisbon:20270110T170000
 SUMMARY:Cinema “Astérix – O Reino da Núbia”

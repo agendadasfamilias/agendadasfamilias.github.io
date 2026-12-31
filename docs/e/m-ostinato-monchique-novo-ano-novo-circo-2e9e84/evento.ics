@@ -3,19 +3,19 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:m-ostinato-monchique-novo-ano-novo-circo-2e9e84@agenda-familias-porto
-DTSTAMP:20261231T083614Z
+DTSTAMP:20261231T132533Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 RDATE;VALUE=DATE:20270101,20270102,20270103
 SUMMARY:Ostinato – Monchique: Novo Ano\, Novo Circo
 LOCATION:Parque de Estacionamento Descansa Pernas\, Estrada de Sabóia\, M
  onchique
-DESCRIPTION:Horário: 30/12: 21h00 · 31/12: 22h00 · 1/1: 21h00 · 2/1: 2
- 1h00 · 3/1: 16h00\n\nCirco contemporâneo numa tenda\, com 13 artistas d
- a companhia francesa Akoreacro\, acrobacia e música ao vivo. Dura 75 min
- utos. As crianças até aos 11 anos pagam 5 €. Os adultos pagam 15 €.
-  Idade: a partir dos 6 anos.\n\nhttps://agendadasfamilias.github.io/e/m-o
- stinato-monchique-novo-ano-novo-circo-2e9e84/
+DESCRIPTION:Horário: 31/12: 22h00 · 1/1: 21h00 · 2/1: 21h00 · 3/1: 16h
+ 00\n\nCirco contemporâneo numa tenda\, com 13 artistas da companhia fran
+ cesa Akoreacro\, acrobacia e música ao vivo. Dura 75 minutos. As crianç
+ as até aos 11 anos pagam 5 €. Os adultos pagam 15 €. Idade: a partir
+  dos 6 anos.\n\nhttps://agendadasfamilias.github.io/e/m-ostinato-monchiqu
+ e-novo-ano-novo-circo-2e9e84/
 URL:https://agendadasfamilias.github.io/e/m-ostinato-monchique-novo-ano-no
  vo-circo-2e9e84/
 END:VEVENT

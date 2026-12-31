@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ses-aqui-ha-historia-a-joia-interior-aa5bef@agenda-familias-porto
-DTSTAMP:20261231T083614Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+DTSTAMP:20261231T132533Z
+DTSTART;TZID=Europe/Lisbon:20270105T153000
+DTEND;TZID=Europe/Lisbon:20270105T170000
 SUMMARY:Aqui Há História - A Joia Interior
 LOCATION:Polo de Leitura da Quinta do Conde
 DESCRIPTION:dia 5 | ter | 15.30h AQUI HÁ ESTÓRIA ... A JOIA INTERIOR de 

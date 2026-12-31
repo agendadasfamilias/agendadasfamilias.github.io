@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ses-vamos-para-a-rua-brincar-copia-ce03bf@agenda-familias-porto
-DTSTAMP:20261231T083615Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTAMP:20261231T132534Z
+DTSTART;TZID=Europe/Lisbon:20270109T123000
+DTEND;TZID=Europe/Lisbon:20270109T140000
 SUMMARY:Vamos para a Rua Brincar! (Cópia)
 LOCATION:Praça da Califórnia\, Sesimbra
 DESCRIPTION:dia 12 | sáb | 9.30 às 12.30h NUNCA MAIS É SÁBADO VAMOS PA

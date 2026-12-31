@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:via-viana-coracao-do-natal-0ab63c@agenda-familias-porto
-DTSTAMP:20261231T083614Z
+DTSTAMP:20261231T132533Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270106
 SUMMARY:Viana Coração do Natal
@@ -12,13 +12,12 @@ DESCRIPTION:De 17 a 23 de dezembro Marina - Espelho de água - O lugar ond
  e brilhamos 18h30 – 19h30 – 20h30 – 21h30 – 22h30 – 23h30 Até 
  30 de dezembro Cinema – Viana -A lenda dos corações de ouro – Esta
  ção Viana Shopping Mercado de Natal – 4 a 23 de dezembro de 2026 Loca
- is: · Jardim Público – JARDIM DOS DESEJOS (consultar programa especí
- fico) · Largo Maestro Zé Pedro - LARGO DO CHOCOLATE (consultar programa
-  específico) HORÁRIOS: De 4 a 18 de dezembro: · De segunda a quinta-fe
- ira: 17H30 – 20H30 · Sexta-feira e véspera de feriado (7 de dezembro)
- : 17h30 – 23h30 · Sábado: 11h30 – 23h30 · Domingo e feriado (8…\
- n\nhttps://agendadasfamilias.github.io/e/via-viana-coracao-do-natal-0ab63
- c/
+ is Jardim Público – JARDIM DOS DESEJOS (consultar programa específico
+ ) Largo Maestro Zé Pedro - LARGO DO CHOCOLATE (consultar programa espec
+ ífico) HORÁRIOS De 4 a 18 de dezembro De segunda a quinta-feira: 17H30 
+ – 20H30 Sexta-feira e véspera de feriado (7 de dezembro): 17h30 – 23
+ h30 Sábado: 11h30 – 23h30 Domingo e feriado (8 de dezembro):…\n\nhtt
+ ps://agendadasfamilias.github.io/e/via-viana-coracao-do-natal-0ab63c/
 URL:https://agendadasfamilias.github.io/e/via-viana-coracao-do-natal-0ab63
  c/
 END:VEVENT

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:tvd-em-busca-do-mundo-invisivel-do-jurassico-06b14d@agenda-familias-po
+ rto
+DTSTAMP:20261231T132534Z
+DTSTART;TZID=Europe/Lisbon:20270130T143000
+DTEND;TZID=Europe/Lisbon:20270130T160000
+SUMMARY:Em busca do mundo invisível do Jurássico
+LOCATION:Centro Interpretativo da Reserva Natural Local Foz Azul\, Assenta
+DESCRIPTION:Quando pensamos no Jurássico\, só nos recordamos dos animais
+  gigantescos como os dinossauros\, mas na realidade existem vestígios de
+  outros animais\, cujos restos ósseos fossilizados são quase invisívei
+ s a olho nu. Neste workshop \, os participantes terão uma ideia mais cla
+ ra sobre os ecossistemas do Jurássico de Torres Vedras\, compostos por p
+ equenos lagartos\, mamíferos\, crocodilomorfos e anfíbios. Vem procurar
+  connosco nas lupas binoculares os restos destes seres diminutos...que su
+ rpresas nos aguardarão no meio dos sedimentos? Para: M/6 (famílias). Ho
+ rário: 14h30 às 16h30. É preciso fazer…\n\nhttps://agendadasfamilias
+ .github.io/e/tvd-em-busca-do-mundo-invisivel-do-jurassico-06b14d/
+URL:https://agendadasfamilias.github.io/e/tvd-em-busca-do-mundo-invisivel-
+ do-jurassico-06b14d/
+END:VEVENT
+END:VCALENDAR

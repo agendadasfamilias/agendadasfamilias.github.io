@@ -4,9 +4,9 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:aco-manhas-desportivas-na-piscina-municipal-de-corroios-02a58a@agenda-
  familias-porto
-DTSTAMP:20261231T083615Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTAMP:20261231T132534Z
+DTSTART;TZID=Europe/Lisbon:20270117T115000
+DTEND;TZID=Europe/Lisbon:20270117T132000
 SUMMARY:Manhãs Desportivas na Piscina Municipal de Corroios
 LOCATION:
 DESCRIPTION:Aulas abertas integradas nos Jogos do Seixal 2027. Os particip
