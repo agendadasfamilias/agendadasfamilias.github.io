@@ -2286,11 +2286,14 @@ def bibliotecas_porto():
         blocks = blocks[:next((n for n, x in enumerate(blocks) if x.startswith('ENDEREÇO')), 12)]
         body = max(blocks, key=len, default='')
         info = next((x for x in blocks if x != body and re.search(r'entrada|inscri', norm(x)) and len(x) > 15), '')
+        # The ages of this session come first: the text can speak of the whole series («dos 2 aos 6 anos»).
+        ages = re.search(r'\bdos \d+ aos \d+ anos', info, re.I)
+        for_ages = ages.group(0).capitalize() + '. ' if ages else ''
         title = part('Display Title')
         if not (is_family(title, part('Tipo'), info, body) or re.search(r'famil|biblioteca ludica|mais novos|hora do conto|pais e filhos', norm(title))):
             continue
         out.append(raw(url=url, more=url, title=re.sub(r'(?<=» de )[^—|]+', lambda m: names(m.group(0)), nice(title, body)), venue=names(part('Local').split(' / ')[0]),
-                       price=re.sub(r'^(?:(?:entradas?|inscriç(?:ão|ões)) )+(?=entrada)', '', info, flags=re.I)[:120], tags=[part('Tipo').lower()], desc=(body + ' ' + info).strip()[:3000], img=meta(page, 'og:image'), cc='Porto',
+                       price=re.sub(r'^(?:(?:entradas?|inscriç(?:ão|ões)) )+(?=entrada)', '', info, flags=re.I)[:120], tags=[part('Tipo').lower()], desc=(for_ages + body + ' ' + info).strip()[:3000], img=meta(page, 'og:image'), cc='Porto',
                        src='Bibliotecas do Porto', id=slug_id('bdp', url, title), family=True, **when))
     return out
 

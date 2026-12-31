@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:odi-antes-que-o-son-h-o-chegue-0d9d9d@agenda-familias-porto
-DTSTAMP:20261231T083350Z
+DTSTAMP:20261231T083615Z
 DTSTART;TZID=Europe/Lisbon:20270219T204500
 DTEND;TZID=Europe/Lisbon:20270219T221500
 SUMMARY:Antes que o son(h)o chegue

@@ -79,7 +79,7 @@ def join_venues(events):
                 twin[k] = v[k]
         if twin.get('p') is None and v.get('p') is not None:
             twin.update(p=v['p'], pl=v['pl'], ps=v['ps'])
-        if v['ags'] == 'indicado' and twin.get('ags') != 'indicado' or twin.get('agl') == 'Bebés e crianças':
+        if v['id'].startswith('bdp-') and '–' in v['agl'] or v['ags'] == 'indicado' and twin.get('ags') != 'indicado' or twin.get('agl') == 'Bebés e crianças':
             twin.update(ag=v['ag'], agl=v['agl'], ags=v['ags'])
     print(f'Venues: {len(own)}, {len(own) - len(out)} joined with the Agenda Porto')
     mine = {id(e) for e in own}

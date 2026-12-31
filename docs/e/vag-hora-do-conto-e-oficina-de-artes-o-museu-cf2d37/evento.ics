@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:vag-hora-do-conto-e-oficina-de-artes-o-museu-cf2d37@agenda-familias-po
  rto
-DTSTAMP:20261231T083350Z
+DTSTAMP:20261231T083615Z
 DTSTART;TZID=Europe/Lisbon:20270130T110000
 DTEND;TZID=Europe/Lisbon:20270130T123000
 SUMMARY:Hora do Conto e Oficina de Artes | O Museu

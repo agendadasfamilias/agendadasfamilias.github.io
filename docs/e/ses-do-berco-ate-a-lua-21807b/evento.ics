@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ses-do-berco-ate-a-lua-21807b@agenda-familias-porto
-DTSTAMP:20261231T083350Z
+DTSTAMP:20261231T083614Z
 DTSTART;TZID=Europe/Lisbon:20270107T110000
 DTEND;TZID=Europe/Lisbon:20270107T123000
 SUMMARY:Do Berço até à Lua ...

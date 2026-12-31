@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:lei-hora-do-conto-brrr-que-frio-913748@agenda-familias-porto
-DTSTAMP:20261231T083350Z
+DTSTAMP:20261231T083615Z
 DTSTART;TZID=Europe/Lisbon:20270123T150000
 DTEND;TZID=Europe/Lisbon:20270123T163000
 SUMMARY:Hora do Conto - «Brrr que frio!?»
