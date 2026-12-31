@@ -12514,9 +12514,6 @@
 "st": "com Jean Soares",
 "u": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27/",
 "m": "https://www.bibliotecasdoporto.pt/evento/biblioteca-ludica-tab-lab/",
-"s": "2027-01-07T16:00:00Z",
-"e": "2027-01-28T17:30:00Z",
-"h": "",
 "v": "Biblioteca Popular de Pedro Ivo",
 "a": "Praça do Marquês de Pombal",
 "ag": [
@@ -12541,14 +12538,16 @@
 "id": "bibliotecas-do-porto-biblioteca-ludica-tab-lab-jan27",
 "src": "Agenda Porto",
 "cc": "Porto",
-"hx": "7, 14, 21 e 28 jan",
+"f": "2026-12-21",
+"s": "2027-01-07T12:00:00Z",
+"e": "2027-01-28T12:00:00Z",
+"h": "16:00",
 "o": [
 "2027-01-07",
 "2027-01-14",
 "2027-01-21",
 "2027-01-28"
-],
-"f": "2026-12-21"
+]
 },
 {
 "t": "O Rei Manda...Brincar na Cidade",
@@ -15318,9 +15317,6 @@
 "st": "Histórias com Sentidos com Helena Vieira e Graça Lacerda",
 "u": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-historias-com-sentidos-o-melhor-presente-de-virgis-sidlauskas/",
 "m": "https://www.bibliotecasdoporto.pt/evento/historias-com-sentidos-o-melhor-presente-de-virgis-sidlauskas/",
-"s": "2027-01-16T10:30:00Z",
-"e": "2027-01-16T16:30:00Z",
-"h": "10:30",
 "v": "Biblioteca Municipal Almeida Garrett",
 "a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
 "ag": [
@@ -15346,7 +15342,11 @@
 "id": "bibliotecas-do-porto-historias-com-sentidos-o-melhor-presente-de-virgis-sidlauskas",
 "src": "Agenda Porto",
 "cc": "Porto",
-"f": "2026-12-21"
+"f": "2026-12-21",
+"s": "2027-01-16T12:00:00Z",
+"e": "2027-01-16T12:00:00Z",
+"h": "10:30",
+"hx": "10h30 + 15h30"
 },
 {
 "t": "Filminhos Infantis à Solta Pelo País",
@@ -16206,6 +16206,40 @@
 "f": "2026-12-30"
 },
 {
+"t": "Tab-Lab",
+"st": "Biblioteca Lúdica com Jean Soares",
+"u": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-1601/",
+"m": "https://www.bibliotecasdoporto.pt/evento/biblioteca-ludica-tab-lab-1796817502402/",
+"v": "Biblioteca Municipal Almeida Garrett",
+"a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Gostas de descobrir novos jogos e de viver aventuras à volta de uma mesa? O TAB-LAB é o novo laboratório de descobertas das Bibliotecas do Porto. Com encontros regulares abertos a todos, esta atividade desafia ao pensamento critico e estratégico e aumenta o espírito de cooperação. Em cada sessão, damos destaque a um jogo novo da coleção da Biblioteca, sem deixar de explorar a diversidade de jogos que temos à disposição.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "bibliotecas-do-porto-biblioteca-ludica-tab-lab-1601",
+"src": "Agenda Porto",
+"cc": "Porto",
+"f": "2026-12-21",
+"s": "2027-01-16T12:00:00Z",
+"e": "2027-01-16T12:00:00Z",
+"h": "15:00"
+},
+{
 "t": "Aromáticas à Flor da Pele",
 "st": "Ciência em Família",
 "u": "https://www.agenda-porto.pt/evento/1601-ciencia-em-familia-or-aromaticas-a-flor-da-pele/",
@@ -16236,40 +16270,6 @@
 "cap": null,
 "i": "https://img.bndlyr.com/nsa343pdfl/_assets/oficina-de-sabonetes-artesanais-com-lavanda_marta-tavares.png?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
 "id": "1601-ciencia-em-familia-or-aromaticas-a-flor-da-pele",
-"src": "Agenda Porto",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
-"t": "Tab-Lab",
-"st": "Biblioteca Lúdica com Jean Soares",
-"u": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-biblioteca-ludica-tab-lab-1601/",
-"m": "https://www.bibliotecasdoporto.pt/evento/biblioteca-ludica-tab-lab-1796817502402/",
-"s": "2027-01-16T15:00:00Z",
-"e": "2027-01-16T16:30:00Z",
-"h": "15:00",
-"v": "Biblioteca Municipal Almeida Garrett",
-"a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": 0,
-"pl": "Gratuito",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Outro"
-],
-"d": "Gostas de descobrir novos jogos e de viver aventuras à volta de uma mesa? O TAB-LAB é o novo laboratório de descobertas das Bibliotecas do Porto. Com encontros regulares abertos a todos, esta atividade desafia ao pensamento critico e estratégico e aumenta o espírito de cooperação. Em cada sessão, damos destaque a um jogo novo da coleção da Biblioteca, sem deixar de explorar a diversidade de jogos que temos à disposição.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "bibliotecas-do-porto-biblioteca-ludica-tab-lab-1601",
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"
@@ -16729,6 +16729,41 @@
 "f": "2026-12-30"
 },
 {
+"t": "As Aventuras do Lobo Faminto",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
+"m": "",
+"s": "2027-01-17T12:00:00Z",
+"e": "2027-01-17T12:00:00Z",
+"h": "",
+"v": "Teatro Sá da Bandeira",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 9.0,
+"pl": "9€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-as-aventuras-do-lobo-faminto-f8a1c5",
+"src": "revista Estrelas & Ouriços",
+"cc": "Porto",
+"f": "2026-12-23"
+},
+{
 "t": "Mozart e Strauss: histórias contadas pela orquestra",
 "st": "",
 "u": "https://casadamusica.com/event/mozart-e-strauss-historias-contadas-pela-orquestra/?selected_session=61944",
@@ -16763,41 +16798,6 @@
 "src": "Casa da Música",
 "cc": "Porto",
 "f": "2026-12-26"
-},
-{
-"t": "As Aventuras do Lobo Faminto",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-no-porto/",
-"m": "",
-"s": "2027-01-17T12:00:00Z",
-"e": "2027-01-17T12:00:00Z",
-"h": "",
-"v": "Teatro Sá da Bandeira",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 9.0,
-"pl": "9€",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Palco"
-],
-"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-as-aventuras-do-lobo-faminto-f8a1c5",
-"src": "revista Estrelas & Ouriços",
-"cc": "Porto",
-"f": "2026-12-23"
 },
 {
 "t": "Exposição desenho – “As casas da vila em 2d - Onde mora a família e a memória”, pelos alunos da turma e4 da escola Básica Nº 1 da Moita",
@@ -17158,42 +17158,6 @@
 "f": "2026-12-30"
 },
 {
-"t": "Tecelagem: dos fios fazemos tecidos",
-"st": "Oficina para famílias — Saber Fazer",
-"u": "https://www.agenda-porto.pt/evento/oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos/",
-"m": "https://www.bibliotecasdoporto.pt/evento/oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos/",
-"s": "2027-01-23T11:00:00Z",
-"e": "2027-01-23T12:00:00Z",
-"h": "11:00",
-"v": "Biblioteca Municipal Almeida Garrett",
-"a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
-"ag": [
-"0-3",
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "estimado",
-"agl": "Idade não indicada",
-"p": 0,
-"pl": "Gratuito",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Oficina"
-],
-"d": "Em família, os participantes terão a oportunidade de aprender sobre diversas técnicas de produção, produzindo objetos e manipulando diferentes materiais. Da tecelagem à cerâmica, passando pela encadernação e pela feltragem, em cada atividade será explorada uma técnica diferente. Nesta sessão, proporcionamos uma introdução prática à tecelagem, convidando as famílias a explorar o tear e as suas possibilidades criativas. Durante a sessão e com recursos a verdadeiros teares de quadros, aprenderemos os princípios básicos da tecelagem e iremos criar as nossas próprias composições têxteis com fios de diversas cores e texturas. No final, os participantes poderão levar consigo os tecidos que criaram.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/slgso3uvbp8d6xgm/_assets/1797346233375-tecelagem-sf-10.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
-"id": "oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos",
-"src": "Agenda Porto",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
 "t": "Pequenos Construtores, Grandes Navegações #3",
 "st": "Oficina para famílias com Gonçalo Fonseca",
 "u": "https://www.agenda-porto.pt/evento/pequenos-construtores-grandes-navegacoes-3/",
@@ -17227,6 +17191,40 @@
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"
+},
+{
+"t": "Tecelagem: dos fios fazemos tecidos",
+"st": "Oficina para famílias — Saber Fazer",
+"u": "https://www.agenda-porto.pt/evento/oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos/",
+"m": "https://www.bibliotecasdoporto.pt/evento/oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos/",
+"v": "Biblioteca Municipal Almeida Garrett",
+"a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6–12 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Em família, os participantes terão a oportunidade de aprender sobre diversas técnicas de produção, produzindo objetos e manipulando diferentes materiais. Da tecelagem à cerâmica, passando pela encadernação e pela feltragem, em cada atividade será explorada uma técnica diferente. Nesta sessão, proporcionamos uma introdução prática à tecelagem, convidando as famílias a explorar o tear e as suas possibilidades criativas. Durante a sessão e com recursos a verdadeiros teares de quadros, aprenderemos os princípios básicos da tecelagem e iremos criar as nossas próprias composições têxteis com fios de diversas cores e texturas. No final, os participantes poderão levar consigo os tecidos que criaram.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/slgso3uvbp8d6xgm/_assets/1797346233375-tecelagem-sf-10.jpg?fit=fill&w=1024?fit=pad&w=1200&h=630&bg=ffffff",
+"id": "oficina-para-familias-tecelagem-dos-fios-fazemos-tecidos",
+"src": "Agenda Porto",
+"cc": "Porto",
+"f": "2026-12-21",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "11:00"
 },
 {
 "t": "Flea Market Porto",
@@ -18934,41 +18932,6 @@
 "f": "2026-12-21"
 },
 {
-"t": "Frio e Aconchego: Histórias de Inverno",
-"st": "Clube de Leitura para Pais e Filhos com Helena Vieira e Verónica Magalhães",
-"u": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno-1796892447423/",
-"m": "https://www.bibliotecasdoporto.pt/evento/clube-de-leitura-para-pais-e-filhos-frio-e-aconchego-historias-de-inverno/",
-"s": "2027-01-30T11:00:00Z",
-"e": "2027-01-30T12:30:00Z",
-"h": "11:00",
-"v": "Biblioteca Municipal Almeida Garrett",
-"a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "4+ anos",
-"p": 0,
-"pl": "Gratuito",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Histórias"
-],
-"d": "Clube de leitura mensal pensado para crianças dos 2 aos 6 anos e os seus pais ou acompanhantes, onde os livros são o ponto de partida para descobrir, imaginar, brincar e criar juntos. Todos os meses teremos um novo tema e uma nova história para explorar através da leitura, da música, do movimento, da conversa e de pequenas atividades criativas. Porque ler com uma criança é muito mais do que virar páginas: é criar memórias, despertar a imaginação e descobrir o mundo lado a lado. No primeiro encontro vamos descobrir o prazer de ouvir e partilhar histórias, explorar a biblioteca e deixar a imaginação ganhar vida entre páginas, palavras e imagens. Porque toda a grande aventura começa com um «Era uma vez…».",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno-1796892447423",
-"src": "Agenda Porto",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
 "t": "Curtas da Letónia",
 "st": "IndieJúnior Porto",
 "u": "https://www.agenda-porto.pt/evento/indiejunior-porto-curtas-da-letonia/",
@@ -19001,6 +18964,41 @@
 "src": "Agenda Porto",
 "cc": "Porto",
 "f": "2026-12-21"
+},
+{
+"t": "Frio e Aconchego: Histórias de Inverno",
+"st": "Clube de Leitura para Pais e Filhos com Helena Vieira e Verónica Magalhães",
+"u": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno-1796892447423/",
+"m": "https://www.bibliotecasdoporto.pt/evento/clube-de-leitura-para-pais-e-filhos-frio-e-aconchego-historias-de-inverno/",
+"v": "Biblioteca Municipal Almeida Garrett",
+"a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "4+ anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Clube de leitura mensal pensado para crianças dos 2 aos 6 anos e os seus pais ou acompanhantes, onde os livros são o ponto de partida para descobrir, imaginar, brincar e criar juntos. Todos os meses teremos um novo tema e uma nova história para explorar através da leitura, da música, do movimento, da conversa e de pequenas atividades criativas. Porque ler com uma criança é muito mais do que virar páginas: é criar memórias, despertar a imaginação e descobrir o mundo lado a lado. No primeiro encontro vamos descobrir o prazer de ouvir e partilhar histórias, explorar a biblioteca e deixar a imaginação ganhar vida entre páginas, palavras e imagens. Porque toda a grande aventura começa com um «Era uma vez…».",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno-1796892447423",
+"src": "Agenda Porto",
+"cc": "Porto",
+"f": "2026-12-21",
+"s": "2027-01-30T12:00:00Z",
+"e": "2027-01-30T12:00:00Z",
+"h": "11:00"
 },
 {
 "t": "Há cientistas na BIJ",
@@ -19667,6 +19665,75 @@
 "f": "2026-12-30"
 },
 {
+"t": "Frio e Aconchego: Histórias de Inverno",
+"st": "Clube de Leitura para Pais e Filhos com Helena Vieira e Verónica Magalhães",
+"u": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno/",
+"m": "https://www.bibliotecasdoporto.pt/evento/clube-de-leitura-para-pais-e-filhos-frio-e-aconchego-historias-de-inverno-1796810754271/",
+"v": "Biblioteca Municipal Almeida Garrett",
+"a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
+"ag": [
+"3-6",
+"6-10"
+],
+"ags": "indicado",
+"agl": "4–6 anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Clube de leitura mensal pensado para crianças dos 4 aos 6 anos e os seus pais ou acompanhantes, onde os livros são o ponto de partida para descobrir, imaginar, brincar e criar juntos. Todos os meses teremos um novo tema e uma nova história para explorar através da leitura, da música, do movimento, da conversa e de pequenas atividades criativas. Porque ler com uma criança é muito mais do que virar páginas: é criar memórias, despertar a imaginação e descobrir o mundo lado a lado. No primeiro encontro vamos descobrir o prazer de ouvir e partilhar histórias, explorar a biblioteca e deixar a imaginação ganhar vida entre páginas, palavras e imagens. Porque toda a grande aventura começa com um «Era uma vez…». Entrada gratuita mediante inscrição / 8 crianças por sessão (cada criança pode ser acompanhada por um ou dois adultos) Destinatários: Dos 4 aos 6 anos",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno",
+"src": "Agenda Porto",
+"cc": "Porto",
+"f": "2026-12-21",
+"s": "2027-01-30T12:00:00Z",
+"e": "2027-01-30T12:00:00Z",
+"h": "15:30"
+},
+{
+"t": "A Missão do Marquês",
+"st": "Passeios Literários em Família com Graça Lacerda",
+"u": "https://www.agenda-porto.pt/evento/passeios-literarios-em-familia-a-missao-do-marques/",
+"m": "https://www.bibliotecasdoporto.pt/evento/passeios-literarios-em-familia-a-missao-do-marques/",
+"v": "Biblioteca Popular de Pedro Ivo",
+"a": "Praça do Marquês de Pombal",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Exposição e visita"
+],
+"d": "As famílias são convidadas a descobrir a cidade a um ritmo tranquilo, num percurso que estimula a imaginação e a curiosidade. Ao longo do passeio, jogos de palavras e pequenos desafios criativos promovem a participação ativa e o diálogo entre diferentes gerações, transformando o espaço urbano num lugar de encontro, partilha e descoberta. Quem foi este Marquês? O que mudou no Porto? Que histórias se escondem neste jardim? E será que os livros nos podem ajudar a encontrar as respostas? Ao longo desta missão há curiosidades, atividades e desafios para pequenos exploradores. Um passeio pensado para aproximar famílias, livros, património e cidade. Inscrição através de formulário em bibliotecasdoporto.pt ou bmp.cm-porto.pt Entrada gratuita / 20 participantes. Para crianças dos 3 aos 10 anos.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "passeios-literarios-em-familia-a-missao-do-marques",
+"src": "Agenda Porto",
+"cc": "Porto",
+"f": "2026-12-21",
+"s": "2027-01-30T12:00:00Z",
+"e": "2027-01-30T12:00:00Z",
+"h": "15:30"
+},
+{
 "t": "Beat Street, de Stan Lathan",
 "st": "IndieJúnior Porto: O Meu Primeiro Filme, com Mundo Segundo",
 "u": "https://www.agenda-porto.pt/evento/indiejunior-o-meu-primeiro-filme/",
@@ -19733,75 +19800,6 @@
 "src": "Agenda Porto",
 "cc": "Porto",
 "hx": "15h00–17h00",
-"f": "2026-12-21"
-},
-{
-"t": "Frio e Aconchego: Histórias de Inverno",
-"st": "Clube de Leitura para Pais e Filhos com Helena Vieira e Verónica Magalhães",
-"u": "https://www.agenda-porto.pt/evento/bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno/",
-"m": "https://www.bibliotecasdoporto.pt/evento/clube-de-leitura-para-pais-e-filhos-frio-e-aconchego-historias-de-inverno-1796810754271/",
-"s": "2027-01-30T15:30:00Z",
-"e": "2027-01-30T17:00:00Z",
-"h": "15:30",
-"v": "Biblioteca Municipal Almeida Garrett",
-"a": "Jardins do Palácio de Cristal, R. de Dom Manuel II",
-"ag": [
-"3-6",
-"6-10"
-],
-"ags": "indicado",
-"agl": "4–6 anos",
-"p": 0,
-"pl": "Gratuito",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Histórias"
-],
-"d": "Clube de leitura mensal pensado para crianças dos 4 aos 6 anos e os seus pais ou acompanhantes, onde os livros são o ponto de partida para descobrir, imaginar, brincar e criar juntos. Todos os meses teremos um novo tema e uma nova história para explorar através da leitura, da música, do movimento, da conversa e de pequenas atividades criativas. Porque ler com uma criança é muito mais do que virar páginas: é criar memórias, despertar a imaginação e descobrir o mundo lado a lado. No primeiro encontro vamos descobrir o prazer de ouvir e partilhar histórias, explorar a biblioteca e deixar a imaginação ganhar vida entre páginas, palavras e imagens. Porque toda a grande aventura começa com um «Era uma vez…». Entrada gratuita mediante inscrição / 8 crianças por sessão (cada criança pode ser acompanhada por um ou dois adultos) Destinatários: Dos 4 aos 6 anos",
-"ins": true,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "bibliotecas-do-porto-clube-de-leitura-para-pais-e-filhos-historias-de-inverno",
-"src": "Agenda Porto",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
-"t": "A Missão do Marquês",
-"st": "Passeios Literários em Família com Graça Lacerda",
-"u": "https://www.agenda-porto.pt/evento/passeios-literarios-em-familia-a-missao-do-marques/",
-"m": "https://www.bibliotecasdoporto.pt/evento/passeios-literarios-em-familia-a-missao-do-marques/",
-"s": "2027-01-30T15:30:00Z",
-"e": "2027-01-30T16:30:00Z",
-"h": "15:30",
-"v": "Biblioteca Popular de Pedro Ivo",
-"a": "Praça do Marquês de Pombal",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 0,
-"pl": "Gratuito",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Exposição e visita"
-],
-"d": "As famílias são convidadas a descobrir a cidade a um ritmo tranquilo, num percurso que estimula a imaginação e a curiosidade. Ao longo do passeio, jogos de palavras e pequenos desafios criativos promovem a participação ativa e o diálogo entre diferentes gerações, transformando o espaço urbano num lugar de encontro, partilha e descoberta. Quem foi este Marquês? O que mudou no Porto? Que histórias se escondem neste jardim? E será que os livros nos podem ajudar a encontrar as respostas? Ao longo desta missão há curiosidades, atividades e desafios para pequenos exploradores. Um passeio pensado para aproximar famílias, livros, património e cidade. Inscrição através de formulário em bibliotecasdoporto.pt ou bmp.cm-porto.pt Entrada gratuita / 20 participantes. Para crianças dos 3 aos 10 anos.",
-"ins": true,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "passeios-literarios-em-familia-a-missao-do-marques",
-"src": "Agenda Porto",
-"cc": "Porto",
 "f": "2026-12-21"
 },
 {
@@ -21719,39 +21717,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "Nanook do Norte",
-"st": "Sessões para Famílias · Robert Flaherty",
-"u": "https://www.batalhacentrodecinema.pt/program/nanook-do-norte/",
-"m": "",
-"s": "2027-02-20T12:00:00Z",
-"e": "2027-02-20T12:00:00Z",
-"h": "15:15",
-"v": "Batalha Centro de Cinema",
-"a": "Praça da Batalha, 47",
-"ag": [
-"10+"
-],
-"ags": "indicado",
-"agl": "12+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Na sua primeira longa-metragem, Robert Flaherty, pioneiro no género do documentário, leva-nos numa viagem até ao Ártico canadiano para conhecer o quotidiano do povo inuíte e a sua luta pela sobrevivência num ambiente extremo. Entre a observação e a encenação, Flaherty regista e dramatiza a vida de Nanook e a sua família enquanto enfrentam o frio, caçam, pescam e constroem um iglu, com coragem e engenho. Nanook tem fascinado Paula Gaitán — e Luz Nos Trópicos ecoa alguma das suas ideias e imagens. Cem anos depois, revisitamo-lo em conjunto com Maribel Mendes Sobreira, filósofa, professora e cofundadora do Colectivo FACA, que fará uma contextualização crítica da obra e das suas contradições. Sessão apresentada por Maribel Mendes Sobreira (filósofa e professora) Classificação: M/12.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/nanook-of-the-north-batalha.jpg?fit=fill&w=800",
-"id": "bat-nanook-do-norte-f8b503",
-"src": "Batalha Centro de Cinema",
-"cc": "Porto",
-"f": "2026-12-26"
-},
-{
 "t": "Quando a luz desenha",
 "st": "",
 "u": "https://estrelaseouricos.sapo.pt/atividade/atividades-para-criancas-nas-bibliotecas-de-lisboa-e-do-porto/",
@@ -21784,6 +21749,39 @@
 "src": "revista Estrelas & Ouriços",
 "cc": "Barreiro",
 "f": "2026-12-28"
+},
+{
+"t": "Nanook do Norte",
+"st": "Sessões para Famílias · Robert Flaherty",
+"u": "https://www.batalhacentrodecinema.pt/program/nanook-do-norte/",
+"m": "",
+"s": "2027-02-20T12:00:00Z",
+"e": "2027-02-20T12:00:00Z",
+"h": "15:15",
+"v": "Batalha Centro de Cinema",
+"a": "Praça da Batalha, 47",
+"ag": [
+"10+"
+],
+"ags": "indicado",
+"agl": "12+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Na sua primeira longa-metragem, Robert Flaherty, pioneiro no género do documentário, leva-nos numa viagem até ao Ártico canadiano para conhecer o quotidiano do povo inuíte e a sua luta pela sobrevivência num ambiente extremo. Entre a observação e a encenação, Flaherty regista e dramatiza a vida de Nanook e a sua família enquanto enfrentam o frio, caçam, pescam e constroem um iglu, com coragem e engenho. Nanook tem fascinado Paula Gaitán — e Luz Nos Trópicos ecoa alguma das suas ideias e imagens. Cem anos depois, revisitamo-lo em conjunto com Maribel Mendes Sobreira, filósofa, professora e cofundadora do Colectivo FACA, que fará uma contextualização crítica da obra e das suas contradições. Sessão apresentada por Maribel Mendes Sobreira (filósofa e professora) Classificação: M/12.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/nanook-of-the-north-batalha.jpg?fit=fill&w=800",
+"id": "bat-nanook-do-norte-f8b503",
+"src": "Batalha Centro de Cinema",
+"cc": "Porto",
+"f": "2026-12-26"
 },
 {
 "t": "SOS PAZ – Brinquedos em Ação!",
@@ -23928,6 +23926,40 @@
 "f": "2026-12-26"
 },
 {
+"t": "O bugalho: fabrico de tinta de escrever",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/fundacao-calouste-gulbenkian-nova-temporada-de-atividades-imperdiveis/",
+"m": "",
+"s": "2027-06-06T12:00:00Z",
+"e": "2027-06-06T12:00:00Z",
+"h": "",
+"v": "Jardim Gulbenkian",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": 2.0,
+"pl": "11,50€ (1 adulto + 1 criança) + 2€ (famílias adicional adulto ou criança. Máx. 3 crianças por adulto)",
+"ps": "indicado",
+"sp": "Exterior",
+"sps": "estimado",
+"k": [
+"Outro"
+],
+"d": "Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-o-bugalho-fabrico-de-tinta-de-escrever-7b3b41",
+"src": "revista Estrelas & Ouriços",
+"cc": "Lisboa",
+"f": "2026-12-23"
+},
+{
 "t": "Chouchou",
 "st": "",
 "u": "https://casadamusica.com/event/chouchou-4/?selected_session=57197",
@@ -23962,40 +23994,6 @@
 "cc": "Porto",
 "hx": "10h00 + 11h30 + 16h00",
 "f": "2026-12-26"
-},
-{
-"t": "O bugalho: fabrico de tinta de escrever",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/fundacao-calouste-gulbenkian-nova-temporada-de-atividades-imperdiveis/",
-"m": "",
-"s": "2027-06-06T12:00:00Z",
-"e": "2027-06-06T12:00:00Z",
-"h": "",
-"v": "Jardim Gulbenkian",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": 2.0,
-"pl": "11,50€ (1 adulto + 1 criança) + 2€ (famílias adicional adulto ou criança. Máx. 3 crianças por adulto)",
-"ps": "indicado",
-"sp": "Exterior",
-"sps": "estimado",
-"k": [
-"Outro"
-],
-"d": "Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-o-bugalho-fabrico-de-tinta-de-escrever-7b3b41",
-"src": "revista Estrelas & Ouriços",
-"cc": "Lisboa",
-"f": "2026-12-23"
 },
 {
 "t": "Adereços de Figurinos, com Elisabete Leão e Isabel Pereira",

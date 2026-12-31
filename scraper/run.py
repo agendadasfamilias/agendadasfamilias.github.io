@@ -58,17 +58,17 @@ def drop_magazine_repeats(events):
 
 
 def join_venues(events):
-    """Casa da Música and Batalha announce earlier and give every date; the Agenda Porto has the description.
+    """Casa da Música, Batalha and the Bibliotecas do Porto announce earlier and give every date; the Agenda Porto has the description.
     When both have the event, the Agenda Porto's entry (and its address, already shared) stays, with the venue's dates."""
     import re, unicodedata
 
     def name(e):
         t = unicodedata.normalize('NFKD', e['t']).encode('ascii', 'ignore').decode().lower()
         return ' '.join(re.findall(r'[a-z0-9]+', t)) + ' '
-    out, own = [], [e for e in events if e['id'].startswith(('csm-', 'bat-'))]
+    out, own = [], [e for e in events if e['id'].startswith(('csm-', 'bat-', 'bdp-'))]
     porto = [e for e in events if e.get('src') == 'Agenda Porto']
     for v in own:
-        twin = next((e for e in porto if e['v'] == v['v'] and (name(e).startswith(name(v)) or name(v).startswith(name(e)))
+        twin = next((e for e in porto if e.get('m') and e['m'].rstrip('/') == (v.get('u') or '').rstrip('/')), None) or next((e for e in porto if e['v'] == v['v'] and (name(e).startswith(name(v)) or name(v).startswith(name(e)))
                      and e['s'][:10] <= end_day(v) and end_day(e) >= v['s'][:10]), None)
         if not twin:
             out.append(v)

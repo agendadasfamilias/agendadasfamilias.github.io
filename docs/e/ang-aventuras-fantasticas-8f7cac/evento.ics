@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ang-aventuras-fantasticas-8f7cac@agenda-familias-porto
-DTSTAMP:20261230T120252Z
-DTSTART;TZID=Atlantic/Azores:20261230T150000
-DTEND;TZID=Atlantic/Azores:20261230T163000
+DTSTAMP:20261231T083350Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20261231
 SUMMARY:Aventuras Fantásticas
 LOCATION:
 DESCRIPTION:A BPARLSR dinamiza a atividade “Aventuras Fantásticas”\, 

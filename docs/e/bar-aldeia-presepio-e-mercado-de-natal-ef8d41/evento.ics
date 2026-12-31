@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bar-aldeia-presepio-e-mercado-de-natal-ef8d41@agenda-familias-porto
-DTSTAMP:20261230T120253Z
+DTSTAMP:20261231T083350Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270104
 SUMMARY:Aldeia Presépio e Mercado de Natal

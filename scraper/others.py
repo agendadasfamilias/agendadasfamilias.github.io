@@ -2234,7 +2234,68 @@ def tribo_covelo():
                 family=True, **span((ahead[0], ahead[-1])))]
 
 
-NEW = [('Tribo do Covelo', tribo_covelo), ('Santo Tirso', santo_tirso), ('Penafiel', penafiel), ('Valongo', valongo), ('Bragança', braganca), ('Vila Franca de Xira', vila_franca),
+# Bibliotecas do Porto: the programme gives the days without the year («SÁB 16 JAN, 10H30 / 15H30»); the weekday tells it.
+# The Agenda Porto lists most of these too, often with only the first time: run.py joins them (join_venues).
+WEEKDAYS, SHORT_MONTHS = 'seg ter qua qui sex sab dom'.split(), 'jan fev mar abr mai jun jul ago set out nov dez'.split()
+
+
+def library_days(when, today):
+    """«QUI 7, 14, 21 E 28 JAN, 16H» or «QUA 16—SEX 18 DEZ, 15H30» → {date: {times}}; {} when it is not clear."""
+    t = re.sub(r'\([^)]*\)', ' ', norm(re.sub('[—–]', ' - ', when)))
+    cut = re.search(r'\b\d{1,2}\s*h', t)
+    days, times = t[:cut.start()] if cut else t, {hhmm(x) for x in re.findall(r'\b\d{1,2}\s*h\s*\d{0,2}', t)} or {''}
+    first = re.match(r'\s*(%s)' % '|'.join(WEEKDAYS), days)
+    found, month = [], 0
+    for m in reversed(list(re.finditer(r'\b(\d{1,2})\b|\b(%s)' % '|'.join(SHORT_MONTHS), days))):       # the month comes after its days
+        if m.group(2):
+            month = SHORT_MONTHS.index(m.group(2)) + 1
+        elif month:
+            found.insert(0, (int(m.group(1)), month))
+    if not first or not found:
+        return {}
+    for year in (today.year, today.year + 1, today.year - 1):
+        out, y = [], year
+        for n, (d, m) in enumerate(found):
+            y += n > 0 and m < found[n - 1][1]
+            try:
+                out.append(datetime.date(y, m, d))
+            except ValueError:
+                return {}
+        if out[0].weekday() == WEEKDAYS.index(first.group(1)) and out[-1] >= today - datetime.timedelta(60):
+            if len(out) == 2 and re.search(r'\d\s*(?:[a-z]{3}\s*)?-', days):
+                out = [out[0] + datetime.timedelta(n) for n in range(max(0, (out[1] - out[0]).days) + 1)]
+            return {d: times for d in out}
+    return {}
+
+
+def names(t):
+    return re.sub(r'\b(D[aeo]s?|E)\b', lambda m: m.group(0).lower(), t.title())
+
+
+def bibliotecas_porto():
+    base, today, out, seen = 'https://www.bibliotecasdoporto.pt/', datetime.date.today(), [], set()
+    for a in soup(get(base + 'programa/')).select('a[href*="evento/"]'):
+        url = urllib.parse.urljoin(base, a['href'])
+        part = lambda k: text(a.find(attrs={'data-bl-name': k}))
+        when = on_days(library_days(part('hora inicio'), today), today)
+        if url in seen or not when:
+            continue
+        seen.add(url)
+        page = soup(get(url))
+        blocks = [text(x) for x in page.find_all(attrs={'data-bl-name': 'Text'})]
+        blocks = blocks[:next((n for n, x in enumerate(blocks) if x.startswith('ENDEREÇO')), 12)]
+        body = max(blocks, key=len, default='')
+        info = next((x for x in blocks if x != body and re.search(r'entrada|inscri', norm(x)) and len(x) > 15), '')
+        title = part('Display Title')
+        if not (is_family(title, part('Tipo'), info, body) or re.search(r'famil|biblioteca ludica|mais novos|hora do conto|pais e filhos', norm(title))):
+            continue
+        out.append(raw(url=url, more=url, title=re.sub(r'(?<=» de )[^—|]+', lambda m: names(m.group(0)), nice(title, body)), venue=names(part('Local').split(' / ')[0]),
+                       price=re.sub(r'^(?:(?:entradas?|inscriç(?:ão|ões)) )+(?=entrada)', '', info, flags=re.I)[:120], tags=[part('Tipo').lower()], desc=(body + ' ' + info).strip()[:3000], img=meta(page, 'og:image'), cc='Porto',
+                       src='Bibliotecas do Porto', id=slug_id('bdp', url, title), family=True, **when))
+    return out
+
+
+NEW = [('Bibliotecas do Porto', bibliotecas_porto), ('Tribo do Covelo', tribo_covelo), ('Santo Tirso', santo_tirso), ('Penafiel', penafiel), ('Valongo', valongo), ('Bragança', braganca), ('Vila Franca de Xira', vila_franca),
        ('Marinha Grande', marinha_grande), ('Torres Vedras', torres_vedras), ('Portimão', portimao),
        ('Pombal', pombal), ('Madeira', madeira), ('Angra do Heroísmo', angra), ('Teatro Micaelense', micaelense), ('Ponta Delgada', ponta_delgada), ('Ribeira Grande', ribeira_grande),
        ('Leiria', leiria), ('Caldas da Rainha', caldas), ('Óbidos', obidos), ('Porto de Mós', porto_de_mos), ('Peniche', peniche),

@@ -172,7 +172,7 @@ def main(src, dst):
     for e in evs:
         if not (e.get('section') == 'Famílias' or e.get('family')) or not e.get('start'):
             continue
-        key = (e['title'], e['start'], e['venue'])
+        key = (e['title'], e['start'], e['venue'], e['time'] if e.get('src') == 'Bibliotecas do Porto' else '')     # two sessions, two pages
         if key in seen:
             continue
         seen.add(key)

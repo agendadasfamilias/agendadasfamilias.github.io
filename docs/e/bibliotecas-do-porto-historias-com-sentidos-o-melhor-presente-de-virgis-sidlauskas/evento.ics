@@ -4,23 +4,23 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bibliotecas-do-porto-historias-com-sentidos-o-melhor-presente-de-virgi
  s-sidlauskas@agenda-familias-porto
-DTSTAMP:20261230T120253Z
-DTSTART;TZID=Europe/Lisbon:20270116T103000
-DTEND;TZID=Europe/Lisbon:20270116T120000
+DTSTAMP:20261231T083350Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
 SUMMARY:O Melhor Presente\, de Virgis Sidlauskas
 LOCATION:Biblioteca Municipal Almeida Garrett\, Jardins do Palácio de Cri
  stal\, R. de Dom Manuel II
-DESCRIPTION:Aos sábados\, há histórias para ouvir com os ouvidos\, desc
- obrir com as mãos\, sentir com o corpo e imaginar com o coração\, uma 
- iniciativa de leitura sensorial que convida as crianças a entrar no mund
- o das histórias através de uma experiência envolvente\, acessível e i
- nclusiva. Em cada sessão\, uma história transforma-se numa aventura sen
- sorial\, através de diferentes estímulos\, objetos\, sons\, texturas\, 
- movimentos e momentos de interação\, criando oportunidades para cada cr
- iança participar e descobrir a história ao seu próprio ritmo. Pensado 
- para todas as crianças\, incluindo crianças…\n\nhttps://agendadasfami
- lias.github.io/e/bibliotecas-do-porto-historias-com-sentidos-o-melhor-pre
- sente-de-virgis-sidlauskas/
+DESCRIPTION:Horário: 10h30 + 15h30\n\nAos sábados\, há histórias para 
+ ouvir com os ouvidos\, descobrir com as mãos\, sentir com o corpo e imag
+ inar com o coração\, uma iniciativa de leitura sensorial que convida as
+  crianças a entrar no mundo das histórias através de uma experiência 
+ envolvente\, acessível e inclusiva. Em cada sessão\, uma história tran
+ sforma-se numa aventura sensorial\, através de diferentes estímulos\, o
+ bjetos\, sons\, texturas\, movimentos e momentos de interação\, criando
+  oportunidades para cada criança participar e descobrir a história ao s
+ eu próprio ritmo. Pensado para todas as crianças\, incluindo crianças
+ …\n\nhttps://agendadasfamilias.github.io/e/bibliotecas-do-porto-histori
+ as-com-sentidos-o-melhor-presente-de-virgis-sidlauskas/
 URL:https://agendadasfamilias.github.io/e/bibliotecas-do-porto-historias-c
  om-sentidos-o-melhor-presente-de-virgis-sidlauskas/
 END:VEVENT
