@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-oficina-de-artes-circenses-da-palmilha-dentada-de4188@agenda-familia
+ s-porto
+DTSTAMP:20270102T095922Z
+DTSTART;TZID=Europe/Lisbon:20270109T103000
+DTEND;TZID=Europe/Lisbon:20270109T120000
+RDATE;TZID=Europe/Lisbon:20270116T103000,20270123T103000,20270130T103000,2
+ 0270206T103000,20270213T103000
+SUMMARY:Oficina de artes circenses da Palmilha Dentada
+LOCATION:O Lugar da Palmilha Dentada\, Travessa das Águas\, 125\, Porto
+DESCRIPTION:Formação em várias artes circenses\, aos sábados\, das 10:
+ 30 às 12:30\, com artistas da associação Ekun Circo Social. É preciso
+  inscrição e as vagas são limitadas: palmilhadentada@gmail.com ou 910 
+ 698 693. O anúncio não indica o local. O Lugar é a sala da companhia: 
+ confirma a morada quando fizeres a inscrição. Idade: dos 6 aos 12 anos.
+ \n\nhttps://agendadasfamilias.github.io/e/m-oficina-de-artes-circenses-da
+ -palmilha-dentada-de4188/
+URL:https://agendadasfamilias.github.io/e/m-oficina-de-artes-circenses-da-
+ palmilha-dentada-de4188/
+END:VEVENT
+END:VCALENDAR

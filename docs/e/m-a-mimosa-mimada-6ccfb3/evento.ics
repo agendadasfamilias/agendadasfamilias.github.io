@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:m-a-mimosa-mimada-6ccfb3@agenda-familias-porto
-DTSTAMP:20270102T095257Z
+DTSTAMP:20270102T095922Z
 DTSTART;TZID=Europe/Lisbon:20270227T150000
 DTEND;TZID=Europe/Lisbon:20270227T163000
 SUMMARY:A Mimosa Mimada

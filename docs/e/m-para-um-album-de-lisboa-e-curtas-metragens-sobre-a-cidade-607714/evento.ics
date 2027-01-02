@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:m-para-um-album-de-lisboa-e-curtas-metragens-sobre-a-cidade-607714@age
  nda-familias-porto
-DTSTAMP:20270102T095257Z
+DTSTAMP:20270102T095922Z
 DTSTART;TZID=Europe/Lisbon:20270306T150000
 DTEND;TZID=Europe/Lisbon:20270306T163000
 SUMMARY:Para um Álbum de Lisboa e curtas-metragens sobre a cidade

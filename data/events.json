@@ -14209,6 +14209,48 @@
 "f": "2027-01-02"
 },
 {
+"t": "Oficina de artes circenses da Palmilha Dentada",
+"st": "",
+"u": "https://www.palmilhadentada.org/",
+"m": "",
+"s": "2027-01-09T12:00:00Z",
+"e": "2027-02-13T12:00:00Z",
+"h": "10:30",
+"v": "O Lugar da Palmilha Dentada",
+"a": "Travessa das Águas, 125, Porto",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6–12 anos",
+"p": 50.0,
+"pl": "50 €",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "indicado",
+"k": [
+"Oficina"
+],
+"d": "Formação em várias artes circenses, aos sábados, das 10:30 às 12:30, com artistas da associação Ekun Circo Social. É preciso inscrição e as vagas são limitadas: palmilhadentada@gmail.com ou 910 698 693. O anúncio não indica o local. O Lugar é a sala da companhia: confirma a morada quando fizeres a inscrição. Idade: dos 6 aos 12 anos.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-oficina-de-artes-circenses-da-palmilha-dentada-de4188",
+"src": "site da companhia",
+"cc": "Porto",
+"o": [
+"2027-01-09",
+"2027-01-16",
+"2027-01-23",
+"2027-01-30",
+"2027-02-06",
+"2027-02-13"
+],
+"f": "2027-01-02"
+},
+{
 "t": "Treetop Walk",
 "st": "Visita guiada",
 "u": "https://www.agenda-porto.pt/evento/0901-visita-guiada-ao-treetop-walk/",

@@ -546,5 +546,29 @@
   "descricao": "Seis curtas-metragens de animação (45 min) de edições passadas do festival, para crianças e famílias. Na mesma tarde é apresentado o programa do IndieJúnior Porto 2027.",
   "link": "https://indiejunior.com/warm-up-do-indiejunior-porto-2027/",
   "fonte": "página do festival"
+ },
+ {
+  "titulo": "Oficina de artes circenses da Palmilha Dentada",
+  "data": "2027-01-09",
+  "data_fim": "2027-02-13",
+  "hora": "",
+  "sessoes": [
+   "2027-01-09 10:30",
+   "2027-01-16 10:30",
+   "2027-01-23 10:30",
+   "2027-01-30 10:30",
+   "2027-02-06 10:30",
+   "2027-02-13 10:30"
+  ],
+  "local": "O Lugar da Palmilha Dentada",
+  "morada": "Travessa das Águas, 125, Porto",
+  "concelho": "Porto",
+  "preco": "50 €",
+  "idade": "dos 6 aos 12 anos",
+  "tipo": "Oficina",
+  "espaco": "Interior",
+  "descricao": "Formação em várias artes circenses, aos sábados, das 10:30 às 12:30, com artistas da associação Ekun Circo Social. É preciso inscrição e as vagas são limitadas: palmilhadentada@gmail.com ou 910 698 693. O anúncio não indica o local. O Lugar é a sala da companhia: confirma a morada quando fizeres a inscrição.",
+  "link": "https://www.palmilhadentada.org/",
+  "fonte": "site da companhia"
  }
 ]
