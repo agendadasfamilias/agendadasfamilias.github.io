@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-warm-up-do-indiejunior-porto-2027-b96e28@agenda-familias-porto
+DTSTAMP:20270102T095256Z
+DTSTART;TZID=Europe/Lisbon:20270116T160000
+DTEND;TZID=Europe/Lisbon:20270116T173000
+SUMMARY:Warm-up do IndieJúnior Porto 2027
+LOCATION:Casa Comum (Reitoria da Universidade do Porto)\, Praça de Gomes 
+ Teixeira\, Porto
+DESCRIPTION:Seis curtas-metragens de animação (45 min) de edições pass
+ adas do festival\, para crianças e famílias. Na mesma tarde é apresent
+ ado o programa do IndieJúnior Porto 2027.\n\nhttps://agendadasfamilias.g
+ ithub.io/e/m-warm-up-do-indiejunior-porto-2027-b96e28/
+URL:https://agendadasfamilias.github.io/e/m-warm-up-do-indiejunior-porto-2
+ 027-b96e28/
+END:VEVENT
+END:VCALENDAR

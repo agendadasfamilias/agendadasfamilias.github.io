@@ -532,5 +532,19 @@
    "2027-02-06 10:30",
    "2027-03-20 10:30"
   ]
+ },
+ {
+  "titulo": "Warm-up do IndieJúnior Porto 2027",
+  "data": "2027-01-16",
+  "hora": "16:00",
+  "local": "Casa Comum (Reitoria da Universidade do Porto)",
+  "morada": "Praça de Gomes Teixeira, Porto",
+  "concelho": "Porto",
+  "preco": "Gratuito",
+  "tipo": "Cinema",
+  "espaco": "Interior",
+  "descricao": "Seis curtas-metragens de animação (45 min) de edições passadas do festival, para crianças e famílias. Na mesma tarde é apresentado o programa do IndieJúnior Porto 2027.",
+  "link": "https://indiejunior.com/warm-up-do-indiejunior-porto-2027/",
+  "fonte": "página do festival"
  }
 ]

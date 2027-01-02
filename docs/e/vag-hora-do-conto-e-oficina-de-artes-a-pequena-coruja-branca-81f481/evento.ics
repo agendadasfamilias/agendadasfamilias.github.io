@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:vag-hora-do-conto-e-oficina-de-artes-a-pequena-coruja-branca-81f481@ag
  enda-familias-porto
-DTSTAMP:20270102T095137Z
+DTSTAMP:20270102T095256Z
 DTSTART;TZID=Europe/Lisbon:20270116T110000
 DTEND;TZID=Europe/Lisbon:20270116T123000
 SUMMARY:Hora do Conto e Oficina de Artes | A pequena coruja branca
