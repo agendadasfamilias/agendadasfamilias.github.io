@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-o-pai-natal-esta-nesta-hora-do-conto-efb11d@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;TZID=Europe/Lisbon:20271227T110000
+DTEND;TZID=Europe/Lisbon:20271227T123000
+SUMMARY:O Pai Natal está nesta hora do conto
+LOCATION:MAR Shopping Matosinhos
+DESCRIPTION:Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-o-pai-natal-esta-nesta-hora-do-conto-efb11d/
+URL:https://agendadasfamilias.github.io/e/eo-o-pai-natal-esta-nesta-hora-d
+ o-conto-efb11d/
+END:VEVENT
+END:VCALENDAR

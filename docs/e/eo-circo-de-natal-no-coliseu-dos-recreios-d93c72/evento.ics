@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-circo-de-natal-no-coliseu-dos-recreios-d93c72@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271228
+SUMMARY:Circo de Natal no Coliseu dos Recreios
+LOCATION:Coliseu de Lisboa
+DESCRIPTION:Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-circo-de-natal-no-coliseu-dos-recreios-d93c72/
+URL:https://agendadasfamilias.github.io/e/eo-circo-de-natal-no-coliseu-dos
+ -recreios-d93c72/
+END:VEVENT
+END:VCALENDAR

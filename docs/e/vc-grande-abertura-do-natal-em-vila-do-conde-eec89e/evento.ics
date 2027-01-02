@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:vc-grande-abertura-do-natal-em-vila-do-conde-eec89e@agenda-familias-po
  rto
-DTSTAMP:20270102T095922Z
+DTSTAMP:20270102T100732Z
 DTSTART;TZID=Europe/Lisbon:20261129T180000
 DTEND;TZID=Europe/Lisbon:20261129T193000
 SUMMARY:Grande abertura do Natal em Vila do Conde

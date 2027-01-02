@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-no-escurinho-do-cinema-989239@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:No escurinho do cinema
+LOCATION:Cinema São Jorge
+DESCRIPTION:Idade: Todos os públicos. Sugestão da revista Estrelas & Our
+ iços: datas\, horários e preços na página do artigo.\n\nhttps://agend
+ adasfamilias.github.io/e/eo-no-escurinho-do-cinema-989239/
+URL:https://agendadasfamilias.github.io/e/eo-no-escurinho-do-cinema-989239
+ /
+END:VEVENT
+END:VCALENDAR

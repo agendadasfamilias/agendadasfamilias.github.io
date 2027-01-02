@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-maat-363f10@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:MAAT
+LOCATION:MAAT\, Belém
+DESCRIPTION:Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-maat-363f10/
+URL:https://agendadasfamilias.github.io/e/eo-maat-363f10/
+END:VEVENT
+END:VCALENDAR

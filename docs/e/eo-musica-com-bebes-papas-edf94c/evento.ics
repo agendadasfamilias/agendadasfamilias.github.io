@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-musica-com-bebes-papas-edf94c@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;TZID=Europe/Lisbon:20271213T110000
+DTEND;TZID=Europe/Lisbon:20271213T123000
+SUMMARY:Música com Bebés & Papás
+LOCATION:Boutique da Cultura
+DESCRIPTION:Idade: dos 0 aos 8 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://agenda
+ dasfamilias.github.io/e/eo-musica-com-bebes-papas-edf94c/
+URL:https://agendadasfamilias.github.io/e/eo-musica-com-bebes-papas-edf94c
+ /
+END:VEVENT
+END:VCALENDAR

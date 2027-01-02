@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-campo-de-ferias-museu-de-lisboa-0fb240@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271219
+SUMMARY:Campo de férias: Museu de Lisboa
+LOCATION:Museu de Lisboa
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-campo-de-ferias-museu-de-lisboa-0fb240/
+URL:https://agendadasfamilias.github.io/e/eo-campo-de-ferias-museu-de-lisb
+ oa-0fb240/
+END:VEVENT
+END:VCALENDAR

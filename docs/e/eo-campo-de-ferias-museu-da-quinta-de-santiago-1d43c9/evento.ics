@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-campo-de-ferias-museu-da-quinta-de-santiago-1d43c9@agenda-familias-
+ porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271224
+SUMMARY:Campo de férias: Museu da Quinta de Santiago
+LOCATION:Museu da Quinta de Santiago
+DESCRIPTION:Idade: dos 6 aos 12 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://agenda
+ dasfamilias.github.io/e/eo-campo-de-ferias-museu-da-quinta-de-santiago-1d
+ 43c9/
+URL:https://agendadasfamilias.github.io/e/eo-campo-de-ferias-museu-da-quin
+ ta-de-santiago-1d43c9/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-pijamas-de-natal-ab7c11@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;TZID=Europe/Lisbon:20271205T150000
+DTEND;TZID=Europe/Lisbon:20271205T163000
+SUMMARY:Pijamas de Natal
+LOCATION:Casa da Música
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-pijamas-de-natal-ab7c11/
+URL:https://agendadasfamilias.github.io/e/eo-pijamas-de-natal-ab7c11/
+END:VEVENT
+END:VCALENDAR

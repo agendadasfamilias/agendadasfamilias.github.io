@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-corrida-das-castanhas-ate-para-os-mais-novos-09a7a6@agenda-familias
+ -porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Corrida das Castanhas – até para os mais novos!
+LOCATION:Ajuda e Monsanto
+DESCRIPTION:Sugestão da revista Estrelas & Ouriços: datas\, horários e 
+ preços na página do artigo.\n\nhttps://agendadasfamilias.github.io/e/eo
+ -corrida-das-castanhas-ate-para-os-mais-novos-09a7a6/
+URL:https://agendadasfamilias.github.io/e/eo-corrida-das-castanhas-ate-par
+ a-os-mais-novos-09a7a6/
+END:VEVENT
+END:VCALENDAR

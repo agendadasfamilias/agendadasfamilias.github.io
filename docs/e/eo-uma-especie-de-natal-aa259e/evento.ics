@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-uma-especie-de-natal-aa259e@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271221
+SUMMARY:Uma Espécie de Natal
+LOCATION:Jardim Zoológico
+DESCRIPTION:Idade: Todos os públicos. Sugestão da revista Estrelas & Our
+ iços: datas\, horários e preços na página do artigo.\n\nhttps://agend
+ adasfamilias.github.io/e/eo-uma-especie-de-natal-aa259e/
+URL:https://agendadasfamilias.github.io/e/eo-uma-especie-de-natal-aa259e/
+END:VEVENT
+END:VCALENDAR

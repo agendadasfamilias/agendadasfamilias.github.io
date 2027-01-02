@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-o-que-e-um-livro-de-artista-8335b5@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;TZID=Europe/Lisbon:20271212T110000
+DTEND;TZID=Europe/Lisbon:20271212T123000
+SUMMARY:O que é um livro de artista?
+LOCATION:Biblioteca David Mourão-Ferreira
+DESCRIPTION:Idade: M/6 anos. Sugestão da revista Estrelas & Ouriços: dat
+ as\, horários e preços na página do artigo.\n\nhttps://agendadasfamili
+ as.github.io/e/eo-o-que-e-um-livro-de-artista-8335b5/
+URL:https://agendadasfamilias.github.io/e/eo-o-que-e-um-livro-de-artista-8
+ 335b5/
+END:VEVENT
+END:VCALENDAR

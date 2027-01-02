@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-a-pequena-sereia-b99b18@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;TZID=Europe/Lisbon:20271122T103000
+DTEND;TZID=Europe/Lisbon:20271122T120000
+SUMMARY:A Pequena Sereia
+LOCATION:Auditório do IPDJ
+DESCRIPTION:Idade: dos 1 aos 6 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://agenda
+ dasfamilias.github.io/e/eo-a-pequena-sereia-b99b18/
+URL:https://agendadasfamilias.github.io/e/eo-a-pequena-sereia-b99b18/
+END:VEVENT
+END:VCALENDAR

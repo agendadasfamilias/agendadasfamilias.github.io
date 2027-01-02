@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-torre-dos-clerigos-em-modo-natalicio-486c44@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20280101
+SUMMARY:Torre dos Clérigos em modo natalício
+LOCATION:Torre dos Clérigos
+DESCRIPTION:Idade: Todos os públicos. Sugestão da revista Estrelas & Our
+ iços: datas\, horários e preços na página do artigo.\n\nhttps://agend
+ adasfamilias.github.io/e/eo-torre-dos-clerigos-em-modo-natalicio-486c44/
+URL:https://agendadasfamilias.github.io/e/eo-torre-dos-clerigos-em-modo-na
+ talicio-486c44/
+END:VEVENT
+END:VCALENDAR

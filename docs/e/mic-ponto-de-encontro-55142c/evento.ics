@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:mic-ponto-de-encontro-55142c@agenda-familias-porto
-DTSTAMP:20270102T095922Z
-DTSTART;TZID=Atlantic/Azores:20270124T110000
-DTEND;TZID=Atlantic/Azores:20270124T123000
+DTSTAMP:20270102T100732Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 SUMMARY:Ponto de encontro
 LOCATION:Teatro Micaelense
 DESCRIPTION:M/6. Ponto de Encontro é um espetáculo que nos leva para den

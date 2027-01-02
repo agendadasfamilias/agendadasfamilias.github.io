@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-o-que-tem-de-saber-1203a1@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271219
+SUMMARY:O que tem de saber?
+LOCATION:Lisboa\, Almada\, Ericeira e Estoril)
+DESCRIPTION:Idade: 3 e os 12 anos. Sugestão da revista Estrelas & Ouriço
+ s: datas\, horários e preços na página do artigo.\n\nhttps://agendadas
+ familias.github.io/e/eo-o-que-tem-de-saber-1203a1/
+URL:https://agendadasfamilias.github.io/e/eo-o-que-tem-de-saber-1203a1/
+END:VEVENT
+END:VCALENDAR

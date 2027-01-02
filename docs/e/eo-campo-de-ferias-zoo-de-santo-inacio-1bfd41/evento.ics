@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:eo-campo-de-ferias-zoo-de-santo-inacio-1bfd41@agenda-familias-porto
+DTSTAMP:20270102T100733Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271231
+SUMMARY:Campo de férias: Zoo de Santo Inácio
+LOCATION:Zoo de Santo Inácio
+DESCRIPTION:Idade: dos 6 aos 13 anos. Sugestão da revista Estrelas & Ouri
+ ços: datas\, horários e preços na página do artigo.\n\nhttps://agenda
+ dasfamilias.github.io/e/eo-campo-de-ferias-zoo-de-santo-inacio-1bfd41/
+URL:https://agendadasfamilias.github.io/e/eo-campo-de-ferias-zoo-de-santo-
+ inacio-1bfd41/
+END:VEVENT
+END:VCALENDAR

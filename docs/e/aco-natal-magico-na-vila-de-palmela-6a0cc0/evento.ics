@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:aco-natal-magico-na-vila-de-palmela-6a0cc0@agenda-familias-porto
+DTSTAMP:20270102T100732Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270107
+SUMMARY:Natal mágico na vila de Palmela
+LOCATION:
+DESCRIPTION:Este Natal\, a vila de Palmela vai surpreender! O “Viva o Na
+ tal” - Vila de Palmela apresenta este ano um novo formato\, com várias
+  novidades\, que convidam a viver a época de uma forma ainda mais especi
+ al. De 5 de dezembro a 6 de janeiro de 2027\, no Largo de S. João\, há 
+ animação permanente: presépio tradicional\, casa do Pai Natal (realida
+ de virtual e animação pelos Centros Sociais de Palmela e de Quinta do A
+ njo)\, globo de neve (cenário com flocos de neve)\, comboio de Natal par
+ a crianças\, videobooth (experiência imersiva com vídeo a 360o)\, bosq
+ ue feliz decorado por alunas/os do pré-escolar e…\n\nhttps://agendadas
+ familias.github.io/e/aco-natal-magico-na-vila-de-palmela-6a0cc0/
+URL:https://agendadasfamilias.github.io/e/aco-natal-magico-na-vila-de-palm
+ ela-6a0cc0/
+END:VEVENT
+END:VCALENDAR
