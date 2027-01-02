@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-entre-nos-e-os-filmes-7a32bd@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270123T110000
+DTEND;TZID=Europe/Lisbon:20270123T123000
+SUMMARY:Entre Nós e os Filmes
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Oficina de duas horas\, de Francisca Alarcão. As crianças fi
+ lmam e fotografam as suas expressões a ver um filme e montam com elas um
+ a nova sequência. É preciso marcação com\, pelo menos\, 7 dias de ant
+ ecedência. Faz parte dos Sábados em Família da Cinemateca Júnior. Ida
+ de: dos 9 aos 12 anos.\n\nhttps://agendadasfamilias.github.io/e/m-entre-n
+ os-e-os-filmes-7a32bd/
+URL:https://agendadasfamilias.github.io/e/m-entre-nos-e-os-filmes-7a32bd/
+END:VEVENT
+END:VCALENDAR

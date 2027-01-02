@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-criancas-ao-vento-0fa92a@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270109T150000
+DTEND;TZID=Europe/Lisbon:20270109T163000
+SUMMARY:Crianças ao Vento
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Filme de Hiroshi Shimizu (Japão\, 1937\, 78 min)\, legendado 
+ em português. Dois irmãos são separados num verão no campo\, depois d
+ a prisão injusta do pai. Faz parte dos Sábados em Família da Cinematec
+ a Júnior. Idade: a partir dos 6 anos.\n\nhttps://agendadasfamilias.githu
+ b.io/e/m-criancas-ao-vento-0fa92a/
+URL:https://agendadasfamilias.github.io/e/m-criancas-ao-vento-0fa92a/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-o-pai-tirano-62e926@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270130T150000
+DTEND;TZID=Europe/Lisbon:20270130T163000
+SUMMARY:O Pai Tirano
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Comédia portuguesa de António Lopes Ribeiro (1941\, 114 min)
+ . Há conversa com a programadora Neva Cerantola. É uma sessão descontr
+ aída: as crianças podem mexer-se e fazer barulho\, e a luz e o som são
+  ajustados. Faz parte dos Sábados em Família da Cinemateca Júnior. Ida
+ de: a partir dos 6 anos.\n\nhttps://agendadasfamilias.github.io/e/m-o-pai
+ -tirano-62e926/
+URL:https://agendadasfamilias.github.io/e/m-o-pai-tirano-62e926/
+END:VEVENT
+END:VCALENDAR

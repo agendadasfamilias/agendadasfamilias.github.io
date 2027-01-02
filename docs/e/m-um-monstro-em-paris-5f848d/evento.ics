@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-um-monstro-em-paris-5f848d@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270206T150000
+DTEND;TZID=Europe/Lisbon:20270206T163000
+SUMMARY:Um Monstro em Paris
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Filme de animação de Bibo Bergeron (2011\, 90 min)\, dobrado
+  em português. Um monstro perseguido por toda a cidade encontra abrigo n
+ um cabaré de Paris. Faz parte dos Sábados em Família da Cinemateca Jú
+ nior. Idade: a partir dos 6 anos.\n\nhttps://agendadasfamilias.github.io/
+ e/m-um-monstro-em-paris-5f848d/
+URL:https://agendadasfamilias.github.io/e/m-um-monstro-em-paris-5f848d/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-ladroes-de-bicicletas-86ada6@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270220T150000
+DTEND;TZID=Europe/Lisbon:20270220T163000
+SUMMARY:Ladrões de Bicicletas
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Filme de Vittorio De Sica (Itália\, 1948\, 89 min)\, legendad
+ o em português. Um pai e um filho procuram pelas ruas de Roma a biciclet
+ a que lhes roubaram. Há conversa com a programadora Neva Cerantola. É u
+ ma sessão descontraída: as crianças podem mexer-se e fazer barulho\, e
+  a luz e o som são ajustados. Faz parte dos Sábados em Família da Cine
+ mateca Júnior. Idade: a partir dos 6 anos.\n\nhttps://agendadasfamilias.
+ github.io/e/m-ladroes-de-bicicletas-86ada6/
+URL:https://agendadasfamilias.github.io/e/m-ladroes-de-bicicletas-86ada6/
+END:VEVENT
+END:VCALENDAR

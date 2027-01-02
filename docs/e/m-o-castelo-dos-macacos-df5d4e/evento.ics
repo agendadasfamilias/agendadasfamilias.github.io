@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-o-castelo-dos-macacos-df5d4e@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270313T150000
+DTEND;TZID=Europe/Lisbon:20270313T163000
+SUMMARY:O Castelo dos Macacos
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Filme de animação de Jean-François Laguionie (França\, 199
+ 9\, 80 min)\, legendado em português. Um jovem macaco desafia as lendas 
+ da sua tribo. Em colaboração com o Festival Monstra. Faz parte dos Sáb
+ ados em Família da Cinemateca Júnior. Idade: a partir dos 6 anos.\n\nht
+ tps://agendadasfamilias.github.io/e/m-o-castelo-dos-macacos-df5d4e/
+URL:https://agendadasfamilias.github.io/e/m-o-castelo-dos-macacos-df5d4e/
+END:VEVENT
+END:VCALENDAR

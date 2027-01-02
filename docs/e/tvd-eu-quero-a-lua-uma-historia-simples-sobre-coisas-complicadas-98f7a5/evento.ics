@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:tvd-eu-quero-a-lua-uma-historia-simples-sobre-coisas-complicadas-98f7a
  5@agenda-familias-porto
-DTSTAMP:20261231T132534Z
+DTSTAMP:20270102T094932Z
 DTSTART;TZID=Europe/Lisbon:20270221T150000
 DTEND;TZID=Europe/Lisbon:20270221T163000
 SUMMARY:Eu Quero a Lua! - Uma história simples sobre coisas complicadas

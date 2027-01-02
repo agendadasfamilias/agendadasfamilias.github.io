@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-para-um-album-de-lisboa-e-curtas-metragens-sobre-a-cidade-607714@age
+ nda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270306T150000
+DTEND;TZID=Europe/Lisbon:20270306T163000
+SUMMARY:Para um Álbum de Lisboa e curtas-metragens sobre a cidade
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:O filme de Manuel Faria de Almeida sobre Lisboa (1966\, 13 min
+ ) e curtas-metragens feitas por cinco crianças convidadas pelo Festival 
+ Play. Inclui uma performance da atriz Leonor Cabral. Faz parte dos Sábad
+ os em Família da Cinemateca Júnior. Idade: a partir dos 6 anos.\n\nhttp
+ s://agendadasfamilias.github.io/e/m-para-um-album-de-lisboa-e-curtas-metr
+ agens-sobre-a-cidade-607714/
+URL:https://agendadasfamilias.github.io/e/m-para-um-album-de-lisboa-e-curt
+ as-metragens-sobre-a-cidade-607714/
+END:VEVENT
+END:VCALENDAR

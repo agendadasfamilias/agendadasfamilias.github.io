@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:cmb-contos-de-ano-novo-ba368f@agenda-familias-porto
-DTSTAMP:20261231T132533Z
+DTSTAMP:20270102T094932Z
 DTSTART;TZID=Europe/Lisbon:20261230T180000
 DTEND;TZID=Europe/Lisbon:20261230T193000
 SUMMARY:Contos de Ano Novo

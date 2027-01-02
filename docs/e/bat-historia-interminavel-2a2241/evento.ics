@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:bat-historia-interminavel-2a2241@agenda-familias-porto
-DTSTAMP:20261231T132534Z
+DTSTAMP:20270102T094932Z
 DTSTART;TZID=Europe/Lisbon:20270109T151500
 DTEND;TZID=Europe/Lisbon:20270109T164500
 SUMMARY:História Interminável

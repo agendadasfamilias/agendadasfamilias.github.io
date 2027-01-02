@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-um-barco-no-jardim-d74b58@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270320T150000
+DTEND;TZID=Europe/Lisbon:20270320T163000
+SUMMARY:Um Barco no Jardim
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Filme de animação de Jean-François Laguionie (França\, 202
+ 4\, 75 min)\, legendado em português. Um pai constrói um barco no jardi
+ m de casa. A Cinemateca recomenda-o a partir dos 10 anos. Em colaboraçã
+ o com o Festival Monstra. Faz parte dos Sábados em Família da Cinematec
+ a Júnior. Idade: a partir dos 6 anos.\n\nhttps://agendadasfamilias.githu
+ b.io/e/m-um-barco-no-jardim-d74b58/
+URL:https://agendadasfamilias.github.io/e/m-um-barco-no-jardim-d74b58/
+END:VEVENT
+END:VCALENDAR

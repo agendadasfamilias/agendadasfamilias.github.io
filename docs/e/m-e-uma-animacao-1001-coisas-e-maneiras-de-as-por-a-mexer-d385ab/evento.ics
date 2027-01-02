@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-e-uma-animacao-1001-coisas-e-maneiras-de-as-por-a-mexer-d385ab@agend
+ a-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270206T103000
+DTEND;TZID=Europe/Lisbon:20270206T120000
+RDATE;TZID=Europe/Lisbon:20270320T103000
+SUMMARY:É uma Animação! 1001 coisas e maneiras de as pôr a mexer
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Oficina de duas horas e meia para fazer filmes de animação c
+ om materiais do dia a dia\, como plasticina\, flores ou lápis de cera. 
+ É preciso marcação com\, pelo menos\, 7 dias de antecedência. Faz par
+ te dos Sábados em Família da Cinemateca Júnior. Idade: dos 9 aos 14 an
+ os.\n\nhttps://agendadasfamilias.github.io/e/m-e-uma-animacao-1001-coisas
+ -e-maneiras-de-as-por-a-mexer-d385ab/
+URL:https://agendadasfamilias.github.io/e/m-e-uma-animacao-1001-coisas-e-m
+ aneiras-de-as-por-a-mexer-d385ab/
+END:VEVENT
+END:VCALENDAR

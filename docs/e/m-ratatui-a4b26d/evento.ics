@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-ratatui-a4b26d@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270123T150000
+DTEND;TZID=Europe/Lisbon:20270123T163000
+SUMMARY:Ratatui
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Filme de animação de Brad Bird e Jan Pinkava (EUA\, 2007\, 1
+ 11 min)\, dobrado em português. Um rato com talento para a cozinha ajuda
+  um rapaz a tornar-se um grande cozinheiro. Faz parte dos Sábados em Fam
+ ília da Cinemateca Júnior. Idade: a partir dos 3 anos.\n\nhttps://agend
+ adasfamilias.github.io/e/m-ratatui-a4b26d/
+URL:https://agendadasfamilias.github.io/e/m-ratatui-a4b26d/
+END:VEVENT
+END:VCALENDAR

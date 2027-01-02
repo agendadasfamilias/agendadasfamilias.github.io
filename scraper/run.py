@@ -116,7 +116,7 @@ def drop_agenda_repeats(events):
     it has every date, the age and the whole description."""
     import difflib, re, unicodedata
     norm = lambda t: re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFKD', t or '').encode('ascii', 'ignore').decode().lower()).strip()
-    own = [(norm(e['t']), e) for e in events if e['id'].startswith(VENUES)]
+    own = [(norm(e['t']), e) for e in events if e['id'].startswith(VENUES) or e['v'].startswith('Cinemateca') and not e['id'].startswith('lx-')]
 
     def repeated(e):
         t = norm(e['t'])

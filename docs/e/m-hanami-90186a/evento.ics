@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-hanami-90186a@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270213T150000
+DTEND;TZID=Europe/Lisbon:20270213T163000
+SUMMARY:Hanami
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Filme de Denise Fernandes (2024\, 96 min)\, legendado em portu
+ guês. A pequena Nana cresce numa ilha vulcânica de onde todos querem pa
+ rtir. Faz parte dos Sábados em Família da Cinemateca Júnior. Idade: a 
+ partir dos 12 anos.\n\nhttps://agendadasfamilias.github.io/e/m-hanami-901
+ 86a/
+URL:https://agendadasfamilias.github.io/e/m-hanami-90186a/
+END:VEVENT
+END:VCALENDAR

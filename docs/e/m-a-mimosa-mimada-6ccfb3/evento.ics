@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-a-mimosa-mimada-6ccfb3@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270227T150000
+DTEND;TZID=Europe/Lisbon:20270227T163000
+SUMMARY:A Mimosa Mimada
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Filme de Xhanfise Keko (Albânia\, 1973\, 40 min)\, legendado 
+ em português. Uma menina descobre o valor da amizade e da partilha. A Ci
+ nemateca recomenda-o a partir dos 8 anos. Em colaboração com o Festival
+  Play. Faz parte dos Sábados em Família da Cinemateca Júnior. Idade: a
+  partir dos 6 anos.\n\nhttps://agendadasfamilias.github.io/e/m-a-mimosa-m
+ imada-6ccfb3/
+URL:https://agendadasfamilias.github.io/e/m-a-mimosa-mimada-6ccfb3/
+END:VEVENT
+END:VCALENDAR

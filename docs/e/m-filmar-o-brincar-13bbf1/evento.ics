@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-filmar-o-brincar-13bbf1@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270130T110000
+DTEND;TZID=Europe/Lisbon:20270130T123000
+SUMMARY:Filmar o Brincar
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Oficina de duas horas\, de Maria Remédio. As crianças veem v
+ ídeos de jogos tradicionais de vários países e filmam as suas brincade
+ iras dentro da Cinemateca. É preciso marcação com\, pelo menos\, 7 dia
+ s de antecedência. Faz parte dos Sábados em Família da Cinemateca Jún
+ ior. Idade: dos 7 aos 10 anos.\n\nhttps://agendadasfamilias.github.io/e/m
+ -filmar-o-brincar-13bbf1/
+URL:https://agendadasfamilias.github.io/e/m-filmar-o-brincar-13bbf1/
+END:VEVENT
+END:VCALENDAR

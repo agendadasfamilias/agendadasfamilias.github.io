@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//agenda-familias-porto//PT
+BEGIN:VEVENT
+UID:m-zazie-no-metro-afb231@agenda-familias-porto
+DTSTAMP:20270102T094932Z
+DTSTART;TZID=Europe/Lisbon:20270327T150000
+DTEND;TZID=Europe/Lisbon:20270327T163000
+SUMMARY:Zazie no Metro
+LOCATION:Cinemateca Portuguesa - Museu do Cinema\, Rua Barata Salgueiro\, 
+ 39\, Lisboa
+DESCRIPTION:Comédia de Louis Malle (França\, 1960\, 89 min)\, legendada 
+ em português. Uma menina passa 36 horas em Paris e só quer andar de met
+ ro. Há conversa com a programadora Neva Cerantola. É uma sessão descon
+ traída: as crianças podem mexer-se e fazer barulho\, e a luz e o som s
+ ão ajustados. Faz parte dos Sábados em Família da Cinemateca Júnior. 
+ Idade: a partir dos 12 anos.\n\nhttps://agendadasfamilias.github.io/e/m-z
+ azie-no-metro-afb231/
+URL:https://agendadasfamilias.github.io/e/m-zazie-no-metro-afb231/
+END:VEVENT
+END:VCALENDAR

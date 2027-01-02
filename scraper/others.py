@@ -2298,7 +2298,43 @@ def bibliotecas_porto():
     return out
 
 
-NEW = [('Bibliotecas do Porto', bibliotecas_porto), ('Tribo do Covelo', tribo_covelo), ('Santo Tirso', santo_tirso), ('Penafiel', penafiel), ('Valongo', valongo), ('Bragança', braganca), ('Vila Franca de Xira', vila_franca),
+# Cinemateca Júnior: the «Sábados em Família» and school holidays cycles, published month by month.
+# The quarterly programme comes out earlier, only in PDF: what is added from it by hand (data/manuais.json) is left out here.
+def cinemateca_junior():
+    base, today, out, seen = 'https://www.cinemateca.pt', datetime.date.today(), [], set()
+    hand = {}
+    for e in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'manuais.json'), encoding='utf-8')):
+        if 'Cinemateca' in e.get('local', ''):
+            for x in e.get('sessoes') or [f"{e['data']} {e.get('hora', '')}"]:
+                hand[x.strip()] = e['titulo']
+    cost = re.search(r'Filmes - Crianças até aos 16: ([\d,]+) ?€ \| Adultos: ([\d,]+) ?€', text(soup(get(base + '/Cinemateca-Junior.aspx'))))
+    films = f'{cost.group(1)} € até aos 16 anos e {cost.group(2)} € para adultos' if cost else ''
+    for a in soup(get(base + '/programacao.aspx')).select('a[href*="ciclo="]'):
+        if 'cinemateca junior' not in norm(text(a)):
+            continue
+        url = base + '/programacao.aspx' + a['href'][a['href'].index('?'):]
+        for c in soup(get(url)).select('.infoDetail'):
+            m = re.match(r'(\d\d)/(\d\d)/(\d{4}), (\d{1,2}h\d\d)', text(c.select_one('.infoDate')))
+            if not m:
+                continue
+            day, clock_ = datetime.date(int(m.group(3)), int(m.group(2)), int(m.group(1))), hhmm(m.group(4))
+            original, title = text(c.select_one('.infoTitleProg')), text(c.select_one('.infoTitle')) or text(c.select_one('.infoTitleProg'))
+            if day < today or not title or (day, clock_) in seen:
+                continue
+            seen.add((day, clock_))
+            if f'{day} {clock_}' in hand:
+                if norm(hand[f'{day} {clock_}']) != norm(title):
+                    print(f'  Cinemateca Júnior {day} {clock_}: «{title}» on the site, «{hand[f"{day} {clock_}"]}» in manuais.json')
+                continue
+            body = re.sub(r'consulte a FOLHA.*$|\[email.protected\]', '', ' '.join(text(x) for x in c.select('.infoBiblio, .infoText'))).strip()
+            shop = re.search(r'Bilhete: ([\d,]+) ?€', body)
+            out.append(raw(url=url, title=title, subtitle=original if original != title else '', venue='Cinemateca Portuguesa - Museu do Cinema', address='Rua Barata Salgueiro, 39, Lisboa',
+                           time=clock_, price=f'{shop.group(1)} €' if shop else films, tags=['Oficina' if shop else 'Cinema'], desc=body[:3000], space='Interior', cc='Lisboa',
+                           src='Cinemateca Júnior', id=slug_id('cin', f'{day} {clock_}', title), family=True, **span((day, day))))
+    return out
+
+
+NEW = [('Cinemateca Júnior', cinemateca_junior), ('Bibliotecas do Porto', bibliotecas_porto), ('Tribo do Covelo', tribo_covelo), ('Santo Tirso', santo_tirso), ('Penafiel', penafiel), ('Valongo', valongo), ('Bragança', braganca), ('Vila Franca de Xira', vila_franca),
        ('Marinha Grande', marinha_grande), ('Torres Vedras', torres_vedras), ('Portimão', portimao),
        ('Pombal', pombal), ('Madeira', madeira), ('Angra do Heroísmo', angra), ('Teatro Micaelense', micaelense), ('Ponta Delgada', ponta_delgada), ('Ribeira Grande', ribeira_grande),
        ('Leiria', leiria), ('Caldas da Rainha', caldas), ('Óbidos', obidos), ('Porto de Mós', porto_de_mos), ('Peniche', peniche),
