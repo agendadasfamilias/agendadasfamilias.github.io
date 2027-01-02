@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:ses-aqui-ha-historia-a-joia-interior-aa5bef@agenda-familias-porto
-DTSTAMP:20270102T094932Z
+DTSTAMP:20270102T095137Z
 DTSTART;TZID=Europe/Lisbon:20270105T153000
 DTEND;TZID=Europe/Lisbon:20270105T170000
 SUMMARY:Aqui Há História - A Joia Interior

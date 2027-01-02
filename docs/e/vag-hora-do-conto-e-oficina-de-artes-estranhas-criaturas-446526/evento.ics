@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:vag-hora-do-conto-e-oficina-de-artes-estranhas-criaturas-446526@agenda
  -familias-porto
-DTSTAMP:20270102T094932Z
+DTSTAMP:20270102T095137Z
 DTSTART;TZID=Europe/Lisbon:20270123T110000
 DTEND;TZID=Europe/Lisbon:20270123T123000
 SUMMARY:Hora do Conto e Oficina de Artes | Estranhas Criaturas
