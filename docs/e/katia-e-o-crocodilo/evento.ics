@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:katia-e-o-crocodilo@agenda-familias-porto
-DTSTAMP:20270102T100732Z
+DTSTAMP:20270102T100830Z
 DTSTART;TZID=Europe/Lisbon:20270123T151500
 DTEND;TZID=Europe/Lisbon:20270123T164500
 SUMMARY:Kátia e o Crocodilo\, de Věra Plívová-Šimková

@@ -7353,143 +7353,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "O Dia Mais Curto: Amiguinhos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "16:00",
-"v": "Galeria da Biodiversidade – Centro Ciência Viva",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação para crianças a partir dos 3 anos (41 min), no dia mais curto do ano. Em parceria com a Short Circuit, apresenta às crianças as melhores curtas-metragens da Europa e convida a criar músicas mágicas com O Homem das Pernas Altas, tocar piano com Mora Mora ou dançar ao som do acordeão em Antonio.",
-"ins": false,
-"dur": "41 min",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-amiguinhos-cf36b9",
-"src": "página do festival",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
-"t": "O Dia Mais Curto: Curtinhas para Todos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "17:00",
-"v": "Auditório do Planetário do Porto – Centro Ciência Viva",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-curtinhas-para-todos-f3fb45",
-"src": "página do festival",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
-"t": "O Dia Mais Curto: Curtinhas para Todos",
-"st": "",
-"u": "https://odiamaiscurto.curtas.pt/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-21T12:00:00Z",
-"h": "15:30",
-"v": "Auditório do Centro Ciência Viva de Vila do Conde",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Cinema"
-],
-"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-o-dia-mais-curto-curtinhas-para-todos-20511b",
-"src": "página do festival",
-"cc": "Vila do Conde",
-"f": "2026-12-21"
-},
-{
-"t": "A Caixa que Guardava o Natal",
-"st": "",
-"u": "https://pportodosmuseus.pt/2026/12/06/a-caixa-que-guardava-o-natal-oficina-de-natal-no-museu-dos-transportes-e-comunicacoes-porto/",
-"m": "",
-"s": "2026-12-21T12:00:00Z",
-"e": "2026-12-22T12:00:00Z",
-"h": "",
-"v": "Biblioteca da Alfândega do Porto",
-"a": "",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "7+ anos",
-"p": 5.25,
-"pl": "5,25 €",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Oficina"
-],
-"d": "Oficina de Natal do Museu dos Transportes e Comunicações, às 10h00 ou às 14h00. Os participantes descobrem uma misteriosa caixa de mercadorias que esconde um antigo estúdio fotográfico e, com adereços, cenários e muita imaginação, criam histórias, dão vida às personagens através da fotografia e constroem um álbum fotográfico original. Para crianças a partir dos 7 anos, famílias e grupos (mínimo 10, máximo 20 participantes). Inscrição obrigatória pelo telefone 223 403 000. Idade: a partir dos 7 anos.",
-"ins": true,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "m-a-caixa-que-guardava-o-natal-f24691",
-"src": "PPorto dos Museus",
-"cc": "Porto",
-"f": "2026-12-21"
-},
-{
 "t": "Campo de férias: Zoo de Santo Inácio",
 "st": "",
 "u": "https://estrelaseouricos.sapo.pt/atividade/escolher-campo-de-ferias-para-criancas/",
@@ -7660,6 +7523,143 @@
 "src": "revista Estrelas & Ouriços",
 "cc": "Lisboa",
 "f": "2026-12-23"
+},
+{
+"t": "O Dia Mais Curto: Amiguinhos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "16:00",
+"v": "Galeria da Biodiversidade – Centro Ciência Viva",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação para crianças a partir dos 3 anos (41 min), no dia mais curto do ano. Em parceria com a Short Circuit, apresenta às crianças as melhores curtas-metragens da Europa e convida a criar músicas mágicas com O Homem das Pernas Altas, tocar piano com Mora Mora ou dançar ao som do acordeão em Antonio.",
+"ins": false,
+"dur": "41 min",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-amiguinhos-cf36b9",
+"src": "página do festival",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
+"t": "O Dia Mais Curto: Curtinhas para Todos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "17:00",
+"v": "Auditório do Planetário do Porto – Centro Ciência Viva",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-curtinhas-para-todos-f3fb45",
+"src": "página do festival",
+"cc": "Porto",
+"f": "2026-12-21"
+},
+{
+"t": "O Dia Mais Curto: Curtinhas para Todos",
+"st": "",
+"u": "https://odiamaiscurto.curtas.pt/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-21T12:00:00Z",
+"h": "15:30",
+"v": "Auditório do Centro Ciência Viva de Vila do Conde",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Sessão de curtas-metragens de animação a partir dos 6 anos, no dia mais curto do ano. Um conjunto de curtas que explora temas como a amizade e a coragem, com personagens peculiares e momentos muito engraçados. Ideal para toda a família.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-o-dia-mais-curto-curtinhas-para-todos-20511b",
+"src": "página do festival",
+"cc": "Vila do Conde",
+"f": "2026-12-21"
+},
+{
+"t": "A Caixa que Guardava o Natal",
+"st": "",
+"u": "https://pportodosmuseus.pt/2026/12/06/a-caixa-que-guardava-o-natal-oficina-de-natal-no-museu-dos-transportes-e-comunicacoes-porto/",
+"m": "",
+"s": "2026-12-21T12:00:00Z",
+"e": "2026-12-22T12:00:00Z",
+"h": "",
+"v": "Biblioteca da Alfândega do Porto",
+"a": "",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "7+ anos",
+"p": 5.25,
+"pl": "5,25 €",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Oficina de Natal do Museu dos Transportes e Comunicações, às 10h00 ou às 14h00. Os participantes descobrem uma misteriosa caixa de mercadorias que esconde um antigo estúdio fotográfico e, com adereços, cenários e muita imaginação, criam histórias, dão vida às personagens através da fotografia e constroem um álbum fotográfico original. Para crianças a partir dos 7 anos, famílias e grupos (mínimo 10, máximo 20 participantes). Inscrição obrigatória pelo telefone 223 403 000. Idade: a partir dos 7 anos.",
+"ins": true,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "m-a-caixa-que-guardava-o-natal-f24691",
+"src": "PPorto dos Museus",
+"cc": "Porto",
+"f": "2026-12-21"
 },
 {
 "t": "Histórias Cantadas com a Rute",
@@ -9534,6 +9534,41 @@
 "f": "2026-12-26"
 },
 {
+"t": "O Pai Natal está nesta hora do conto",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
+"m": "",
+"s": "2026-12-27T12:00:00Z",
+"e": "2026-12-27T12:00:00Z",
+"h": "11:00",
+"v": "MAR Shopping Matosinhos",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 0,
+"pl": "0€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Histórias"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
+"src": "revista Estrelas & Ouriços",
+"cc": "Matosinhos",
+"f": "2026-12-23"
+},
+{
 "t": "Clara e o seu Quebra-Nozes",
 "st": "",
 "u": "https://www.teatrojlsilva.pt/evento/clara-e-seu-quebra-nozes",
@@ -9636,41 +9671,6 @@
 "src": "agenda de Santarém",
 "cc": "Santarém",
 "f": "2026-12-26"
-},
-{
-"t": "O Pai Natal está nesta hora do conto",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/o-que-fazer-este-fim-de-semana-com-as-criancas/",
-"m": "",
-"s": "2026-12-27T12:00:00Z",
-"e": "2026-12-27T12:00:00Z",
-"h": "11:00",
-"v": "MAR Shopping Matosinhos",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 0,
-"pl": "0€",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Histórias"
-],
-"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-o-pai-natal-esta-nesta-hora-do-conto-50bddc",
-"src": "revista Estrelas & Ouriços",
-"cc": "Matosinhos",
-"f": "2026-12-23"
 },
 {
 "t": "Entre o Sol e a Lua",
@@ -14175,6 +14175,40 @@
 "f": "2026-12-30"
 },
 {
+"t": "História Interminável",
+"st": "Sessões para Famílias · Wolfgang Petersen",
+"u": "https://www.batalhacentrodecinema.pt/program/the-neverending-story-1764258365047/",
+"m": "",
+"s": "2027-01-09T12:00:00Z",
+"e": "2027-01-09T12:00:00Z",
+"h": "15:15",
+"v": "Batalha Centro de Cinema",
+"a": "Praça da Batalha, 47",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "8+ anos",
+"p": null,
+"pl": "Preço não indicado",
+"ps": "estimado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Cinema"
+],
+"d": "Bastian, um rapaz solitário perseguido na escola por bullies, descobre um misterioso livro que o transporta para Fantasia — um reino ameaçado pelo Nada. Imerso na leitura, acompanha Atreyu, um jovem guerreiro que, com o dragão Falkor, luta para salvar o seu universo. Entre realidade e imaginação, Bastian descobre o poder transformador das histórias. Um clássico dos anos 80 que marcou uma geração, História Interminável regressa ao grande ecrã numa cópia restaurada em 4K, convidando-nos a redescobrir a magia de sonhar. Classificação: M/8.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/the-neverending-story-batalha.jpg?fit=fill&w=800",
+"id": "bat-historia-interminavel-2a2241",
+"src": "Batalha Centro de Cinema",
+"cc": "Porto",
+"f": "2026-12-26"
+},
+{
 "t": "Crianças ao Vento",
 "st": "",
 "u": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/ptri_jan-mar_2027_digital_compfinal.pdf",
@@ -14209,38 +14243,46 @@
 "f": "2027-01-02"
 },
 {
-"t": "História Interminável",
-"st": "Sessões para Famílias · Wolfgang Petersen",
-"u": "https://www.batalhacentrodecinema.pt/program/the-neverending-story-1764258365047/",
+"t": "Oficina de artes circenses da Palmilha Dentada",
+"st": "",
+"u": "https://www.palmilhadentada.org/",
 "m": "",
 "s": "2027-01-09T12:00:00Z",
-"e": "2027-01-09T12:00:00Z",
-"h": "15:15",
-"v": "Batalha Centro de Cinema",
-"a": "Praça da Batalha, 47",
+"e": "2027-02-13T12:00:00Z",
+"h": "10:30",
+"v": "O Lugar da Palmilha Dentada",
+"a": "Travessa das Águas, 125, Porto",
 "ag": [
 "6-10",
 "10+"
 ],
 "ags": "indicado",
-"agl": "8+ anos",
-"p": null,
-"pl": "Preço não indicado",
-"ps": "estimado",
+"agl": "6–12 anos",
+"p": 50.0,
+"pl": "50 €",
+"ps": "indicado",
 "sp": "Interior",
-"sps": "estimado",
+"sps": "indicado",
 "k": [
-"Cinema"
+"Oficina"
 ],
-"d": "Bastian, um rapaz solitário perseguido na escola por bullies, descobre um misterioso livro que o transporta para Fantasia — um reino ameaçado pelo Nada. Imerso na leitura, acompanha Atreyu, um jovem guerreiro que, com o dragão Falkor, luta para salvar o seu universo. Entre realidade e imaginação, Bastian descobre o poder transformador das histórias. Um clássico dos anos 80 que marcou uma geração, História Interminável regressa ao grande ecrã numa cópia restaurada em 4K, convidando-nos a redescobrir a magia de sonhar. Classificação: M/8.",
-"ins": false,
+"d": "Formação em várias artes circenses, aos sábados, das 10:30 às 12:30, com artistas da associação Ekun Circo Social. É preciso inscrição e as vagas são limitadas: palmilhadentada@gmail.com ou 910 698 693. O anúncio não indica o local. O Lugar é a sala da companhia: confirma a morada quando fizeres a inscrição. Idade: dos 6 aos 12 anos.",
+"ins": true,
 "dur": "",
 "cap": null,
-"i": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/the-neverending-story-batalha.jpg?fit=fill&w=800",
-"id": "bat-historia-interminavel-2a2241",
-"src": "Batalha Centro de Cinema",
+"i": "",
+"id": "m-oficina-de-artes-circenses-da-palmilha-dentada-de4188",
+"src": "site da companhia",
 "cc": "Porto",
-"f": "2026-12-26"
+"o": [
+"2027-01-09",
+"2027-01-16",
+"2027-01-23",
+"2027-01-30",
+"2027-02-06",
+"2027-02-13"
+],
+"f": "2027-01-02"
 },
 {
 "t": "Treetop Walk",
@@ -16299,6 +16341,42 @@
 "f": "2026-12-30"
 },
 {
+"t": "Warm-up do IndieJúnior Porto 2027",
+"st": "",
+"u": "https://indiejunior.com/warm-up-do-indiejunior-porto-2027/",
+"m": "",
+"s": "2027-01-16T12:00:00Z",
+"e": "2027-01-16T12:00:00Z",
+"h": "16:00",
+"v": "Casa Comum (Reitoria da Universidade do Porto)",
+"a": "Praça de Gomes Teixeira, Porto",
+"ag": [
+"0-3",
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "estimado",
+"agl": "Idade não indicada",
+"p": 0,
+"pl": "Gratuito",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "indicado",
+"k": [
+"Cinema"
+],
+"d": "Seis curtas-metragens de animação (45 min) de edições passadas do festival, para crianças e famílias. Na mesma tarde é apresentado o programa do IndieJúnior Porto 2027.",
+"ins": false,
+"dur": "45 min",
+"cap": null,
+"i": "",
+"id": "m-warm-up-do-indiejunior-porto-2027-b96e28",
+"src": "página do festival",
+"cc": "Porto",
+"f": "2027-01-02"
+},
+{
 "t": "Aromáticas à Flor da Pele",
 "st": "Ciência em Família",
 "u": "https://www.agenda-porto.pt/evento/1601-ciencia-em-familia-or-aromaticas-a-flor-da-pele/",
@@ -18140,6 +18218,41 @@
 "f": "2026-12-30"
 },
 {
+"t": "Ser diferente é normal",
+"st": "",
+"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-em-lisboa/",
+"m": "",
+"s": "2027-01-23T12:00:00Z",
+"e": "2027-01-23T12:00:00Z",
+"h": "11:00",
+"v": "Teatro Tivoli BBVA",
+"a": "",
+"ag": [
+"3-6",
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "3+ anos",
+"p": 13.0,
+"pl": "13€",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Palco"
+],
+"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "",
+"id": "eo-ser-diferente-e-normal-74bfea",
+"src": "revista Estrelas & Ouriços",
+"cc": "Lisboa",
+"f": "2026-12-23"
+},
+{
 "t": "Ratatui",
 "st": "",
 "u": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/ptri_jan-mar_2027_digital_compfinal.pdf",
@@ -18207,41 +18320,6 @@
 "src": "programa da Cinemateca Júnior",
 "cc": "Lisboa",
 "f": "2027-01-02"
-},
-{
-"t": "Ser diferente é normal",
-"st": "",
-"u": "https://estrelaseouricos.sapo.pt/atividade/teatro-infantil-as-melhores-pecas-de-teatro-para-criancas-em-lisboa/",
-"m": "",
-"s": "2027-01-23T12:00:00Z",
-"e": "2027-01-23T12:00:00Z",
-"h": "11:00",
-"v": "Teatro Tivoli BBVA",
-"a": "",
-"ag": [
-"3-6",
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "3+ anos",
-"p": 13.0,
-"pl": "13€",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Palco"
-],
-"d": "Idade: M/3 anos. Sugestão da revista Estrelas & Ouriços: datas, horários e preços na página do artigo.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "",
-"id": "eo-ser-diferente-e-normal-74bfea",
-"src": "revista Estrelas & Ouriços",
-"cc": "Lisboa",
-"f": "2026-12-23"
 },
 {
 "t": "Água e Cor",
@@ -20680,6 +20758,41 @@
 "h": "15:15"
 },
 {
+"t": "Carnaval na Casa",
+"st": "",
+"u": "https://casadamusica.com/event/carnaval-na-casa/?selected_session=57187",
+"m": "",
+"s": "2027-02-06T12:00:00Z",
+"e": "2027-02-06T12:00:00Z",
+"h": "10:30",
+"v": "Casa da Música",
+"a": "Av. da Boavista, 604-610",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": 7.5,
+"pl": "7,50 €",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "estimado",
+"k": [
+"Oficina"
+],
+"d": "Público: Famílias e público geral (>6 anos). Descrição e bilhetes na página da Casa da Música.",
+"ins": false,
+"dur": "",
+"cap": null,
+"i": "https://casadamusica.com/wp-content/uploads/2026/09/Carnaval-na-Casa-cartao.jpg",
+"id": "csm-carnaval-na-casa-bc6177",
+"src": "Casa da Música",
+"cc": "Porto",
+"hx": "10h30 + 14h30",
+"f": "2026-12-26"
+},
+{
 "t": "Um Monstro em Paris",
 "st": "",
 "u": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/ptri_jan-mar_2027_digital_compfinal.pdf",
@@ -20750,41 +20863,6 @@
 "2027-03-20"
 ],
 "f": "2027-01-02"
-},
-{
-"t": "Carnaval na Casa",
-"st": "",
-"u": "https://casadamusica.com/event/carnaval-na-casa/?selected_session=57187",
-"m": "",
-"s": "2027-02-06T12:00:00Z",
-"e": "2027-02-06T12:00:00Z",
-"h": "10:30",
-"v": "Casa da Música",
-"a": "Av. da Boavista, 604-610",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": 7.5,
-"pl": "7,50 €",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "estimado",
-"k": [
-"Oficina"
-],
-"d": "Público: Famílias e público geral (>6 anos). Descrição e bilhetes na página da Casa da Música.",
-"ins": false,
-"dur": "",
-"cap": null,
-"i": "https://casadamusica.com/wp-content/uploads/2026/09/Carnaval-na-Casa-cartao.jpg",
-"id": "csm-carnaval-na-casa-bc6177",
-"src": "Casa da Música",
-"cc": "Porto",
-"hx": "10h30 + 14h30",
-"f": "2026-12-26"
 },
 {
 "t": "Arte por receita",
@@ -22051,40 +22129,6 @@
 "f": "2026-12-26"
 },
 {
-"t": "Ladrões de Bicicletas",
-"st": "",
-"u": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/ptri_jan-mar_2027_digital_compfinal.pdf",
-"m": "",
-"s": "2027-02-20T12:00:00Z",
-"e": "2027-02-20T12:00:00Z",
-"h": "15:00",
-"v": "Cinemateca Portuguesa - Museu do Cinema",
-"a": "Rua Barata Salgueiro, 39, Lisboa",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "6+ anos",
-"p": 1.1,
-"pl": "1,10 € até aos 16 anos e 3,20 € para adultos",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "indicado",
-"k": [
-"Cinema"
-],
-"d": "Filme de Vittorio De Sica (Itália, 1948, 89 min), legendado em português. Um pai e um filho procuram pelas ruas de Roma a bicicleta que lhes roubaram. Há conversa com a programadora Neva Cerantola. É uma sessão descontraída: as crianças podem mexer-se e fazer barulho, e a luz e o som são ajustados. Faz parte dos Sábados em Família da Cinemateca Júnior. Idade: a partir dos 6 anos.",
-"ins": false,
-"dur": "89 min",
-"cap": null,
-"i": "",
-"id": "m-ladroes-de-bicicletas-86ada6",
-"src": "programa da Cinemateca Júnior",
-"cc": "Lisboa",
-"f": "2027-01-02"
-},
-{
 "t": "Nanook do Norte",
 "st": "Sessões para Famílias · Robert Flaherty",
 "u": "https://www.batalhacentrodecinema.pt/program/nanook-do-norte/",
@@ -22150,6 +22194,40 @@
 "src": "revista Estrelas & Ouriços",
 "cc": "Barreiro",
 "f": "2026-12-28"
+},
+{
+"t": "Ladrões de Bicicletas",
+"st": "",
+"u": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/ptri_jan-mar_2027_digital_compfinal.pdf",
+"m": "",
+"s": "2027-02-20T12:00:00Z",
+"e": "2027-02-20T12:00:00Z",
+"h": "15:00",
+"v": "Cinemateca Portuguesa - Museu do Cinema",
+"a": "Rua Barata Salgueiro, 39, Lisboa",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "6+ anos",
+"p": 1.1,
+"pl": "1,10 € até aos 16 anos e 3,20 € para adultos",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "indicado",
+"k": [
+"Cinema"
+],
+"d": "Filme de Vittorio De Sica (Itália, 1948, 89 min), legendado em português. Um pai e um filho procuram pelas ruas de Roma a bicicleta que lhes roubaram. Há conversa com a programadora Neva Cerantola. É uma sessão descontraída: as crianças podem mexer-se e fazer barulho, e a luz e o som são ajustados. Faz parte dos Sábados em Família da Cinemateca Júnior. Idade: a partir dos 6 anos.",
+"ins": false,
+"dur": "89 min",
+"cap": null,
+"i": "",
+"id": "m-ladroes-de-bicicletas-86ada6",
+"src": "programa da Cinemateca Júnior",
+"cc": "Lisboa",
+"f": "2027-01-02"
 },
 {
 "t": "SOS PAZ – Brinquedos em Ação!",
@@ -22650,40 +22728,6 @@
 "f": "2026-12-27"
 },
 {
-"t": "A Mimosa Mimada",
-"st": "",
-"u": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/ptri_jan-mar_2027_digital_compfinal.pdf",
-"m": "",
-"s": "2027-02-27T12:00:00Z",
-"e": "2027-02-27T12:00:00Z",
-"h": "15:00",
-"v": "Cinemateca Portuguesa - Museu do Cinema",
-"a": "Rua Barata Salgueiro, 39, Lisboa",
-"ag": [
-"6-10",
-"10+"
-],
-"ags": "indicado",
-"agl": "8+ anos",
-"p": 1.1,
-"pl": "1,10 € até aos 16 anos e 3,20 € para adultos",
-"ps": "indicado",
-"sp": "Interior",
-"sps": "indicado",
-"k": [
-"Cinema"
-],
-"d": "Filme de Xhanfise Keko (Albânia, 1973, 40 min), legendado em português. Uma menina descobre o valor da amizade e da partilha. A Cinemateca recomenda-o a partir dos 8 anos. Em colaboração com o Festival Play. Faz parte dos Sábados em Família da Cinemateca Júnior. Idade: a partir dos 6 anos.",
-"ins": false,
-"dur": "40 min",
-"cap": null,
-"i": "",
-"id": "m-a-mimosa-mimada-6ccfb3",
-"src": "programa da Cinemateca Júnior",
-"cc": "Lisboa",
-"f": "2027-01-02"
-},
-{
 "t": "Viagem: à Lua e não só!",
 "st": "",
 "u": "https://casadamusica.com/event/viagem-a-lua-e-nao-so-2/?selected_session=57418",
@@ -22716,6 +22760,40 @@
 "src": "Casa da Música",
 "cc": "Porto",
 "f": "2026-12-26"
+},
+{
+"t": "A Mimosa Mimada",
+"st": "",
+"u": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/ptri_jan-mar_2027_digital_compfinal.pdf",
+"m": "",
+"s": "2027-02-27T12:00:00Z",
+"e": "2027-02-27T12:00:00Z",
+"h": "15:00",
+"v": "Cinemateca Portuguesa - Museu do Cinema",
+"a": "Rua Barata Salgueiro, 39, Lisboa",
+"ag": [
+"6-10",
+"10+"
+],
+"ags": "indicado",
+"agl": "8+ anos",
+"p": 1.1,
+"pl": "1,10 € até aos 16 anos e 3,20 € para adultos",
+"ps": "indicado",
+"sp": "Interior",
+"sps": "indicado",
+"k": [
+"Cinema"
+],
+"d": "Filme de Xhanfise Keko (Albânia, 1973, 40 min), legendado em português. Uma menina descobre o valor da amizade e da partilha. A Cinemateca recomenda-o a partir dos 8 anos. Em colaboração com o Festival Play. Faz parte dos Sábados em Família da Cinemateca Júnior. Idade: a partir dos 6 anos.",
+"ins": false,
+"dur": "40 min",
+"cap": null,
+"i": "",
+"id": "m-a-mimosa-mimada-6ccfb3",
+"src": "programa da Cinemateca Júnior",
+"cc": "Lisboa",
+"f": "2027-01-02"
 },
 {
 "t": "Cinema infantil | Astérix: O reino da Núbia, de Alexandre Heboyan",

@@ -4,7 +4,7 @@ PRODID:-//agenda-familias-porto//PT
 BEGIN:VEVENT
 UID:m-e-uma-animacao-1001-coisas-e-maneiras-de-as-por-a-mexer-d385ab@agend
  a-familias-porto
-DTSTAMP:20270102T100733Z
+DTSTAMP:20270102T100830Z
 DTSTART;TZID=Europe/Lisbon:20270206T103000
 DTEND;TZID=Europe/Lisbon:20270206T120000
 RDATE;TZID=Europe/Lisbon:20270320T103000
